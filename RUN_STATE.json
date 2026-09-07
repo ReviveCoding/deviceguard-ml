@@ -1,0 +1,64 @@
+{
+  "active_experiment": null,
+  "blocked_experiments": {
+    "APPLE_DEVICE_QUALIFICATION": "BLOCKED_EXTERNAL: no physical endpoint",
+    "COREML_RUNTIME": "BLOCKED_EXTERNAL: macOS Core ML framework unavailable",
+    "E30-EXTERNAL": "BLOCKED_USER_ACTION: Kaggle credentials/rule acceptance absent",
+    "TECHNICAL_REPORT_PDF": "BLOCKED_TOOLING: no reliable local PDF executable"
+  },
+  "candidate_finalists": [
+    "deviceguard_hybrid (rejected G4)"
+  ],
+  "completed_experiments": [
+    "E00",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E25",
+    "E26",
+    "E27",
+    "E28",
+    "E29"
+  ],
+  "current_champion": "xgboost_cuda",
+  "current_phase": "CLOSED",
+  "exact_resume_command": "cd /mnt/c/Users/bjw-0/Downloads/deviceguard-ml && UV_PROJECT_ENVIRONMENT=/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/deviceguard-ml uv run deviceguard run --resume",
+  "failed_experiments": [
+    "E30-CORE"
+  ],
+  "freeze_state": "CLOSED_LOCKED_IMMUTABLE",
+  "latest_canonical_evidence": "/home/bjw-0/.local/share/deviceguard-ml-runtime/evidence/canonical/release_gates.parquet",
+  "pending_work": [
+    "optional authorized Kaggle external validation",
+    "optional physical Mac/iPhone qualification"
+  ],
+  "protocol_id": "deviceguard-open-core-v2.1-20260907",
+  "resource_policy": {
+    "max_heavy_gpu_jobs": 1,
+    "memory_heavy_cpu_workers": 4,
+    "physical_gpus": 1
+  },
+  "schema_version": 1,
+  "updated_at": "2026-09-07T07:14:15.420225+00:00"
+}

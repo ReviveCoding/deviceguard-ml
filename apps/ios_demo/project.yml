@@ -1,0 +1,23 @@
+name: DeviceGuardDemo
+options:
+  bundleIdPrefix: org.example.deviceguard
+targets:
+  DeviceGuardDemo:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - Sources
+      - path: ../../artifacts/coreml/XGBoostBaseline.mlmodel
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.deviceguard.demo
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: YES
+  DeviceGuardDemoTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources: Tests
+    dependencies:
+      - target: DeviceGuardDemo

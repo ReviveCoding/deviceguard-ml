@@ -1,0 +1,37 @@
+{
+  "features": [
+    {
+      "feature": "amount",
+      "js_divergence": 0.00023722474154692932,
+      "locked_missingness": 0.0,
+      "psi": 0.0012536646779613284,
+      "reference_missingness": 0.0
+    },
+    {
+      "feature": "log_amount",
+      "js_divergence": 0.0003497533018359871,
+      "locked_missingness": 0.0,
+      "psi": 0.0012536646779613284,
+      "reference_missingness": 0.0
+    },
+    {
+      "feature": "customer_velocity_1h",
+      "js_divergence": 2.533530582481111e-06,
+      "locked_missingness": 0.0,
+      "psi": 0.0,
+      "reference_missingness": 0.0
+    },
+    {
+      "feature": "distance_from_home",
+      "js_divergence": 0.0010116282838093956,
+      "locked_missingness": 0.0,
+      "psi": 0.0030681233335205496,
+      "reference_missingness": 0.0
+    }
+  ],
+  "locked_action_rate_at_reference_threshold": 0.02668467142986708,
+  "reference_top1_action_rate": 0.010001863701310803,
+  "score_js": 0.005849752340924059,
+  "score_psi": 0.010507476642965748,
+  "unseen_terminal_rate": 0.0
+}

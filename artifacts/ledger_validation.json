@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "jsonl_records": 38,
+  "failure_records": 5,
+  "e00_e29_complete": true,
+  "e30_core": "FAIL",
+  "e30_external": "BLOCKED_USER_ACTION",
+  "claim_count": 10
+}

@@ -1,0 +1,72 @@
+{
+  "cp_at_100_mean": {
+    "deviceguard": 0.06016666666666667,
+    "xgboost": 0.0325
+  },
+  "permutation_scope": "post-locked diagnostic; not model selection",
+  "reason_codes": {
+    "amount": "UNUSUAL_AMOUNT",
+    "amount_deviation": "UNUSUAL_AMOUNT",
+    "confirmed_fraud_rate": "BEHAVIOR_SHIFT",
+    "customer_prior_count": "ENTITY_NOVELTY",
+    "customer_velocity_1h": "HIGH_VELOCITY",
+    "customer_velocity_24h": "HIGH_VELOCITY",
+    "distance_from_home": "BEHAVIOR_SHIFT",
+    "fusion_disagreement": "MODEL_DISAGREEMENT",
+    "log_amount": "UNUSUAL_AMOUNT",
+    "new_terminal": "NEW_ENTITY",
+    "terminal_prior_count": "ENTITY_NOVELTY"
+  },
+  "sample_rows": 10000,
+  "top_features": [
+    {
+      "feature": "amount_deviation",
+      "mean_abs_tree_shap": 0.95038241147995,
+      "permutation_ap_decrease_mean": 0.14484320479747126,
+      "permutation_ap_decrease_std": 0.006631669860194348
+    },
+    {
+      "feature": "terminal_prior_count",
+      "mean_abs_tree_shap": 0.8493769764900208,
+      "permutation_ap_decrease_mean": 0.005704947934102857,
+      "permutation_ap_decrease_std": 0.0008594354221367254
+    },
+    {
+      "feature": "amount",
+      "mean_abs_tree_shap": 0.8493323922157288,
+      "permutation_ap_decrease_mean": 0.0829862122884159,
+      "permutation_ap_decrease_std": 0.012021239874255718
+    },
+    {
+      "feature": "distance_from_home",
+      "mean_abs_tree_shap": 0.7522954344749451,
+      "permutation_ap_decrease_mean": -0.0027757969502425852,
+      "permutation_ap_decrease_std": 0.0024790709611401374
+    },
+    {
+      "feature": "hour_cos",
+      "mean_abs_tree_shap": 0.7146701812744141,
+      "permutation_ap_decrease_mean": 0.0059637900548362805,
+      "permutation_ap_decrease_std": 0.0014610414425371627
+    },
+    {
+      "feature": "hour_sin",
+      "mean_abs_tree_shap": 0.6064690351486206,
+      "permutation_ap_decrease_mean": 0.0009227505887791643,
+      "permutation_ap_decrease_std": 0.003925940320336637
+    },
+    {
+      "feature": "customer_prior_std",
+      "mean_abs_tree_shap": 0.5399263501167297,
+      "permutation_ap_decrease_mean": -0.006666035884184074,
+      "permutation_ap_decrease_std": 0.005572067661139609
+    },
+    {
+      "feature": "customer_prior_mean",
+      "mean_abs_tree_shap": 0.5043492913246155,
+      "permutation_ap_decrease_mean": 0.0037909954973637436,
+      "permutation_ap_decrease_std": 0.0037992868360193824
+    }
+  ],
+  "tree_shap_scope": "offline associative attribution; not causal"
+}

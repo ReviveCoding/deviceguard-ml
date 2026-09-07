@@ -1,0 +1,8 @@
+{
+  "cause": "post-freeze pandas time-group iterator used cumulative boundaries",
+  "deterministic_cpu_anomaly_estimators_refit": true,
+  "freeze_manifest_unchanged": true,
+  "gpu_models_retrained": false,
+  "recovered_at": "2026-09-07T06:42:50.080215+00:00",
+  "repair": "use GroupBy.indices and recompute canonicalization tail"
+}

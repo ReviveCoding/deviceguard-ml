@@ -1,0 +1,64 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Large/raw scientific data
+data/raw/
+data/staged/
+data/curated/
+data/cache/
+data/downloads/
+
+# Checkpoints/caches
+models/checkpoints/
+checkpoints/
+hf_cache/
+.cache/
+
+# Temporary runtime
+tmp/
+temp/
+scratch/
+*.tmp
+
+# Spark / Ray
+spark-warehouse/
+metastore_db/
+.derby/
+ray_results/
+.ray/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credentials / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+
+# Logs
+*.log
+
+# Large generated deployable models
+artifacts/generated_models/

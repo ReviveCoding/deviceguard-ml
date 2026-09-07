@@ -1,0 +1,6 @@
+
+{"evidence_class": "MEASURED", "experiment_id": "E30", "failure": "One or more critical locked gates failed", "status": "FAIL", "timestamp": "2026-09-07T06:44:39.566232+00:00"}
+{"evidence_class": "MEASURED", "experiment_id": "E24", "failure": "Initial prequential grouper used cumulative boundary positions; fixed with GroupBy.indices; no GPU retraining.", "failure_id": "INFRA-001", "status": "RECOVERED", "timestamp": "2026-09-07T07:09:05.310867+00:00"}
+{"evidence_class": "MEASURED", "experiment_id": "E27", "failure": "Spark rejected nanosecond Parquet timestamps; numeric parity contract passed on bounded retry.", "failure_id": "INFRA-002", "status": "RECOVERED", "timestamp": "2026-09-07T07:09:05.319794+00:00"}
+{"evidence_class": "MEASURED", "experiment_id": "E27", "failure": "Ray Unix socket path exceeded 107 bytes; short /tmp session path passed on bounded retry.", "failure_id": "INFRA-003", "status": "RECOVERED", "timestamp": "2026-09-07T07:09:05.328214+00:00"}
+{"evidence_class": "MEASURED", "experiment_id": "E29", "failure": "Raw XGBoost Booster conversion lacked class labels; classifier wrapper retry passed.", "failure_id": "INFRA-004", "status": "RECOVERED", "timestamp": "2026-09-07T07:09:05.335272+00:00"}

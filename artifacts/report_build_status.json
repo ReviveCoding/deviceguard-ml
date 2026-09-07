@@ -1,0 +1,5 @@
+{
+  "markdown": "reports/TECHNICAL_REPORT.md",
+  "html": "reports/TECHNICAL_REPORT.html",
+  "pdf": "BLOCKED_TOOLING: no pandoc/TeX/wkhtmltopdf/LibreOffice/Typst executable"
+}

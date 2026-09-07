@@ -1,0 +1,12 @@
+{
+  "best_rdp_order": 14.0,
+  "contribution_bound": "one high-risk indicator per customer per day",
+  "delta": 1e-06,
+  "epsilon_classic_bound": 2.0,
+  "epsilon_independent_rdp": 1.7828657936265746,
+  "evidence_class": "SIMULATED",
+  "identity_semantics": "stable simulated customer_id",
+  "l2_sensitivity": 1.0,
+  "mechanism": "Gaussian",
+  "noise_stddev": 2.649401263425237
+}

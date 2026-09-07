@@ -1,0 +1,71 @@
+{
+  "adaptive_capture_degradation": 0.03944315545243621,
+  "core_final_decision": "BLOCK_DEPLOYMENT",
+  "evidence_class": "SIMULATED",
+  "infrastructure_recovery": {
+    "cause": "post-freeze pandas time-group iterator used cumulative boundaries",
+    "deterministic_cpu_anomaly_estimators_refit": true,
+    "freeze_manifest_unchanged": true,
+    "gpu_models_retrained": false,
+    "recovered_at": "2026-09-07T06:42:50.080215+00:00",
+    "repair": "use GroupBy.indices and recompute canonicalization tail"
+  },
+  "known_novel": [
+    {
+      "baseline_capture": 0.16971713810316139,
+      "candidate_capture": 0.3194675540765391,
+      "family_group": "KNOWN",
+      "fraud_rows": 601
+    },
+    {
+      "baseline_capture": 0.0,
+      "candidate_capture": 0.19923371647509577,
+      "family_group": "NOVEL",
+      "fraud_rows": 261
+    }
+  ],
+  "locked_baseline_metrics": {
+    "adaptive_ece": 0.008125586973712457,
+    "average_precision": 0.14195167675184353,
+    "brier": 0.008093918084152595,
+    "ece": 0.008125586973712458,
+    "prevalence": 0.008686626424677275,
+    "recall_at_fpr_1pct": 0.154292343387471,
+    "roc_auc": 0.523430057304016,
+    "rows": 99233
+  },
+  "locked_baseline_policy": {
+    "fraud_capture": 0.11832946635730858,
+    "legitimate_friction": 0.00018298075652377224,
+    "review_count": 120,
+    "review_precision": 0.85,
+    "review_rate": 0.0012092751403263028,
+    "threshold": 0.0234438514956505
+  },
+  "locked_candidate_metrics": {
+    "adaptive_ece": 0.003199334032607969,
+    "average_precision": 0.140025359356315,
+    "brier": 0.008145207782225954,
+    "ece": 0.0038513051010246897,
+    "prevalence": 0.008686626424677275,
+    "recall_at_fpr_1pct": 0.1728538283062645,
+    "roc_auc": 0.6769551162450236,
+    "rows": 99233
+  },
+  "locked_candidate_policy": {
+    "fraud_capture": 0.28306264501160094,
+    "legitimate_friction": 0.035040814874302384,
+    "review_count": 3691,
+    "review_precision": 0.06610674613925765,
+    "review_rate": 0.03719528785786986,
+    "threshold": 0.0234438514956505
+  },
+  "paired_time_block_bootstrap_ap_difference": {
+    "bootstrap_replicates": 500,
+    "ci_high": 0.010827554593188215,
+    "ci_low": -0.01589444578422891,
+    "estimate": -0.0019263173955285373
+  },
+  "selected_finalist": "deviceguard_hybrid",
+  "strongest_supervised_baseline": "xgboost_cuda"
+}

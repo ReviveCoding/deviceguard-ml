@@ -1,0 +1,152 @@
+{
+  "baseline": "xgboost_cuda",
+  "calibrator_hash": "4f86f7939836560e89c06091a7534c0b0ba78164aad7709161f49d28e2b5c634",
+  "calibrator_method": "platt",
+  "feature_contract": [
+    "amount",
+    "log_amount",
+    "hour_sin",
+    "hour_cos",
+    "customer_prior_count",
+    "customer_prior_mean",
+    "customer_prior_std",
+    "amount_deviation",
+    "customer_velocity_1h",
+    "customer_velocity_24h",
+    "terminal_prior_count",
+    "new_terminal",
+    "confirmed_fraud_rate",
+    "distance_from_home"
+  ],
+  "feature_contract_hash": "deaa36d0c2f1b4a0e234905f47b55a108b25220499e3ba49f7c01a5798615a51",
+  "finalist": "deviceguard_hybrid",
+  "friction_budget": 0.01,
+  "frozen_at": "2026-09-07T06:39:07.097222+00:00",
+  "hypotheses": {
+    "H1_ap_noninferiority_margin": -0.015,
+    "H2_novel_capture_margin": -0.02,
+    "H3_max_legitimate_friction": 0.011,
+    "H4_edge_vs_full_ap_loss": -0.02,
+    "H5_max_adaptive_ece": 0.03,
+    "H6_max_adaptive_capture_degradation": 0.2,
+    "H7_max_package_bytes": 15000000
+  },
+  "locked_generator_configuration": {
+    "customers": 2500,
+    "days": 60,
+    "include_adaptive": false,
+    "include_novel": true,
+    "label_delay_days": 3,
+    "mean_transactions_per_customer_day": 0.65,
+    "protocol": "locked_final",
+    "seed": 9901,
+    "start_date": "2025-06-01",
+    "terminals": 900
+  },
+  "locked_generator_configuration_hash": "8bb40b4b05b82fc5cafa76b5384249e56f708f414ee892ff4551cfc75a177581",
+  "model_artifacts": {
+    "catboost_gpu_seed_20260907": {
+      "details": {
+        "devices": "0",
+        "seed": 20260907,
+        "task_type": "GPU"
+      },
+      "device": "CUDA",
+      "fit_seconds": 9.709802444000161,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/open_core_v21/catboost_gpu_seed_20260907.cbm",
+      "sha256": "baaa976868421a671e66cd1507cac428b4231f2d7044014e12cc8a652cc8f9c1",
+      "size_bytes": 860936
+    },
+    "catboost_gpu_seed_20260919": {
+      "details": {
+        "devices": "0",
+        "seed": 20260919,
+        "task_type": "GPU"
+      },
+      "device": "CUDA",
+      "fit_seconds": 3.828855868000119,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/open_core_v21/catboost_gpu_seed_20260919.cbm",
+      "sha256": "f0471c7070b223591961f74b7dfe9bba56eb7434dd7751b099a131f2315b4188",
+      "size_bytes": 860920
+    },
+    "compact_gru_cuda": {
+      "details": {
+        "batch_size": 2048,
+        "epochs": 6,
+        "sequence_length": 6
+      },
+      "device": "CUDA",
+      "fit_seconds": 2.861405198000284,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/open_core_v21/compact_gru_cuda.pt",
+      "sha256": "fbded1aba8e3dc0c56f4a20a82e68b64e419df75b8c855048a8076b5456981da",
+      "size_bytes": 14706
+    },
+    "compact_mlp_cuda": {
+      "details": {
+        "amp": "BF16",
+        "batch_size": 4096,
+        "epochs": 10
+      },
+      "device": "CUDA",
+      "fit_seconds": 5.075688970000101,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/open_core_v21/compact_mlp_cuda.pt",
+      "sha256": "295040713a6ca028bc6648a770f048f6581aad144edd7ce5db6055a8fd7d9c40",
+      "size_bytes": 9921
+    },
+    "deviceguard_hybrid": {
+      "base_supervised": "xgboost_cuda",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/open_core_v21/deviceguard_hybrid.joblib",
+      "sha256": "144280789c506c4bb534507116beb840f6d027f838ac5421b157c64f93afb3de",
+      "size_bytes": 1585
+    },
+    "logistic_negative_undersample_12to1": {
+      "details": {
+        "class_weight": "none"
+      },
+      "device": "CPU",
+      "fit_seconds": 0.03886612899987085,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/open_core_v21/logistic_negative_undersample_12to1.joblib",
+      "sha256": "885bf2d029592b846de26bdc94dbe74c040e64c212a646df422a1209da2967d5",
+      "size_bytes": 1825
+    },
+    "logistic_unweighted": {
+      "details": {
+        "class_weight": "none"
+      },
+      "device": "CPU",
+      "fit_seconds": 0.2863739419999547,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/open_core_v21/logistic_unweighted.joblib",
+      "sha256": "717536a012738feccf82d79f89367f4bb72b8072b554627369017d8fada543c2",
+      "size_bytes": 1825
+    },
+    "logistic_weighted": {
+      "details": {
+        "class_weight": "balanced"
+      },
+      "device": "CPU",
+      "fit_seconds": 0.27842611599999145,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/open_core_v21/logistic_weighted.joblib",
+      "sha256": "9b599ac727bf535e4b9f4fe2172a6ddd0ddee8dc0c02fb6dc2731c5e608f8045",
+      "size_bytes": 1841
+    },
+    "xgboost_cuda": {
+      "details": {
+        "device_parameter": "cuda",
+        "tree_method": "hist"
+      },
+      "device": "CUDA",
+      "fit_seconds": 3.311720847000288,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/open_core_v21/xgboost_cuda.json",
+      "sha256": "f3613e9c545fe8aa9e2af6dbeeb42c3d336910e68d8ab12ed000b940c5369831",
+      "size_bytes": 1929490
+    }
+  },
+  "policy_threshold": 0.0234438514956505,
+  "protocol_id": "deviceguard-open-core-v2.1-20260907",
+  "qualification_summary": {
+    "baseline_candidate_ap": 0.23826934371257932,
+    "baseline_novel_capture": 0.005494505494505495,
+    "fusion_candidate_ap": 0.25416695650258986,
+    "fusion_novel_capture": 0.08241758241758242
+  }
+}

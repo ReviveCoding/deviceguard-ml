@@ -1,0 +1,20 @@
+{
+  "apple_device_qualification": "BLOCKED_EXTERNAL",
+  "neural_export": {
+    "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/coreml/CompactMLP.mlpackage",
+    "reused_structurally_valid_export": true,
+    "size_bytes": 7316,
+    "spec_type": "mlProgram",
+    "status": "PASS",
+    "tree_sha256": "d753835d40bb9e569c9ea5ac8c49cf8a8276a50ac443250f1c5bc41250bb9539"
+  },
+  "platform": "Linux/WSL",
+  "runtime_prediction": "BLOCKED_EXTERNAL",
+  "tree_export": {
+    "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/coreml/XGBoostBaseline.mlmodel",
+    "sha256": "bd63bec37936ea1e97a4226ab9ebfc58cf75018c4a548e8cbd6322dc9c94fa71",
+    "size_bytes": 964823,
+    "spec_type": "treeEnsembleClassifier",
+    "status": "PASS"
+  }
+}

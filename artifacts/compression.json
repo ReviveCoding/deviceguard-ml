@@ -1,0 +1,66 @@
+{
+  "int8_failure": null,
+  "scope": "source-runtime WSL measurements; not Core ML or Apple-device latency",
+  "variants": [
+    {
+      "adaptive_ece": 0.4193833974909604,
+      "average_precision": 0.07647902647906271,
+      "brier": 0.2019201136584255,
+      "device": "CUDA",
+      "ece": 0.4193833974909604,
+      "inference_seconds": 0.008155032999638934,
+      "prevalence": 0.008686626424677275,
+      "recall_at_fpr_1pct": 0.16357308584686775,
+      "roc_auc": 0.6941889528917954,
+      "rows": 99233,
+      "size_bytes": 9345,
+      "throughput_rows_per_second": 12168313.727779344,
+      "variant": "FP32"
+    },
+    {
+      "adaptive_ece": 0.4193573383762501,
+      "average_precision": 0.07712387915327047,
+      "brier": 0.20190509325160708,
+      "device": "CUDA",
+      "ece": 0.41935733837625006,
+      "inference_seconds": 0.01078904599944508,
+      "prevalence": 0.008686626424677275,
+      "recall_at_fpr_1pct": 0.16357308584686775,
+      "roc_auc": 0.6941878974150159,
+      "rows": 99233,
+      "size_bytes": 6209,
+      "throughput_rows_per_second": 9197569.461202031,
+      "variant": "FP16"
+    },
+    {
+      "adaptive_ece": 0.41388482205283944,
+      "average_precision": 0.07739657967017818,
+      "brier": 0.1938252542091648,
+      "device": "CUDA",
+      "ece": 0.41388482205283944,
+      "inference_seconds": 0.0072699909997027135,
+      "prevalence": 0.008686626424677275,
+      "recall_at_fpr_1pct": 0.16821345707656613,
+      "roc_auc": 0.6957994571476545,
+      "rows": 99233,
+      "size_bytes": 9393,
+      "throughput_rows_per_second": 13649673.019410597,
+      "variant": "PRUNED_30PCT"
+    },
+    {
+      "adaptive_ece": 0.4246399798609736,
+      "average_precision": 0.07100999182298763,
+      "brier": 0.2057291809834989,
+      "device": "CPU",
+      "ece": 0.4246399798609736,
+      "inference_seconds": 0.009687662000033015,
+      "prevalence": 0.008686626424677275,
+      "recall_at_fpr_1pct": 0.16009280742459397,
+      "roc_auc": 0.692507961655932,
+      "rows": 99233,
+      "size_bytes": 7217,
+      "throughput_rows_per_second": 10243235.158251993,
+      "variant": "DYNAMIC_INT8"
+    }
+  ]
+}

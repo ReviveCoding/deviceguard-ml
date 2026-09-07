@@ -1,0 +1,14 @@
+{
+  "attempted_at": "2026-09-07T09:21:50.904032+00:00",
+  "coreml_runtime": "BLOCKED_EXTERNAL",
+  "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v2/coreml/XGBoostV2.mlmodel",
+  "physical_apple_device": "BLOCKED_EXTERNAL",
+  "platform": "Linux/WSL",
+  "selected_model": "xgboost",
+  "sha256": "314a18578961b5299618ece7fecae4cb0cc258ab48c3b0811339a8c04a749e57",
+  "size_bytes": 939360,
+  "source": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/xgboost.json",
+  "source_sha256": "0a756a11da765e8a7433b747a645f5d970294dc1104a3d17b4abdde1e57b4afc",
+  "spec_type": "treeEnsembleClassifier",
+  "status": "PASS_STRUCTURAL_EXPORT"
+}

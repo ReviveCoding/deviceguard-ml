@@ -1,0 +1,14 @@
+{
+  "status": "POST_LOCKED_ENGINEERING_MEASUREMENT",
+  "scientific_scores_or_decisions_changed": false,
+  "definitions": {
+    "neural_and_linear": "stored scalar trainable parameters",
+    "boosted_trees": "NOT_APPLICABLE; tree/node count is not reported as a parameter count",
+    "deviceguard_v2": "NOT_APPLICABLE; compound pipeline complexity is reported through artifact size and component inventory"
+  },
+  "counts": {
+    "logistic": 15,
+    "compact_mlp": 1521,
+    "gru": 2905
+  }
+}

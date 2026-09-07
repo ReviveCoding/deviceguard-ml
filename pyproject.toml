@@ -23,12 +23,14 @@ dependencies = [
   "pyarrow>=18,<23",
   "pyspark>=3.5,<4",
   "ray[data]>=2.40,<3",
+  "rtdl-revisiting-models==0.0.2",
   "scikit-learn>=1.6,<2",
   "scipy>=1.14,<2",
   "seaborn>=0.13,<1",
   "statsmodels>=0.14,<1",
+  "tabm==0.0.3",
   "torch>=2.6,<3",
-  "xgboost>=3.0,<4"
+  "xgboost>=3.0,<4",
 ]
 
 [project.optional-dependencies]
@@ -91,7 +93,12 @@ omit = [
   "src/deviceguard/models.py",
   "src/deviceguard/pipeline.py",
   "src/deviceguard/reporting.py",
-  "src/deviceguard/systems.py"
+  "src/deviceguard/systems.py",
+  "src/deviceguard/v2_coreml.py",
+  "src/deviceguard/v2_distillation_supplement.py",
+  "src/deviceguard/v2_models.py",
+  "src/deviceguard/v2_pipeline.py",
+  "src/deviceguard/v2_reporting.py"
 ]
 
 [tool.coverage.report]

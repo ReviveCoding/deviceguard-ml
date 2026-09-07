@@ -1,0 +1,692 @@
+{
+  "development_data_hash": "7fb8640b26b71ac5a549f0606d342500150953627989521b37b76420c8ea1288",
+  "deviceguard_bundle_sha256": "14211f4927ee7320ebe4045507abae0bca162fdc00b6d704ff442d750eb0189d",
+  "deviceguard_v2": {
+    "backbone": "xgboost",
+    "components": [
+      "supervised",
+      "kmeans",
+      "autoencoder",
+      "velocity",
+      "confirmed_history",
+      "model_disagreement"
+    ],
+    "selected_variant": "deviceguard_v2_minus_isolation"
+  },
+  "distillation": {
+    "teacher": "tabm_full_teacher",
+    "temperature": 2.0
+  },
+  "feature_contract_hash": "09318e6abfb61beca6b67403c9a6f3f9f689144145d24d55f637060bfc63c366",
+  "feature_contracts": {
+    "EDGE": [
+      "amount",
+      "log_amount",
+      "hour_sin",
+      "hour_cos",
+      "customer_prior_count",
+      "customer_prior_mean",
+      "customer_prior_std",
+      "amount_deviation",
+      "customer_velocity_1h",
+      "customer_velocity_24h",
+      "terminal_prior_count",
+      "new_terminal",
+      "confirmed_fraud_rate",
+      "distance_from_home"
+    ],
+    "FULL": [
+      "amount",
+      "log_amount",
+      "hour_sin",
+      "hour_cos",
+      "customer_prior_count",
+      "customer_prior_mean",
+      "customer_prior_std",
+      "amount_deviation",
+      "customer_velocity_1h",
+      "customer_velocity_24h",
+      "terminal_prior_count",
+      "new_terminal",
+      "confirmed_fraud_rate",
+      "distance_from_home",
+      "customer_home_x",
+      "customer_home_y",
+      "terminal_x",
+      "terminal_y",
+      "customer_profile_mean",
+      "customer_profile_std"
+    ],
+    "MIN": [
+      "amount",
+      "log_amount",
+      "hour_sin",
+      "hour_cos",
+      "customer_prior_count"
+    ]
+  },
+  "friction_budgets": [
+    0.001,
+    0.0025,
+    0.005,
+    0.01,
+    0.02
+  ],
+  "frozen_at": "2026-09-07T09:04:05.162451+00:00",
+  "hypotheses": {
+    "H1_modern_ap_noninferiority_margin": -0.015,
+    "H2_min_capture_improvement": 0.0,
+    "H3_max_locked_friction": 0.013,
+    "H4_edge_teacher_ap_loss": -0.02,
+    "H5_distillation_min_ap_improvement": 0.0,
+    "H6_max_edge_artifact_bytes": 15000000,
+    "H6_max_edge_inference_seconds_per_100k": 0.25
+  },
+  "ieee_cis": {
+    "credential_file_present": false,
+    "reason": "Kaggle credentials/rule acceptance unavailable",
+    "secrets_inspected": false,
+    "status": "BLOCKED_USER_ACTION"
+  },
+  "locked_generator_configuration": {
+    "days": 65,
+    "include_novel": true,
+    "protocol": "v2_locked",
+    "seed": 55901,
+    "start_date": "2026-07-01"
+  },
+  "model_artifacts": {
+    "catboost": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/catboost.cbm",
+      "artifact_size_bytes": 861064,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 72.0,
+        "mean_gpu_utilization_pct": 34.416666666666664,
+        "peak_nvidia_memory_mib": 14532.0,
+        "samples": 24
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.006528392000063832,
+      "model": "catboost",
+      "parameter_count": null,
+      "peak_vram_bytes": 15237906432,
+      "sha256": "528efd373f2b4ec2653eb570c49c70561e07ba82a954fa7ad4042d7d316604bb",
+      "training_seconds": 4.615230889000031
+    },
+    "compact_mlp": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/compact_mlp.pt",
+      "artifact_size_bytes": 11525,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 70.0,
+        "mean_gpu_utilization_pct": 1.6538461538461537,
+        "peak_nvidia_memory_mib": 330.0,
+        "samples": 26
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.003323396000041612,
+      "model": "compact_mlp",
+      "parameter_count": null,
+      "peak_vram_bytes": 346030080,
+      "sha256": "568ab90df37584e3fbb9a3f13acd7eb000941ef4f150a2f835476cb7578aecd4",
+      "training_seconds": 5.756334567999829
+    },
+    "deviceguard_v2_minus_isolation": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/deviceguard_v2_development.joblib",
+      "artifact_size_bytes": 23666113,
+      "compound_dependencies": [
+        "xgboost",
+        "tabm_d256"
+      ],
+      "feature_tier": "EDGE",
+      "inference_rows": 89248,
+      "inference_seconds": 0.011641219000011915,
+      "model": "deviceguard_v2_minus_isolation",
+      "parameter_count": null,
+      "peak_vram_bytes": 364904448,
+      "sha256": "f9e14c9688bcdbdfc62238c5b14b2255ca4f923999de8107c959ba06267c3541",
+      "training_seconds": null
+    },
+    "ft_transformer_d128": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/ft_transformer_d128.pt",
+      "artifact_size_bytes": 1089976,
+      "best_validation_ap": 0.2428810314759765,
+      "configuration": {
+        "d_block": 128,
+        "dropout": 0.15,
+        "ensemble_members": 1,
+        "feature_count": 14,
+        "kind": "ft-transformer",
+        "n_blocks": 2,
+        "seed": 20260938
+      },
+      "ensemble_members": 1,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 74.0,
+        "mean_gpu_utilization_pct": 28.755555555555556,
+        "peak_nvidia_memory_mib": 1800.0,
+        "samples": 45
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.0373789669999951,
+      "kind": "ft-transformer",
+      "model": "ft_transformer_d128",
+      "parameter_count": 268457,
+      "peak_vram_bytes": 1887436800,
+      "sha256": "9ae70f9b4621fbb70d8ce9afe46234ef0ae2090b552f60285b40cef4c751f77a",
+      "training_seconds": 9.06490900499989
+    },
+    "ft_transformer_d64": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/ft_transformer_d64.pt",
+      "artifact_size_bytes": 291341,
+      "best_validation_ap": 0.2677282836780099,
+      "configuration": {
+        "d_block": 64,
+        "dropout": 0.1,
+        "ensemble_members": 1,
+        "feature_count": 14,
+        "kind": "ft-transformer",
+        "n_blocks": 2,
+        "seed": 20260937
+      },
+      "ensemble_members": 1,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 71.0,
+        "mean_gpu_utilization_pct": 29.794871794871796,
+        "peak_nvidia_memory_mib": 1794.0,
+        "samples": 39
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.02996814500011169,
+      "kind": "ft-transformer",
+      "model": "ft_transformer_d64",
+      "parameter_count": 68821,
+      "peak_vram_bytes": 1881145344,
+      "sha256": "4d0d897758096908e241f31cb1652c2ce2e4efc22eba287ba81ccf1ac12473ca",
+      "training_seconds": 8.06238351800016
+    },
+    "gru": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/gru.pt",
+      "artifact_size_bytes": 15677,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 69.0,
+        "mean_gpu_utilization_pct": 20.0,
+        "peak_nvidia_memory_mib": 386.0,
+        "samples": 15
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.011650048000092283,
+      "model": "gru",
+      "parameter_count": null,
+      "peak_vram_bytes": 404750336,
+      "sha256": "aa1a2c3f31e7365b5546ff8c916758fd7c9dda5949168d3e883770a09360b6fe",
+      "training_seconds": 2.883599434999951
+    },
+    "logistic": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/logistic.joblib",
+      "artifact_size_bytes": 1841,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 69.0,
+        "mean_gpu_utilization_pct": 0.0,
+        "peak_nvidia_memory_mib": 0.0,
+        "samples": 1
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.0023388470001464157,
+      "model": "logistic",
+      "parameter_count": null,
+      "peak_vram_bytes": 0,
+      "sha256": "64f3a57396253e23aaeb9d8f792dba37a733cb1c52e6ad10985d0c5733dcad42",
+      "training_seconds": 0.5900636390001637
+    },
+    "tabm_d128": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/tabm_d128.pt",
+      "artifact_size_bytes": 178277,
+      "best_validation_ap": 0.2572603897521041,
+      "configuration": {
+        "d_block": 128,
+        "dropout": 0.1,
+        "ensemble_members": 32,
+        "feature_count": 14,
+        "kind": "tabm",
+        "n_blocks": 2,
+        "seed": 20260917
+      },
+      "ensemble_members": 32,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 70.0,
+        "mean_gpu_utilization_pct": 29.725,
+        "peak_nvidia_memory_mib": 1020.0,
+        "samples": 40
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.014717224999913014,
+      "kind": "tabm",
+      "model": "tabm_d128",
+      "parameter_count": 43232,
+      "peak_vram_bytes": 1069547520,
+      "sha256": "442041cc54ada070d8cb00265d122e34c42137d9adf96bd0646abd9b95d70c55",
+      "training_seconds": 8.392869193000024
+    },
+    "tabm_d256": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/tabm_d256.pt",
+      "artifact_size_bytes": 480357,
+      "best_validation_ap": 0.25994123666572844,
+      "configuration": {
+        "d_block": 256,
+        "dropout": 0.15,
+        "ensemble_members": 32,
+        "feature_count": 14,
+        "kind": "tabm",
+        "n_blocks": 2,
+        "seed": 20260918
+      },
+      "ensemble_members": 32,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 76.0,
+        "mean_gpu_utilization_pct": 53.875,
+        "peak_nvidia_memory_mib": 1790.0,
+        "samples": 24
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.023078522000105295,
+      "kind": "tabm",
+      "model": "tabm_d256",
+      "parameter_count": 118752,
+      "peak_vram_bytes": 1876951040,
+      "sha256": "8fa425bca082c64c868ba53342a5441699421044d95727a41b3015811e1dee13",
+      "training_seconds": 5.096135043999993
+    },
+    "tabm_full_teacher": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/tabm_full_teacher.pt",
+      "artifact_size_bytes": 487525,
+      "feature_tier": "FULL",
+      "inference_rows": 17876,
+      "inference_seconds": 0.024345937000134654,
+      "model": "tabm_full_teacher",
+      "parameter_count": 120480,
+      "peak_vram_bytes": 1887436800,
+      "sha256": "dba3d6f102f0d480daea570e6eafdd909cd53337fa42b92918c4c587cf9cee39",
+      "training_seconds": 7.831178227000009
+    },
+    "tabm_mini_distilled_a025": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/tabm_mini_distilled_a025.pt",
+      "artifact_size_bytes": 87726,
+      "distillation_alpha": 0.25,
+      "feature_tier": "EDGE",
+      "inference_rows": 17876,
+      "inference_seconds": 0.03066188000002512,
+      "model": "tabm_mini_distilled_a025",
+      "parameter_count": 20720,
+      "peak_vram_bytes": 1887436800,
+      "sha256": "6fca6c799692bcecea4ef4dab8f72b432131ad1736be02ffd8f6fcac90130ce4",
+      "teacher": "tabm_full_teacher",
+      "temperature": 2.0,
+      "training_seconds": 11.758593347999977
+    },
+    "tabm_mini_distilled_a05": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/tabm_mini_distilled_a05.pt",
+      "artifact_size_bytes": 87713,
+      "distillation_alpha": 0.5,
+      "feature_tier": "EDGE",
+      "inference_rows": 17876,
+      "inference_seconds": 0.06245393199992577,
+      "model": "tabm_mini_distilled_a05",
+      "parameter_count": 20720,
+      "peak_vram_bytes": 1887436800,
+      "sha256": "17345004a5d81052f9726ed67ed45e66ca3084d612aff829ce417f7624fce618",
+      "teacher": "tabm_full_teacher",
+      "temperature": 2.0,
+      "training_seconds": 7.818880103999845
+    },
+    "tabm_mini_k16": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/tabm_mini_k16.pt",
+      "artifact_size_bytes": 87455,
+      "best_validation_ap": 0.25145063837697906,
+      "configuration": {
+        "d_block": 128,
+        "dropout": 0.1,
+        "ensemble_members": 16,
+        "feature_count": 14,
+        "kind": "tabm-mini",
+        "n_blocks": 2,
+        "seed": 20260928
+      },
+      "ensemble_members": 16,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 72.0,
+        "mean_gpu_utilization_pct": 27.41176470588235,
+        "peak_nvidia_memory_mib": 1790.0,
+        "samples": 34
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.028015287000016542,
+      "kind": "tabm-mini",
+      "model": "tabm_mini_k16",
+      "parameter_count": 20720,
+      "peak_vram_bytes": 1876951040,
+      "sha256": "9424e15ca4c131297017932ce1ab9e8efc1d634ad0ceb584174c3d7006abb8bf",
+      "training_seconds": 6.900369131999923
+    },
+    "tabm_mini_k32": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/tabm_mini_k32.pt",
+      "artifact_size_bytes": 96607,
+      "best_validation_ap": 0.23801187940964855,
+      "configuration": {
+        "d_block": 128,
+        "dropout": 0.1,
+        "ensemble_members": 32,
+        "feature_count": 14,
+        "kind": "tabm-mini",
+        "n_blocks": 2,
+        "seed": 20260927
+      },
+      "ensemble_members": 32,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 76.0,
+        "mean_gpu_utilization_pct": 19.8125,
+        "peak_nvidia_memory_mib": 1790.0,
+        "samples": 32
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.014919160000090415,
+      "kind": "tabm-mini",
+      "model": "tabm_mini_k32",
+      "parameter_count": 23008,
+      "peak_vram_bytes": 1876951040,
+      "sha256": "36ad96a6eb736780e88bd0d5abc42883a69f14db73a6a443372207fb420e4a90",
+      "training_seconds": 7.141333755000005
+    },
+    "tabm_mini_k8": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/tabm_mini_k8.pt",
+      "artifact_size_bytes": 82834,
+      "best_validation_ap": 0.24683444129839233,
+      "configuration": {
+        "d_block": 128,
+        "dropout": 0.1,
+        "ensemble_members": 8,
+        "feature_count": 14,
+        "kind": "tabm-mini",
+        "n_blocks": 2,
+        "seed": 20260929
+      },
+      "ensemble_members": 8,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 70.0,
+        "mean_gpu_utilization_pct": 19.916666666666668,
+        "peak_nvidia_memory_mib": 1790.0,
+        "samples": 36
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.027476458999899478,
+      "kind": "tabm-mini",
+      "model": "tabm_mini_k8",
+      "parameter_count": 19576,
+      "peak_vram_bytes": 1876951040,
+      "sha256": "424e23f7974e20e7b6c9b2a9c16ed461d16adb89b5cd19f206b658b30cf35097",
+      "training_seconds": 7.872830111999974
+    },
+    "tabr_offline_teacher": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/tabr_offline_teacher.pt",
+      "artifact_size_bytes": 1772705,
+      "best_validation_ap": 0.20592130485416268,
+      "configuration": {
+        "checkout": "/home/bjw-0/.local/share/deviceguard-ml-runtime/downloads/tabular-dl-tabr",
+        "context_size": 32,
+        "d_main": 64,
+        "feature_count": 20,
+        "retrieval_rows": 12000,
+        "revision": "17baa9082506f8e7a0f8d11bb1e08212926a1507",
+        "seed": 20260987
+      },
+      "deployment_scope": "OFFLINE_RETRIEVAL_TEACHER",
+      "feature_tier": "FULL",
+      "gpu_telemetry": {
+        "max_temperature_c": 72.0,
+        "mean_gpu_utilization_pct": 27.0,
+        "peak_nvidia_memory_mib": 3358.0,
+        "samples": 9
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.028125438999950347,
+      "kind": "tabr",
+      "model": "tabr_offline_teacher",
+      "parameter_count": 55745,
+      "peak_vram_bytes": 3521118208,
+      "retrieval_memory_bytes": 1056000,
+      "retrieval_rows": 12000,
+      "sha256": "6e7b881b8580af4f8f6f8dfa869270633fb09334233b31cd6fcfdf01094093d0",
+      "training_seconds": 1.490394925000146
+    },
+    "xgboost": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v2/xgboost.json",
+      "artifact_size_bytes": 1998598,
+      "feature_tier": "EDGE",
+      "gpu_telemetry": {
+        "max_temperature_c": 69.0,
+        "mean_gpu_utilization_pct": 27.0,
+        "peak_nvidia_memory_mib": 348.0,
+        "samples": 8
+      },
+      "inference_rows": 17876,
+      "inference_seconds": 0.004959826999993311,
+      "model": "xgboost",
+      "parameter_count": null,
+      "peak_vram_bytes": 364904448,
+      "sha256": "5759a1d8a497ba4583718a1f3b5aeef84bea23704242e526d9696a70523d6418",
+      "training_seconds": 1.5092234940000253
+    }
+  },
+  "model_policy_bundles": {
+    "catboost": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.06779661016949154,
+        "0.0025": 0.06779661016949154,
+        "0.005": 0.01481955115355295,
+        "0.01": 0.014218009478672987,
+        "0.02": 0.011363636363636366
+      }
+    },
+    "compact_mlp": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.16666667163372043,
+        "0.0025": 0.0967741906642914,
+        "0.005": 0.09090909361839296,
+        "0.01": 0.044444445520639426,
+        "0.02": 0.044444445520639426
+      }
+    },
+    "deviceguard_v2_minus_isolation": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.29824561403508776,
+        "0.0025": 0.12280701754385966,
+        "0.005": 0.12280701754385966,
+        "0.01": 0.028985507246376815,
+        "0.02": 0.025252525252525256
+      }
+    },
+    "ft_transformer_d128": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.044554457068443305,
+        "0.0025": 0.044554457068443305,
+        "0.005": 0.044554457068443305,
+        "0.01": 0.03301886841654778,
+        "0.02": 0.03301886841654778
+      }
+    },
+    "ft_transformer_d64": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.046511627733707435,
+        "0.0025": 0.029411764815449718,
+        "0.005": 0.029411764815449718,
+        "0.01": 0.029411764815449718,
+        "0.02": 0.029411764815449718
+      }
+    },
+    "gru": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.14285714924335483,
+        "0.0025": 0.07142857462167741,
+        "0.005": 0.07142857462167741,
+        "0.01": 0.06611569970846178,
+        "0.02": 0.03125000000000001
+      }
+    },
+    "logistic": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.1904761904761905,
+        "0.0025": 0.05434782608695653,
+        "0.005": 0.05434782608695653,
+        "0.01": 0.05434782608695653,
+        "0.02": 0.03278688524590165
+      }
+    },
+    "rules": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.3194444444444445,
+        "0.0025": 0.3194444444444445,
+        "0.005": 0.04687500000000001,
+        "0.01": 0.041197948693022096,
+        "0.02": 0.03960396039603961
+      }
+    },
+    "tabm_d128": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.12500000000000003,
+        "0.0025": 0.10810811072587968,
+        "0.005": 0.04069767519831658,
+        "0.01": 0.04069767519831658,
+        "0.02": 0.04069767519831658
+      }
+    },
+    "tabm_d256": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.13043478131294253,
+        "0.0025": 0.1304347813129425,
+        "0.005": 0.06363636255264284,
+        "0.01": 0.06363636255264284,
+        "0.02": 0.024221453815698627
+      }
+    },
+    "tabm_full_teacher": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.1379310339689255,
+        "0.0025": 0.06862745434045793,
+        "0.005": 0.06862745434045793,
+        "0.01": 0.035294119268655784,
+        "0.02": 0.026315789669752124
+      }
+    },
+    "tabm_mini_distilled_a025": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.18032786250114444,
+        "0.0025": 0.18032786250114444,
+        "0.005": 0.08333333581686021,
+        "0.01": 0.05555555596947671,
+        "0.02": 0.022388059645891193
+      }
+    },
+    "tabm_mini_distilled_a05": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.18333333730697635,
+        "0.0025": 0.18333333730697635,
+        "0.005": 0.10752688348293306,
+        "0.01": 0.10752688348293306,
+        "0.02": 0.024224806576967243
+      }
+    },
+    "tabm_mini_k16": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.15625000000000003,
+        "0.0025": 0.10714285820722581,
+        "0.005": 0.06410256773233415,
+        "0.01": 0.06410256773233415,
+        "0.02": 0.03319502249360085
+      }
+    },
+    "tabm_mini_k32": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.13043478131294253,
+        "0.0025": 0.13043478131294253,
+        "0.005": 0.12252779304981232,
+        "0.01": 0.05714285746216775,
+        "0.02": 0.027932960540056232
+      }
+    },
+    "tabm_mini_k8": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.15789473056793216,
+        "0.0025": 0.15789473056793216,
+        "0.005": 0.08928571641445161,
+        "0.01": 0.026066349819302562,
+        "0.02": 0.026066349819302562
+      }
+    },
+    "tabr_offline_teacher": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.12195122241973878,
+        "0.0025": 0.044642858207225806,
+        "0.005": 0.044642858207225806,
+        "0.01": 0.044444445520639426,
+        "0.02": 0.021220158785581592
+      }
+    },
+    "xgboost": {
+      "calibrator": "isotonic",
+      "thresholds": {
+        "0.001": 0.008650519031141871,
+        "0.0025": 0.008650519031141871,
+        "0.005": 0.008650519031141871,
+        "0.01": 0.008650519031141871,
+        "0.02": 0.008650519031141871
+      }
+    }
+  },
+  "policy_bundle_sha256": "3191a6cba884640c97b39815b37ddb2c96ba33afd43d513bc13d1220fc8aeb5b",
+  "primary_friction": 0.01,
+  "protocol_id": "deviceguard-v2-advanced-external-20260907",
+  "qualification_data_hash": "36fbf5488006686c1c1dc24dd1d25647dad05a9748b2a2507e362f3ebc4cd6e6",
+  "selected_advanced": "ft_transformer_d128",
+  "selected_advanced_basis": "qualification average precision before freeze",
+  "tabpfn3": {
+    "reason": "explicit TabPFN-3 weight-license acceptance token absent",
+    "status": "BLOCKED_USER_ACTION",
+    "token_present": false
+  },
+  "tabr": {
+    "gpu_faiss": true,
+    "official_checkout": "/home/bjw-0/.local/share/deviceguard-ml-runtime/downloads/tabular-dl-tabr",
+    "reason": null,
+    "revision": "17baa9082506f8e7a0f8d11bb1e08212926a1507",
+    "status": "PASS"
+  },
+  "v1_decision": "BLOCK_DEPLOYMENT",
+  "v1_tag": "v1-open-core-locked"
+}

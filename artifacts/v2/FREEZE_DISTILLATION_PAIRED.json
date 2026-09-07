@@ -1,0 +1,123 @@
+{
+  "calibrators": {
+    "distilled_same_seed": "beta",
+    "plain_same_seed": "beta"
+  },
+  "development_sha256": "46ce1e31611597467255d532df818284591de3cd09b788a15d7a8f30039e08ed",
+  "distillation_alpha": 0.5,
+  "frozen_at": "2026-09-07T09:26:45.486645+00:00",
+  "locked_generator_configuration": {
+    "days": 65,
+    "include_novel": true,
+    "protocol": "v2_distillation_paired_locked",
+    "seed": 95901,
+    "start_date": "2026-10-01"
+  },
+  "model_configuration": {
+    "d_block": 128,
+    "dropout": 0.1,
+    "ensemble_members": 16,
+    "feature_count": 14,
+    "kind": "tabm-mini",
+    "n_blocks": 2,
+    "seed": 20261158
+  },
+  "model_hashes": {
+    "distilled_same_seed": "28128864eb0fc85cc681c32d4a9427c82c940f27159d6e54f4d0065aebbbabcf",
+    "plain_same_seed": "cdd16d2dd0e2b026ee6a7976ab312ad21d372b3dd3fca65a44cd528a59f122a7"
+  },
+  "only_intended_treatment_difference": "distillation loss enabled",
+  "policy_budget_audit": [
+    {
+      "allowed_legitimate": 17,
+      "model": "plain_same_seed",
+      "target_friction": 0.001,
+      "used_legitimate": 17,
+      "utilization": 1.0
+    },
+    {
+      "allowed_legitimate": 44,
+      "model": "plain_same_seed",
+      "target_friction": 0.0025,
+      "used_legitimate": 44,
+      "utilization": 1.0
+    },
+    {
+      "allowed_legitimate": 89,
+      "model": "plain_same_seed",
+      "target_friction": 0.005,
+      "used_legitimate": 89,
+      "utilization": 1.0
+    },
+    {
+      "allowed_legitimate": 179,
+      "model": "plain_same_seed",
+      "target_friction": 0.01,
+      "used_legitimate": 179,
+      "utilization": 1.0
+    },
+    {
+      "allowed_legitimate": 359,
+      "model": "plain_same_seed",
+      "target_friction": 0.02,
+      "used_legitimate": 359,
+      "utilization": 1.0
+    },
+    {
+      "allowed_legitimate": 17,
+      "model": "distilled_same_seed",
+      "target_friction": 0.001,
+      "used_legitimate": 17,
+      "utilization": 1.0
+    },
+    {
+      "allowed_legitimate": 44,
+      "model": "distilled_same_seed",
+      "target_friction": 0.0025,
+      "used_legitimate": 44,
+      "utilization": 1.0
+    },
+    {
+      "allowed_legitimate": 89,
+      "model": "distilled_same_seed",
+      "target_friction": 0.005,
+      "used_legitimate": 89,
+      "utilization": 1.0
+    },
+    {
+      "allowed_legitimate": 179,
+      "model": "distilled_same_seed",
+      "target_friction": 0.01,
+      "used_legitimate": 179,
+      "utilization": 1.0
+    },
+    {
+      "allowed_legitimate": 359,
+      "model": "distilled_same_seed",
+      "target_friction": 0.02,
+      "used_legitimate": 359,
+      "utilization": 1.0
+    }
+  ],
+  "policy_bundle_sha256": "ef15798a3d0772fd6b8f31757c7523df4989fffa5cc5b9bb54b9b4da58ee684d",
+  "protocol_id": "deviceguard-v2-distillation-paired-20260907",
+  "scope": "paired distillation supplement; cannot alter main v2 decision",
+  "teacher_sha256": "2e78e6324807d4026f9b2fdaad4454842222702d731121a752996d3181b06905",
+  "temperature": 2.0,
+  "thresholds": {
+    "distilled_same_seed": {
+      "0.001": 0.12704650763469855,
+      "0.0025": 0.07967768501944401,
+      "0.005": 0.06017193491460897,
+      "0.01": 0.04550044544098323,
+      "0.02": 0.0334947162830036
+    },
+    "plain_same_seed": {
+      "0.001": 0.11565739414352216,
+      "0.0025": 0.07686878005835274,
+      "0.005": 0.05995220305312352,
+      "0.01": 0.044092531513691996,
+      "0.02": 0.03380275977372389
+    }
+  }
+}

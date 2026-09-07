@@ -1,0 +1,44 @@
+{
+  "protocol_id": "deviceguard-v2-advanced-external-20260907-r2",
+  "phase": "DEVELOPMENT",
+  "v1_tag": "v1-open-core-locked",
+  "v1_decision": "BLOCK_DEPLOYMENT",
+  "friction_budgets": [
+    0.001,
+    0.0025,
+    0.005,
+    0.01,
+    0.02
+  ],
+  "primary_friction": 0.01,
+  "seeds": {
+    "development": 63103,
+    "qualification": 74207,
+    "locked": 85901
+  },
+  "open_core": {
+    "development": {
+      "start_date": "2026-01-01",
+      "days": 100,
+      "include_novel": false
+    },
+    "qualification": {
+      "start_date": "2026-04-15",
+      "days": 55,
+      "include_novel": true
+    },
+    "locked": {
+      "start_date": "2026-07-01",
+      "days": 65,
+      "include_novel": true
+    }
+  },
+  "resource_policy": {
+    "max_heavy_gpu_jobs": 1,
+    "cpu_workers": 4
+  },
+  "external": {
+    "ieee_cis": "BLOCKED_USER_ACTION"
+  },
+  "tabpfn3": "BLOCKED_USER_ACTION"
+}

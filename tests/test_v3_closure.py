@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import inspect
 import json
 from pathlib import Path
 
@@ -12,6 +13,8 @@ from deviceguard.v3_closure import (
     audit_preservation,
     write_closure,
 )
+from deviceguard.v3_external import freeze_authorized_ieee
+from deviceguard.v3_tabpfn import authorization as tabpfn_authorization
 
 REPO = Path(__file__).resolve().parents[1]
 
@@ -52,3 +55,15 @@ def test_v3_report_inventory_and_no_external_freeze() -> None:
     for relative, expected in inventory["files"].items():
         assert sha256_file(REPO / relative) == expected
     assert not (REPO / "FREEZE_MANIFEST_V3_IEEE_CIS.json").exists()
+
+
+def test_v3_external_resume_uses_v3_freeze_namespace() -> None:
+    source = inspect.getsource(freeze_authorized_ieee)
+    assert "FREEZE_MANIFEST_V3_IEEE_CIS.json" in source
+    assert "staged/v3" in source
+
+
+def test_tabpfn_authorization_never_returns_token_value() -> None:
+    state = tabpfn_authorization()
+    assert state["token_inspected"] is False
+    assert set(state) == {"package", "package_version", "token_present", "token_inspected"}

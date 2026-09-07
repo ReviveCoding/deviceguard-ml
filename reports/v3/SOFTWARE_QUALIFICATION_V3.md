@@ -2,11 +2,11 @@
 
 Status: `PASS_WITH_EXPLICIT_EXTERNAL_BLOCKERS`.
 
-- Ruff formatting: 105 files passed.
+- Ruff formatting: 107 files passed.
 - Ruff lint: passed.
-- Strict package-mode mypy: 27 source files passed.
-- Pytest: 37 tests passed.
-- Meaningful scoped branch coverage: 89.84%, above the unchanged 80% floor.
+- Strict package-mode mypy: 29 source files passed.
+- Pytest: 39 tests passed.
+- Meaningful scoped branch coverage: 82.59%, above the unchanged 80% floor.
 - Source and wheel builds: passed.
 - Installed-wheel import from `/tmp`, outside the source tree: passed.
 - JSON parse validation: 55 files passed at validation time.

@@ -19,12 +19,12 @@ uv pip install --python /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/dev
 /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/deviceguard-ml/bin/kaggle competitions download -c ieee-fraud-detection -p /home/bjw-0/.local/share/deviceguard-ml-runtime/data/raw/ieee-cis
 /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/deviceguard-ml/bin/python -m zipfile -e /home/bjw-0/.local/share/deviceguard-ml-runtime/data/raw/ieee-cis/ieee-fraud-detection.zip /home/bjw-0/.local/share/deviceguard-ml-runtime/data/raw/ieee-cis
 cd /mnt/c/Users/bjw-0/Downloads/deviceguard-ml
-PYTHONPATH=src /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/deviceguard-ml/bin/python -m deviceguard.v2_external --freeze-and-run
+PYTHONPATH=src /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/deviceguard-ml/bin/python -m deviceguard.v3_external --freeze
 ```
 
-The existing command performs only the authorization/schema/chronology freeze
-gate and deliberately stops before locked evaluation. Continue under a new
-versioned IEEE execution protocol after reviewing that freeze; never inspect
-`LOCKED_FUTURE` outcomes before it exists.
+The command performs memory-aware data QA, chronological role assignment, v3
+feature contracts, and the pre-readout freeze gate. It deliberately stops before
+locked evaluation. Review and extend the freeze with trained
+model/calibrator/threshold bundle hashes before reading `LOCKED_FUTURE` outcomes.
 
 Canonical blocker: `artifacts/v3/AUTHORIZATION_PREFLIGHT.json`.

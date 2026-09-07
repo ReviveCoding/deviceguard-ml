@@ -1,0 +1,43 @@
+{
+  "apple_runtime": {
+    "apple_device": "BLOCKED_EXTERNAL",
+    "coreml_runtime": "BLOCKED_EXTERNAL",
+    "device_enumeration_attempted": false,
+    "host_os": "Linux",
+    "reason": "no reachable macOS/Xcode endpoint exists on this Linux host",
+    "xcodebuild_present": false
+  },
+  "checked_at": "2026-09-07T14:50:22.311159+00:00",
+  "git": {
+    "configured_email": "bjw-0907@hanmail.net",
+    "configured_name": "Jinwoo Bae",
+    "github_push": "BLOCKED_USER_ACTION",
+    "identity_reason": null,
+    "identity_status": "PASS",
+    "origin_present": false,
+    "remote_count": 0,
+    "remote_urls_recorded": false
+  },
+  "ieee_cis": {
+    "api_token_present": false,
+    "competition_listing_attempted": false,
+    "credential_file_present": false,
+    "credentials_inspected": false,
+    "kaggle_cli_present": true,
+    "kaggle_cli_version": "1.7.4.5",
+    "reason": "official credentials/rule acceptance are not verifiable; authorized files are absent",
+    "status": "BLOCKED_USER_ACTION",
+    "train_identity_present": false,
+    "train_transaction_present": false
+  },
+  "protocol_id": "deviceguard-v3-external-validation-20260907",
+  "tabpfn3": {
+    "checkpoint_access_attempted": false,
+    "license_token_present": false,
+    "official_package_installed": false,
+    "package_version": null,
+    "reason": "explicit Prior Labs TabPFN-3 weight-license authorization is absent",
+    "status": "BLOCKED_USER_ACTION",
+    "token_inspected": false
+  }
+}

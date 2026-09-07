@@ -1,44 +1,90 @@
 # DeviceGuard-ML
 
-Privacy-Preserving On-Device Transaction Fraud Intelligence under Temporal
-Drift, Adaptive Fraud, Delayed Labels, and Resource Constraints.
+DeviceGuard-ML is an independent fraud-model research portfolio for temporal
+shift, delayed labels, privacy-minimized transaction-time features, calibrated
+review policies, and edge-resource constraints. It uses public simulator source
+and controlled synthetic extensions. It contains no Apple proprietary data and
+makes no Apple Pay, Wallet, production-impact, or physical-device claim.
 
-This independent study executed an Open-Core fraud research program over
-public simulator source and controlled synthetic extensions. It used no Apple
-data and makes no claim about Apple Pay, Wallet, production systems, or physical
-device performance.
+## Current outcome
 
-## Result
+| Generation | Evidence | Decision |
+|---|---|---|
+| V1 Open-Core | Simulated, locked | `BLOCK_DEPLOYMENT` |
+| V2 advanced Open-Core | Simulated, locked | `RETAIN_XGBOOST` |
+| V2 paired distillation supplement | Simulated, frozen secondary study | Distillation improved student AP |
+| V3 IEEE-CIS | Public external benchmark | `BLOCKED_USER_ACTION` before data access |
+| V3 TabPFN-3 | Licensed foundation-model baseline | `BLOCKED_USER_ACTION` before weight access |
+| Apple runtime | Physical framework/device evidence | `BLOCKED_EXTERNAL` |
 
-`CORE_FINAL_DECISION = BLOCK_DEPLOYMENT`.
+The best current portfolio model is XGBoost under the V2 simulated protocol:
+AP `0.1715` and locked fraud capture `18.20%` at its model-specific 1% policy
+threshold. This is not a deployment approval or external-validation result.
 
-DeviceGuard-Hybrid improved locked controlled novel-fraud capture from 0% for
-the XGBoost baseline to 19.9%, and overall fixed-threshold capture from 11.8%
-to 28.3%. It failed the independent customer-friction gate: locked legitimate
-friction was 3.50% against a frozen 1.10% maximum. Locked AP was 0.1400 versus
-0.1420 for XGBoost; the paired day-block difference interval crossed zero.
-The correct outcome is therefore to reject promotion and retain XGBoost only as
-the offline lifecycle champion pending a new protocol and external validation.
+The strongest FULL TabM teacher reached AP `0.2181`, but it was not an EDGE
+candidate. FT-Transformer improved matched-friction capture but failed the
+frozen AP noninferiority gate. DeviceGuard-v2 improved controlled simulated
+novel-fraud capture but lost AP and exceeded the artifact-size gate. Negative
+results are preserved rather than optimized away.
 
-![Release gates](reports/figures/release_gates.png)
+## Architecture and evaluation
 
-## Evidence
+```mermaid
+flowchart LR
+    A[Transaction-time EDGE features] --> B[Model-specific raw score]
+    B --> C[Model-specific calibrator]
+    C --> D[Model-specific friction threshold]
+    D --> E[Review or allow]
+    F[FIT / VALIDATION] --> B
+    G[CALIBRATION] --> C
+    H[POLICY] --> D
+    I[CANDIDATE_SELECTION] --> J[Freeze]
+    J --> K[LOCKED_FUTURE]
+```
 
-- [Final status](FINAL_STATUS.md)
-- [Results analysis](RESULTS_ANALYSIS.md)
-- [Decision memo](DECISION_MEMO.md)
-- [Technical report](reports/TECHNICAL_REPORT.md)
-- [Claim ledger](CLAIM_LEDGER.json)
-- [Experiment DAG](PLAN.md)
-- [Feature contract](FEATURE_CONTRACT.md)
-- [Data card](DATA_CARD.md)
-- [Core ML handoff](COREML_HANDOFF.md)
+The reproducible diagram source is
+[`reports/v3/architecture.mmd`](reports/v3/architecture.mmd). Every serious
+model receives its own calibrator and thresholds at 0.1%, 0.25%, 0.5%, 1%, and
+2% legitimate friction. Thresholds are selected only from POLICY data; locked
+evaluation uses chronological future data and paired temporal resampling.
 
-The canonical compact warehouse is `evidence/deviceguard.duckdb`. Large raw,
-curated, model, and temporary data remain under
-`/home/bjw-0/.local/share/deviceguard-ml-runtime`.
+The executed model ladder includes rules, logistic regression, CUDA XGBoost,
+GPU CatBoost, compact MLP and GRU models, TabM, TabM-mini, FT-Transformer, an
+official TabR retrieval teacher, compact temporal GraphSAGE, and
+DeviceGuard-v2 ablations. A frozen same-seed supplement measured a distilled
+EDGE TabM-mini AP difference of `+0.0244`, 95% CI `[+0.0147, +0.0307]`.
 
-## Reproduce
+## Privacy and deployment boundaries
+
+EDGE students receive no privileged FULL feature at inference. Aggregate
+telemetry experiments distinguish customer-day contribution-bounded DP from a
+separate clipped whole-simulated-customer horizon accounting experiment; they
+do not claim unrestricted user-level privacy.
+
+The selected XGBoost structure was exported to
+`artifacts/v2/coreml/XGBoostV2.mlmodel`. Conversion passed on Linux. Core ML
+execution, Neural Engine placement, runtime memory, and physical Mac/iPhone
+latency remain unmeasured.
+
+## Evidence and reports
+
+- [V1 final status](FINAL_STATUS.md)
+- [V2 final status](FINAL_STATUS_V2.md)
+- [V3 final status](FINAL_STATUS_V3.md)
+- [V2 matched-friction report](reports/v2/MATCHED_FRICTION_REPORT.md)
+- [V2 distillation report](reports/v2/DISTILLATION_REPORT.md)
+- [V3 portfolio decision](reports/v3/FINAL_PORTFOLIO_DECISION.md)
+- [V3 claim ledger](evidence/v3/CLAIM_LEDGER_V3.json)
+- [IEEE-CIS blocker and handoff](reports/v3/IEEE_CIS_EXTERNAL_REPORT.md)
+- [TabPFN-3 blocker and handoff](reports/v3/TABPFN3_REPORT.md)
+- [Apple runtime handoff](reports/v3/APPLE_RUNTIME_REPORT.md)
+- [Git/GitHub publication handoff](reports/v3/GIT_PUBLICATION_HANDOFF.md)
+
+Compact canonical evidence is stored under `evidence/`. Large raw/curated data,
+model caches, virtual environments, and temporary scientific data remain under
+`/home/bjw-0/.local/share/deviceguard-ml-runtime` and are excluded from Git.
+
+## Reproduce completed evidence
 
 ```bash
 cd /mnt/c/Users/bjw-0/Downloads/deviceguard-ml
@@ -46,20 +92,20 @@ export UV_PROJECT_ENVIRONMENT=/home/bjw-0/.local/share/deviceguard-ml-runtime/en
 uv sync --extra dev --frozen
 $UV_PROJECT_ENVIRONMENT/bin/deviceguard qualify
 $UV_PROJECT_ENVIRONMENT/bin/deviceguard run --resume
-$UV_PROJECT_ENVIRONMENT/bin/deviceguard systems
-$UV_PROJECT_ENVIRONMENT/bin/deviceguard deploy
-$UV_PROJECT_ENVIRONMENT/bin/deviceguard report
-$UV_PROJECT_ENVIRONMENT/bin/pytest --cov=deviceguard --cov-report=term-missing
+PYTHONPATH=src $UV_PROJECT_ENVIRONMENT/bin/python -m deviceguard.v2_pipeline --resume
+PYTHONPATH=src $UV_PROJECT_ENVIRONMENT/bin/python -m deviceguard.v3_closure --close-partial
+$UV_PROJECT_ENVIRONMENT/bin/pytest
 ```
 
-GPU commands need host CUDA access. `run --resume` detects completed canonical
-evidence and does not retrain. To execute a new scientific protocol, choose a
-new protocol ID and preserve the current freeze/locked artifacts.
+GPU commands require host CUDA access. V1 and V2 resume commands detect closed
+canonical evidence and do not retrain locked experiments. External resumption
+commands are recorded in the corresponding v3 reports and must only be used
+after explicit competition/license authorization.
 
-## Scope
+## System qualification
 
-PyTorch 2.14, XGBoost 3.2, and CatBoost 1.2.10 passed CUDA qualification on one
-RTX 4090 Laptop GPU. Polars, DuckDB, Spark local[1/2/4], and Ray Data achieved
-score/rank/decision parity on the same machine. Compact MLP and XGBoost models
-exported to Core ML structures on Linux. Core ML prediction and physical
-Mac/iPhone qualification remain external blockers.
+One NVIDIA GeForce RTX 4090 Laptop GPU was physically qualified with CUDA,
+PyTorch, XGBoost, and CatBoost. Heavy GPU models ran sequentially. Polars,
+DuckDB, Spark, and Ray were used for data/systems work. Software qualification
+includes Ruff, strict mypy, pytest, meaningful scoped coverage, package builds,
+installed-wheel import, JSON/Parquet validation, and immutable-evidence checks.

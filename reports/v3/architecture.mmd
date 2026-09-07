@@ -1,0 +1,20 @@
+flowchart LR
+    A[Transaction-time EDGE features] --> B[Model-specific raw score]
+    B --> C[Model-specific calibrator]
+    C --> D[Model-specific friction threshold]
+    D --> E[Review or allow decision]
+
+    F[FIT] --> B
+    G[VALIDATION] --> B
+    H[CALIBRATION] --> C
+    I[POLICY] --> D
+    J[CANDIDATE_SELECTION] --> K[Freeze]
+    K --> L[LOCKED_FUTURE]
+
+    M[V1 simulated evidence] --> N[Separated claim audit]
+    O[V2 advanced simulated evidence] --> N
+    P[V3 IEEE-CIS external evidence: blocked] --> N
+    Q[Apple runtime evidence: blocked] --> N
+
+    style P stroke-dasharray: 5 5
+    style Q stroke-dasharray: 5 5

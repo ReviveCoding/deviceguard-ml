@@ -1,0 +1,48 @@
+{
+  "audited_at": "2026-09-07T14:50:22.332762+00:00",
+  "claims": [
+    {
+      "claim": "v1 decision is BLOCK_DEPLOYMENT",
+      "evidence_class": "V1_OPEN_CORE_SIMULATED",
+      "source": "FINAL_STATUS.md",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "v2 decision is RETAIN_XGBOOST",
+      "evidence_class": "V2_OPEN_CORE_ADVANCED_SIMULATED",
+      "source": "artifacts/v2/final_v2_results.json",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "same-seed distilled EDGE student AP difference is +0.0244",
+      "evidence_class": "V2_DISTILLATION_SUPPLEMENT_SIMULATED",
+      "source": "artifacts/v2/distillation_paired_result.json",
+      "status": "SUPPORTED_SECONDARY"
+    },
+    {
+      "claim": "public external benchmark model performance",
+      "evidence_class": "V3_IEEE_CIS_EXTERNAL",
+      "source": "artifacts/v3/AUTHORIZATION_PREFLIGHT.json",
+      "status": "UNSUPPORTED_BLOCKED"
+    },
+    {
+      "claim": "TabPFN-3 external performance or commercial deployability",
+      "evidence_class": "V3_TABPFN_EXTERNAL",
+      "source": "artifacts/v3/AUTHORIZATION_PREFLIGHT.json",
+      "status": "UNSUPPORTED_BLOCKED"
+    },
+    {
+      "claim": "Core ML runtime or physical Apple-device latency",
+      "evidence_class": "APPLE_DEVICE_RUNTIME",
+      "source": "artifacts/v3/AUTHORIZATION_PREFLIGHT.json",
+      "status": "UNSUPPORTED_BLOCKED"
+    }
+  ],
+  "forbidden_aggregations": [
+    "do not average simulated and external evidence",
+    "do not use invalid v2 attempt outcomes",
+    "do not label anonymous IEEE features device-local",
+    "do not infer Core ML runtime from structural conversion"
+  ],
+  "protocol_id": "deviceguard-v3-external-validation-20260907"
+}

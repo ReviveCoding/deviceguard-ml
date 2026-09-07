@@ -1,0 +1,43 @@
+{
+  "protocol_id": "deviceguard-v3-external-validation-20260907",
+  "status": "PASS_WITH_EXPLICIT_EXTERNAL_BLOCKERS",
+  "checks": {
+    "ruff_format": "PASS: 105 files",
+    "ruff_lint": "PASS",
+    "strict_mypy": "PASS: 27 source files",
+    "pytest": "PASS: 37 tests",
+    "scoped_coverage": "PASS: 89.84% against 80% floor",
+    "sdist_wheel_build": "PASS",
+    "installed_wheel_import_outside_source": "PASS",
+    "json_validation": "PASS: 55 files at validation time",
+    "parquet_validation": "NOT_APPLICABLE: no compact Parquet files in Git",
+    "freeze_hash_validation": "PASS",
+    "v1_v2_immutability": "PASS",
+    "git_diff_check": "PASS",
+    "cuda_qualification": "PASS"
+  },
+  "builds": {
+    "wheel": {
+      "path": "dist/deviceguard_ml-0.1.0-py3-none-any.whl",
+      "sha256": "8aea55db6be24d658bcf76812f1d33aebc3e5d42ce506ce30ce67026c7c7ce3e"
+    },
+    "sdist": {
+      "path": "dist/deviceguard_ml-0.1.0.tar.gz",
+      "sha256": "abdde346e2f7dd0664f8db66c94c2870bd070b4952fb38b840a71774115540b6"
+    }
+  },
+  "gpu": {
+    "count": 1,
+    "name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+    "vram_mib": 16376,
+    "driver": "610.62",
+    "torch": "2.14.0+cu130",
+    "cuda_available": true,
+    "bf16_supported": true
+  },
+  "explicit_boundaries": [
+    "external IEEE-CIS integration could not be tested without authorized files",
+    "TabPFN-3 checkpoint integration could not be tested without license authorization",
+    "Core ML runtime and physical-device integration require macOS/iPhone hardware"
+  ]
+}

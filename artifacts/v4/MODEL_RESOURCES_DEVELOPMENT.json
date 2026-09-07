@@ -1,0 +1,65 @@
+{
+  "B1_LOGISTIC_IEEE_MIN": {
+    "artifact_size_bytes": 895,
+    "fit_seconds": 3.205375408000691,
+    "inference_path": null,
+    "inference_rows": null,
+    "inference_seconds": null,
+    "peak_vram_bytes": null,
+    "peak_vram_method": "not_applicable"
+  },
+  "B2_XGBOOST_CUDA_IEEE_FULL": {
+    "artifact_size_bytes": 10280115,
+    "fit_seconds": 12.186539756999991,
+    "inference_path": null,
+    "inference_rows": null,
+    "inference_seconds": null,
+    "peak_vram_bytes": 608174080,
+    "peak_vram_method": "nvidia_smi_incremental_sampling"
+  },
+  "B3_CATBOOST_GPU_IEEE_FULL": {
+    "artifact_size_bytes": 5120440,
+    "fit_seconds": 17.45654586299861,
+    "inference_path": null,
+    "inference_rows": null,
+    "inference_seconds": null,
+    "peak_vram_bytes": 14910750720,
+    "peak_vram_method": "nvidia_smi_incremental_sampling"
+  },
+  "M6_TABM_IEEE_EDGE": {
+    "artifact_size_bytes": 479809,
+    "fit_seconds": 44.13972035199913,
+    "inference_path": null,
+    "inference_rows": null,
+    "inference_seconds": null,
+    "peak_vram_bytes": 815243264,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "M7_TABM_MINI_IEEE_EDGE": {
+    "artifact_size_bytes": 333354,
+    "fit_seconds": 39.31550977500228,
+    "inference_path": null,
+    "inference_rows": null,
+    "inference_seconds": null,
+    "peak_vram_bytes": 473302528,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "M8_FT_TRANSFORMER_IEEE_EDGE": {
+    "artifact_size_bytes": 1090384,
+    "fit_seconds": 60.646048263999546,
+    "inference_path": null,
+    "inference_rows": null,
+    "inference_seconds": null,
+    "peak_vram_bytes": 705560064,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "R0_RULES_IEEE_MIN": {
+    "artifact_size_bytes": 60,
+    "fit_seconds": 0.0,
+    "inference_path": null,
+    "inference_rows": null,
+    "inference_seconds": null,
+    "peak_vram_bytes": null,
+    "peak_vram_method": "not_applicable"
+  }
+}

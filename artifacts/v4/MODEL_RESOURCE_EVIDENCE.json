@@ -1,0 +1,72 @@
+{
+  "B1_LOGISTIC_IEEE_MIN": {
+    "artifact_size_bytes": 895,
+    "fit_seconds": 3.205375408000691,
+    "inference_path": "sklearn_cpu",
+    "inference_rows": 53149,
+    "inference_rows_per_second": 43116798.824453205,
+    "inference_seconds": 0.0012326750002102926,
+    "peak_vram_bytes": null,
+    "peak_vram_method": "not_applicable"
+  },
+  "B2_XGBOOST_CUDA_IEEE_FULL": {
+    "artifact_size_bytes": 10280115,
+    "fit_seconds": 12.186539756999991,
+    "inference_path": "xgboost_cuda_booster_dmatrix_transfer_inclusive;native_cuda_resident_timing_blocked_missing_cupy",
+    "inference_rows": 53149,
+    "inference_rows_per_second": 120827.39327084244,
+    "inference_seconds": 0.4398754169997119,
+    "peak_vram_bytes": 608174080,
+    "peak_vram_method": "nvidia_smi_incremental_sampling"
+  },
+  "B3_CATBOOST_GPU_IEEE_FULL": {
+    "artifact_size_bytes": 5120440,
+    "fit_seconds": 17.45654586299861,
+    "inference_path": "catboost_default_prediction_device_unverified",
+    "inference_rows": 53149,
+    "inference_rows_per_second": 857265.703836972,
+    "inference_seconds": 0.06199828100216109,
+    "peak_vram_bytes": 14910750720,
+    "peak_vram_method": "nvidia_smi_incremental_sampling"
+  },
+  "M6_TABM_IEEE_EDGE": {
+    "artifact_size_bytes": 479809,
+    "fit_seconds": 44.13972035199913,
+    "inference_path": "torch_cuda",
+    "inference_rows": 53149,
+    "inference_rows_per_second": 204411.99537027295,
+    "inference_seconds": 0.26000920300066355,
+    "peak_vram_bytes": 815243264,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "M7_TABM_MINI_IEEE_EDGE": {
+    "artifact_size_bytes": 333354,
+    "fit_seconds": 39.31550977500228,
+    "inference_path": "torch_cuda",
+    "inference_rows": 53149,
+    "inference_rows_per_second": 915354.500388194,
+    "inference_seconds": 0.058063843000127235,
+    "peak_vram_bytes": 473302528,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "M8_FT_TRANSFORMER_IEEE_EDGE": {
+    "artifact_size_bytes": 1090384,
+    "fit_seconds": 60.646048263999546,
+    "inference_path": "torch_cuda",
+    "inference_rows": 53149,
+    "inference_rows_per_second": 301315.80711077905,
+    "inference_seconds": 0.1763896839984227,
+    "peak_vram_bytes": 705560064,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "R0_RULES_IEEE_MIN": {
+    "artifact_size_bytes": 60,
+    "fit_seconds": 0.0,
+    "inference_path": "numpy_cpu",
+    "inference_rows": 53149,
+    "inference_rows_per_second": 72081590.13422723,
+    "inference_seconds": 0.0007373449989245273,
+    "peak_vram_bytes": null,
+    "peak_vram_method": "not_applicable"
+  }
+}

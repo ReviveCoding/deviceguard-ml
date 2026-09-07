@@ -1,0 +1,24 @@
+{
+  "attempt": 1,
+  "defect": "XGBoost torch CUDA in-place prediction requires CuPy in XGBoost 3.2.0; CuPy is absent from the immutable DeviceGuard scientific environment",
+  "failed_at": "2026-09-07T16:03:58.547713+00:00",
+  "locked_metrics_published": false,
+  "partial_predictions": {
+    "B1_LOGISTIC_IEEE_MIN.npz": {
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v4/locked_predictions_attempt1_failed/B1_LOGISTIC_IEEE_MIN.npz",
+      "sha256": "db935645dd21701571cbc26364b568f73a60607d4dc4fc45f33d35e13ea1de04",
+      "size_bytes": 434224
+    },
+    "R0_RULES_IEEE_MIN.npz": {
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v4/locked_predictions_attempt1_failed/R0_RULES_IEEE_MIN.npz",
+      "sha256": "15542697b09fda30cdd307101dd92f919f036cb5972e3f0b6164185ec2bdbe22",
+      "size_bytes": 328274
+    }
+  },
+  "protocol_id": "deviceguard-v4-authorized-external-20260907",
+  "rescue_prohibited": true,
+  "scientific_dmatrix_prediction_completed_in_memory": true,
+  "status": "PRESERVED_PROTOCOL_DEFECT",
+  "successor_protocol": "deviceguard-v4-authorized-external-20260907-r2",
+  "xgboost_result_persisted": false
+}

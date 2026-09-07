@@ -1,0 +1,19 @@
+{
+  "authorization": {
+    "checkpoint_access": "FAIL",
+    "credential_value_recorded": false,
+    "official_api_token_valid": true,
+    "weight_license_accepted": false
+  },
+  "checkpoint": "tabpfn-v3-classifier-v3_default.ckpt",
+  "checkpoint_downloaded": false,
+  "cpu_or_limit_override_used": false,
+  "evaluated": false,
+  "foundation_model_conclusion": "NOT_EVALUATED: valid API token, but official TabPFN-3 weight license is not accepted; no checkpoint or prediction was obtained",
+  "freeze_sha256": "47199f8b94fb9eeb3aa65987be6dfd5a15a5c5b79db5073a7e21bd5f3926104b",
+  "metrics": null,
+  "package_version": "8.5.0",
+  "prediction_artifact": null,
+  "protocol_id": "deviceguard-v4-authorized-external-20260907-tabpfn-r1",
+  "status": "BLOCKED_EXTERNAL_LICENSE_ACCEPTANCE"
+}

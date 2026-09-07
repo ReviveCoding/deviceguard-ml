@@ -1,0 +1,9 @@
+{
+  "protocol_id": "deviceguard-v4-authorized-external-20260907",
+  "base_commit": "615668794324ef05bbbe71e5b21e9ed2abcde6f5",
+  "namespaces": ["configs/v4", "artifacts/v4", "evidence/v4", "reports/v4"],
+  "raw_data_location": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/raw/ieee-cis",
+  "raw_data_in_git": false,
+  "gpu_policy": {"physical_gpu_count": 1, "max_heavy_gpu_jobs": 1},
+  "locked_readout_requires": "FREEZE_MANIFEST_V4_IEEE_FINAL.json"
+}

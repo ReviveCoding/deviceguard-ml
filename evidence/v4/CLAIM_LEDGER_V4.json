@@ -1,0 +1,50 @@
+{
+  "claims": [
+    {
+      "claim": "v1 decision BLOCK_DEPLOYMENT",
+      "evidence_class": "V1_OPEN_CORE_SIMULATED",
+      "source": "FINAL_STATUS.md",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "v2 decision RETAIN_XGBOOST",
+      "evidence_class": "V2_ADVANCED_OPEN_CORE_SIMULATED",
+      "source": "artifacts/v2/final_v2_results.json",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "same-seed distillation AP difference +0.0244",
+      "evidence_class": "V2_DISTILLATION_SUPPLEMENT_SIMULATED",
+      "source": "artifacts/v2/distillation_paired_result.json",
+      "status": "SUPPORTED_SECONDARY"
+    },
+    {
+      "claim": "XGBoost locked AP 0.579795",
+      "evidence_class": "V4_IEEE_CIS_PUBLIC_EXTERNAL",
+      "prediction_sha256": "6aa24ed1aac65f009152277daebae93afbd4c8ca161ffc2e56999817e0a6ded0",
+      "source": "artifacts/v4/IEEE_CIS_LOCKED_RESULTS.json",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "TabPFN-3 performance",
+      "evidence_class": "V4_TABPFN_PUBLIC_EXTERNAL",
+      "source": "artifacts/v4/TABPFN_RESULT.json",
+      "status": "UNSUPPORTED_BLOCKED_LICENSE"
+    },
+    {
+      "claim": "physical Apple latency",
+      "evidence_class": "APPLE_DEVICE_RUNTIME",
+      "source": "reports/v4/FINAL_PORTFOLIO_DECISION.md",
+      "status": "UNSUPPORTED_BLOCKED_EXTERNAL"
+    }
+  ],
+  "created_at": "2026-09-07T16:23:27.655003+00:00",
+  "forbidden": [
+    "cross-class averaging",
+    "Apple production impact",
+    "IEEE-CIS DP",
+    "anonymous features as physical signals",
+    "Core ML conversion as runtime"
+  ],
+  "protocol_id": "deviceguard-v4-authorized-external-20260907-r2"
+}

@@ -1,0 +1,66 @@
+{
+  "all_valid": true,
+  "known_protected_hashes": {
+    "CLAIM_LEDGER.json": {
+      "actual": "da59521d93eae45fc729dd614329703b6c8d1089a0919443977b471e5346db0b",
+      "expected": "da59521d93eae45fc729dd614329703b6c8d1089a0919443977b471e5346db0b"
+    },
+    "DECISION_MEMO.md": {
+      "actual": "aaa620cf259525a20152d5e26a771a7455b3938f360379737e3106f3b7169fc3",
+      "expected": "aaa620cf259525a20152d5e26a771a7455b3938f360379737e3106f3b7169fc3"
+    },
+    "FINAL_STATUS.md": {
+      "actual": "4adb4a83827580bc07075a76a088db3dd554fa5f50d63e5092df350f4fc0beb9",
+      "expected": "4adb4a83827580bc07075a76a088db3dd554fa5f50d63e5092df350f4fc0beb9"
+    },
+    "FINAL_STATUS_V3.md": {
+      "actual": "fd42586593c37bc3075d9f1262ca4610ffbbc828fa5cb07e2be22c744ef492f4",
+      "expected": "fd42586593c37bc3075d9f1262ca4610ffbbc828fa5cb07e2be22c744ef492f4"
+    },
+    "FREEZE_MANIFEST.json": {
+      "actual": "af85059ccbb91375faa9c06de2035bb183b1115a7acf676fc6655315fba8846d",
+      "expected": "af85059ccbb91375faa9c06de2035bb183b1115a7acf676fc6655315fba8846d"
+    },
+    "FREEZE_MANIFEST_V2_OPEN_CORE.json": {
+      "actual": "0b4b3de772e03d1a1ca9239b7622f601431bc75e612d7f4abc5d9eb9773b2131",
+      "expected": "0b4b3de772e03d1a1ca9239b7622f601431bc75e612d7f4abc5d9eb9773b2131"
+    },
+    "RESULTS_ANALYSIS.md": {
+      "actual": "f2b9064cb5c621a42504a813f509b3ba5cf7827f81736f511b6b7bf7cf883a17",
+      "expected": "f2b9064cb5c621a42504a813f509b3ba5cf7827f81736f511b6b7bf7cf883a17"
+    },
+    "artifacts/v2/FREEZE_DISTILLATION_PAIRED.json": {
+      "actual": "54b6e20d0031f0baf508d834db76977fa7f01f1249c7dae6a075a607825b71e1",
+      "expected": "54b6e20d0031f0baf508d834db76977fa7f01f1249c7dae6a075a607825b71e1"
+    },
+    "artifacts/v2/attempt1/FREEZE_MANIFEST_V2_OPEN_CORE_ATTEMPT1.json": {
+      "actual": "44691e428e90ae105b16f1e4f9dce6465f9c396c995c89c10fa09a6afa14f78e",
+      "expected": "44691e428e90ae105b16f1e4f9dce6465f9c396c995c89c10fa09a6afa14f78e"
+    },
+    "artifacts/v3/PRESERVATION_AUDIT.json": {
+      "actual": "dec143a67fa453cb44ae31a584ecf0edb9b8f718ec2d62886dbada8e84680cb2",
+      "expected": "dec143a67fa453cb44ae31a584ecf0edb9b8f718ec2d62886dbada8e84680cb2"
+    },
+    "artifacts/v3/SOFTWARE_QUALIFICATION_V3.json": {
+      "actual": "5aead686fcabb59acca3de4efecdf89d433862391f7d18b9dc0b00b8039eb573",
+      "expected": "5aead686fcabb59acca3de4efecdf89d433862391f7d18b9dc0b00b8039eb573"
+    }
+  },
+  "old_tags_moved": false,
+  "protected_diff_from_v3": [],
+  "refs": {
+    "v1-open-core-locked": {
+      "actual": "ec05451be5d9b4b0aab8593aea494ca321fc0725",
+      "expected": "ec05451be5d9b4b0aab8593aea494ca321fc0725"
+    },
+    "v2-advanced-locked": {
+      "actual": "dab2cfd9bbf51106a4d1ccaa1357111218bec4ac",
+      "expected": "dab2cfd9bbf51106a4d1ccaa1357111218bec4ac"
+    },
+    "v3-external-closure-partial": {
+      "actual": "615668794324ef05bbbe71e5b21e9ed2abcde6f5",
+      "expected": "615668794324ef05bbbe71e5b21e9ed2abcde6f5"
+    }
+  },
+  "verified_at": "2026-09-07T16:31:43.642904+00:00"
+}

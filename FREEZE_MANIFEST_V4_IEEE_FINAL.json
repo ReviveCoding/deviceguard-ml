@@ -1,0 +1,452 @@
+{
+  "amendment_scope": "systems timing path only; frozen scientific bundles unchanged",
+  "attempt1_failure_sha256": "2ba0d85c4eb49bea68f1b76859096fad7385114d7a3dc0cfc19222b00f7135f0",
+  "candidate_selection_sha256": "c549d5a923864d37c4f043db08475b0a65564373f79cef55b136b175685cc8bd",
+  "encoder_sha256": "91080a6795e66ce244bb3c0473b292b27186401082e45d9353e7125e80019243",
+  "final_comparison_set": [
+    "R0_RULES_IEEE_MIN",
+    "B1_LOGISTIC_IEEE_MIN",
+    "B2_XGBOOST_CUDA_IEEE_FULL",
+    "B3_CATBOOST_GPU_IEEE_FULL",
+    "M6_TABM_IEEE_EDGE",
+    "M7_TABM_MINI_IEEE_EDGE",
+    "M8_FT_TRANSFORMER_IEEE_EDGE"
+  ],
+  "freeze": "B_FINALIST_LOCKED_READOUT_GATE",
+  "freeze_a_sha256": "eed5ba8ab4569d7aac888224ef86f41d084bea9d8f04fb0ada36dd521fe62dae",
+  "frozen_at": "2026-09-07T16:03:58.576619+00:00",
+  "locked_predictions_generated_before_freeze": false,
+  "locked_readout_authorized": true,
+  "matrix_sha256": "85d4697ea20af247e3f9feec8e208acb15661f869946acd6ab9e34eb2fb79f7b",
+  "model_artifacts": {
+    "B1_LOGISTIC_IEEE_MIN": {
+      "contract": "IEEE_MIN",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B1_LOGISTIC_IEEE_MIN.joblib",
+      "sha256": "1bb4219b3b20a899bbaf3229ff0eae83cde863a7e68a1260e6bf67ce547fb798"
+    },
+    "B2_XGBOOST_CUDA_IEEE_FULL": {
+      "contract": "IEEE_FULL",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B2_XGBOOST_CUDA_IEEE_FULL.ubj",
+      "sha256": "1014dadd544396db87b1702b0cf5b16b3eab9b1533dd340bd41f643ea09a34e8"
+    },
+    "B3_CATBOOST_GPU_IEEE_FULL": {
+      "contract": "IEEE_FULL",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B3_CATBOOST_GPU_IEEE_FULL.cbm",
+      "sha256": "102a2f55d73cd246458e145268722d640e6a5b0b24195c9d6909c8314d93a9dc"
+    },
+    "M6_TABM_IEEE_EDGE": {
+      "contract": "IEEE_EDGE",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/M6_TABM_IEEE_EDGE.pt",
+      "sha256": "5b0793fb7ee1eced66bec02f4c68abfc73ab8ef20a78e99aff903392ecd15f5a"
+    },
+    "M7_TABM_MINI_IEEE_EDGE": {
+      "contract": "IEEE_EDGE",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/M7_TABM_MINI_IEEE_EDGE.pt",
+      "sha256": "915c0739d78bd93b5093bfd3082ca6271d60cf84eb18cae379128b6e2083c72b"
+    },
+    "M8_FT_TRANSFORMER_IEEE_EDGE": {
+      "contract": "IEEE_EDGE",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/M8_FT_TRANSFORMER_IEEE_EDGE.pt",
+      "sha256": "cd07527946173e652449e54876cdc5a373147e3bf4b4b198d0cfe1b37dc7dd02"
+    },
+    "R0_RULES_IEEE_MIN": {
+      "contract": "IEEE_MIN",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/R0_RULES_IEEE_MIN.json",
+      "sha256": "5afa2bbbb8d81e7c27f7a68273715b8094cba28b981cd404fc275d2b72d14be0"
+    }
+  },
+  "policy_bundles": {
+    "B1_LOGISTIC_IEEE_MIN": {
+      "calibrator": "beta",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B1_LOGISTIC_IEEE_MIN.policy.joblib",
+      "sha256": "fff7852386bd2c14309d61fb12903dd1e2c6b46209f46f6d7f446f2beed1c958",
+      "thresholds": {
+        "0.001": 0.19604783992064195,
+        "0.0025": 0.16075265928729496,
+        "0.005": 0.14976375452330895,
+        "0.01": 0.1463059421558666,
+        "0.02": 0.14426315972864426
+      }
+    },
+    "B2_XGBOOST_CUDA_IEEE_FULL": {
+      "calibrator": "beta",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B2_XGBOOST_CUDA_IEEE_FULL.policy.joblib",
+      "sha256": "94c301372ae733dc450270d523a9744089e9b77a83f34083b335fe9c20cbeec6",
+      "thresholds": {
+        "0.001": 0.6996437111828399,
+        "0.0025": 0.44118099154790846,
+        "0.005": 0.30928663191908545,
+        "0.01": 0.20507090296943814,
+        "0.02": 0.14133223748898496
+      }
+    },
+    "B3_CATBOOST_GPU_IEEE_FULL": {
+      "calibrator": "platt",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B3_CATBOOST_GPU_IEEE_FULL.policy.joblib",
+      "sha256": "fb3d6dd523ff3387a9d46d1267188d043ec074a7796fad391046d01c42f428b4",
+      "thresholds": {
+        "0.001": 0.7181526746335356,
+        "0.0025": 0.5115340018645372,
+        "0.005": 0.34930156184199934,
+        "0.01": 0.24557066799338223,
+        "0.02": 0.1647141117415269
+      }
+    },
+    "M6_TABM_IEEE_EDGE": {
+      "calibrator": "platt",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/M6_TABM_IEEE_EDGE.policy.joblib",
+      "sha256": "e7125bb912cf10b8e35ffe75b55f40ca4678b7dd47c4588f6b873927fa0224bf",
+      "thresholds": {
+        "0.001": 0.37074166502593126,
+        "0.0025": 0.3028792306294546,
+        "0.005": 0.26620463980490533,
+        "0.01": 0.23521825610576017,
+        "0.02": 0.20976091966537133
+      }
+    },
+    "M7_TABM_MINI_IEEE_EDGE": {
+      "calibrator": "platt",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/M7_TABM_MINI_IEEE_EDGE.policy.joblib",
+      "sha256": "5ccc2d14c3872319ead384a0d1d327a1975c9c83fbe30bf74cbad47660a10f3e",
+      "thresholds": {
+        "0.001": 0.3611724034988682,
+        "0.0025": 0.29387530851554783,
+        "0.005": 0.2592791268352421,
+        "0.01": 0.2326805185328738,
+        "0.02": 0.2074264084397665
+      }
+    },
+    "M8_FT_TRANSFORMER_IEEE_EDGE": {
+      "calibrator": "platt",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/M8_FT_TRANSFORMER_IEEE_EDGE.policy.joblib",
+      "sha256": "2c0694ff4060f9081c5606c14e3d28a42d1048aafdfb20c90764ba25dcf5ee89",
+      "thresholds": {
+        "0.001": 0.3520151801109852,
+        "0.0025": 0.3097471450800254,
+        "0.005": 0.2636821764907267,
+        "0.01": 0.24224611228363482,
+        "0.02": 0.1800793293761965
+      }
+    },
+    "R0_RULES_IEEE_MIN": {
+      "calibrator": "platt",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/R0_RULES_IEEE_MIN.policy.joblib",
+      "sha256": "46c78ca658140683e56f33a3689eb067d14afb62d615496458deeeb9c75bfb04",
+      "thresholds": {
+        "0.001": 0.05261111398206646,
+        "0.0025": 0.049958813849432154,
+        "0.005": 0.04792010045390244,
+        "0.01": 0.04624554862127873,
+        "0.02": 0.044518038364867216
+      }
+    }
+  },
+  "policy_qualification_sha256": "53387d1363a33fe8fe679e91fb7a9f6556529626757e161b33b55c1cf61a48ed",
+  "protocol_id": "deviceguard-v4-authorized-external-20260907-r2",
+  "readout_attempt": 2,
+  "selected_hyperparameters": {
+    "B1_LOGISTIC_IEEE_MIN": {
+      "fit_seconds": 3.205375408000691,
+      "trials": 1,
+      "validation_average_precision": 0.11819651118489664
+    },
+    "B2_XGBOOST_CUDA_IEEE_FULL": {
+      "selected": {
+        "best_iteration": 899,
+        "fit_seconds": 12.186539756999991,
+        "parameters": {
+          "colsample_bytree": 0.8,
+          "device": "cuda",
+          "eta": 0.06,
+          "eval_metric": "aucpr",
+          "max_bin": 256,
+          "max_depth": 10,
+          "min_child_weight": 8,
+          "objective": "binary:logistic",
+          "scale_pos_weight": 30.579679144385025,
+          "seed": 20260907,
+          "subsample": 0.9,
+          "tree_method": "hist"
+        },
+        "peak_vram_bytes": 608174080,
+        "trial": 2,
+        "validation_average_precision": 0.6832998660416159
+      },
+      "trials": [
+        {
+          "best_iteration": 899,
+          "fit_seconds": 8.933520964998024,
+          "parameters": {
+            "colsample_bytree": 0.85,
+            "device": "cuda",
+            "eta": 0.08,
+            "eval_metric": "aucpr",
+            "max_bin": 256,
+            "max_depth": 8,
+            "min_child_weight": 4,
+            "objective": "binary:logistic",
+            "scale_pos_weight": 30.579679144385025,
+            "seed": 20260907,
+            "subsample": 0.9,
+            "tree_method": "hist"
+          },
+          "peak_vram_bytes": 411041792,
+          "trial": 1,
+          "validation_average_precision": 0.6657116673777719
+        },
+        {
+          "best_iteration": 899,
+          "fit_seconds": 12.186539756999991,
+          "parameters": {
+            "colsample_bytree": 0.8,
+            "device": "cuda",
+            "eta": 0.06,
+            "eval_metric": "aucpr",
+            "max_bin": 256,
+            "max_depth": 10,
+            "min_child_weight": 8,
+            "objective": "binary:logistic",
+            "scale_pos_weight": 30.579679144385025,
+            "seed": 20260907,
+            "subsample": 0.9,
+            "tree_method": "hist"
+          },
+          "peak_vram_bytes": 608174080,
+          "trial": 2,
+          "validation_average_precision": 0.6832998660416159
+        },
+        {
+          "best_iteration": 897,
+          "fit_seconds": 6.462706190002791,
+          "parameters": {
+            "colsample_bytree": 0.9,
+            "device": "cuda",
+            "eta": 0.1,
+            "eval_metric": "aucpr",
+            "max_bin": 256,
+            "max_depth": 6,
+            "min_child_weight": 2,
+            "objective": "binary:logistic",
+            "scale_pos_weight": 30.579679144385025,
+            "seed": 20260907,
+            "subsample": 0.95,
+            "tree_method": "hist"
+          },
+          "peak_vram_bytes": 113246208,
+          "trial": 3,
+          "validation_average_precision": 0.6440937346318399
+        }
+      ]
+    },
+    "B3_CATBOOST_GPU_IEEE_FULL": {
+      "selected": {
+        "best_iteration": 307,
+        "fit_seconds": 17.45654586299861,
+        "parameters": {
+          "depth": 10,
+          "l2_leaf_reg": 8.0,
+          "learning_rate": 0.06
+        },
+        "peak_vram_bytes": 14910750720,
+        "trial": 2,
+        "validation_average_precision": 0.6270202643319648
+      },
+      "trials": [
+        {
+          "best_iteration": 466,
+          "fit_seconds": 21.389637520998804,
+          "parameters": {
+            "depth": 8,
+            "l2_leaf_reg": 5.0,
+            "learning_rate": 0.08
+          },
+          "peak_vram_bytes": 14910750720,
+          "trial": 1,
+          "validation_average_precision": 0.6266620062659776
+        },
+        {
+          "best_iteration": 307,
+          "fit_seconds": 17.45654586299861,
+          "parameters": {
+            "depth": 10,
+            "l2_leaf_reg": 8.0,
+            "learning_rate": 0.06
+          },
+          "peak_vram_bytes": 14910750720,
+          "trial": 2,
+          "validation_average_precision": 0.6270202643319648
+        }
+      ]
+    },
+    "M6_TABM_IEEE_EDGE": {
+      "selected": {
+        "config": {
+          "d_block": 192,
+          "dropout": 0.15,
+          "ensemble_members": 24,
+          "feature_count": 14,
+          "kind": "tabm",
+          "n_blocks": 3,
+          "seed": 20260908
+        },
+        "fit_seconds": 44.13972035199913,
+        "peak_vram_bytes": 815243264,
+        "validation_average_precision": 0.18687459645232174
+      },
+      "trials": [
+        {
+          "config": {
+            "d_block": 128,
+            "dropout": 0.1,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm",
+            "n_blocks": 2,
+            "seed": 20260907
+          },
+          "fit_seconds": 36.06024470899865,
+          "peak_vram_bytes": 290577920,
+          "validation_average_precision": 0.1742584664919503
+        },
+        {
+          "config": {
+            "d_block": 192,
+            "dropout": 0.15,
+            "ensemble_members": 24,
+            "feature_count": 14,
+            "kind": "tabm",
+            "n_blocks": 3,
+            "seed": 20260908
+          },
+          "fit_seconds": 44.13972035199913,
+          "peak_vram_bytes": 815243264,
+          "validation_average_precision": 0.18687459645232174
+        }
+      ]
+    },
+    "M7_TABM_MINI_IEEE_EDGE": {
+      "selected": {
+        "config": {
+          "d_block": 192,
+          "dropout": 0.15,
+          "ensemble_members": 24,
+          "feature_count": 14,
+          "kind": "tabm-mini",
+          "n_blocks": 3,
+          "seed": 20260908
+        },
+        "fit_seconds": 39.31550977500228,
+        "peak_vram_bytes": 473302528,
+        "validation_average_precision": 0.1821576004067888
+      },
+      "trials": [
+        {
+          "config": {
+            "d_block": 128,
+            "dropout": 0.1,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm-mini",
+            "n_blocks": 2,
+            "seed": 20260907
+          },
+          "fit_seconds": 44.77618676600105,
+          "peak_vram_bytes": 220220416,
+          "validation_average_precision": 0.16858248526092315
+        },
+        {
+          "config": {
+            "d_block": 192,
+            "dropout": 0.15,
+            "ensemble_members": 24,
+            "feature_count": 14,
+            "kind": "tabm-mini",
+            "n_blocks": 3,
+            "seed": 20260908
+          },
+          "fit_seconds": 39.31550977500228,
+          "peak_vram_bytes": 473302528,
+          "validation_average_precision": 0.1821576004067888
+        }
+      ]
+    },
+    "M8_FT_TRANSFORMER_IEEE_EDGE": {
+      "selected": {
+        "config": {
+          "d_block": 128,
+          "dropout": 0.1,
+          "ensemble_members": 1,
+          "feature_count": 14,
+          "kind": "ft-transformer",
+          "n_blocks": 2,
+          "seed": 20260907
+        },
+        "fit_seconds": 60.646048263999546,
+        "peak_vram_bytes": 705560064,
+        "validation_average_precision": 0.21147754961698836
+      },
+      "trials": [
+        {
+          "config": {
+            "d_block": 128,
+            "dropout": 0.1,
+            "ensemble_members": 1,
+            "feature_count": 14,
+            "kind": "ft-transformer",
+            "n_blocks": 2,
+            "seed": 20260907
+          },
+          "fit_seconds": 60.646048263999546,
+          "peak_vram_bytes": 705560064,
+          "validation_average_precision": 0.21147754961698836
+        },
+        {
+          "config": {
+            "d_block": 192,
+            "dropout": 0.15,
+            "ensemble_members": 1,
+            "feature_count": 14,
+            "kind": "ft-transformer",
+            "n_blocks": 3,
+            "seed": 20260908
+          },
+          "fit_seconds": 73.57452538600046,
+          "peak_vram_bytes": 1476214272,
+          "validation_average_precision": 0.1533831512612459
+        }
+      ]
+    },
+    "R0_RULES_IEEE_MIN": {
+      "fit_seconds": 0.0,
+      "trials": 1,
+      "validation_average_precision": 0.043290101251278884
+    }
+  },
+  "statistics": {
+    "anchor": "B2_XGBOOST_CUDA_IEEE_FULL",
+    "block_count": 24,
+    "interval": 0.95,
+    "method": "paired TransactionDT-respecting contiguous-block bootstrap",
+    "replicates": 1000,
+    "superiority_rule": "two-sided 95% interval excludes zero in favorable direction"
+  },
+  "successor_of": "deviceguard-v4-authorized-external-20260907",
+  "tabpfn_protocol": {
+    "handoff_must_bind": [
+      "input_hash",
+      "feature_contract_hash",
+      "role",
+      "checkpoint",
+      "package_version",
+      "environment_hash",
+      "prediction_hash"
+    ],
+    "limit_override_prohibited": true,
+    "status": "PENDING_ISOLATED_ENVIRONMENT_INSPECTION"
+  },
+  "xgboost_systems_timing": {
+    "native_cuda_resident": "BLOCKED_MISSING_CUPY_ENVIRONMENT_PRESERVATION",
+    "scientific_correctness": "Booster.predict with explicit DMatrix",
+    "throughput": "transfer-inclusive DMatrix timing; not native CUDA-resident inference"
+  }
+}

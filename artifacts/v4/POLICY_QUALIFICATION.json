@@ -1,0 +1,856 @@
+{
+  "B1_LOGISTIC_IEEE_MIN": {
+    "calibrator": "beta",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.37058838381867965,
+        "brier": 0.18453403223655124,
+        "ece": 0.37058838381867976,
+        "method": "none",
+        "minimum_budget_utilization": 0.9882352941176471,
+        "model": "B1_LOGISTIC_IEEE_MIN",
+        "score_unique_fraction": 0.22131286335158323,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.005901204301508853,
+        "brier": 0.03443921380924413,
+        "ece": 0.001969677998590576,
+        "method": "platt",
+        "minimum_budget_utilization": 0.9882352941176471,
+        "model": "B1_LOGISTIC_IEEE_MIN",
+        "score_unique_fraction": 0.22131286335158323,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.00705498353783054,
+        "brier": 0.03426701122357217,
+        "ece": 0.002867467592352954,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.0,
+        "model": "B1_LOGISTIC_IEEE_MIN",
+        "score_unique_fraction": 0.0016932889315346843,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.005344714897426878,
+        "brier": 0.03423967003186676,
+        "ece": 0.003031017380676417,
+        "method": "beta",
+        "minimum_budget_utilization": 0.9882352941176471,
+        "model": "B1_LOGISTIC_IEEE_MIN",
+        "score_unique_fraction": 0.22131286335158323,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 0.9929078014184397,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B1_LOGISTIC_IEEE_MIN.policy.joblib",
+    "policy_artifact_sha256": "fff7852386bd2c14309d61fb12903dd1e2c6b46209f46f6d7f446f2beed1c958",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.0,
+        "legitimate_friction": 0.0009863148810257674,
+        "review_count": 56,
+        "review_precision": 0.0,
+        "review_rate": 0.0009482846208554882,
+        "threshold": 0.19604783992064195
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 141,
+        "budget_used_legitimate": 140,
+        "budget_utilization": 0.9929078014184397,
+        "fraud_capture": 0.004391743522178305,
+        "legitimate_friction": 0.002465787202564419,
+        "review_count": 150,
+        "review_precision": 0.06666666666666667,
+        "review_rate": 0.0025400480915772007,
+        "threshold": 0.16075265928729496
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 283,
+        "budget_used_legitimate": 281,
+        "budget_utilization": 0.9929328621908127,
+        "fraud_capture": 0.010979358805445762,
+        "legitimate_friction": 0.00494918717086144,
+        "review_count": 306,
+        "review_precision": 0.08169934640522876,
+        "review_rate": 0.005181698106817489,
+        "threshold": 0.14976375452330895
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 567,
+        "budget_used_legitimate": 567,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.032498902064119456,
+        "legitimate_friction": 0.009986438170385895,
+        "review_count": 641,
+        "review_precision": 0.11544461778471139,
+        "review_rate": 0.01085447217800657,
+        "threshold": 0.1463059421558666
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1135,
+        "budget_used_legitimate": 1132,
+        "budget_utilization": 0.9973568281938326,
+        "fraud_capture": 0.08344312692138779,
+        "legitimate_friction": 0.019937650809306585,
+        "review_count": 1322,
+        "review_precision": 0.1437216338880484,
+        "review_rate": 0.02238629051376706,
+        "threshold": 0.14426315972864426
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.19604783992064195,
+      "0.0025": 0.16075265928729496,
+      "0.005": 0.14976375452330895,
+      "0.01": 0.1463059421558666,
+      "0.02": 0.14426315972864426
+    }
+  },
+  "B2_XGBOOST_CUDA_IEEE_FULL": {
+    "calibrator": "beta",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.01934043982314769,
+        "brier": 0.026401889450944575,
+        "ece": 0.017376475499965384,
+        "method": "none",
+        "minimum_budget_utilization": 1.0,
+        "model": "B2_XGBOOST_CUDA_IEEE_FULL",
+        "score_unique_fraction": 0.9994355703561552,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.005067951703146272,
+        "brier": 0.024309136899573605,
+        "ece": 0.005413537759245728,
+        "method": "platt",
+        "minimum_budget_utilization": 1.0,
+        "model": "B2_XGBOOST_CUDA_IEEE_FULL",
+        "score_unique_fraction": 0.9993791273917706,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.004741308673056547,
+        "brier": 0.024341793343062874,
+        "ece": 0.005371547840695416,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.5882352941176471,
+        "model": "B2_XGBOOST_CUDA_IEEE_FULL",
+        "score_unique_fraction": 0.004063893435683242,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.004892171941867816,
+        "brier": 0.02428031672766709,
+        "ece": 0.004304601111158456,
+        "method": "beta",
+        "minimum_budget_utilization": 1.0,
+        "model": "B2_XGBOOST_CUDA_IEEE_FULL",
+        "score_unique_fraction": 0.9993791273917706,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 1.0,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B2_XGBOOST_CUDA_IEEE_FULL.policy.joblib",
+    "policy_artifact_sha256": "94c301372ae733dc450270d523a9744089e9b77a83f34083b335fe9c20cbeec6",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.2815107597716293,
+        "legitimate_friction": 0.0009863148810257674,
+        "review_count": 697,
+        "review_precision": 0.9196556671449068,
+        "review_rate": 0.01180275679886206,
+        "threshold": 0.6996437111828399
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 141,
+        "budget_used_legitimate": 141,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.35792709705753184,
+        "legitimate_friction": 0.002483399968297022,
+        "review_count": 956,
+        "review_precision": 0.852510460251046,
+        "review_rate": 0.01618857317031869,
+        "threshold": 0.44118099154790846
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 283,
+        "budget_used_legitimate": 283,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.4062362758014932,
+        "legitimate_friction": 0.004984412702326646,
+        "review_count": 1208,
+        "review_precision": 0.765728476821192,
+        "review_rate": 0.020455853964168387,
+        "threshold": 0.30928663191908545
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 567,
+        "budget_used_legitimate": 567,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.45893719806763283,
+        "legitimate_friction": 0.009986438170385895,
+        "review_count": 1612,
+        "review_precision": 0.6482630272952854,
+        "review_rate": 0.02729705015748298,
+        "threshold": 0.20507090296943814
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1135,
+        "budget_used_legitimate": 1135,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.51822573561704,
+        "legitimate_friction": 0.019990489106504396,
+        "review_count": 2315,
+        "review_precision": 0.509719222462203,
+        "review_rate": 0.03920140888000813,
+        "threshold": 0.14133223748898496
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.6996437111828399,
+      "0.0025": 0.44118099154790846,
+      "0.005": 0.30928663191908545,
+      "0.01": 0.20507090296943814,
+      "0.02": 0.14133223748898496
+    }
+  },
+  "B3_CATBOOST_GPU_IEEE_FULL": {
+    "calibrator": "platt",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.11188330161736901,
+        "brier": 0.051778006133548986,
+        "ece": 0.11169970693988157,
+        "method": "none",
+        "minimum_budget_utilization": 1.0,
+        "model": "B3_CATBOOST_GPU_IEEE_FULL",
+        "score_unique_fraction": 0.9993226844273861,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.004297013719697325,
+        "brier": 0.025148760733498598,
+        "ece": 0.0052825176420377385,
+        "method": "platt",
+        "minimum_budget_utilization": 1.0,
+        "model": "B3_CATBOOST_GPU_IEEE_FULL",
+        "score_unique_fraction": 0.9993226844273861,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.004583230264276339,
+        "brier": 0.0250724924251119,
+        "ece": 0.004532993869729656,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.6647058823529411,
+        "model": "B3_CATBOOST_GPU_IEEE_FULL",
+        "score_unique_fraction": 0.004571880115143648,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0046616302461790025,
+        "brier": 0.02515035713139399,
+        "ece": 0.005009634239348968,
+        "method": "beta",
+        "minimum_budget_utilization": 1.0,
+        "model": "B3_CATBOOST_GPU_IEEE_FULL",
+        "score_unique_fraction": 0.9993226844273861,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 1.0,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B3_CATBOOST_GPU_IEEE_FULL.policy.joblib",
+    "policy_artifact_sha256": "fb3d6dd523ff3387a9d46d1267188d043ec074a7796fad391046d01c42f428b4",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.22880983750548967,
+        "legitimate_friction": 0.0009863148810257674,
+        "review_count": 577,
+        "review_precision": 0.902946273830156,
+        "review_rate": 0.009770718325600298,
+        "threshold": 0.7181526746335356
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 141,
+        "budget_used_legitimate": 141,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.3126921387790953,
+        "legitimate_friction": 0.002483399968297022,
+        "review_count": 853,
+        "review_precision": 0.8347010550996483,
+        "review_rate": 0.014444406814102346,
+        "threshold": 0.5115340018645372
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 283,
+        "budget_used_legitimate": 283,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.38296003513394816,
+        "legitimate_friction": 0.004984412702326646,
+        "review_count": 1155,
+        "review_precision": 0.754978354978355,
+        "review_rate": 0.019558370305144443,
+        "threshold": 0.34930156184199934
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 567,
+        "budget_used_legitimate": 567,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.4365393061045235,
+        "legitimate_friction": 0.009986438170385895,
+        "review_count": 1561,
+        "review_precision": 0.6367713004484304,
+        "review_rate": 0.026433433806346735,
+        "threshold": 0.24557066799338223
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1135,
+        "budget_used_legitimate": 1135,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.49670619235836627,
+        "legitimate_friction": 0.019990489106504396,
+        "review_count": 2266,
+        "review_precision": 0.49911738746690204,
+        "review_rate": 0.038371659836759574,
+        "threshold": 0.1647141117415269
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.7181526746335356,
+      "0.0025": 0.5115340018645372,
+      "0.005": 0.34930156184199934,
+      "0.01": 0.24557066799338223,
+      "0.02": 0.1647141117415269
+    }
+  },
+  "M6_TABM_IEEE_EDGE": {
+    "calibrator": "platt",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.3394210249219638,
+        "brier": 0.1750432838624117,
+        "ece": 0.33942102492196385,
+        "method": "none",
+        "minimum_budget_utilization": 1.0,
+        "model": "M6_TABM_IEEE_EDGE",
+        "score_unique_fraction": 0.9590224078568607,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.004866168182051256,
+        "brier": 0.03339979960298069,
+        "ece": 0.0015938023491886535,
+        "method": "platt",
+        "minimum_budget_utilization": 1.0,
+        "model": "M6_TABM_IEEE_EDGE",
+        "score_unique_fraction": 0.9590224078568607,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0054064222949692575,
+        "brier": 0.033411154625056734,
+        "ece": 0.0040320516528662,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.03529411764705882,
+        "model": "M6_TABM_IEEE_EDGE",
+        "score_unique_fraction": 0.0031608060055314103,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.004954182159593747,
+        "brier": 0.033420010980541474,
+        "ece": 0.0021409632983428596,
+        "method": "beta",
+        "minimum_budget_utilization": 1.0,
+        "model": "M6_TABM_IEEE_EDGE",
+        "score_unique_fraction": 0.9590224078568607,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 1.0,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/M6_TABM_IEEE_EDGE.policy.joblib",
+    "policy_artifact_sha256": "e7125bb912cf10b8e35ffe75b55f40ca4678b7dd47c4588f6b873927fa0224bf",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.01844532279314888,
+        "legitimate_friction": 0.0009863148810257674,
+        "review_count": 98,
+        "review_precision": 0.42857142857142855,
+        "review_rate": 0.0016594980864971043,
+        "threshold": 0.37074166502593126
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 141,
+        "budget_used_legitimate": 141,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.03908651734738691,
+        "legitimate_friction": 0.002483399968297022,
+        "review_count": 230,
+        "review_precision": 0.3869565217391304,
+        "review_rate": 0.003894740407085041,
+        "threshold": 0.3028792306294546
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 283,
+        "budget_used_legitimate": 283,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.06280193236714976,
+        "legitimate_friction": 0.004984412702326646,
+        "review_count": 426,
+        "review_precision": 0.33568075117370894,
+        "review_rate": 0.0072137365800792495,
+        "threshold": 0.26620463980490533
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 567,
+        "budget_used_legitimate": 567,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.11023276240667546,
+        "legitimate_friction": 0.009986438170385895,
+        "review_count": 818,
+        "review_precision": 0.30684596577017115,
+        "review_rate": 0.013851728926067668,
+        "threshold": 0.23521825610576017
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1135,
+        "budget_used_legitimate": 1135,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.1976284584980237,
+        "legitimate_friction": 0.019990489106504396,
+        "review_count": 1585,
+        "review_precision": 0.28391167192429023,
+        "review_rate": 0.026839841500999086,
+        "threshold": 0.20976091966537133
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.37074166502593126,
+      "0.0025": 0.3028792306294546,
+      "0.005": 0.26620463980490533,
+      "0.01": 0.23521825610576017,
+      "0.02": 0.20976091966537133
+    }
+  },
+  "M7_TABM_MINI_IEEE_EDGE": {
+    "calibrator": "platt",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.33833080980295793,
+        "brier": 0.173939162214349,
+        "ece": 0.338330809802958,
+        "method": "none",
+        "minimum_budget_utilization": 1.0,
+        "model": "M7_TABM_MINI_IEEE_EDGE",
+        "score_unique_fraction": 0.9589659648924762,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0031222472479900693,
+        "brier": 0.03346339351336618,
+        "ece": 0.001188981505178459,
+        "method": "platt",
+        "minimum_budget_utilization": 1.0,
+        "model": "M7_TABM_MINI_IEEE_EDGE",
+        "score_unique_fraction": 0.9589659648924762,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0035908805882092125,
+        "brier": 0.03347096193608908,
+        "ece": 0.002728031172612749,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.09523809523809523,
+        "model": "M7_TABM_MINI_IEEE_EDGE",
+        "score_unique_fraction": 0.0029350341479934526,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0030751754552052453,
+        "brier": 0.033481232399375116,
+        "ece": 0.0018486252587843973,
+        "method": "beta",
+        "minimum_budget_utilization": 1.0,
+        "model": "M7_TABM_MINI_IEEE_EDGE",
+        "score_unique_fraction": 0.9589659648924762,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 1.0,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/M7_TABM_MINI_IEEE_EDGE.policy.joblib",
+    "policy_artifact_sha256": "5ccc2d14c3872319ead384a0d1d327a1975c9c83fbe30bf74cbad47660a10f3e",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.01932367149758454,
+        "legitimate_friction": 0.0009863148810257674,
+        "review_count": 100,
+        "review_precision": 0.44,
+        "review_rate": 0.0016933653943848003,
+        "threshold": 0.3611724034988682
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 141,
+        "budget_used_legitimate": 141,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.03645147123407993,
+        "legitimate_friction": 0.002483399968297022,
+        "review_count": 224,
+        "review_precision": 0.3705357142857143,
+        "review_rate": 0.003793138483421953,
+        "threshold": 0.29387530851554783
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 283,
+        "budget_used_legitimate": 283,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.06368028107158542,
+        "legitimate_friction": 0.004984412702326646,
+        "review_count": 428,
+        "review_precision": 0.338785046728972,
+        "review_rate": 0.007247603887966946,
+        "threshold": 0.2592791268352421
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 567,
+        "budget_used_legitimate": 567,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.11242863416776461,
+        "legitimate_friction": 0.009986438170385895,
+        "review_count": 823,
+        "review_precision": 0.3110571081409477,
+        "review_rate": 0.013936397195786907,
+        "threshold": 0.2326805185328738
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1135,
+        "budget_used_legitimate": 1135,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.19806763285024154,
+        "legitimate_friction": 0.019990489106504396,
+        "review_count": 1586,
+        "review_precision": 0.2843631778058008,
+        "review_rate": 0.026856775154942933,
+        "threshold": 0.2074264084397665
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.3611724034988682,
+      "0.0025": 0.29387530851554783,
+      "0.005": 0.2592791268352421,
+      "0.01": 0.2326805185328738,
+      "0.02": 0.2074264084397665
+    }
+  },
+  "M8_FT_TRANSFORMER_IEEE_EDGE": {
+    "calibrator": "platt",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.3414840183030565,
+        "brier": 0.18040522346601306,
+        "ece": 0.3414840183030565,
+        "method": "none",
+        "minimum_budget_utilization": 1.0,
+        "model": "M8_FT_TRANSFORMER_IEEE_EDGE",
+        "score_unique_fraction": 0.9587401930349382,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.005067321477939883,
+        "brier": 0.03348345113740987,
+        "ece": 0.0024937014826641184,
+        "method": "platt",
+        "minimum_budget_utilization": 1.0,
+        "model": "M8_FT_TRANSFORMER_IEEE_EDGE",
+        "score_unique_fraction": 0.9587401930349382,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.006677944917060877,
+        "brier": 0.03367237467322563,
+        "ece": 0.003804030225363985,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.0,
+        "model": "M8_FT_TRANSFORMER_IEEE_EDGE",
+        "score_unique_fraction": 0.002370604504148558,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.006356641689619473,
+        "brier": 0.03365376454397208,
+        "ece": 0.0032424591477099806,
+        "method": "beta",
+        "minimum_budget_utilization": 1.0,
+        "model": "M8_FT_TRANSFORMER_IEEE_EDGE",
+        "score_unique_fraction": 0.9587401930349382,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 0.9982363315696648,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/M8_FT_TRANSFORMER_IEEE_EDGE.policy.joblib",
+    "policy_artifact_sha256": "2c0694ff4060f9081c5606c14e3d28a42d1048aafdfb20c90764ba25dcf5ee89",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.012296881862099254,
+        "legitimate_friction": 0.0009863148810257674,
+        "review_count": 84,
+        "review_precision": 0.3333333333333333,
+        "review_rate": 0.0014224269312832322,
+        "threshold": 0.3520151801109852
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 141,
+        "budget_used_legitimate": 141,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.03645147123407993,
+        "legitimate_friction": 0.002483399968297022,
+        "review_count": 224,
+        "review_precision": 0.3705357142857143,
+        "review_rate": 0.003793138483421953,
+        "threshold": 0.3097471450800254
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 283,
+        "budget_used_legitimate": 283,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.06982872200263504,
+        "legitimate_friction": 0.004984412702326646,
+        "review_count": 442,
+        "review_precision": 0.3597285067873303,
+        "review_rate": 0.007484675043180818,
+        "threshold": 0.2636821764907267
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 567,
+        "budget_used_legitimate": 566,
+        "budget_utilization": 0.9982363315696648,
+        "fraud_capture": 0.11945542380324989,
+        "legitimate_friction": 0.009968825404653292,
+        "review_count": 838,
+        "review_precision": 0.324582338902148,
+        "review_rate": 0.014190402004944628,
+        "threshold": 0.24224611228363482
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1135,
+        "budget_used_legitimate": 1135,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.21739130434782608,
+        "legitimate_friction": 0.019990489106504396,
+        "review_count": 1630,
+        "review_precision": 0.30368098159509205,
+        "review_rate": 0.027601855928472245,
+        "threshold": 0.1800793293761965
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.3520151801109852,
+      "0.0025": 0.3097471450800254,
+      "0.005": 0.2636821764907267,
+      "0.01": 0.24224611228363482,
+      "0.02": 0.1800793293761965
+    }
+  },
+  "R0_RULES_IEEE_MIN": {
+    "calibrator": "platt",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.38389675408768287,
+        "brier": 0.18765438265868947,
+        "ece": 0.3838967540876829,
+        "method": "none",
+        "minimum_budget_utilization": 1.0,
+        "model": "R0_RULES_IEEE_MIN",
+        "score_unique_fraction": 0.1308347914432466,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.012573799414968386,
+        "brier": 0.03533209095151969,
+        "ece": 0.001871252721633408,
+        "method": "platt",
+        "minimum_budget_utilization": 0.9411764705882353,
+        "model": "R0_RULES_IEEE_MIN",
+        "score_unique_fraction": 0.1308347914432466,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.005199367062140037,
+        "brier": 0.035315092211774035,
+        "ece": 0.002127182883257169,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.005865102639296188,
+        "model": "R0_RULES_IEEE_MIN",
+        "score_unique_fraction": 0.0005644296438448947,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.009536912936482327,
+        "brier": 0.03535544396133297,
+        "ece": 0.0020172239540661415,
+        "method": "beta",
+        "minimum_budget_utilization": 0.9411764705882353,
+        "model": "R0_RULES_IEEE_MIN",
+        "score_unique_fraction": 0.1308347914432466,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 0.9642857142857143,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/R0_RULES_IEEE_MIN.policy.joblib",
+    "policy_artifact_sha256": "46c78ca658140683e56f33a3689eb067d14afb62d615496458deeeb9c75bfb04",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 54,
+        "budget_utilization": 0.9642857142857143,
+        "fraud_capture": 0.0004391743522178305,
+        "legitimate_friction": 0.0009510893495605615,
+        "review_count": 55,
+        "review_precision": 0.01818181818181818,
+        "review_rate": 0.0009313509669116402,
+        "threshold": 0.05261111398206646
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 141,
+        "budget_used_legitimate": 140,
+        "budget_utilization": 0.9929078014184397,
+        "fraud_capture": 0.005709266578831796,
+        "legitimate_friction": 0.002465787202564419,
+        "review_count": 153,
+        "review_precision": 0.08496732026143791,
+        "review_rate": 0.0025908490534087445,
+        "threshold": 0.049958813849432154
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 283,
+        "budget_used_legitimate": 279,
+        "budget_utilization": 0.9858657243816255,
+        "fraud_capture": 0.011857707509881422,
+        "legitimate_friction": 0.004913961639396234,
+        "review_count": 306,
+        "review_precision": 0.08823529411764706,
+        "review_rate": 0.005181698106817489,
+        "threshold": 0.04792010045390244
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 567,
+        "budget_used_legitimate": 561,
+        "budget_utilization": 0.9894179894179894,
+        "fraud_capture": 0.024154589371980676,
+        "legitimate_friction": 0.009880761575990278,
+        "review_count": 616,
+        "review_precision": 0.08928571428571429,
+        "review_rate": 0.01043113082941037,
+        "threshold": 0.04624554862127873
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1135,
+        "budget_used_legitimate": 1129,
+        "budget_utilization": 0.9947136563876652,
+        "fraud_capture": 0.058410188844971456,
+        "legitimate_friction": 0.019884812512108777,
+        "review_count": 1262,
+        "review_precision": 0.10538827258320127,
+        "review_rate": 0.021370271277136182,
+        "threshold": 0.044518038364867216
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.05261111398206646,
+      "0.0025": 0.049958813849432154,
+      "0.005": 0.04792010045390244,
+      "0.01": 0.04624554862127873,
+      "0.02": 0.044518038364867216
+    }
+  }
+}

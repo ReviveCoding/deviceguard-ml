@@ -1,0 +1,179 @@
+{
+  "authorization": {
+    "checkpoint_access": "FAIL",
+    "credential_value_recorded": false,
+    "official_api_token_valid": true,
+    "weight_license_accepted": false
+  },
+  "checkpoint": "tabpfn-v3-classifier-v3_default.ckpt",
+  "checkpoint_sha256": null,
+  "configuration": {
+    "device": "cuda",
+    "fit_mode": "low_memory",
+    "ignore_pretraining_limits": false,
+    "memory_saving_mode": "auto",
+    "n_estimators": 1,
+    "random_state": 20260907
+  },
+  "environment": {
+    "environment": "/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/tabpfn-v4",
+    "isolated_from_deviceguard_environment": true,
+    "package_version": "8.5.0",
+    "packages": [
+      "Jinja2==3.1.6",
+      "MarkupSafe==3.0.3",
+      "PyYAML==6.0.3",
+      "annotated-types==0.8.0",
+      "anyio==4.15.1",
+      "certifi==2026.7.22",
+      "click==8.5.0",
+      "cloudpickle==3.1.2",
+      "cuda-bindings==13.3.1",
+      "cuda-pathfinder==1.8.1",
+      "cuda-toolkit==13.0.3.0",
+      "einops==0.8.2",
+      "filelock==3.32.5",
+      "fsspec==2026.7.0",
+      "h11==0.16.0",
+      "hf-xet==1.6.0",
+      "httpcore==1.0.9",
+      "httpx==0.28.1",
+      "huggingface_hub==1.30.0",
+      "idna==3.19",
+      "joblib==1.6.0",
+      "lightgbm==4.7.0",
+      "mpmath==1.3.0",
+      "narwhals==2.25.0",
+      "networkx==3.6.1",
+      "numpy==2.4.6",
+      "nvidia-cublas==13.1.1.3",
+      "nvidia-cuda-cupti==13.0.85",
+      "nvidia-cuda-nvrtc==13.0.88",
+      "nvidia-cuda-runtime==13.0.96",
+      "nvidia-cudnn-cu13==9.24.0.43",
+      "nvidia-cufft==12.0.0.61",
+      "nvidia-cufile==1.15.1.6",
+      "nvidia-curand==10.4.0.35",
+      "nvidia-cusolver==12.0.4.66",
+      "nvidia-cusparse==12.6.3.3",
+      "nvidia-cusparselt-cu13==0.8.1",
+      "nvidia-nccl-cu13==2.30.7",
+      "nvidia-nvjitlink==13.3.33",
+      "nvidia-nvshmem-cu13==3.4.5",
+      "nvidia-nvtx==13.0.85",
+      "packaging==26.3",
+      "pandas==3.0.5",
+      "pydantic-settings==2.15.0",
+      "pydantic==2.13.5",
+      "pydantic_core==2.46.5",
+      "python-dateutil==2.9.0.post0",
+      "python-dotenv==1.2.3",
+      "safetensors==0.8.0",
+      "scikit-learn==1.9.0",
+      "scipy==1.17.1",
+      "six==1.17.0",
+      "sympy==1.14.0",
+      "tabpfn==8.5.0",
+      "threadpoolctl==3.6.0",
+      "torch==2.14.0",
+      "tqdm==4.70.0",
+      "triton==3.8.0",
+      "typing-inspection==0.4.4",
+      "typing_extensions==4.16.0"
+    ],
+    "pip_freeze_sha256": "5ad581f1024c773a573f291bd9faca787f0fc38de33ebad46539b04440d36504",
+    "python_version": "Python 3.11.16"
+  },
+  "feature_contract_sha256": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+  "freeze": "TABPFN_ISOLATED_HANDOFF_PRE_OUTCOME",
+  "frozen_at": "2026-09-07T16:17:58.894817+00:00",
+  "input_contract": "IEEE_EDGE",
+  "input_feature_names": [
+    "TransactionAmt",
+    "ProductCD",
+    "card1",
+    "card2",
+    "card3",
+    "card4",
+    "card5",
+    "card6",
+    "addr1",
+    "addr2",
+    "dist1",
+    "dist2",
+    "P_emaildomain",
+    "R_emaildomain"
+  ],
+  "inputs": {
+    "CALIBRATION": {
+      "contains_labels": true,
+      "features": 14,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v4/tabpfn_handoff/CALIBRATION.npz",
+      "rows": 59054,
+      "sha256": "e39792cf3e6765e428e3338d1c06427e9d6a435a67100748b47e7ac27fd6fa61"
+    },
+    "CANDIDATE_SELECTION": {
+      "contains_labels": true,
+      "features": 14,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v4/tabpfn_handoff/CANDIDATE_SELECTION.npz",
+      "rows": 53149,
+      "sha256": "1b7da97b502cec41c6cbb06b8cd3c812f35ca118a485c4a4f8fc168a6e5cd372"
+    },
+    "FIT": {
+      "contains_labels": true,
+      "features": 14,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v4/tabpfn_handoff/FIT.npz",
+      "rows": 295270,
+      "sha256": "e4b31c73a806a39e5fb17abdf4f779201e6d88ede0076d21a5fa2fbfbe7755a9"
+    },
+    "LOCKED_FUTURE": {
+      "contains_labels": false,
+      "features": 14,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v4/tabpfn_handoff/LOCKED_FUTURE.npz",
+      "rows": 53149,
+      "sha256": "abf23f4df0f52199f7e0be01250be22b28b0490fa64b918fa3650949475762f4"
+    },
+    "POLICY": {
+      "contains_labels": true,
+      "features": 14,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v4/tabpfn_handoff/POLICY.npz",
+      "rows": 59054,
+      "sha256": "b8fcc62fd301c33800e02df0f56f1faaa2344806570c3e5bb1cb15d2de8f6dab"
+    },
+    "VALIDATION": {
+      "contains_labels": true,
+      "features": 14,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v4/tabpfn_handoff/VALIDATION.npz",
+      "rows": 70864,
+      "sha256": "b8bf5b25c0d05a39e501f3102a753649a3c6788010919875bed0d03c177b01ac"
+    }
+  },
+  "installed_documentation_limits": {
+    "choice": "IEEE_EDGE because 295k-row IEEE_FULL is outside the documented wide-data envelope; EDGE is within the 1M-by-200 envelope",
+    "default_model": "TabPFN-3",
+    "documented_envelopes_rows_by_features": [
+      [
+        1000000,
+        200
+      ],
+      [
+        100000,
+        2000
+      ],
+      [
+        1000,
+        20000
+      ]
+    ],
+    "ieee_edge_features": 14,
+    "ieee_full_features": 431
+  },
+  "licenses": {
+    "code": "Prior Labs License (Apache 2.0 with additional attribution)",
+    "commercial_deployability": "NOT_ESTABLISHED",
+    "tabpfn_3_weights": "NON_COMMERCIAL"
+  },
+  "locked_prediction": "PROHIBITED until official weight-license acceptance succeeds and a successor pre-outcome freeze binds the downloaded checkpoint hash",
+  "parent_ieee_freeze_b_sha256": "e007eefa3fb1db50703531b9dc465f927613c502d9b2049d091bb31d0d577000",
+  "protocol_id": "deviceguard-v4-authorized-external-20260907-tabpfn-r1"
+}

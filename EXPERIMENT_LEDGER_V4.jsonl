@@ -1,0 +1,10 @@
+{"at": "2026-09-07T16:31:43.698714+00:00", "phase": "PRESERVATION_AND_ACCESS", "protocol_id": "deviceguard-v4-authorized-external-20260907-r2", "status": "PASS"}
+{"at": "2026-09-07T16:31:43.698748+00:00", "phase": "IEEE_STAGING_QA_FREEZE_A", "protocol_id": "deviceguard-v4-authorized-external-20260907-r2", "status": "PASS"}
+{"at": "2026-09-07T16:31:43.698755+00:00", "phase": "DEVELOPMENT_POLICY_FREEZE_B", "protocol_id": "deviceguard-v4-authorized-external-20260907-r2", "status": "PASS"}
+{"at": "2026-09-07T16:31:43.698760+00:00", "phase": "LOCKED_READOUT_ATTEMPT1", "protocol_id": "deviceguard-v4-authorized-external-20260907-r2", "status": "PRESERVED_PROTOCOL_DEFECT"}
+{"at": "2026-09-07T16:31:43.698765+00:00", "phase": "LOCKED_READOUT_R2", "protocol_id": "deviceguard-v4-authorized-external-20260907-r2", "status": "PASS"}
+{"at": "2026-09-07T16:31:43.698770+00:00", "phase": "TABPFN_ISOLATED", "protocol_id": "deviceguard-v4-authorized-external-20260907-r2", "status": "BLOCKED_EXTERNAL_LICENSE_ACCEPTANCE"}
+{"at": "2026-09-07T16:31:43.698775+00:00", "phase": "CORE_ML", "protocol_id": "deviceguard-v4-authorized-external-20260907-r2", "status": "STRUCTURAL_EVIDENCE_PRESERVED"}
+{"at": "2026-09-07T16:31:43.698779+00:00", "phase": "APPLE_RUNTIME", "protocol_id": "deviceguard-v4-authorized-external-20260907-r2", "status": "BLOCKED_EXTERNAL"}
+{"at": "2026-09-07T16:31:43.698784+00:00", "phase": "SOFTWARE", "protocol_id": "deviceguard-v4-authorized-external-20260907-r2", "status": "PASS"}
+{"at": "2026-09-07T16:31:43.698789+00:00", "phase": "GITHUB_PUSH", "protocol_id": "deviceguard-v4-authorized-external-20260907-r2", "status": "BLOCKED_USER_ACTION"}

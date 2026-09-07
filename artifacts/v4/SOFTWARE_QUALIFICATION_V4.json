@@ -1,0 +1,51 @@
+{
+  "all_required_software_gates_pass": true,
+  "apple_runtime": "BLOCKED_EXTERNAL",
+  "gates": {
+    "build_sdist_wheel": "PASS",
+    "claim_validation": "PASS",
+    "credential_non_disclosure": "PASS",
+    "freeze_validation": "PASS",
+    "installed_wheel_import": "PASS",
+    "json_validation": "PASS_74_FILES",
+    "mypy": "PASS_34_SOURCE_FILES",
+    "parquet_validation": "PASS",
+    "pytest": "PASS_50_TESTS",
+    "raw_data_exclusion": "PASS",
+    "ruff_check": "PASS",
+    "ruff_format_check": "PASS_123_FILES",
+    "scoped_branch_coverage": "PASS_100_PERCENT_V4_GOVERNANCE",
+    "v1_v2_v3_immutability": "PASS"
+  },
+  "git": {
+    "branch": "v4-authorized-external",
+    "github_push": "BLOCKED_USER_ACTION",
+    "remote_count": 0,
+    "user_name": "Jinwoo Bae"
+  },
+  "parquet": {
+    "ieee_cis_roles.parquet": {
+      "columns": 3,
+      "rows": 590540,
+      "sha256": "26fa31d5091ef2c16dddcd6bdb4f19383a4097d632c26d8bc5804f1f8926e8f8"
+    },
+    "train_identity.parquet": {
+      "columns": 41,
+      "rows": 144233,
+      "sha256": "2ab6cb3feebf68701a42436a7895e2ccb6f13fbb24b4e9cbc35ecae225098e55"
+    },
+    "train_transaction.parquet": {
+      "columns": 394,
+      "rows": 590540,
+      "sha256": "8587d6c097f8f64adc370698a6f2566c5cdc3d85cc2861b57cdbf838d80cb9fa"
+    }
+  },
+  "protocol_id": "deviceguard-v4-authorized-external-20260907-r2",
+  "qualified_at": "2026-09-07T16:31:43.678063+00:00",
+  "tabpfn": {
+    "isolated_environment": "PASS",
+    "official_token_api_valid": true,
+    "status": "BLOCKED_EXTERNAL_LICENSE_ACCEPTANCE",
+    "weight_license_accepted": false
+  }
+}

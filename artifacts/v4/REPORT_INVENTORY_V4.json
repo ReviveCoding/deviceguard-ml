@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-09-07T16:23:27.729927+00:00",
+  "files": {
+    "reports/v4/EXTERNAL_MODEL_COMPARISON.md": "c002f9d068ea5975e4302932d65424c89d035afbcc278f494bbcaccf5e0fdf92",
+    "reports/v4/FINAL_PORTFOLIO_DECISION.md": "42c772b139b4e709e11dde8d5efc3dd5aaee56aeac141ee56cced24a38e432c1",
+    "reports/v4/IEEE_CIS_DATA_CARD.md": "d2b68f5f6344a6c3806aa457825e99be0cc44b16535635b16fafc30a2a33fa8a",
+    "reports/v4/IEEE_CIS_RESULTS.md": "b323a4a00013b1facc6dbd4e23edd02bdb91a9bb074d159de6c4b56571e05fa7",
+    "reports/v4/INTERVIEW_BRIEF_FINAL.md": "10447ec2d7964d103da4956afafd288421c663a3e11681cb4025a691b3e71012",
+    "reports/v4/MODEL_RESOURCE_PARETO.md": "3380e0f5255f2119be9583db1762f1acfe995c8e875c5a9492869564797cd483",
+    "reports/v4/OPEN_CORE_EXTERNAL_SYNTHESIS.md": "9cebd7496249f0357d75542260dd481a887e54a32400797a23203a9ea9536012",
+    "reports/v4/RESUME_BULLETS_FINAL.md": "f279de19cc1ee14759834c110003f93ad3fa0abc1b69d1a3ba544e2d540645c9",
+    "reports/v4/TABPFN3_RESULTS.md": "cbaf6329b118573085d744863b603f8afe8c01a4b635e22a48953b8c59420a2f",
+    "reports/v4/figures/average_precision_comparison.png": "f4b0f09615f971651d1756e24baf2e63b06499c13991f0b80c62249406f3aeb5",
+    "reports/v4/figures/calibration.png": "ac42aeb455960667ef023b393411f7fd76e568eb0f84ab8b68683f8b7fbecac7",
+    "reports/v4/figures/fraud_prevalence_transactiondt.png": "d408e3c4e7795149368aa9f7f4aee6565b54ee27a9160f7f83802466b5c5f6d0",
+    "reports/v4/figures/matched_friction_frontier.png": "bacb89a80e1f63c3f016763ac587bfbe45b6942399fc3c727fbd63d4fc8ad7e5",
+    "reports/v4/figures/missingness.png": "50f4e0e62e3b619fe3f0aa62751b7d8fb7e01b334018befb279e1e41464e83b6",
+    "reports/v4/figures/open_core_vs_ieee_direction.png": "ec565041235984052bcfc5335e8f11b7681e995f7ea1d2890724dd591715f9f6",
+    "reports/v4/figures/pr_curves.png": "dacbf666b9b47b1cc9b26d4724aaa6aa176b58db3c799f986b54cc06ffcf53c8",
+    "reports/v4/figures/resource_pareto.png": "2eb08a1e8ddc4227d6f4539a4fd780e19a61a05d12854b704f2981230b7067ac",
+    "reports/v4/figures/temporal_roles.png": "7a2b3acdbd17f76daa4377ef2d093ded4cf754eb54586204c8ea181c3d80b8be",
+    "reports/v4/figures/time_slice_stability.png": "ebace4b2d494125fd9dc14caffc0f5212b04cfa2eb21405c9ed111d9854927c7"
+  },
+  "protocol_id": "deviceguard-v4-authorized-external-20260907-r2"
+}

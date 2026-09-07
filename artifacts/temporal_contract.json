@@ -1,0 +1,12 @@
+{
+  "feature_contract_hash": "deaa36d0c2f1b4a0e234905f47b55a108b25220499e3ba49f7c01a5798615a51",
+  "label_delay_days": 3,
+  "role_counts": {
+    "CALIBRATION": 16199,
+    "CANDIDATE_SELECTION": 32194,
+    "FIT": 65817,
+    "POLICY": 16126,
+    "VALIDATION": 16180
+  },
+  "strict_label_rule": "t_label_available(j) < t_event(i)"
+}

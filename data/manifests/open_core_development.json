@@ -1,0 +1,83 @@
+{
+  "allowed_claims": [
+    "offline simulated-data measurements",
+    "controlled mechanism comparisons"
+  ],
+  "artifact_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/open_core_development.parquet",
+  "columns": {
+    "adaptive_stress": "int8",
+    "amount": "float64",
+    "customer_home_x": "float64",
+    "customer_home_y": "float64",
+    "customer_id": "int32",
+    "customer_profile_mean": "float64",
+    "customer_profile_std": "float64",
+    "distance_from_home": "float64",
+    "fraud_family": "object",
+    "is_fraud": "int8",
+    "t_event": "datetime64[ns]",
+    "t_label_available": "datetime64[ns]",
+    "t_observed": "datetime64[ns]",
+    "terminal_id": "int32",
+    "terminal_x": "float64",
+    "terminal_y": "float64",
+    "transaction_id": "int64"
+  },
+  "date_max": "2025-03-31T23:58:29",
+  "date_min": "2025-01-01T00:03:33",
+  "entity_semantics": "stable simulated customer and terminal identifiers",
+  "generator_metadata": {
+    "base": {
+      "base_rows": 146516,
+      "configuration": {
+        "customers": 2500,
+        "days": 90,
+        "include_adaptive": false,
+        "include_novel": false,
+        "label_delay_days": 3,
+        "mean_transactions_per_customer_day": 0.65,
+        "protocol": "development",
+        "seed": 1103,
+        "start_date": "2025-01-01",
+        "terminals": 900
+      },
+      "generator": "FDB_GEOMETRY_PROFILE_ADAPTATION",
+      "upstream_revision": "81cf7d1714bb7b2f5b496407d9055d91dc68dc25"
+    },
+    "extension": {
+      "adaptive_stress": false,
+      "fraud_rows": 830,
+      "generator": "DEVICEGUARD_EXTENSION_V1",
+      "known_families": [
+        "KNOWN_A_COMPROMISED_TERMINAL",
+        "KNOWN_B_AMOUNT_TAIL",
+        "KNOWN_C_VELOCITY_BURST"
+      ],
+      "novel_definition": {
+        "enabled": false,
+        "families": []
+      },
+      "prevalence": 0.00566491031696197
+    }
+  },
+  "name": "open_core_development",
+  "prohibited_claims": [
+    "real payment traffic",
+    "authentic chargeback delay",
+    "Apple proprietary data",
+    "production impact"
+  ],
+  "retrieved_at": "2026-09-07T06:21:00Z",
+  "row_count": 146516,
+  "sha256": "fba12e7699ebc4975e6f6e16bce016569adda2e281197b6ced6a58ba4979bfa0",
+  "size_bytes": 6205229,
+  "source": "https://github.com/Fraud-Detection-Handbook/fraud-detection-handbook",
+  "source_code_license": "GPL-3.0",
+  "source_revision": "81cf7d1714bb7b2f5b496407d9055d91dc68dc25",
+  "target_semantics": "simulated binary fraud label with controlled family assignment",
+  "timestamp_semantics": {
+    "t_event": "simulated transaction event time",
+    "t_label_available": "semi-synthetic label availability time",
+    "t_observed": "decision-system observation time"
+  }
+}

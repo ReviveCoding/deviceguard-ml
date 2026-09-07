@@ -1,0 +1,27 @@
+{
+  "cold_customer_rate_locked": 0.025142845625951045,
+  "development": {
+    "amount_quantiles": {
+      "0.0": 0.5,
+      "0.5": 31.02,
+      "0.9": 92.19,
+      "0.99": 230.87850000000006,
+      "1.0": 1299.28
+    },
+    "customers": 2498,
+    "fraud_rows": 830,
+    "missing_values": 0,
+    "prevalence": 0.00566491031696197,
+    "rows": 146516,
+    "terminals": 900
+  },
+  "locked": {
+    "customers": 2495,
+    "fraud_rows": 862,
+    "missing_values": 0,
+    "prevalence": 0.008686626424677275,
+    "rows": 99233,
+    "terminals": 900
+  },
+  "new_terminal_rate_locked": 0.009069563552447271
+}

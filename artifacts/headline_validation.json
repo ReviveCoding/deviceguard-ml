@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": {
+    "candidate_ap": true,
+    "baseline_ap": true,
+    "novel_capture": true,
+    "decision": true
+  }
+}

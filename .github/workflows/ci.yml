@@ -1,0 +1,31 @@
+name: cpu-quality
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --extra dev --frozen
+      - run: uv run ruff format --check .
+      - run: uv run ruff check .
+      - run: uv run mypy src/deviceguard
+      - run: uv run pytest --cov=deviceguard --cov-report=term-missing
+      - run: uv build
+      - name: Import installed wheel
+        run: |
+          uv venv /tmp/deviceguard-wheel
+          uv pip install --python /tmp/deviceguard-wheel/bin/python dist/*.whl
+          /tmp/deviceguard-wheel/bin/python -c 'import deviceguard; print(deviceguard.__version__)'
+
+  gpu-manual-note:
+    if: ${{ false }}
+    runs-on: self-hosted
+    steps:
+      - run: echo 'Enable only on an authorized CUDA self-hosted runner; execute deviceguard qualify.'

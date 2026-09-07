@@ -1,0 +1,316 @@
+›
+
+edge_features
+*
+ €R
+var_21	*
+ €¢å¢:
++com.github.apple.coremltools.source_dialectTorchScript¢+
+$com.github.apple.coremltools.version9.0¢:
+,com.github.apple.coremltools.conversion_date
+2026-09-07¢:
+#com.github.apple.coremltools.sourcetorch==2.14.0+cu130²çó
+mainê
+#
+edge_features
+
+
+CoreML5¹
+CoreML5­var_21~
+const%
+edge_features_to_fp16_dtype_0
+*
+val
+
+
+"
+fp16*3
+name+
+#
+!"
+edge_features_to_fp16_dtype_0¨
+const.
+network_0_weight_to_fp16
+
+
+0
+*?
+val8
+
+
+0
+*"
+@model_path/weights/weight.bin@*.
+name&
+
+"
+network_0_weight_to_fp16™
+const&
+network_0_bias_to_fp16
+
+
+
+0*:
+val3
+
+
+
+0*#
+@model_path/weights/weight.binÀ*,
+name$
+
+"
+network_0_bias_to_fp16•
+cast*
+dtype!
+
+edge_features_to_fp16_dtype_0
+x
+
+edge_features+
+edge_features_to_fp16
+
+
+
+*
+name
+
+
+"
+cast_1È
+linear&
+weight
+
+network_0_weight_to_fp16"
+bias
+
+network_0_bias_to_fp16
+x
+
+edge_features_to_fp16(
+linear_0_cast_fp16
+
+
+
+0*(
+name 
+
+"
+linear_0_cast_fp16u
+relu
+x
+
+linear_0_cast_fp16'
+input_3_cast_fp16
+
+
+
+0*'
+name
+
+"
+input_3_cast_fp16©
+const.
+network_3_weight_to_fp16
+
+
+
+0*@
+val9
+
+
+
+0*#
+@model_path/weights/weight.bin€*.
+name&
+
+"
+network_3_weight_to_fp16™
+const&
+network_3_bias_to_fp16
+
+
+
+*:
+val3
+
+
+
+*#
+@model_path/weights/weight.binÀ*,
+name$
+
+"
+network_3_bias_to_fp16Ä
+linear&
+weight
+
+network_3_weight_to_fp16"
+bias
+
+network_3_bias_to_fp16
+x
+
+input_3_cast_fp16(
+linear_1_cast_fp16
+
+
+
+*(
+name 
+
+"
+linear_1_cast_fp16q
+relu
+x
+
+linear_1_cast_fp16%
+input_cast_fp16
+
+
+
+*%
+name
+
+"
+input_cast_fp16©
+const.
+network_5_weight_to_fp16
+
+
+
+*@
+val9
+
+
+
+*#
+@model_path/weights/weight.binÀ*.
+name&
+
+"
+network_5_weight_to_fp16~
+const&
+network_5_bias_to_fp16
+
+
+
+*
+val
+
+
+
+
+:
+B1*,
+name$
+
+"
+network_5_bias_to_fp16Â
+linear&
+weight
+
+network_5_weight_to_fp16"
+bias
+
+network_5_bias_to_fp16
+x
+
+input_cast_fp16(
+linear_2_cast_fp16
+
+
+
+*(
+name 
+
+"
+linear_2_cast_fp16s
+const
+var_21_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*"
+name
+
+"
+op_21_axes_0Š
+squeeze
+axes
+
+var_21_axes_0
+x
+
+linear_2_cast_fp16 
+var_21_cast_fp16
+
+
+
+*%
+name
+
+"
+op_21_cast_fp16ƒ
+const(
+ var_21_cast_fp16_to_fp32_dtype_0
+*
+val
+
+
+"
+fp32*5
+name-
+%
+#"!
+op_21_cast_fp16_to_fp32_dtype_0†
+cast-
+dtype$
+"
+ var_21_cast_fp16_to_fp32_dtype_0
+x
+
+var_21_cast_fp16
+var_21
+
+
+*
+name
+
+
+"
+cast_0"ì
+	buildInfoÞ"
+
+
+Ë"È
+6
+!
+
+"
+coremltools-version
+	
+"
+9.0
+G
+)
+!
+"
+coremltools-component-torch
+
+"
+2.14.0+cu130
+E
+(
+ 
+"
+coremltools-source-dialect
+
+"
+TorchScript

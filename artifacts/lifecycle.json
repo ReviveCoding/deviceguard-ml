@@ -1,0 +1,21 @@
+{
+  "bindings": {
+    "calibrator_hash": "4f86f7939836560e89c06091a7534c0b0ba78164aad7709161f49d28e2b5c634",
+    "coreml_hash": "bd63bec37936ea1e97a4226ab9ebfc58cf75018c4a548e8cbd6322dc9c94fa71",
+    "feature_contract_hash": "deaa36d0c2f1b4a0e234905f47b55a108b25220499e3ba49f7c01a5798615a51",
+    "model_hash": "f3613e9c545fe8aa9e2af6dbeeb42c3d336910e68d8ab12ed000b940c5369831",
+    "policy_hash": "b1fc61c64ffbbb74299561c7c49b1f59c48f88c3053312a07d02498e9838c8bf",
+    "training_data_hash": "fba12e7699ebc4975e6f6e16bce016569adda2e281197b6ced6a58ba4979bfa0"
+  },
+  "challenger": "deviceguard_hybrid",
+  "challenger_release_status": "REJECTED_G4_FRICTION",
+  "champion": "xgboost_cuda",
+  "rollback_rehearsal": {
+    "expected_contract_hash": "deaa36d0c2f1b4a0e234905f47b55a108b25220499e3ba49f7c01a5798615a51",
+    "injected_contract_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "injected_failure": "challenger feature contract hash mismatch",
+    "restored_champion": "xgboost_cuda",
+    "status": "PASS"
+  },
+  "shadow_replay": "locked future replay completed without mutating canonical evidence"
+}

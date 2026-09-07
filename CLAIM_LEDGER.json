@@ -1,0 +1,134 @@
+{
+  "claims": [
+    {
+      "canonical_source": "evidence/canonical/release_gates.parquet",
+      "claim_id": "C001",
+      "evidence_class": "DERIVED_FROM_SIMULATED",
+      "statement": "The frozen Open-Core decision is BLOCK_DEPLOYMENT.",
+      "status": "SUPPORTED",
+      "value": "BLOCK_DEPLOYMENT"
+    },
+    {
+      "canonical_source": "evidence/canonical/model_metrics.parquet; role=LOCKED_FUTURE",
+      "claim_id": "C002",
+      "comparator": 0.14195167675184353,
+      "evidence_class": "SIMULATED",
+      "statement": "DeviceGuard locked average precision was 0.1400 versus 0.1420 for XGBoost.",
+      "status": "SUPPORTED",
+      "value": 0.140025359356315
+    },
+    {
+      "canonical_source": "evidence/canonical/novel_fraud.parquet; family_group=NOVEL",
+      "claim_id": "C003",
+      "comparator": 0.0,
+      "evidence_class": "SIMULATED",
+      "statement": "DeviceGuard captured 19.9% of controlled novel fraud at the frozen threshold; XGBoost captured none.",
+      "status": "SUPPORTED",
+      "value": 0.19923371647509577
+    },
+    {
+      "canonical_source": "artifacts/locked_decision.json; locked_candidate_policy",
+      "claim_id": "C004",
+      "evidence_class": "SIMULATED",
+      "gate": 0.011,
+      "statement": "Locked legitimate friction was 3.50%, exceeding the frozen 1.10% maximum.",
+      "status": "SUPPORTED",
+      "value": 0.035040814874302384
+    },
+    {
+      "canonical_source": "artifacts/locked_decision.json; 500 day-block replicates",
+      "claim_id": "C005",
+      "evidence_class": "DERIVED_FROM_SIMULATED",
+      "statement": "The paired day-block AP difference interval crossed zero.",
+      "status": "SUPPORTED",
+      "value": {
+        "bootstrap_replicates": 500,
+        "ci_high": 0.010827554593188215,
+        "ci_low": -0.01589444578422891,
+        "estimate": -0.0019263173955285373
+      }
+    },
+    {
+      "canonical_source": "artifacts/e00_environment.json",
+      "claim_id": "C006",
+      "evidence_class": "MEASURED",
+      "statement": "PyTorch, XGBoost, and CatBoost CUDA smoke tests passed on one RTX 4090 Laptop GPU.",
+      "status": "SUPPORTED",
+      "value": {
+        "catboost_gpu": {
+          "prediction": [
+            0.4014928887707713,
+            0.5847084651454093,
+            0.4014928887707713,
+            0.5847084651454093
+          ],
+          "seconds": 2.649330245999863,
+          "status": "PASS"
+        },
+        "pytorch_cuda": {
+          "device": "cuda:0",
+          "seconds": 0.14376403699998264,
+          "status": "PASS",
+          "value": 0.008267813362181187
+        },
+        "xgboost_cuda": {
+          "device_parameter": "cuda",
+          "prediction": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "seconds": 0.527782863000084,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "canonical_source": "evidence/canonical/backend_parity.parquet",
+      "claim_id": "C007",
+      "evidence_class": "MEASURED",
+      "statement": "Pandas, Polars, DuckDB, Spark local[1/2/4], and Ray CPU matched rows, rankings, decisions, and scores within 1.2e-16.",
+      "status": "SUPPORTED",
+      "value": 1.1102230246251565e-16
+    },
+    {
+      "canonical_source": "artifacts/coreml_export.json",
+      "claim_id": "C008",
+      "evidence_class": "MEASURED_AND_BLOCKED",
+      "statement": "Linux Core ML export passed for the compact MLP and XGBoost baseline; runtime prediction was not measured.",
+      "status": "SUPPORTED",
+      "value": {
+        "neural": "PASS",
+        "runtime": "BLOCKED_EXTERNAL",
+        "tree": "PASS"
+      }
+    },
+    {
+      "claim_id": "C009",
+      "statement": "Mean locked daily CP@100 was 0.0602 for DeviceGuard and 0.0325 for XGBoost.",
+      "value": 0.06016666666666667,
+      "comparator": 0.0325,
+      "evidence_class": "SIMULATED",
+      "canonical_source": "evidence/canonical/review_capacity.parquet",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim_id": "C010",
+      "statement": "TreeSHAP and permutation importance are offline associative diagnostics.",
+      "value": "POST_LOCKED_DIAGNOSTIC",
+      "evidence_class": "DERIVED_FROM_SIMULATED",
+      "canonical_source": "evidence/canonical/explainability.parquet",
+      "status": "SUPPORTED"
+    }
+  ],
+  "schema_version": 1,
+  "unsupported_claims": [
+    "Apple proprietary data or internal fraud architecture",
+    "production Apple Pay or Wallet impact",
+    "physical iPhone, Neural Engine, or Core ML runtime latency",
+    "real chargeback-delay behavior",
+    "multi-node Spark or Ray scaling",
+    "IEEE-CIS or Sparkov validation"
+  ]
+}

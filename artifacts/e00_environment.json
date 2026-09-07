@@ -1,0 +1,108 @@
+{
+  "disk": {
+    "command": [
+      "df",
+      "-B1",
+      "/home/bjw-0/.local/share/deviceguard-ml-runtime",
+      "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "Filesystem         1B-blocks         Used    Available Use% Mounted on\n/dev/sdd       1081101176832  83798654976 942310166528   9% /\nC:\\            1021821579264 972422746112  49398833152  96% /mnt/c"
+  },
+  "experiment_id": "E00",
+  "hostname": "JwB",
+  "kernel": "6.6.114.1-microsoft-standard-WSL2",
+  "logical_cpus": 32,
+  "measured_at": "2026-09-07T06:32:31.832259+00:00",
+  "memory": {
+    "command": [
+      "free",
+      "-b"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "total        used        free      shared  buff/cache   available\nMem:     16628330496  1395212288  7664177152    90099712  7568941056 14888919040\nSwap:     4294967296           0  4294967296"
+  },
+  "network": {
+    "http_status": 200,
+    "status": "PASS"
+  },
+  "nvidia_smi": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,memory.total,driver_version,temperature.gpu,utilization.gpu",
+      "--format=csv,noheader,nounits"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "0, NVIDIA GeForce RTX 4090 Laptop GPU, 16376, 610.62, 62, 0"
+  },
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "python": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+  "ray_resources_before_init": {
+    "GPU": 0
+  },
+  "resource_policy": {
+    "max_heavy_gpu_jobs": 1,
+    "memory_heavy_cpu_workers": 4
+  },
+  "runtime_root": "/home/bjw-0/.local/share/deviceguard-ml-runtime",
+  "runtime_writable": true,
+  "smoke": {
+    "catboost_gpu": {
+      "prediction": [
+        0.4014928887707713,
+        0.5847084651454093,
+        0.4014928887707713,
+        0.5847084651454093
+      ],
+      "seconds": 2.649330245999863,
+      "status": "PASS"
+    },
+    "pytorch_cuda": {
+      "device": "cuda:0",
+      "seconds": 0.14376403699998264,
+      "status": "PASS",
+      "value": 0.008267813362181187
+    },
+    "xgboost_cuda": {
+      "device_parameter": "cuda",
+      "prediction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "seconds": 0.527782863000084,
+      "status": "PASS"
+    }
+  },
+  "tools": {
+    "git": "/usr/bin/git",
+    "java": "/usr/bin/java",
+    "pandoc": null,
+    "pdflatex": null,
+    "uv": "/home/bjw-0/.local/bin/uv"
+  },
+  "torch": {
+    "bf16_supported": true,
+    "cuda_available": true,
+    "cuda_runtime": "13.0",
+    "device_count": 1,
+    "device_name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+    "version": "2.14.0+cu130"
+  },
+  "versions": {
+    "catboost": "1.2.10",
+    "coremltools": "9.0",
+    "duckdb": "1.5.5",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "polars": "1.44.1",
+    "pyarrow": "22.0.0",
+    "ray": "2.58.0",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0"
+  }
+}

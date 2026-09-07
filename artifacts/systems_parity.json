@@ -1,0 +1,78 @@
+{
+  "measurements": [
+    {
+      "backend": "pandas_reference",
+      "decision_equal": true,
+      "ranking_equal": true,
+      "rows": 99233,
+      "rows_equal": true,
+      "score_max_abs_error": 0.0,
+      "seconds": 0.04694252299987056,
+      "workers": 1
+    },
+    {
+      "backend": "polars",
+      "decision_equal": true,
+      "ranking_equal": true,
+      "rows": 99233,
+      "rows_equal": true,
+      "score_max_abs_error": 0.0,
+      "seconds": 0.02731064499994318,
+      "workers": 4
+    },
+    {
+      "backend": "duckdb",
+      "decision_equal": true,
+      "ranking_equal": true,
+      "rows": 99233,
+      "rows_equal": true,
+      "score_max_abs_error": 2.7755575615628914e-17,
+      "seconds": 0.026879669000209105,
+      "workers": 4
+    },
+    {
+      "backend": "spark_local",
+      "decision_equal": true,
+      "ranking_equal": true,
+      "rows": 99233,
+      "rows_equal": true,
+      "score_max_abs_error": 1.1102230246251565e-16,
+      "seconds": 7.207466862999809,
+      "workers": 1
+    },
+    {
+      "backend": "spark_local",
+      "decision_equal": true,
+      "ranking_equal": true,
+      "rows": 99233,
+      "rows_equal": true,
+      "score_max_abs_error": 1.1102230246251565e-16,
+      "seconds": 0.6358288749997882,
+      "workers": 2
+    },
+    {
+      "backend": "spark_local",
+      "decision_equal": true,
+      "ranking_equal": true,
+      "rows": 99233,
+      "rows_equal": true,
+      "score_max_abs_error": 1.1102230246251565e-16,
+      "seconds": 0.5355509380001422,
+      "workers": 4
+    },
+    {
+      "backend": "ray_data_cpu",
+      "decision_equal": true,
+      "ranking_equal": true,
+      "rows": 99233,
+      "rows_equal": true,
+      "score_max_abs_error": 0.0,
+      "seconds": 4.133904659000109,
+      "workers": 4
+    }
+  ],
+  "ray_failure": null,
+  "reference_formula": "fixed deterministic parity score over canonical EDGE features",
+  "scope": "same-machine backend comparison; not multi-node scaling",
+  "spark_failures": {}
+}

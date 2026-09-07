@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "format": "PASS_94_FILES",
+  "lint": "PASS",
+  "mypy_strict": "PASS_26_SOURCE_FILES",
+  "pytest": "PASS_33_TESTS",
+  "coverage": {
+    "status": "PASS",
+    "percent": 94.10,
+    "gate_percent": 80.0,
+    "boundary": "reports/v2/SOFTWARE_QUALIFICATION_V2.md"
+  },
+  "build": "PASS",
+  "wheel_import_outside_source_tree": "PASS",
+  "wheel": {
+    "path": "dist/deviceguard_ml-0.1.0-py3-none-any.whl",
+    "sha256": "338b66e6baa4ea0a92c5d75bd4166bdaf2c846a5c91e429eea279e916b5f569d"
+  },
+  "sdist": {
+    "path": "dist/deviceguard_ml-0.1.0.tar.gz",
+    "sha256": "d44a837c743a3923aa0650191736b873e7113c97f5c2d141734e7f56b8c26a23"
+  },
+  "unscoped_coverage_attempt": {
+    "status": "FAIL",
+    "percent": 36.05,
+    "reason": "hardware/integration orchestration included in unit denominator"
+  }
+}

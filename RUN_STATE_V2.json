@@ -1,0 +1,46 @@
+{
+  "active_experiment": null,
+  "blocked_experiments": {
+    "APPLE_DEVICE": "physical endpoint unavailable",
+    "COREML_RUNTIME": "macOS unavailable",
+    "IEEE_CIS": "Kaggle credentials/rule acceptance unavailable",
+    "TABPFN3": "explicit TabPFN-3 weight-license acceptance token absent"
+  },
+  "candidate_finalists": [
+    "xgboost",
+    "catboost",
+    "ft_transformer_d64",
+    "deviceguard_v2_minus_isolation"
+  ],
+  "completed_experiments": [
+    "V2-PRESERVE-V1",
+    "V2-E00",
+    "V2-DATA",
+    "V2-MATCHED-FRICTION",
+    "V2-TABM",
+    "V2-TABM-MINI",
+    "V2-FT-TRANSFORMER",
+    "V2-GRAPH",
+    "V2-DEVICEGUARD-ABLATION",
+    "V2-DISTILLATION",
+    "V2-DISTILLATION-PAIRED",
+    "V2-DP",
+    "V2-LOCKED-OPEN-CORE"
+  ],
+  "current_champion": "xgboost",
+  "current_phase": "CLOSED",
+  "exact_resume_command": "cd /mnt/c/Users/bjw-0/Downloads/deviceguard-ml && /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/deviceguard-ml/bin/python -m deviceguard.v2_pipeline --resume",
+  "failed_experiments": [],
+  "freeze_state": "CLOSED_LOCKED_IMMUTABLE",
+  "latest_canonical_evidence": "/home/bjw-0/.local/share/deviceguard-ml-runtime/evidence/canonical/v2/release_gates.parquet",
+  "pending_work": [
+    "authorized IEEE-CIS extension",
+    "authorized TabPFN-3 benchmark",
+    "physical Apple qualification"
+  ],
+  "protocol_id": "deviceguard-v2-advanced-external-20260907-r2",
+  "schema_version": 2,
+  "v1_decision": "BLOCK_DEPLOYMENT",
+  "v1_state": "CLOSED_LOCKED_IMMUTABLE",
+  "v1_tag": "v1-open-core-locked"
+}

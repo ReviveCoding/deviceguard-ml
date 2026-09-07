@@ -1,0 +1,17 @@
+{
+  "bf16_supported": true,
+  "cpu_workers": 4,
+  "cuda_available": true,
+  "cuda_runtime": "13.0",
+  "driver": "610.62",
+  "gpu_count": 1,
+  "gpu_name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "max_heavy_gpu_jobs": 1,
+  "observed_at": "2026-09-07T09:14:04.223486+00:00",
+  "rtdl_revisiting_models_version": "0.0.2",
+  "status": "PASS",
+  "tabm_version": "0.0.3",
+  "temperature_c": 66,
+  "torch": "2.14.0+cu130",
+  "vram_mib": 16376
+}

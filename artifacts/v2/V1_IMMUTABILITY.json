@@ -1,0 +1,38 @@
+{
+  "v1_tag": "v1-open-core-locked",
+  "v1_commit": "ec05451be5d9b4b0aab8593aea494ca321fc0725",
+  "verified_at": "2026-09-07T07:58:50.888702+00:00",
+  "protected_files": [
+    {
+      "path": "FINAL_STATUS.md",
+      "v1_sha256": "4adb4a83827580bc07075a76a088db3dd554fa5f50d63e5092df350f4fc0beb9",
+      "current_sha256": "4adb4a83827580bc07075a76a088db3dd554fa5f50d63e5092df350f4fc0beb9",
+      "identical": true
+    },
+    {
+      "path": "FREEZE_MANIFEST.json",
+      "v1_sha256": "af85059ccbb91375faa9c06de2035bb183b1115a7acf676fc6655315fba8846d",
+      "current_sha256": "af85059ccbb91375faa9c06de2035bb183b1115a7acf676fc6655315fba8846d",
+      "identical": true
+    },
+    {
+      "path": "CLAIM_LEDGER.json",
+      "v1_sha256": "da59521d93eae45fc729dd614329703b6c8d1089a0919443977b471e5346db0b",
+      "current_sha256": "da59521d93eae45fc729dd614329703b6c8d1089a0919443977b471e5346db0b",
+      "identical": true
+    },
+    {
+      "path": "DECISION_MEMO.md",
+      "v1_sha256": "aaa620cf259525a20152d5e26a771a7455b3938f360379737e3106f3b7169fc3",
+      "current_sha256": "aaa620cf259525a20152d5e26a771a7455b3938f360379737e3106f3b7169fc3",
+      "identical": true
+    },
+    {
+      "path": "RESULTS_ANALYSIS.md",
+      "v1_sha256": "f2b9064cb5c621a42504a813f509b3ba5cf7827f81736f511b6b7bf7cf883a17",
+      "current_sha256": "f2b9064cb5c621a42504a813f509b3ba5cf7827f81736f511b6b7bf7cf883a17",
+      "identical": true
+    }
+  ],
+  "all_identical": true
+}

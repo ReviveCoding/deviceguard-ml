@@ -1,0 +1,19 @@
+{
+  "adaptive_ece": 0.1497495896922727,
+  "artifact_size_bytes": 930073,
+  "average_precision": 0.09262661227692888,
+  "brier": 0.10359707572504305,
+  "ece": 0.14877087162504304,
+  "inference_seconds": 0.009295299999848794,
+  "locked_eligibility": "NOT_SELECTED: learned entity table does not transfer to independent locked identities",
+  "parameter_count": 122625,
+  "peak_vram_bytes": 3523215360,
+  "prevalence": 0.006685006877579092,
+  "recall_at_fpr_1pct": 0.21810699588477367,
+  "roc_auc": 0.8190297676054517,
+  "rows": 36350,
+  "scope": "offline teacher on one continuous development stream",
+  "status": "PASS",
+  "temporal_integrity": "adjacency and labels from FIT only; evaluated on later candidate-selection rows",
+  "training_seconds": 7.811236871999881
+}

@@ -1,0 +1,20 @@
+{
+  "ieee_cis": {
+    "credential_file_present": false,
+    "reason": "Kaggle credentials/rule acceptance unavailable",
+    "secrets_inspected": false,
+    "status": "BLOCKED_USER_ACTION"
+  },
+  "tabpfn3": {
+    "reason": "explicit TabPFN-3 weight-license acceptance token absent",
+    "status": "BLOCKED_USER_ACTION",
+    "token_present": false
+  },
+  "tabr": {
+    "gpu_faiss": true,
+    "official_checkout": "/home/bjw-0/.local/share/deviceguard-ml-runtime/downloads/tabular-dl-tabr",
+    "reason": null,
+    "revision": "17baa9082506f8e7a0f8d11bb1e08212926a1507",
+    "status": "PASS"
+  }
+}

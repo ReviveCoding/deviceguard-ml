@@ -1,0 +1,60 @@
+{
+  "claims": [
+    {
+      "canonical_source": "evidence/v2/deviceguard_v2.duckdb.release_gates",
+      "claim_id": "V2-C001",
+      "evidence_class": "DERIVED_FROM_SIMULATED",
+      "statement": "The frozen v2 Open-Core decision is RETAIN_XGBOOST.",
+      "status": "SUPPORTED",
+      "value": "RETAIN_XGBOOST"
+    },
+    {
+      "canonical_source": "locked_model_metrics.parquet",
+      "claim_id": "V2-C002",
+      "evidence_class": "SIMULATED",
+      "statement": "xgboost locked AP was 0.1715.",
+      "status": "SUPPORTED",
+      "value": 0.17154921741830403
+    },
+    {
+      "canonical_source": "locked_friction_frontier.parquet",
+      "claim_id": "V2-C003",
+      "evidence_class": "SIMULATED",
+      "statement": "At its frozen policy targeting 1% development friction, xgboost captured 18.20% with 0.90% observed locked friction.",
+      "status": "SUPPORTED",
+      "value": {
+        "capture": 0.1820388349514563,
+        "observed_friction": 0.009044126118514536
+      }
+    },
+    {
+      "canonical_source": "calibrator_selection.parquet; FREEZE_MANIFEST_V2_OPEN_CORE.json",
+      "claim_id": "V2-C004",
+      "evidence_class": "MEASURED",
+      "statement": "Each v2 model used its own calibration selection and policy threshold.",
+      "status": "SUPPORTED",
+      "value": true
+    },
+    {
+      "canonical_source": "artifacts/v2/distillation_paired_result.json",
+      "claim_id": "V2-C005",
+      "evidence_class": "DERIVED_FROM_SIMULATED",
+      "statement": "The same-seed frozen supplement measured a positive simulated distillation AP difference with a 95% day-block interval above zero.",
+      "status": "SUPPORTED",
+      "value": {
+        "ci_high": 0.03066641721694378,
+        "ci_low": 0.0147050366257617,
+        "difference": 0.024429933439811924
+      }
+    }
+  ],
+  "protocol_id": "deviceguard-v2-advanced-external-20260907-r2",
+  "schema_version": 2,
+  "unsupported_claims": [
+    "IEEE-CIS validation",
+    "TabPFN-3 benchmark result or commercial deployability",
+    "Apple proprietary data or production impact",
+    "Core ML runtime or physical Apple-device latency",
+    "unrestricted whole-user DP without the stated clipping bound"
+  ]
+}

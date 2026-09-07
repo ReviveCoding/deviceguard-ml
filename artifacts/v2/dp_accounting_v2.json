@@ -1,0 +1,116 @@
+{
+  "customer_day": {
+    "best_rdp_order": 12.0,
+    "contribution_bound": "one high-risk indicator per customer per day",
+    "delta": 1e-06,
+    "epsilon_rdp": 1.9999999999999998,
+    "epsilon_target": 2.0,
+    "l2_sensitivity": 1.0,
+    "mechanism": "Gaussian",
+    "neighboring_relation": "add/remove one simulated customer-day",
+    "noise_stddev": 2.3825777026664166,
+    "privacy_unit": "CUSTOMER_DAY",
+    "releases": 1,
+    "vector_query": "one release of the complete daily high-risk count vector"
+  },
+  "customer_day_mae": 2.012858774089321,
+  "privacy_utility_frontier": [
+    {
+      "delta": 1e-06,
+      "epsilon_rdp": 0.5,
+      "epsilon_target": 0.5,
+      "mean_absolute_error": 7.377558221421071,
+      "noise_stddev": 8.67663689232049,
+      "privacy_unit": "CUSTOMER_DAY"
+    },
+    {
+      "delta": 1e-06,
+      "epsilon_rdp": 0.5,
+      "epsilon_target": 0.5,
+      "mean_absolute_error": 19.519184336780146,
+      "noise_stddev": 22.956223433488333,
+      "privacy_unit": "WHOLE_SIMULATED_CUSTOMER"
+    },
+    {
+      "delta": 1e-06,
+      "epsilon_rdp": 1.0,
+      "epsilon_target": 1.0,
+      "mean_absolute_error": 3.852508659070228,
+      "noise_stddev": 4.530878341592292,
+      "privacy_unit": "CUSTOMER_DAY"
+    },
+    {
+      "delta": 1e-06,
+      "epsilon_rdp": 1.0,
+      "epsilon_target": 1.0,
+      "mean_absolute_error": 10.192779835622742,
+      "noise_stddev": 11.987577312541964,
+      "privacy_unit": "WHOLE_SIMULATED_CUSTOMER"
+    },
+    {
+      "delta": 1e-06,
+      "epsilon_rdp": 1.9999999999999998,
+      "epsilon_target": 2.0,
+      "mean_absolute_error": 2.025854710370411,
+      "noise_stddev": 2.3825777026664166,
+      "privacy_unit": "CUSTOMER_DAY"
+    },
+    {
+      "delta": 1e-06,
+      "epsilon_rdp": 1.9999999999999998,
+      "epsilon_target": 2.0,
+      "mean_absolute_error": 5.359907755988891,
+      "noise_stddev": 6.303708080542932,
+      "privacy_unit": "WHOLE_SIMULATED_CUSTOMER"
+    },
+    {
+      "delta": 1e-06,
+      "epsilon_rdp": 4.0,
+      "epsilon_target": 4.0,
+      "mean_absolute_error": 1.0780153407346948,
+      "noise_stddev": 1.267837866565072,
+      "privacy_unit": "CUSTOMER_DAY"
+    },
+    {
+      "delta": 1e-06,
+      "epsilon_rdp": 4.0,
+      "epsilon_target": 4.0,
+      "mean_absolute_error": 2.8521605010965607,
+      "noise_stddev": 3.354383697681873,
+      "privacy_unit": "WHOLE_SIMULATED_CUSTOMER"
+    },
+    {
+      "delta": 1e-06,
+      "epsilon_rdp": 7.999999999999999,
+      "epsilon_target": 8.0,
+      "mean_absolute_error": 0.5861006903866951,
+      "noise_stddev": 0.6893043362312031,
+      "privacy_unit": "CUSTOMER_DAY"
+    },
+    {
+      "delta": 1e-06,
+      "epsilon_rdp": 7.999999999999999,
+      "epsilon_target": 8.0,
+      "mean_absolute_error": 1.5506766700064603,
+      "noise_stddev": 1.8237278513062132,
+      "privacy_unit": "WHOLE_SIMULATED_CUSTOMER"
+    }
+  ],
+  "scope": "aggregate telemetry on stable simulated identities",
+  "whole_user": {
+    "best_rdp_order": 12.0,
+    "composition": "single vector release; no repeated-release composition",
+    "contribution_bound": "at most 7 customer-days per user",
+    "delta": 1e-06,
+    "epsilon_rdp": 1.9999999999999998,
+    "epsilon_target": 2.0,
+    "l2_sensitivity": 2.6457513110645907,
+    "mechanism": "Gaussian",
+    "neighboring_relation": "add/remove one simulated customer's clipped horizon",
+    "noise_stddev": 6.303708080542932,
+    "privacy_unit": "WHOLE_SIMULATED_CUSTOMER",
+    "releases": 1,
+    "vector_query": "one release of the complete daily high-risk count vector"
+  },
+  "whole_user_mae": 4.358404497905652
+}

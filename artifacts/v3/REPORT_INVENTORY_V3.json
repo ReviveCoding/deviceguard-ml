@@ -1,0 +1,18 @@
+{
+  "protocol_id": "deviceguard-v3-external-validation-20260907",
+  "files": {
+    "FINAL_STATUS_V3.md": "fd42586593c37bc3075d9f1262ca4610ffbbc828fa5cb07e2be22c744ef492f4",
+    "README.md": "498fbc68818c2b99ef7cac63edaff92accae1290fd4a06cc2d17683b5d6df741",
+    "reports/v3/APPLE_RUNTIME_REPORT.md": "f280d91e12116426b050decaeadd436ea40d5cbd9e96365cbe7db3f7ba6617b3",
+    "reports/v3/EXTERNAL_MODEL_COMPARISON.md": "e898abe5c0fd4fae4bcddcc7c5fc0e28a2513b037660b9eeec1f1acfecf706a0",
+    "reports/v3/FINAL_PORTFOLIO_DECISION.md": "c37bd1e4d37656782e52fc72ae242fe19487ac469f9057f24a1ddc241996784b",
+    "reports/v3/GIT_PUBLICATION_HANDOFF.md": "5b1a50f8cafa02baec9ca47261d54b3fbbe63416addec8b5d724e1e39b89161a",
+    "reports/v3/IEEE_CIS_EXTERNAL_REPORT.md": "cd25f3cbd471cbaf3355a2d680adc7131bfb2c0d5f43cb871a4d79672c9c3917",
+    "reports/v3/INTERVIEW_BRIEF_FINAL.md": "65bc20fd35feb09a856e87f9b6794052baa669959e89b703993ff5109eb0617f",
+    "reports/v3/OPEN_CORE_EXTERNAL_SYNTHESIS.md": "7dea46d2bfde1677f0d21c171211775dcd2c4d33980834464cd73fdb9c5fe452",
+    "reports/v3/RESUME_BULLETS_FINAL.md": "8e52394a7e2b9fbb493ebf78d32d362f29df7ef5ddb96972b83f7ad8edb3ad06",
+    "reports/v3/SOFTWARE_QUALIFICATION_V3.md": "e689796163ab199ecae048da4a4eadfab90895590fe0220b1cb02d99e86d67ea",
+    "reports/v3/TABPFN3_REPORT.md": "77687a7ae2fb6c20b3f38b813299b07be9377d26f107357744aeda6fe47ab0d4",
+    "reports/v3/architecture.mmd": "07476dd24de69db1c61949d6d629fab40147836bcc1d48a4c2cd3c1d12fe793b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "base_commit": "dab2cfd9bbf51106a4d1ccaa1357111218bec4ac",
+  "blocked_tracks_do_not_authorize_substitute_data": true,
+  "calibration": "model-specific out-of-sample selection with v2 anti-collapse guardrail",
+  "evidence_namespaces": [
+    "artifacts/v3",
+    "evidence/v3",
+    "reports/v3",
+    "configs/v3"
+  ],
+  "external_decision_rule": "BLOCK_EXTERNAL when authorized public data are unavailable",
+  "friction_budgets": [
+    0.001,
+    0.0025,
+    0.005,
+    0.01,
+    0.02
+  ],
+  "ieee_locked_readout": "PROHIBITED until FREEZE_MANIFEST_V3_IEEE_CIS.json exists",
+  "protocol_id": "deviceguard-v3-external-validation-20260907"
+}

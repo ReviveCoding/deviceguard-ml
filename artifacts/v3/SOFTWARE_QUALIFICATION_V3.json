@@ -2,11 +2,11 @@
   "protocol_id": "deviceguard-v3-external-validation-20260907",
   "status": "PASS_WITH_EXPLICIT_EXTERNAL_BLOCKERS",
   "checks": {
-    "ruff_format": "PASS: 105 files",
+    "ruff_format": "PASS: 107 files",
     "ruff_lint": "PASS",
-    "strict_mypy": "PASS: 27 source files",
-    "pytest": "PASS: 37 tests",
-    "scoped_coverage": "PASS: 89.84% against 80% floor",
+    "strict_mypy": "PASS: 29 source files",
+    "pytest": "PASS: 39 tests",
+    "scoped_coverage": "PASS: 82.59% against 80% floor",
     "sdist_wheel_build": "PASS",
     "installed_wheel_import_outside_source": "PASS",
     "json_validation": "PASS: 55 files at validation time",
@@ -19,11 +19,11 @@
   "builds": {
     "wheel": {
       "path": "dist/deviceguard_ml-0.1.0-py3-none-any.whl",
-      "sha256": "8aea55db6be24d658bcf76812f1d33aebc3e5d42ce506ce30ce67026c7c7ce3e"
+      "sha256": "3cc46649da5f6e5acd42ab33a1afb239ecad02f577fdc3fb94d9586c900a5f78"
     },
     "sdist": {
       "path": "dist/deviceguard_ml-0.1.0.tar.gz",
-      "sha256": "abdde346e2f7dd0664f8db66c94c2870bd070b4952fb38b840a71774115540b6"
+      "sha256": "6ffb171a4da96b5513be3b3d4c0d0cd81f18e84335d667fff6176ef5e2e1c6eb"
     }
   },
   "gpu": {

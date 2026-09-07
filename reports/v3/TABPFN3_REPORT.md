@@ -13,7 +13,7 @@ the process environment and run the license gate:
 ```bash
 cd /mnt/c/Users/bjw-0/Downloads/deviceguard-ml
 uv pip install --python /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/deviceguard-ml/bin/python tabpfn
-TABPFN_TOKEN=<TOKEN> PYTHONPATH=src /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/deviceguard-ml/bin/python -m deviceguard.v2_tabpfn --freeze-and-run
+TABPFN_TOKEN=<TOKEN> PYTHONPATH=src /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/deviceguard-ml/bin/python -m deviceguard.v3_tabpfn --authorize
 ```
 
 That gate intentionally stops for review after authorization is detected. The

@@ -1,0 +1,20 @@
+name: DeviceGuard Full Evidence
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  full-evidence:
+    name: DeviceGuard / Full Evidence
+    runs-on: [self-hosted, Linux, X64, deviceguard, rtx4090, wsl, evidence]
+    timeout-minutes: 180
+    env: {PYTHONDONTWRITEBYTECODE: "1", DEVICEGUARD_RUNTIME_ROOT: /home/bjw-0/.local/share/deviceguard-ml-runtime}
+    steps:
+      - name: Enforce private canonical dispatch scope
+        run: |
+          test "${{ github.repository }}" = "ReviveCoding/deviceguard-ml"
+          case "$GITHUB_REF" in refs/heads/main|refs/tags/v5-edge-controlled-external-validated|refs/tags/v5-operational-diagnostics-validated|refs/tags/v6-wallet-edge-private-validated|refs/tags/v6-wallet-edge-private-diagnostics-validated|refs/tags/v6-wallet-edge-private-diagnostics-reproducibility-repaired|refs/tags/v7-wallet-privacy-deployment-validated|refs/tags/v7-wallet-privacy-deployment-diagnostics-validated|refs/tags/v7-wallet-operational-deepdive-validated|refs/tags/v7-wallet-operational-deepdive-repaired|refs/tags/v7-wallet-ci-validated) ;; *) exit 2 ;; esac
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with: {fetch-depth: 0}
+      - run: /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/v7_ops_full/bin/python scripts/ci/full_evidence_gate.py --output ci-results/full-evidence.json
+      - if: always() && hashFiles('ci-results/full-evidence.json') != ''
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+        with: {name: full-evidence-result, path: ci-results/full-evidence.json, retention-days: 7}

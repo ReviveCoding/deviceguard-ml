@@ -1,0 +1,15 @@
+{
+  "schema_version": 1, "contract": "HOSTED_HERMETIC", "python": "3.11",
+  "ubuntu": ["tests/test_artifact_integrity.py","tests/test_calibration_governance.py","tests/test_features.py","tests/test_metrics_privacy.py","tests/test_privacy_v2.py","tests/test_v2_governance.py","tests/test_v2_policy.py","tests/test_v6_core.py","tests/test_v6_governance.py","tests/test_v6_posthoc_governance.py","tests/test_v7_contracts.py","tests/test_v7_ops_contracts.py","tests/test_v7_ops_core.py","tests/test_v7_posthoc_contracts.py","tests/test_ci_coreml_fixture.py","tests/test_ci_security.py","tests/test_ci_workflows.py"],
+  "windows": ["tests/test_artifact_integrity.py","tests/test_v6_governance.py","tests/test_v6_posthoc_governance.py","tests/test_v7_contracts.py","tests/test_v7_ops_contracts.py","tests/test_v7_ops_core.py","tests/test_v7_posthoc_contracts.py","tests/test_ci_coreml_fixture.py","tests/test_ci_security.py","tests/test_ci_workflows.py"],
+  "excluded": {
+    "tests/test_models.py":"heavy model-family dependencies and training-oriented tests",
+    "tests/test_v2_models.py":"external TabR checkout and heavyweight model dependencies",
+    "tests/test_v3_closure.py":"historical closure and external-resource contracts",
+    "tests/test_v4_governance.py":"historical runtime hashes and GPU evidence",
+    "tests/test_v5_governance.py":"historical V5 runtime evidence",
+    "tests/test_v5_posthoc_core.py":"historical row-level post-hoc artifacts",
+    "tests/test_v5_posthoc_governance.py":"historical V5 runtime preservation evidence",
+    "tests/test_v6_reproducibility_repair.py":"tag-scoped historical runtime inventory; SELF_HOSTED_EVIDENCE only"
+  }
+}

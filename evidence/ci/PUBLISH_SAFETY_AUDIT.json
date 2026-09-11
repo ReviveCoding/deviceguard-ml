@@ -1,0 +1,30 @@
+{
+  "audit_kind": "COMPLETE_REACHABLE_HISTORY_HEAD_PLUS_ALL_TAGS",
+  "blob_count": 735,
+  "blocker_count": 0,
+  "findings": [],
+  "generated_at_utc": "2026-09-11T22:32:29.992458+00:00",
+  "head": "defe309e1615ba7d3380c04eac77e68de1e1bc96",
+  "redaction_policy": "matched content is never emitted",
+  "refs": [
+    "HEAD",
+    "refs/tags/*"
+  ],
+  "report_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "result": "PASS",
+  "review_count": 0,
+  "reviewed_derived_evidence": [
+    {
+      "adjudication": "SIMULATED_DERIVED_EVIDENCE",
+      "object": "3fb3e286768f19ca71ac64493b6e8eebe0e930a5",
+      "path": "evidence/deviceguard.duckdb"
+    },
+    {
+      "adjudication": "SIMULATED_DERIVED_EVIDENCE",
+      "object": "f5f7219ebff81526211c921d5521a099aa4d9f99",
+      "path": "evidence/v2/deviceguard_v2.duckdb"
+    }
+  ],
+  "schema_version": 1,
+  "text_scanned_bytes": 36714593
+}

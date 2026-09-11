@@ -1,0 +1,634 @@
+{
+  "schema_version": 1,
+  "fixture_kind": "CI_RUNTIME_PARITY_FIXTURE",
+  "provenance": "DETERMINISTIC_ARITHMETIC_SYNTHETIC_NO_DATASET_ROWS",
+  "synthetic_seed_description": "fixed index-based arithmetic; no scientific dataset sampled",
+  "feature_order": [
+    "TransactionAmt",
+    "ProductCD",
+    "card1",
+    "card2",
+    "card3",
+    "card4",
+    "card5",
+    "card6",
+    "addr1",
+    "addr2",
+    "dist1",
+    "dist2",
+    "P_emaildomain",
+    "R_emaildomain"
+  ],
+  "row_count": 32,
+  "rows": [
+    {
+      "fixture_id": "synthetic-000",
+      "features": {
+        "TransactionAmt": 0.01,
+        "ProductCD": 0,
+        "card1": 1000,
+        "card2": 100,
+        "card3": 100,
+        "card4": 0,
+        "card5": 100,
+        "card6": 0,
+        "addr1": 100,
+        "addr2": 10,
+        "dist1": -1,
+        "dist2": -1,
+        "P_emaildomain": -1,
+        "R_emaildomain": -1
+      }
+    },
+    {
+      "fixture_id": "synthetic-001",
+      "features": {
+        "TransactionAmt": 1,
+        "ProductCD": 1,
+        "card1": 8919,
+        "card2": 137,
+        "card3": 113,
+        "card4": 1,
+        "card5": 117,
+        "card6": 1,
+        "addr1": 129,
+        "addr2": 17,
+        "dist1": 11,
+        "dist2": 19,
+        "P_emaildomain": 7,
+        "R_emaildomain": 11
+      }
+    },
+    {
+      "fixture_id": "synthetic-002",
+      "features": {
+        "TransactionAmt": 5,
+        "ProductCD": 2,
+        "card1": 16838,
+        "card2": 174,
+        "card3": 126,
+        "card4": 2,
+        "card5": 134,
+        "card6": 2,
+        "addr1": 158,
+        "addr2": 24,
+        "dist1": 22,
+        "dist2": 38,
+        "P_emaildomain": 14,
+        "R_emaildomain": 22
+      }
+    },
+    {
+      "fixture_id": "synthetic-003",
+      "features": {
+        "TransactionAmt": 10,
+        "ProductCD": 3,
+        "card1": 7757,
+        "card2": 211,
+        "card3": 139,
+        "card4": 3,
+        "card5": 151,
+        "card6": 3,
+        "addr1": 187,
+        "addr2": 31,
+        "dist1": 33,
+        "dist2": 57,
+        "P_emaildomain": 21,
+        "R_emaildomain": 33
+      }
+    },
+    {
+      "fixture_id": "synthetic-004",
+      "features": {
+        "TransactionAmt": 25,
+        "ProductCD": 4,
+        "card1": 15676,
+        "card2": 248,
+        "card3": 152,
+        "card4": 4,
+        "card5": 168,
+        "card6": 0,
+        "addr1": 216,
+        "addr2": 38,
+        "dist1": -1,
+        "dist2": 76,
+        "P_emaildomain": 28,
+        "R_emaildomain": 44
+      }
+    },
+    {
+      "fixture_id": "synthetic-005",
+      "features": {
+        "TransactionAmt": 50,
+        "ProductCD": 0,
+        "card1": 6595,
+        "card2": 285,
+        "card3": 165,
+        "card4": 0,
+        "card5": 185,
+        "card6": 1,
+        "addr1": 245,
+        "addr2": 45,
+        "dist1": 55,
+        "dist2": -1,
+        "P_emaildomain": 35,
+        "R_emaildomain": 55
+      }
+    },
+    {
+      "fixture_id": "synthetic-006",
+      "features": {
+        "TransactionAmt": 100,
+        "ProductCD": 1,
+        "card1": 14514,
+        "card2": 322,
+        "card3": 178,
+        "card4": 1,
+        "card5": 202,
+        "card6": 2,
+        "addr1": 274,
+        "addr2": 52,
+        "dist1": 66,
+        "dist2": 114,
+        "P_emaildomain": -1,
+        "R_emaildomain": 6
+      }
+    },
+    {
+      "fixture_id": "synthetic-007",
+      "features": {
+        "TransactionAmt": 250,
+        "ProductCD": 2,
+        "card1": 5433,
+        "card2": 359,
+        "card3": 191,
+        "card4": 2,
+        "card5": 219,
+        "card6": 3,
+        "addr1": 303,
+        "addr2": 59,
+        "dist1": 77,
+        "dist2": 133,
+        "P_emaildomain": 49,
+        "R_emaildomain": -1
+      }
+    },
+    {
+      "fixture_id": "synthetic-008",
+      "features": {
+        "TransactionAmt": 500,
+        "ProductCD": 3,
+        "card1": 13352,
+        "card2": 396,
+        "card3": 104,
+        "card4": 3,
+        "card5": 236,
+        "card6": 0,
+        "addr1": 332,
+        "addr2": 66,
+        "dist1": -1,
+        "dist2": 152,
+        "P_emaildomain": 56,
+        "R_emaildomain": 28
+      }
+    },
+    {
+      "fixture_id": "synthetic-009",
+      "features": {
+        "TransactionAmt": 1000,
+        "ProductCD": 4,
+        "card1": 4271,
+        "card2": 433,
+        "card3": 117,
+        "card4": 4,
+        "card5": 253,
+        "card6": 1,
+        "addr1": 361,
+        "addr2": 73,
+        "dist1": 99,
+        "dist2": 171,
+        "P_emaildomain": 3,
+        "R_emaildomain": 39
+      }
+    },
+    {
+      "fixture_id": "synthetic-010",
+      "features": {
+        "TransactionAmt": 0.0103,
+        "ProductCD": 0,
+        "card1": 12190,
+        "card2": 470,
+        "card3": 130,
+        "card4": 0,
+        "card5": 270,
+        "card6": 2,
+        "addr1": 390,
+        "addr2": 80,
+        "dist1": 110,
+        "dist2": -1,
+        "P_emaildomain": 10,
+        "R_emaildomain": 50
+      }
+    },
+    {
+      "fixture_id": "synthetic-011",
+      "features": {
+        "TransactionAmt": 1.03,
+        "ProductCD": 1,
+        "card1": 3109,
+        "card2": 507,
+        "card3": 143,
+        "card4": 1,
+        "card5": 287,
+        "card6": 3,
+        "addr1": 419,
+        "addr2": 87,
+        "dist1": 121,
+        "dist2": 209,
+        "P_emaildomain": 17,
+        "R_emaildomain": 1
+      }
+    },
+    {
+      "fixture_id": "synthetic-012",
+      "features": {
+        "TransactionAmt": 5.15,
+        "ProductCD": 2,
+        "card1": 11028,
+        "card2": 544,
+        "card3": 156,
+        "card4": 2,
+        "card5": 104,
+        "card6": 0,
+        "addr1": 448,
+        "addr2": 94,
+        "dist1": -1,
+        "dist2": 228,
+        "P_emaildomain": -1,
+        "R_emaildomain": 12
+      }
+    },
+    {
+      "fixture_id": "synthetic-013",
+      "features": {
+        "TransactionAmt": 10.3,
+        "ProductCD": 3,
+        "card1": 1947,
+        "card2": 581,
+        "card3": 169,
+        "card4": 3,
+        "card5": 121,
+        "card6": 1,
+        "addr1": 477,
+        "addr2": 11,
+        "dist1": 143,
+        "dist2": 247,
+        "P_emaildomain": 31,
+        "R_emaildomain": 23
+      }
+    },
+    {
+      "fixture_id": "synthetic-014",
+      "features": {
+        "TransactionAmt": 25.75,
+        "ProductCD": 4,
+        "card1": 9866,
+        "card2": 118,
+        "card3": 182,
+        "card4": 4,
+        "card5": 138,
+        "card6": 2,
+        "addr1": 106,
+        "addr2": 18,
+        "dist1": 154,
+        "dist2": 266,
+        "P_emaildomain": 38,
+        "R_emaildomain": -1
+      }
+    },
+    {
+      "fixture_id": "synthetic-015",
+      "features": {
+        "TransactionAmt": 51.5,
+        "ProductCD": 0,
+        "card1": 17785,
+        "card2": 155,
+        "card3": 195,
+        "card4": 0,
+        "card5": 155,
+        "card6": 3,
+        "addr1": 135,
+        "addr2": 25,
+        "dist1": 165,
+        "dist2": -1,
+        "P_emaildomain": 45,
+        "R_emaildomain": 45
+      }
+    },
+    {
+      "fixture_id": "synthetic-016",
+      "features": {
+        "TransactionAmt": 103,
+        "ProductCD": 1,
+        "card1": 8704,
+        "card2": 192,
+        "card3": 108,
+        "card4": 1,
+        "card5": 172,
+        "card6": 0,
+        "addr1": 164,
+        "addr2": 32,
+        "dist1": -1,
+        "dist2": 304,
+        "P_emaildomain": 52,
+        "R_emaildomain": 56
+      }
+    },
+    {
+      "fixture_id": "synthetic-017",
+      "features": {
+        "TransactionAmt": 257.5,
+        "ProductCD": 2,
+        "card1": 16623,
+        "card2": 229,
+        "card3": 121,
+        "card4": 2,
+        "card5": 189,
+        "card6": 1,
+        "addr1": 193,
+        "addr2": 39,
+        "dist1": 187,
+        "dist2": 323,
+        "P_emaildomain": 59,
+        "R_emaildomain": 7
+      }
+    },
+    {
+      "fixture_id": "synthetic-018",
+      "features": {
+        "TransactionAmt": 515,
+        "ProductCD": 3,
+        "card1": 7542,
+        "card2": 266,
+        "card3": 134,
+        "card4": 3,
+        "card5": 206,
+        "card6": 2,
+        "addr1": 222,
+        "addr2": 46,
+        "dist1": 198,
+        "dist2": 342,
+        "P_emaildomain": -1,
+        "R_emaildomain": 18
+      }
+    },
+    {
+      "fixture_id": "synthetic-019",
+      "features": {
+        "TransactionAmt": 1030,
+        "ProductCD": 4,
+        "card1": 15461,
+        "card2": 303,
+        "card3": 147,
+        "card4": 4,
+        "card5": 223,
+        "card6": 3,
+        "addr1": 251,
+        "addr2": 53,
+        "dist1": 209,
+        "dist2": 361,
+        "P_emaildomain": 13,
+        "R_emaildomain": 29
+      }
+    },
+    {
+      "fixture_id": "synthetic-020",
+      "features": {
+        "TransactionAmt": 0.0106,
+        "ProductCD": 0,
+        "card1": 6380,
+        "card2": 340,
+        "card3": 160,
+        "card4": 0,
+        "card5": 240,
+        "card6": 0,
+        "addr1": 280,
+        "addr2": 60,
+        "dist1": -1,
+        "dist2": -1,
+        "P_emaildomain": 20,
+        "R_emaildomain": 40
+      }
+    },
+    {
+      "fixture_id": "synthetic-021",
+      "features": {
+        "TransactionAmt": 1.06,
+        "ProductCD": 1,
+        "card1": 14299,
+        "card2": 377,
+        "card3": 173,
+        "card4": 1,
+        "card5": 257,
+        "card6": 1,
+        "addr1": 309,
+        "addr2": 67,
+        "dist1": 231,
+        "dist2": 399,
+        "P_emaildomain": 27,
+        "R_emaildomain": -1
+      }
+    },
+    {
+      "fixture_id": "synthetic-022",
+      "features": {
+        "TransactionAmt": 5.3,
+        "ProductCD": 2,
+        "card1": 5218,
+        "card2": 414,
+        "card3": 186,
+        "card4": 2,
+        "card5": 274,
+        "card6": 2,
+        "addr1": 338,
+        "addr2": 74,
+        "dist1": 242,
+        "dist2": 418,
+        "P_emaildomain": 34,
+        "R_emaildomain": 2
+      }
+    },
+    {
+      "fixture_id": "synthetic-023",
+      "features": {
+        "TransactionAmt": 10.6,
+        "ProductCD": 3,
+        "card1": 13137,
+        "card2": 451,
+        "card3": 199,
+        "card4": 3,
+        "card5": 291,
+        "card6": 3,
+        "addr1": 367,
+        "addr2": 81,
+        "dist1": 253,
+        "dist2": 437,
+        "P_emaildomain": 41,
+        "R_emaildomain": 13
+      }
+    },
+    {
+      "fixture_id": "synthetic-024",
+      "features": {
+        "TransactionAmt": 26.5,
+        "ProductCD": 4,
+        "card1": 4056,
+        "card2": 488,
+        "card3": 112,
+        "card4": 4,
+        "card5": 108,
+        "card6": 0,
+        "addr1": 396,
+        "addr2": 88,
+        "dist1": -1,
+        "dist2": 456,
+        "P_emaildomain": -1,
+        "R_emaildomain": 24
+      }
+    },
+    {
+      "fixture_id": "synthetic-025",
+      "features": {
+        "TransactionAmt": 53,
+        "ProductCD": 0,
+        "card1": 11975,
+        "card2": 525,
+        "card3": 125,
+        "card4": 0,
+        "card5": 125,
+        "card6": 1,
+        "addr1": 425,
+        "addr2": 95,
+        "dist1": 275,
+        "dist2": -1,
+        "P_emaildomain": 55,
+        "R_emaildomain": 35
+      }
+    },
+    {
+      "fixture_id": "synthetic-026",
+      "features": {
+        "TransactionAmt": 106,
+        "ProductCD": 1,
+        "card1": 2894,
+        "card2": 562,
+        "card3": 138,
+        "card4": 1,
+        "card5": 142,
+        "card6": 2,
+        "addr1": 454,
+        "addr2": 12,
+        "dist1": 286,
+        "dist2": 494,
+        "P_emaildomain": 2,
+        "R_emaildomain": 46
+      }
+    },
+    {
+      "fixture_id": "synthetic-027",
+      "features": {
+        "TransactionAmt": 265,
+        "ProductCD": 2,
+        "card1": 10813,
+        "card2": 599,
+        "card3": 151,
+        "card4": 2,
+        "card5": 159,
+        "card6": 3,
+        "addr1": 483,
+        "addr2": 19,
+        "dist1": 297,
+        "dist2": 513,
+        "P_emaildomain": 9,
+        "R_emaildomain": 57
+      }
+    },
+    {
+      "fixture_id": "synthetic-028",
+      "features": {
+        "TransactionAmt": 530,
+        "ProductCD": 3,
+        "card1": 1732,
+        "card2": 136,
+        "card3": 164,
+        "card4": 3,
+        "card5": 176,
+        "card6": 0,
+        "addr1": 112,
+        "addr2": 26,
+        "dist1": -1,
+        "dist2": 532,
+        "P_emaildomain": 16,
+        "R_emaildomain": -1
+      }
+    },
+    {
+      "fixture_id": "synthetic-029",
+      "features": {
+        "TransactionAmt": 1060,
+        "ProductCD": 4,
+        "card1": 9651,
+        "card2": 173,
+        "card3": 177,
+        "card4": 4,
+        "card5": 193,
+        "card6": 1,
+        "addr1": 141,
+        "addr2": 33,
+        "dist1": 319,
+        "dist2": 551,
+        "P_emaildomain": 23,
+        "R_emaildomain": 19
+      }
+    },
+    {
+      "fixture_id": "synthetic-030",
+      "features": {
+        "TransactionAmt": 0.0109,
+        "ProductCD": 0,
+        "card1": 17570,
+        "card2": 210,
+        "card3": 190,
+        "card4": 0,
+        "card5": 210,
+        "card6": 2,
+        "addr1": 170,
+        "addr2": 40,
+        "dist1": 330,
+        "dist2": -1,
+        "P_emaildomain": -1,
+        "R_emaildomain": 30
+      }
+    },
+    {
+      "fixture_id": "synthetic-031",
+      "features": {
+        "TransactionAmt": 1.09,
+        "ProductCD": 1,
+        "card1": 8489,
+        "card2": 247,
+        "card3": 103,
+        "card4": 1,
+        "card5": 227,
+        "card6": 3,
+        "addr1": 199,
+        "addr2": 47,
+        "dist1": 341,
+        "dist2": 589,
+        "P_emaildomain": 37,
+        "R_emaildomain": 41
+      }
+    }
+  ]
+}
+

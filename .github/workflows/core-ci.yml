@@ -1,0 +1,33 @@
+name: DeviceGuard Ubuntu Core CI
+on: {pull_request: {branches: [main]}, push: {branches: [main]}, workflow_dispatch: {}}
+permissions: {contents: read}
+concurrency: {group: "ubuntu-core-${{ github.workflow }}-${{ github.ref }}", cancel-in-progress: true}
+jobs:
+  ubuntu-core:
+    name: DeviceGuard / Ubuntu Core
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: {PYTHONDONTWRITEBYTECODE: "1", PIP_DISABLE_PIP_VERSION_CHECK: "1"}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97  # v7.0.0
+        with: {python-version: "3.11"}
+      - run: python -m pip install build==1.6.0 hatchling==1.27.0 mypy==1.20.2 numpy==2.2.6 pandas==2.3.3 pyarrow==22.0.0 pytest==9.1.1 pyyaml==6.0.3 ruff==0.16.6 scikit-learn==1.9.0 scipy==1.17.1
+      - run: python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.14.0
+      - run: python -m pip install --no-deps opacus==1.6.0
+      - run: python -m pip install --no-deps --editable .
+      - run: ruff format --check src tests scripts/ci
+      - run: ruff check src tests scripts/ci
+      - run: mypy src/deviceguard
+      - run: python scripts/ci/hosted_gate.py --platform ubuntu --output ci-results/ubuntu-core.json
+      - run: python -m build --no-isolation
+      - name: Fresh wheel install and import
+        run: |
+          python -m venv "$RUNNER_TEMP/deviceguard-wheel"
+          "$RUNNER_TEMP/deviceguard-wheel/bin/python" -m pip install --no-deps dist/*.whl
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/deviceguard-wheel/bin/python" -c "import deviceguard; print(deviceguard.__version__)"
+      - if: always() && hashFiles('ci-results/ubuntu-core.json') != ''
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+        with: {name: ubuntu-core-result, path: ci-results/ubuntu-core.json, retention-days: 7}

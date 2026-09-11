@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "fixture_kind": "CI_RUNTIME_PARITY_FIXTURE",
+  "source_runtime": "xgboost 1.7.6 predict_proba positive class",
+  "source_model_sha256": "db5b699519b02c8a2cb148a7a1023e333914a89e87d89185703dbb536c875641",
+  "synthetic_inputs_sha256": "2a50db8f4cecc8df643568e92b8bd7e515b9757e3ee3371945d85f45d372253e",
+  "score_semantics": "uncalibrated positive-class probability",
+  "absolute_tolerance": 0.000001,
+  "row_count": 32,
+  "scores": [
+    {
+      "fixture_id": "synthetic-000",
+      "score": 0.010814821347594261
+    },
+    {
+      "fixture_id": "synthetic-001",
+      "score": 0.10930658876895905
+    },
+    {
+      "fixture_id": "synthetic-002",
+      "score": 0.06252358108758926
+    },
+    {
+      "fixture_id": "synthetic-003",
+      "score": 0.047988276928663254
+    },
+    {
+      "fixture_id": "synthetic-004",
+      "score": 0.0791454166173935
+    },
+    {
+      "fixture_id": "synthetic-005",
+      "score": 0.16947437822818756
+    },
+    {
+      "fixture_id": "synthetic-006",
+      "score": 0.5248689651489258
+    },
+    {
+      "fixture_id": "synthetic-007",
+      "score": 0.23238861560821533
+    },
+    {
+      "fixture_id": "synthetic-008",
+      "score": 0.14880988001823425
+    },
+    {
+      "fixture_id": "synthetic-009",
+      "score": 0.1442803293466568
+    },
+    {
+      "fixture_id": "synthetic-010",
+      "score": 0.04841287434101105
+    },
+    {
+      "fixture_id": "synthetic-011",
+      "score": 0.04440734535455704
+    },
+    {
+      "fixture_id": "synthetic-012",
+      "score": 0.6474734544754028
+    },
+    {
+      "fixture_id": "synthetic-013",
+      "score": 0.052595626562833786
+    },
+    {
+      "fixture_id": "synthetic-014",
+      "score": 0.024243230000138283
+    },
+    {
+      "fixture_id": "synthetic-015",
+      "score": 0.02097034826874733
+    },
+    {
+      "fixture_id": "synthetic-016",
+      "score": 0.10903414338827133
+    },
+    {
+      "fixture_id": "synthetic-017",
+      "score": 0.16485625505447388
+    },
+    {
+      "fixture_id": "synthetic-018",
+      "score": 0.21479752659797668
+    },
+    {
+      "fixture_id": "synthetic-019",
+      "score": 0.166443333029747
+    },
+    {
+      "fixture_id": "synthetic-020",
+      "score": 0.26363930106163025
+    },
+    {
+      "fixture_id": "synthetic-021",
+      "score": 0.2429152876138687
+    },
+    {
+      "fixture_id": "synthetic-022",
+      "score": 0.0315864197909832
+    },
+    {
+      "fixture_id": "synthetic-023",
+      "score": 0.023151449859142303
+    },
+    {
+      "fixture_id": "synthetic-024",
+      "score": 0.09195923060178757
+    },
+    {
+      "fixture_id": "synthetic-025",
+      "score": 0.12225844711065292
+    },
+    {
+      "fixture_id": "synthetic-026",
+      "score": 0.059750042855739594
+    },
+    {
+      "fixture_id": "synthetic-027",
+      "score": 0.1495206356048584
+    },
+    {
+      "fixture_id": "synthetic-028",
+      "score": 0.021311769261956215
+    },
+    {
+      "fixture_id": "synthetic-029",
+      "score": 0.06262591481208801
+    },
+    {
+      "fixture_id": "synthetic-030",
+      "score": 0.01822306588292122
+    },
+    {
+      "fixture_id": "synthetic-031",
+      "score": 0.017522776499390602
+    }
+  ]
+}
+

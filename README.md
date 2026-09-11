@@ -1,5 +1,9 @@
 # DeviceGuard-ML
 
+[![Ubuntu Core](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/core-ci.yml/badge.svg)](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/core-ci.yml)
+[![Windows Portability](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/ci.yml/badge.svg)](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/ci.yml)
+[![macOS CoreML Runtime](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/coreml-runtime.yml/badge.svg)](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/coreml-runtime.yml)
+
 DeviceGuard-ML is an independent fraud-model research portfolio for temporal
 shift, delayed labels, privacy-minimized transaction-time features, calibrated
 review policies, and edge-resource constraints. It uses public simulator source
@@ -8,6 +12,11 @@ makes no Apple Pay, Wallet, production-impact, or physical-device claim.
 
 ## Current outcome
 
+The repository separates canonical scientific evidence, the V7 operational deep-dive,
+repository-contained GitHub hosted CI, a synthetic macOS Core ML runtime smoke check,
+and the private manual self-hosted full-evidence gate. CI changes do not alter scientific
+results or regenerate predictions. See [CI documentation](docs/CI.md).
+
 | Generation | Evidence | Decision |
 |---|---|---|
 | V1 Open-Core | Simulated, locked | `BLOCK_DEPLOYMENT` |
@@ -15,7 +24,8 @@ makes no Apple Pay, Wallet, production-impact, or physical-device claim.
 | V2 paired distillation supplement | Simulated, frozen secondary study | Distillation improved student AP |
 | V3 IEEE-CIS | Public external benchmark | `BLOCKED_USER_ACTION` before data access |
 | V3 TabPFN-3 | Licensed foundation-model baseline | `BLOCKED_USER_ACTION` before weight access |
-| Apple runtime | Physical framework/device evidence | `BLOCKED_EXTERNAL` |
+| Core ML runtime | GitHub-hosted macOS Apple Silicon synthetic parity fixture | CI-gated |
+| Physical iPhone / Neural Engine | Physical-device evidence | `BLOCKED_EXTERNAL` |
 
 The best current portfolio model is XGBoost under the V2 simulated protocol:
 AP `0.1715` and locked fraud capture `18.20%` at its model-specific 1% policy
@@ -63,8 +73,9 @@ do not claim unrestricted user-level privacy.
 
 The selected XGBoost structure was exported to
 `artifacts/v2/coreml/XGBoostV2.mlmodel`. Conversion passed on Linux. Core ML
-execution, Neural Engine placement, runtime memory, and physical Mac/iPhone
-latency remain unmeasured.
+execution is checked on GitHub-hosted macOS Apple Silicon using synthetic inputs.
+Physical iPhone execution, Neural Engine placement/benchmarking, runtime memory,
+thermal/power, Apple Pay production behavior, and device latency remain unmeasured.
 
 ## Evidence and reports
 

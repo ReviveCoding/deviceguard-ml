@@ -1,14 +1,18 @@
 {
   "environment": "/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/v7_ops_full",
   "gates": {
+    "clean_detached_pytest": "PASS_115_TESTS_1_DEPENDENCY_DEPRECATION_WARNING",
+    "clean_detached_sealed_verifiers": "PASS_V5_V6_V7_CANONICAL_AND_POSTHOC",
     "dashboard_load_smoke": "PASS_17_PAGES_NO_SERVER_LEFT_RUNNING",
     "evidence_verifier": "PASS_V7_OPERATIONAL_DEEPDIVE_VERIFICATION",
-    "clean_detached_pytest": "PASS_113_TESTS_1_DEPENDENCY_DEPRECATION_WARNING",
-    "clean_detached_sealed_verifiers": "PASS_V5_V6_V7_CANONICAL_AND_POSTHOC",
+    "failure_taxonomy_regression": "PASS_48_COHORTS_BOUNDED_BY_PARENT_ERRORS",
+    "forbidden_tracked_artifacts": "PASS_NO_CSV_ZIP_PYC_OR_PYCACHE",
+    "frozen_alert_contract_regression": "PASS_EXACT_METRIC_THRESHOLDS",
+    "parent_runtime_preservation": "PASS_48_RUNTIME_RECORDS_UNCHANGED",
     "ruff_check": "PASS_ALL_SRC_TESTS_SCRIPTS_AND_V7_OPS_DASHBOARD",
-    "ruff_format_check": "PASS_116_FILES",
+    "ruff_format_check": "PASS_117_FILES",
     "strict_mypy": "PASS_52_SOURCE_FILES"
   },
-  "historical_worktree_limitation": "The Windows linked worktree smudges a historical Markdown file to CRLF; the authoritative clean detached LF checkout passed the complete suite.",
+  "provenance_model": "Tracked verification evidence is commit-agnostic; exact final repair commit binding is carried by the annotated repair tag after a no-write detached verification.",
   "status": "PASS_ALL_QUALITY_GATES"
 }

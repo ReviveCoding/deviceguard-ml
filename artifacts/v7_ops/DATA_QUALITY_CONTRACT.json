@@ -1,4 +1,20 @@
 {
+  "alert_contract_repair": {
+    "corrected_counts": {
+      "ESCALATE": 16,
+      "INFO": 118,
+      "INVESTIGATE": 5,
+      "WATCH": 7
+    },
+    "metric_specific_mapping_precedes_aggregation": true,
+    "old_counts": {
+      "ESCALATE": 0,
+      "INFO": 105,
+      "INVESTIGATE": 3,
+      "WATCH": 10
+    },
+    "substantive_operational_conclusion_changed": false
+  },
   "alert_taxonomy": [
     "INFO",
     "WATCH",
@@ -34,6 +50,38 @@
       "R_emaildomain"
     ],
     "matches": true
+  },
+  "frozen_metric_thresholds": {
+    "development_range_violation_rate": {
+      "ESCALATE": 0.05,
+      "INFO": 0.0,
+      "INVESTIGATE": 0.01,
+      "WATCH": 0.001
+    },
+    "missingness_absolute_change": {
+      "ESCALATE": 0.1,
+      "INFO": 0.0,
+      "INVESTIGATE": 0.03,
+      "WATCH": 0.01
+    },
+    "numeric_quantile_normalized_shift": {
+      "ESCALATE": 0.5,
+      "INFO": 0.0,
+      "INVESTIGATE": 0.25,
+      "WATCH": 0.1
+    },
+    "score_psi": {
+      "ESCALATE": 0.3,
+      "INFO": 0.0,
+      "INVESTIGATE": 0.2,
+      "WATCH": 0.1
+    },
+    "unseen_category_rate": {
+      "ESCALATE": 0.05,
+      "INFO": 0.0,
+      "INVESTIGATE": 0.01,
+      "WATCH": 0.001
+    }
   },
   "nonfinite": {
     "encoded_count": 0,

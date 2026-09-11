@@ -1,21 +1,21 @@
 {
   "base": "v7-wallet-privacy-deployment-diagnostics-validated",
-  "record_count": 61,
+  "record_count": 62,
   "records": [
     {
-      "bytes": 1521,
+      "bytes": 2581,
       "path": "artifacts/v7_ops/DATA_QUALITY_CONTRACT.json",
-      "sha256": "52efe0270db5ee416b064185ceeb787e5409e7d86eaac8f5616af02c035c4301"
+      "sha256": "1620478583b40bb3594be62c5ef4864a876b83b11002b9fc0bad451024866989"
     },
     {
-      "bytes": 2109102,
+      "bytes": 2135259,
       "path": "artifacts/v7_ops/OPERATIONS_RESULTS.json",
-      "sha256": "5f4542f362ef9dd268d08866721e07da11530cb7cba44b9653a3ffc3d49b7033"
+      "sha256": "9e1424012ae35f3a0d38871962b9eec5067284f3c79a8910bd55d898f01b119b"
     },
     {
-      "bytes": 2133,
+      "bytes": 2135,
       "path": "artifacts/v7_ops/REPORT_INVENTORY.json",
-      "sha256": "fbfc52c33e05ecfbdf2dd5dbf95b359f4a1baec603c5f9ea82c2e76950e3d8a8"
+      "sha256": "34f48ccde77c80104a41db2976fa3292e6e4ed8ffb1ad0c9714d79702e352b95"
     },
     {
       "bytes": 475,
@@ -83,9 +83,9 @@
       "sha256": "ae48d01ebf546a10850cc0bf78d6e1faf086dd0a93b688db8f4ffa09cb60ce6a"
     },
     {
-      "bytes": 8645,
+      "bytes": 8751,
       "path": "artifacts/v7_ops/feature_data_quality_drift.parquet",
-      "sha256": "6e22d37b827c01a1033b52b0c937f832d02084053e55e8e59b45ff91a23573c3"
+      "sha256": "842fdd6014ecceed796118db32d3a4dc4bb5ca7ee2c1efd37f7e70ecf6f3ff80"
     },
     {
       "bytes": 9173,
@@ -118,9 +118,9 @@
       "sha256": "a06156b860c8f77187b201ae78ff7f40b4919d78a190d02f916f5a0b73bc8c93"
     },
     {
-      "bytes": 6001,
+      "bytes": 8145,
       "path": "artifacts/v7_ops/monitoring_alerts.parquet",
-      "sha256": "5e457e1ec29a3922f35dbe2634b11098c864a5ce6f234ccea8043778ec6b1d2e"
+      "sha256": "c6a8f253c70d3490c4d3e135f7ba8e9fbe55e6b1ab1a90437168a08b081e59c7"
     },
     {
       "bytes": 19592,
@@ -193,9 +193,9 @@
       "sha256": "fce6a5087fff5d1a9ce5c07b05f7fe676861221ee976b81ee0ac7b973279f358"
     },
     {
-      "bytes": 1479,
+      "bytes": 3099,
       "path": "evidence/v7_ops/CLEAN_DETACHED_VERIFICATION.json",
-      "sha256": "4bab74111e3e795784606de51ddb8c45cd606fc67906886e02d617c5202cab6a"
+      "sha256": "56feab9c4c1fa1209d89709853bb3c6f6450b838c7739e8c7c06373484b1aff8"
     },
     {
       "bytes": 114,
@@ -208,14 +208,14 @@
       "sha256": "a04230651d177c72e791a10192753bfb7dc112c1653e3ea7138d4c00a34119f9"
     },
     {
-      "bytes": 42897,
+      "bytes": 60385,
       "path": "evidence/v7_ops/PARENT_PRESERVATION.json",
-      "sha256": "aab20b15f068abefcfadcd5a81f9e37cd41f9cb0b3ab47eccc8c442388f8de26"
+      "sha256": "a4f5c7966934f65b556d16c597949a37a480f01ed7a6769b547f1d5823596f4f"
     },
     {
-      "bytes": 777,
+      "bytes": 1074,
       "path": "evidence/v7_ops/QUALITY_GATES.json",
-      "sha256": "d607319257e6d0e6192371085bf8b1df8b9a2d26a2e1427d1d0543fd54098163"
+      "sha256": "665dff96826970a48c7d35be7d69c07cd800776ae0169390e9fc88d5957d0f21"
     },
     {
       "bytes": 798,
@@ -223,14 +223,14 @@
       "sha256": "e161f82a315c3aa2205b778c4f0bfa3ce3def9ba5bf6de39c61420ca10d138f3"
     },
     {
-      "bytes": 684,
+      "bytes": 1371,
       "path": "reports/v7_ops/DATA_QUALITY_CONTRACT.md",
-      "sha256": "81e5556f105439846b184cc903719a69a90c1da6fa2deba21f9d980f3a469296"
+      "sha256": "9455f77d4af51d8bcd61d4967582ddfda98af3a26e99b839afa729bd174e474d"
     },
     {
-      "bytes": 8351,
+      "bytes": 11177,
       "path": "reports/v7_ops/FINAL_OPERATIONAL_DEEPDIVE.md",
-      "sha256": "07b654b20b222861ac782010f67d1a70707d0a86678c87cecc775f6726b9a923"
+      "sha256": "08e5f3e7a3b8dfe7cad5a066bee8a481713f3e24eb8f6246386847519658348c"
     },
     {
       "bytes": 660,
@@ -263,9 +263,14 @@
       "sha256": "9c28ee1621558a6b25b44632a945ddfb48d32a1685ee647dde814d2806d87c64"
     },
     {
-      "bytes": 6481,
+      "bytes": 7930,
       "path": "scripts/v7_ops_evidence.py",
-      "sha256": "67408cd93ccf469c8d5c15f33040dcef050965e7cfb87ae57d58ed4f7d9c6309"
+      "sha256": "c2d67c32d87a6901e2869ccc29674607f2e755eac61472b4185346ee0d1d2777"
+    },
+    {
+      "bytes": 9312,
+      "path": "scripts/v7_ops_repair.py",
+      "sha256": "4f81f6572a29d2ec80931a2f851b5afc522984eb98e6a9a1816ab573530c6456"
     },
     {
       "bytes": 1571,
@@ -278,9 +283,9 @@
       "sha256": "3e10e51ea9cd555431a6d263851c740acf959bea02414e7bf12a8035e31e6cb3"
     },
     {
-      "bytes": 6369,
+      "bytes": 9515,
       "path": "scripts/v7_ops_verify.py",
-      "sha256": "665940935a206500d2c709d01ee2cdde46bdaf1d86fb9251539f3d580b939bc5"
+      "sha256": "a1bb5b0d21e5c1d86039f5cf619309d92825025048e39bb3c6610f7ced68d283"
     },
     {
       "bytes": 297,
@@ -293,14 +298,14 @@
       "sha256": "e470492cf3a8bc18412719f0322c40d8ea06c74a94e17edec6e319b17f8742da"
     },
     {
-      "bytes": 57251,
+      "bytes": 60054,
       "path": "src/deviceguard/v7_ops/pipeline.py",
-      "sha256": "efa180aed8d92821687c9bd750ce68c2a0edd106d0041aeac2a92e779d964947"
+      "sha256": "be7b82181870ad6247e2fbd3ccf8fd5ed0789a4c8835a53e65dff0e64aabb6b9"
     },
     {
-      "bytes": 1904,
+      "bytes": 4760,
       "path": "tests/test_v7_ops_contracts.py",
-      "sha256": "6bebad120886d4ef4cbe9ab360a27a8ed68055f7d3c84b9475632ab673994aee"
+      "sha256": "cbce1f018c673aaa758d2ec9c3c7ebcd5e1b18dbcb5f34358bdf8988d40b7667"
     },
     {
       "bytes": 1458,

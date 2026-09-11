@@ -51,12 +51,60 @@ operating points.
 
 ## FP/FN regimes
 
-Missing-heavy rows dominate the flagged error cohorts: 497/590 V5 FPs, 350/405 V6
-FPs, 417/409 calibrated-compact FPs, and 298/369 portable-XGBoost FPs; the cohort
-definitions overlap. Missing-heavy misses numbered 703, 792, 766, and 779.
-Late-period misses numbered 544, 574, 570, and 561. High-TransactionAmt misses
-numbered 292–303. Matched-policy model disagreement exposed 82 V5, 197 V6, 170
-calibrated-compact, and 171 portable-XGBoost misses selected by another model.
+Every numerator and denominator below is rendered directly from the sealed-derived
+`failure_taxonomy.parquet`. Denominators are total FP or FN support under the same
+frozen decision definition used for the corresponding cohort; cohorts overlap.
+
+| Model | Cohort | Cohort support / parent error support |
+|---|---|---:|
+| V5 CatBoost | `FP_highest_confidence` | 59/590 |
+| V5 CatBoost | `FP_high_TransactionAmt` | 23/590 |
+| V5 CatBoost | `FP_late_period` | 118/590 |
+| V5 CatBoost | `FP_missing_heavy` | 497/590 |
+| V5 CatBoost | `FP_rare_or_unseen_category` | 0/590 |
+| V5 CatBoost | `FP_high_drift` | 1/590 |
+| V5 CatBoost | `FN_lowest_score_fraud` | 194/1913 |
+| V5 CatBoost | `FN_high_TransactionAmt` | 292/1913 |
+| V5 CatBoost | `FN_late_period` | 544/1913 |
+| V5 CatBoost | `FN_missing_heavy` | 703/1913 |
+| V5 CatBoost | `FN_rare_or_unseen_category` | 1/1913 |
+| V5 CatBoost | `FN_model_disagreement` | 82/1913 |
+| V6 compact raw | `FP_highest_confidence` | 41/405 |
+| V6 compact raw | `FP_high_TransactionAmt` | 48/405 |
+| V6 compact raw | `FP_late_period` | 102/405 |
+| V6 compact raw | `FP_missing_heavy` | 350/405 |
+| V6 compact raw | `FP_rare_or_unseen_category` | 0/405 |
+| V6 compact raw | `FP_high_drift` | 4/405 |
+| V6 compact raw | `FN_lowest_score_fraud` | 204/2028 |
+| V6 compact raw | `FN_high_TransactionAmt` | 303/2028 |
+| V6 compact raw | `FN_late_period` | 574/2028 |
+| V6 compact raw | `FN_missing_heavy` | 792/2028 |
+| V6 compact raw | `FN_rare_or_unseen_category` | 1/2028 |
+| V6 compact raw | `FN_model_disagreement` | 197/2028 |
+| V7 calibrated compact | `FP_highest_confidence` | 237/477 |
+| V7 calibrated compact | `FP_high_TransactionAmt` | 51/477 |
+| V7 calibrated compact | `FP_late_period` | 114/477 |
+| V7 calibrated compact | `FP_missing_heavy` | 417/477 |
+| V7 calibrated compact | `FP_rare_or_unseen_category` | 0/477 |
+| V7 calibrated compact | `FP_high_drift` | 4/477 |
+| V7 calibrated compact | `FN_lowest_score_fraud` | 220/2001 |
+| V7 calibrated compact | `FN_high_TransactionAmt` | 302/2001 |
+| V7 calibrated compact | `FN_late_period` | 570/2001 |
+| V7 calibrated compact | `FN_missing_heavy` | 766/2001 |
+| V7 calibrated compact | `FN_rare_or_unseen_category` | 1/2001 |
+| V7 calibrated compact | `FN_model_disagreement` | 170/2001 |
+| V7 portable XGBoost | `FP_highest_confidence` | 89/346 |
+| V7 portable XGBoost | `FP_high_TransactionAmt` | 19/346 |
+| V7 portable XGBoost | `FP_late_period` | 71/346 |
+| V7 portable XGBoost | `FP_missing_heavy` | 298/346 |
+| V7 portable XGBoost | `FP_rare_or_unseen_category` | 0/346 |
+| V7 portable XGBoost | `FP_high_drift` | 1/346 |
+| V7 portable XGBoost | `FN_lowest_score_fraud` | 208/2002 |
+| V7 portable XGBoost | `FN_high_TransactionAmt` | 299/2002 |
+| V7 portable XGBoost | `FN_late_period` | 561/2002 |
+| V7 portable XGBoost | `FN_missing_heavy` | 779/2002 |
+| V7 portable XGBoost | `FN_rare_or_unseen_category` | 2/2002 |
+| V7 portable XGBoost | `FN_model_disagreement` | 171/2002 |
 
 No semantics are assigned to anonymized features. The case-level table contains only
 transaction ID, time, score, TransactionAmt, and missing count.
@@ -131,10 +179,14 @@ does not supply epsilon, and complete SecAgg wire-byte overhead remains unavaila
 
 Eight contiguous monitoring windows produce row-count, prevalence, missingness,
 unseen-category, quantile-shift, score distribution, risk-band, quality, capture,
-friction, and precision tables. Alerts use `INFO / WATCH / INVESTIGATE / ESCALATE`.
-The 118 emitted checks contain 105 INFO, 10 WATCH, and 3 INVESTIGATE states; none is
-an automatic decision. Thresholds are internal diagnostics, not Apple or industry
-standards.
+friction, and precision tables. Metric-specific rows are mapped independently through
+the exact frozen thresholds before any feature-level maximum-severity aggregation.
+Thresholds remain internal diagnostics, not Apple or industry standards.
+
+The original alert table contained 118 rows: ESCALATE 0, INFO 105, INVESTIGATE 3, WATCH 10.
+The corrected table contains 146 rows: INFO 118, WATCH 7, INVESTIGATE 5, ESCALATE 16.
+The headline operational conclusions do not change; this repair corrects alert
+enumeration and severity-contract application only. No alert is an automatic decision.
 
 Label lags of 1, 3, 7, 14, and 30 days are `SCENARIO_ONLY_LABEL_DELAY`. Input drift,
 missingness, score drift, and review rate remain observable before maturity; AP,

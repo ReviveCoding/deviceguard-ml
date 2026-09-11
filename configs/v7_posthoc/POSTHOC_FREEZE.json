@@ -1,0 +1,17 @@
+{
+  "canonical_commit": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df",
+  "canonical_manifest_sha256": "f3b02acc30c30ae20f4f7f20121dffc436af5a348b5688fe441c199c4a353e43",
+  "canonical_results_sha256": "4b0e594a3b7bd7d609b52cd52e24e57947ab9c807c9e741eaea85eed49f3c93a",
+  "canonical_tag": "v7-wallet-privacy-deployment-validated",
+  "external_results_sha256": "26dc797c04a927a5a9c7dac36a2734929607f9daed2af05806877eda1a394f55",
+  "freeze_b_sha256": "5bd14b75a30e9d3a57097d24a74d8f279279ad759368791aca08b9cf6246b17d",
+  "labels": {
+    "calibration_and_disagreement": "DESCRIPTIVE_POSTHOC",
+    "cross_generation": "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+    "privacy_and_secagg": "OPERATIONAL_WHAT_IF"
+  },
+  "no_prediction_regeneration": true,
+  "no_recalibration": true,
+  "no_retraining": true,
+  "status": "FROZEN_AFTER_CANONICAL_TAG_BEFORE_POSTHOC_ANALYSIS"
+}

@@ -1,0 +1,29 @@
+{
+  "allowed": [
+    "DESCRIPTIVE_POSTHOC",
+    "EXPLORATORY_POSTHOC",
+    "OPERATIONAL_WHAT_IF",
+    "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+    "V8_HYPOTHESIS"
+  ],
+  "canonical_tag": "v7-wallet-privacy-deployment-validated",
+  "forbidden": [
+    "model_retraining",
+    "recalibration",
+    "prediction_regeneration",
+    "canonical_file_modification",
+    "causal_improvement_claim",
+    "new_canonical_selection"
+  ],
+  "protocol_id": "deviceguard-v7-operational-diagnostics-20260911",
+  "workstreams": [
+    "calibration_slices",
+    "compact_xgboost_disagreement",
+    "privacy_utility",
+    "secagg_overhead",
+    "joint_dp_secagg",
+    "external_validation_diagnostics",
+    "cross_generation",
+    "dashboard_runtime_smoke"
+  ]
+}

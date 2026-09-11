@@ -1,0 +1,68 @@
+{
+  "allowed_classes": [
+    "DESCRIPTIVE_POSTHOC",
+    "EXPLORATORY_POSTHOC",
+    "OPERATIONAL_WHAT_IF",
+    "V6_HYPOTHESIS"
+  ],
+  "analysis_class": "POSTHOC_DIAGNOSTIC_ONLY",
+  "canonical_decision": "INCONCLUSIVE_EDGE",
+  "canonical_distillation_decision": "INCONCLUSIVE_DISTILLATION",
+  "findings": [
+    {
+      "boundary": "association, not causality or superiority",
+      "class": "DESCRIPTIVE_POSTHOC",
+      "finding": "Minimum early-to-late mean temporal AP change among canonical models: tabpfn3_edge (0.001049); all such changes nonnegative: True.",
+      "id": "PH-001",
+      "source": "artifacts/v5_posthoc/temporal_slice_metrics.parquet"
+    },
+    {
+      "boundary": "no ensemble tested",
+      "class": "EXPLORATORY_POSTHOC",
+      "finding": "CatBoost-only and TabPFN-only frozen-decision cohorts contain 451 and 352 rows.",
+      "id": "PH-002",
+      "source": "artifacts/v5_posthoc/disagreement_metrics.parquet"
+    },
+    {
+      "boundary": "internal monitoring severity, not universal or production threshold",
+      "class": "DESCRIPTIVE_POSTHOC",
+      "finding": "Highest overall feature-drift record: dist1 (ESCALATE).",
+      "id": "PH-003",
+      "source": "artifacts/v5_posthoc/feature_drift.parquet"
+    },
+    {
+      "boundary": "attribution, not causality",
+      "class": "EXPLORATORY_POSTHOC",
+      "finding": "Top CatBoost global mean-|SHAP| feature: TransactionAmt.",
+      "id": "PH-004",
+      "source": "artifacts/v5_posthoc/attribution_metrics.parquet"
+    },
+    {
+      "boundary": "not the canonical policy and not an Apple workflow",
+      "class": "OPERATIONAL_WHAT_IF",
+      "finding": "Fixed review-capacity and generic triage frontiers were calculated.",
+      "id": "PH-005",
+      "source": "artifacts/v5_posthoc/operational_frontier.parquet"
+    },
+    {
+      "boundary": "not tested on locked data",
+      "class": "V6_HYPOTHESIS",
+      "finding": "Complementarity, slice calibration, missingness, value sensitivity, temporal adaptation, routing, and edge-feature ideas require a new untouched evaluation.",
+      "id": "PH-006",
+      "source": "reports/v5_posthoc/V6_HYPOTHESES.md"
+    }
+  ],
+  "prohibited_claims": [
+    "replace V5 decision",
+    "CatBoost superiority",
+    "TabPFN inferiority",
+    "positive distillation benefit",
+    "Apple production behavior",
+    "Apple Pay impact",
+    "causal slice inference",
+    "production thresholds",
+    "unseen-holdout status",
+    "currency-specific TransactionAmt",
+    "TransactionAmt as loss"
+  ]
+}

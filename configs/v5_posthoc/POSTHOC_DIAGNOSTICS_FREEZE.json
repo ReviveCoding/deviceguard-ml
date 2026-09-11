@@ -1,0 +1,18 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC_ONLY",
+  "baseline_manifest_path": "artifacts/v5_posthoc/BASELINE_CANONICAL_HASH_MANIFEST.json",
+  "baseline_manifest_sha256": "bb8475ded055dc77bce7a2564c2643c64d6f2c1e72bf97593c49490db23fed29",
+  "canonical_commit": "be7e28c1cf69058e4235e655ec1d74206e9401cb",
+  "canonical_decision": "INCONCLUSIVE_EDGE",
+  "canonical_distillation_decision": "INCONCLUSIVE_DISTILLATION",
+  "canonical_mutation_authorized": false,
+  "canonical_protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2",
+  "canonical_tag": "v5-edge-controlled-external-validated",
+  "created_at": "2026-09-11T00:35:59.816094+00:00",
+  "freeze": "DEVICEGUARD_V5_POSTHOC_DIAGNOSTICS_FREEZE",
+  "prediction_regeneration_authorized": false,
+  "protocol_path": "configs/v5_posthoc/POSTHOC_DIAGNOSTICS_PROTOCOL.json",
+  "protocol_sha256": "75c07134d62ca3d1e09e80e861b99e6b50323ddfbf9e3056d275de1712b49427",
+  "result_inspection_authorized": true,
+  "retraining_authorized": false
+}

@@ -1,0 +1,139 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC_ONLY",
+  "interpretation": "descriptive decomposition; not causal",
+  "metric": "frozen_policy_fraud_capture",
+  "model": "catboost_edge",
+  "rows": [
+    {
+      "early_capture": 0.21777777777777776,
+      "early_fraud_weight": 0.21551724137931033,
+      "family": "amount_quantile_bin",
+      "late_capture": 0.08450704225352113,
+      "late_fraud_weight": 0.1822070145423439,
+      "slice": "AMTQ_00"
+    },
+    {
+      "early_capture": 0.19631901840490798,
+      "early_fraud_weight": 0.15613026819923373,
+      "family": "amount_quantile_bin",
+      "late_capture": 0.30357142857142855,
+      "late_fraud_weight": 0.1437125748502994,
+      "slice": "AMTQ_01"
+    },
+    {
+      "early_capture": 0.17370892018779344,
+      "early_fraud_weight": 0.20402298850574713,
+      "family": "amount_quantile_bin",
+      "late_capture": 0.08666666666666667,
+      "late_fraud_weight": 0.1283147989734816,
+      "slice": "AMTQ_02"
+    },
+    {
+      "early_capture": 0.06285714285714286,
+      "early_fraud_weight": 0.16762452107279693,
+      "family": "amount_quantile_bin",
+      "late_capture": 0.054474708171206226,
+      "late_fraud_weight": 0.21984602224123181,
+      "slice": "AMTQ_03"
+    },
+    {
+      "early_capture": 0.13333333333333333,
+      "early_fraud_weight": 0.12931034482758622,
+      "family": "amount_quantile_bin",
+      "late_capture": 0.1164021164021164,
+      "late_fraud_weight": 0.16167664670658682,
+      "slice": "AMTQ_04"
+    },
+    {
+      "early_capture": 0.10317460317460317,
+      "early_fraud_weight": 0.1206896551724138,
+      "family": "amount_quantile_bin",
+      "late_capture": 0.12290502793296089,
+      "late_fraud_weight": 0.15312232677502138,
+      "slice": "AMTQ_05"
+    },
+    {
+      "composition_component": -0.011899015101116732,
+      "family": "amount_quantile_bin",
+      "observed_late_minus_early_capture": -0.03349622593892673,
+      "residual_due_to_unsupported_or_normalization": 2.0816681711721685e-17,
+      "slice": "DECOMPOSITION_TOTAL",
+      "supported_slice_count": 6,
+      "within_slice_component": -0.02159721083781002
+    },
+    {
+      "early_capture": 0.28991596638655465,
+      "early_fraud_weight": 0.4559386973180077,
+      "family": "ProductCD",
+      "late_capture": 0.24421052631578946,
+      "late_fraud_weight": 0.40633019674935844,
+      "slice": "C"
+    },
+    {
+      "early_capture": 0.2553191489361702,
+      "early_fraud_weight": 0.045019157088122604,
+      "family": "ProductCD",
+      "late_capture": 0.16923076923076924,
+      "late_fraud_weight": 0.055603079555175364,
+      "slice": "H"
+    },
+    {
+      "early_capture": 0.09375,
+      "early_fraud_weight": 0.06130268199233716,
+      "family": "ProductCD",
+      "late_capture": 0.1643835616438356,
+      "late_fraud_weight": 0.06244653550042772,
+      "slice": "R"
+    },
+    {
+      "early_capture": 0.07142857142857142,
+      "early_fraud_weight": 0.02681992337164751,
+      "family": "ProductCD",
+      "late_capture": 0.0,
+      "late_fraud_weight": 0.07271171941830624,
+      "slice": "S"
+    },
+    {
+      "early_capture": 0.004662004662004662,
+      "early_fraud_weight": 0.4109195402298851,
+      "family": "ProductCD",
+      "late_capture": 0.0021231422505307855,
+      "late_fraud_weight": 0.40290846877673225,
+      "slice": "W"
+    },
+    {
+      "composition_component": -0.008332144260828133,
+      "family": "ProductCD",
+      "observed_late_minus_early_capture": -0.03349622593892673,
+      "residual_due_to_unsupported_or_normalization": 2.7755575615628914e-17,
+      "slice": "DECOMPOSITION_TOTAL",
+      "supported_slice_count": 5,
+      "within_slice_component": -0.025164081678098627
+    },
+    {
+      "early_capture": 0.03907637655417407,
+      "early_fraud_weight": 0.539272030651341,
+      "family": "missing_feature_count_bin",
+      "late_capture": 0.03463203463203463,
+      "late_fraud_weight": 0.592814371257485,
+      "slice": "1-2"
+    },
+    {
+      "early_capture": 0.2869022869022869,
+      "early_fraud_weight": 0.460727969348659,
+      "family": "missing_feature_count_bin",
+      "late_capture": 0.24369747899159663,
+      "late_fraud_weight": 0.40718562874251496,
+      "slice": "3-5"
+    },
+    {
+      "composition_component": -0.013269179302886376,
+      "family": "missing_feature_count_bin",
+      "observed_late_minus_early_capture": -0.03349622593892673,
+      "residual_due_to_unsupported_or_normalization": 2.42861286636753e-17,
+      "slice": "DECOMPOSITION_TOTAL",
+      "supported_slice_count": 2,
+      "within_slice_component": -0.020227046636040382
+    }
+  ]
+}

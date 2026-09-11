@@ -1,0 +1,20 @@
+{
+  "allowed": [
+    "DESCRIPTIVE_POSTHOC",
+    "EXPLORATORY_POSTHOC",
+    "OPERATIONAL_WHAT_IF",
+    "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+    "V8_HYPOTHESIS"
+  ],
+  "canonical_evidence_changed": false,
+  "prohibited": [
+    "causal improvement",
+    "new canonical superiority",
+    "prospective validation",
+    "Apple runtime validation",
+    "SecAgg provides epsilon",
+    "synthetic partitions are people or devices"
+  ],
+  "recalibration": false,
+  "retraining": false
+}

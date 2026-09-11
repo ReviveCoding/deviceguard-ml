@@ -1,0 +1,15 @@
+{
+  "app": "dashboard/v7_posthoc/app.py",
+  "artifact_load": "PASS",
+  "health_endpoint": "http://127.0.0.1:8765/_stcore/health",
+  "health_response": "ok",
+  "packages": {
+    "pandas": "3.0.5",
+    "plotly": "7.0.0",
+    "pyarrow": "25.0.1",
+    "streamlit": "1.63.0"
+  },
+  "runtime_environment": "/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/dashboard-v7",
+  "server_left_running": false,
+  "status": "PASS_DASHBOARD_RUNTIME_SMOKE"
+}

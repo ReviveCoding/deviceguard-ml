@@ -1,0 +1,103 @@
+{
+  "canonical_commit": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df",
+  "canonical_files_modified": false,
+  "canonical_manifest_sha256": "f3b02acc30c30ae20f4f7f20121dffc436af5a348b5688fe441c199c4a353e43",
+  "canonical_tag": "v7-wallet-privacy-deployment-validated",
+  "prediction_regeneration": false,
+  "recalibration": false,
+  "record_count": 18,
+  "records": [
+    {
+      "bytes": 51797,
+      "path": "artifacts/v7_posthoc/OPERATIONAL_DIAGNOSTICS.json",
+      "sha256": "710c932a5e82907118716cf99c644061c20da96b4557afadbb3255e5a758c71e"
+    },
+    {
+      "bytes": 860,
+      "path": "configs/v7_posthoc/POSTHOC_FREEZE.json",
+      "sha256": "351d9be585ced617b959a239a0f02c328307da1a4f2af17b490d917d1522e840"
+    },
+    {
+      "bytes": 740,
+      "path": "configs/v7_posthoc/POSTHOC_PROTOCOL.json",
+      "sha256": "1534737cdfa47ec92becbd1776efa8daad12efa26054a3e35be539ace9474b6d"
+    },
+    {
+      "bytes": 258,
+      "path": "dashboard/v7_posthoc/README.md",
+      "sha256": "1aa673f4ae1e03fa83859892e7ef0b8e29a01e96d2b3ccb36683fc9ff3e1f1db"
+    },
+    {
+      "bytes": 2066,
+      "path": "dashboard/v7_posthoc/app.py",
+      "sha256": "8396b2a09ec735c4521c1d096dcfb91089f20a5a057f92736b62dfd32587adc1"
+    },
+    {
+      "bytes": 480,
+      "path": "evidence/v7_posthoc/CLAIM_BOUNDARY.json",
+      "sha256": "9c7399ce567d08c4ff7e301163dc33600bd6dae7b3df7ecc65012e4cc295a2f5"
+    },
+    {
+      "bytes": 446,
+      "path": "evidence/v7_posthoc/DASHBOARD_RUNTIME_SMOKE.json",
+      "sha256": "2321b2d9f49aaa6d5f4d0fddec4679384ccbd01af33758b2674bd8b7d9993ed2"
+    },
+    {
+      "bytes": 377,
+      "path": "reports/v7_posthoc/CROSS_GENERATION.md",
+      "sha256": "c371fae146cdf9aceef2a0013f0cb83812ab018fc32eff0b0d23ae959a068145"
+    },
+    {
+      "bytes": 303,
+      "path": "reports/v7_posthoc/EXTERNAL_DIAGNOSTICS.md",
+      "sha256": "fcf23f375eb2798d1146dba2ea0d239c19a4837c891b9cab280edfd793d89158"
+    },
+    {
+      "bytes": 581,
+      "path": "reports/v7_posthoc/OPERATIONAL_DIAGNOSTICS.md",
+      "sha256": "94103ac4beff7063c8f642e137eeae102f033beb90b4dcd81dfd4994884a18a4"
+    },
+    {
+      "bytes": 406,
+      "path": "reports/v7_posthoc/PRIVACY_SECAGG_DIAGNOSTICS.md",
+      "sha256": "4ad8c27da6a7bb69f83c2c2c4328f9c27fef29ec4edb80d80c2e153e54bd9c4e"
+    },
+    {
+      "bytes": 849,
+      "path": "reports/v7_posthoc/RESUME_SAFE_BULLETS.md",
+      "sha256": "7f91773868d9065edbe24b756efa21c490013dbe316b84b41f8ecdf24e114d8f"
+    },
+    {
+      "bytes": 1884,
+      "path": "scripts/v7_posthoc_manifest.py",
+      "sha256": "c6d958e94dbbbdaf7f0795e8df522cccab7dc40b7cd8a747c6391eb5832a6d6d"
+    },
+    {
+      "bytes": 9480,
+      "path": "scripts/v7_posthoc_run.py",
+      "sha256": "8b7b640ec50f148d5ad31625bc61fa25978d6abf8c321a86f1fc9d5391216eec"
+    },
+    {
+      "bytes": 3852,
+      "path": "scripts/v7_posthoc_verify.py",
+      "sha256": "8a7e689ed07ce51e40b71b3600ef1b895a76083a73e21c2d82d14690c5bd5624"
+    },
+    {
+      "bytes": 46,
+      "path": "src/deviceguard/v7_posthoc/__init__.py",
+      "sha256": "754624b3e2fc72b2f77b3522f57d60d90dcb837b95f85644352a0bb80f1d3681"
+    },
+    {
+      "bytes": 887,
+      "path": "src/deviceguard/v7_posthoc/core.py",
+      "sha256": "bc96c68dcf9ffa2df998973898acd331e4fc65908f6f14ffc8aa8966b4b18806"
+    },
+    {
+      "bytes": 1431,
+      "path": "tests/test_v7_posthoc_contracts.py",
+      "sha256": "fcea8f48dc5da2eff12f20d8d969f9df83465f1bc3afc7b2974d2a77c4d2d4cb"
+    }
+  ],
+  "retraining": false,
+  "status": "SEALED_V7_POSTHOC"
+}

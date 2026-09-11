@@ -1,0 +1,46 @@
+{
+  "blocked": [
+    "COREML_RUNTIME_EXECUTION",
+    "PHYSICAL_APPLE_DEVICE",
+    "XCODE_COMPILE",
+    "NEURAL_ENGINE",
+    "FORMAL_DP_EPSILON",
+    "AUTHENTICATED_SECAGGPLUS"
+  ],
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "prohibited": [
+    "virgin_or_newly_unseen_holdout",
+    "prospective_validation",
+    "Apple_proprietary_data_or_architecture",
+    "Apple_Pay_or_Wallet_impact",
+    "physical_Apple_latency_without_measurement",
+    "CoreML_runtime_from_conversion",
+    "Neural_Engine_performance",
+    "GPU_use_without_CUDA_evidence",
+    "real_users_or_devices_in_FL",
+    "privacy_beyond_accountant_assumptions",
+    "SecAgg_equals_DP",
+    "TransactionAmt_currency_or_loss",
+    "anomaly_score_equals_new_fraud_class",
+    "post_evaluation_tuning"
+  ],
+  "status": "PASS",
+  "supported": [
+    {
+      "claim": "The frozen `compact_mlp_distilled` produced AP 0.1661, ROC-AUC 0.7592, Brier 0.0756, ECE 0.1429, fraud capture 0.0836, and legitimate friction 0.0071.",
+      "source": "artifacts/v6/CANONICAL_RESULTS.json"
+    },
+    {
+      "claim": "At the frozen 0.005 novelty-only budget, Isolation Forest recovered 21 labeled fraud transactions from 2028 supervised false negatives, with 274 additional legitimate reviews (71.19 recovered per 1,000 incremental reviews).",
+      "source": "artifacts/v6/CANONICAL_RESULTS.json"
+    },
+    {
+      "claim": "9 Core ML artifacts converted and statically inspected",
+      "source": "artifacts/v6/COREML_ARTIFACT_MANIFEST.json"
+    },
+    {
+      "claim": "IID-like FedAvg AP 0.1500; non-IID AP 0.1120",
+      "source": "artifacts/v6/FEDERATED_CANONICAL_RESULTS.json"
+    }
+  ]
+}

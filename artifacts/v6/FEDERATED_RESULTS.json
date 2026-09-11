@@ -1,0 +1,1315 @@
+{
+  "flower": {
+    "aggregation": "FedAvg weighted by num-examples",
+    "architecture": "Message API / ServerApp strategy",
+    "signature": "(fraction_train: float = 1.0, fraction_evaluate: float = 1.0, min_train_nodes: int = 2, min_evaluate_nodes: int = 2, min_available_nodes: int = 2, weighted_by_key: str = 'num-examples', arrayrecord_key: str = 'arrays', configrecord_key: str = 'config', train_metrics_aggr_fn: collections.abc.Callable[[list[flwr.common.record.recorddict.RecordDict], str], flwr.common.record.metricrecord.MetricRecord] | None = None, evaluate_metrics_aggr_fn: collections.abc.Callable[[list[flwr.common.record.recorddict.RecordDict], str], flwr.common.record.metricrecord.MetricRecord] | None = None) -> None",
+    "strategy": "FedAvg",
+    "version": "1.30.0"
+  },
+  "formal_epsilon_reported": false,
+  "partition_designs": {
+    "IID_LIKE": {
+      "clients": 20,
+      "fraud_prevalence": [
+        0.03711731238146844,
+        0.031089135735573016,
+        0.03305337306962883,
+        0.033933893253860745,
+        0.03318883771335682,
+        0.03095367109184503,
+        0.03406935789758873,
+        0.034204822541316716,
+        0.034814413438092655,
+        0.03603359523164454,
+        0.03163313689629479,
+        0.031091241617557407,
+        0.035155456208087785,
+        0.035494140757298655,
+        0.03258145363408521,
+        0.034071665650613016,
+        0.03258145363408521,
+        0.033529770371875635,
+        0.03427487638013954,
+        0.031294452347083924
+      ],
+      "rows": [
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763
+      ],
+      "sha256": "6db6801777bcf4a93aef59f415036d29030efde90abe46f4bb0c984767d3115e"
+    },
+    "NON_IID_TEMPORAL_CATEGORY": {
+      "clients": 20,
+      "fraud_prevalence": [
+        0.08094012462747223,
+        0.1302492549444595,
+        0.050121918179355185,
+        0.04829314548902736,
+        0.01862638851259821,
+        0.04822541316716337,
+        0.032782443782172856,
+        0.01957464101869412,
+        0.01821999458141425,
+        0.018084529937686264,
+        0.018830860936124093,
+        0.017950281108175845,
+        0.017069701280227598,
+        0.020795231321547113,
+        0.022014495698706223,
+        0.025604551920341393,
+        0.021811284969179705,
+        0.022014495698706223,
+        0.022420917157759263,
+        0.016527806001490213
+      ],
+      "rows": [
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14764,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763,
+        14763
+      ],
+      "sha256": "f52e97078dfee87c582a60e1c0a729db141e03becde29e78447034aef1f903f9"
+    }
+  },
+  "privacy_grid": [
+    0.0,
+    0.5,
+    1.0,
+    1.5
+  ],
+  "real_users_or_devices": false,
+  "runs": [
+    {
+      "artifact": {
+        "bytes": 44461,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_iid_like_noise_0.0.pt",
+        "sha256": "0d948c0b7c201f835b9859db423702bb893065443a8c00aa3f6313100f991c52"
+      },
+      "clients_per_round": 10,
+      "clipping_fraction": 0.0,
+      "clipping_norm": 1.0,
+      "design": "IID_LIKE",
+      "final": {
+        "average_precision": 0.11749346909743166,
+        "brier": 0.1751246303319931,
+        "ece": 0.36153872176685864,
+        "median_update_norm": 0.2840764969587326,
+        "round": 10,
+        "selected_clients": [
+          9,
+          18,
+          14,
+          8,
+          10,
+          3,
+          12,
+          5,
+          11,
+          15
+        ]
+      },
+      "history": [
+        {
+          "average_precision": 0.08269490304109205,
+          "brier": 0.23936499655246735,
+          "ece": 0.4573006014139875,
+          "median_update_norm": 0.5318752527236938,
+          "round": 1,
+          "selected_clients": [
+            18,
+            15,
+            1,
+            19,
+            7,
+            2,
+            14,
+            12,
+            9,
+            0
+          ]
+        },
+        {
+          "average_precision": 0.0954120301677199,
+          "brier": 0.21077023446559906,
+          "ece": 0.4209653090522979,
+          "median_update_norm": 0.48143360018730164,
+          "round": 2,
+          "selected_clients": [
+            14,
+            1,
+            10,
+            8,
+            3,
+            7,
+            0,
+            9,
+            15,
+            4
+          ]
+        },
+        {
+          "average_precision": 0.10119992114722884,
+          "brier": 0.18978603184223175,
+          "ece": 0.3887251849344389,
+          "median_update_norm": 0.42067933082580566,
+          "round": 3,
+          "selected_clients": [
+            19,
+            9,
+            13,
+            0,
+            12,
+            1,
+            8,
+            2,
+            14,
+            10
+          ]
+        },
+        {
+          "average_precision": 0.10731508020770306,
+          "brier": 0.18182048201560974,
+          "ece": 0.37531677708668143,
+          "median_update_norm": 0.35341116786003113,
+          "round": 4,
+          "selected_clients": [
+            15,
+            10,
+            6,
+            0,
+            17,
+            7,
+            4,
+            11,
+            2,
+            16
+          ]
+        },
+        {
+          "average_precision": 0.11098343743145483,
+          "brier": 0.17802566289901733,
+          "ece": 0.3686314802341163,
+          "median_update_norm": 0.3294411897659302,
+          "round": 5,
+          "selected_clients": [
+            14,
+            11,
+            9,
+            12,
+            6,
+            18,
+            1,
+            13,
+            15,
+            10
+          ]
+        },
+        {
+          "average_precision": 0.11219254422910585,
+          "brier": 0.18267090618610382,
+          "ece": 0.37324474975640837,
+          "median_update_norm": 0.30527693033218384,
+          "round": 6,
+          "selected_clients": [
+            0,
+            16,
+            14,
+            17,
+            13,
+            15,
+            11,
+            8,
+            4,
+            3
+          ]
+        },
+        {
+          "average_precision": 0.11503455871264992,
+          "brier": 0.17236940562725067,
+          "ece": 0.359492095053634,
+          "median_update_norm": 0.2849211245775223,
+          "round": 7,
+          "selected_clients": [
+            12,
+            18,
+            10,
+            5,
+            6,
+            19,
+            11,
+            14,
+            17,
+            16
+          ]
+        },
+        {
+          "average_precision": 0.11524852585665878,
+          "brier": 0.17750579118728638,
+          "ece": 0.36577974790997725,
+          "median_update_norm": 0.30213014781475067,
+          "round": 8,
+          "selected_clients": [
+            1,
+            14,
+            15,
+            5,
+            8,
+            17,
+            18,
+            6,
+            0,
+            9
+          ]
+        },
+        {
+          "average_precision": 0.11825532113200932,
+          "brier": 0.16763927042484283,
+          "ece": 0.35348894267870073,
+          "median_update_norm": 0.3004738986492157,
+          "round": 9,
+          "selected_clients": [
+            0,
+            8,
+            5,
+            13,
+            15,
+            10,
+            16,
+            2,
+            19,
+            1
+          ]
+        },
+        {
+          "average_precision": 0.11749346909743166,
+          "brier": 0.1751246303319931,
+          "ece": 0.36153872176685864,
+          "median_update_norm": 0.2840764969587326,
+          "round": 10,
+          "selected_clients": [
+            9,
+            18,
+            14,
+            8,
+            10,
+            3,
+            12,
+            5,
+            11,
+            15
+          ]
+        }
+      ],
+      "local_epochs": 1,
+      "model_update_bytes": 40964,
+      "noise_multiplier": 0.0,
+      "parameter_dimension": 10241,
+      "privacy_accounting": {
+        "delta": 1e-05,
+        "epsilon": null,
+        "reason": "Flower 1.30 release lacks the documented cumulative PrivacyAccountant API; deterministic utility noise and without-replacement sampling are not asserted equivalent to a formal accountant mechanism",
+        "status": "NO_FORMAL_EPSILON_REPORTED",
+        "unit_if_future_accounted": "one_SYNTHETIC_CLIENT_PARTITION_contribution"
+      },
+      "rounds": 10,
+      "total_simulated_communication_bytes": 8192800,
+      "wall_seconds": 5.001076586
+    },
+    {
+      "artifact": {
+        "bytes": 44729,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_0.0.pt",
+        "sha256": "07233073cd47674060ca7ef71af012e052d146121f7bbcdbd6ab8949c48f978a"
+      },
+      "clients_per_round": 10,
+      "clipping_fraction": 0.0,
+      "clipping_norm": 1.0,
+      "design": "NON_IID_TEMPORAL_CATEGORY",
+      "final": {
+        "average_precision": 0.08080576511725433,
+        "brier": 0.16974471509456635,
+        "ece": 0.3529996660757199,
+        "median_update_norm": 0.4036073386669159,
+        "round": 10,
+        "selected_clients": [
+          5,
+          19,
+          9,
+          2,
+          6,
+          8,
+          16,
+          7,
+          15,
+          12
+        ]
+      },
+      "history": [
+        {
+          "average_precision": 0.07088639755999973,
+          "brier": 0.21837438642978668,
+          "ece": 0.4339611262049651,
+          "median_update_norm": 0.5870630443096161,
+          "round": 1,
+          "selected_clients": [
+            16,
+            17,
+            11,
+            19,
+            9,
+            0,
+            1,
+            2,
+            14,
+            13
+          ]
+        },
+        {
+          "average_precision": 0.07670473495317465,
+          "brier": 0.21111944317817688,
+          "ece": 0.42545838254310964,
+          "median_update_norm": 0.5495410561561584,
+          "round": 2,
+          "selected_clients": [
+            12,
+            3,
+            8,
+            4,
+            5,
+            0,
+            14,
+            17,
+            6,
+            1
+          ]
+        },
+        {
+          "average_precision": 0.07656277701535863,
+          "brier": 0.18825483322143555,
+          "ece": 0.3962439272266837,
+          "median_update_norm": 0.5028903037309647,
+          "round": 3,
+          "selected_clients": [
+            10,
+            13,
+            14,
+            0,
+            15,
+            12,
+            2,
+            17,
+            8,
+            3
+          ]
+        },
+        {
+          "average_precision": 0.07600693324506841,
+          "brier": 0.1834251582622528,
+          "ece": 0.3880916333287895,
+          "median_update_norm": 0.4665504992008209,
+          "round": 4,
+          "selected_clients": [
+            4,
+            10,
+            3,
+            18,
+            16,
+            15,
+            9,
+            0,
+            1,
+            7
+          ]
+        },
+        {
+          "average_precision": 0.07436303494751453,
+          "brier": 0.1760130077600479,
+          "ece": 0.3745243401910173,
+          "median_update_norm": 0.4413501173257828,
+          "round": 5,
+          "selected_clients": [
+            1,
+            9,
+            11,
+            16,
+            18,
+            5,
+            8,
+            6,
+            13,
+            7
+          ]
+        },
+        {
+          "average_precision": 0.0745154007611596,
+          "brier": 0.18543975055217743,
+          "ece": 0.38183788087435494,
+          "median_update_norm": 0.4328591376543045,
+          "round": 6,
+          "selected_clients": [
+            3,
+            6,
+            7,
+            17,
+            2,
+            8,
+            12,
+            0,
+            15,
+            16
+          ]
+        },
+        {
+          "average_precision": 0.08050942273559955,
+          "brier": 0.1567503660917282,
+          "ece": 0.34327957323664127,
+          "median_update_norm": 0.42923153936862946,
+          "round": 7,
+          "selected_clients": [
+            14,
+            7,
+            12,
+            2,
+            10,
+            0,
+            13,
+            5,
+            3,
+            4
+          ]
+        },
+        {
+          "average_precision": 0.07778604694824008,
+          "brier": 0.1832655966281891,
+          "ece": 0.3764391229983313,
+          "median_update_norm": 0.41817326843738556,
+          "round": 8,
+          "selected_clients": [
+            3,
+            19,
+            14,
+            15,
+            17,
+            0,
+            9,
+            11,
+            16,
+            13
+          ]
+        },
+        {
+          "average_precision": 0.0811606693031225,
+          "brier": 0.15424741804599762,
+          "ece": 0.3346799515473442,
+          "median_update_norm": 0.3971986919641495,
+          "round": 9,
+          "selected_clients": [
+            2,
+            11,
+            1,
+            19,
+            18,
+            7,
+            10,
+            12,
+            16,
+            4
+          ]
+        },
+        {
+          "average_precision": 0.08080576511725433,
+          "brier": 0.16974471509456635,
+          "ece": 0.3529996660757199,
+          "median_update_norm": 0.4036073386669159,
+          "round": 10,
+          "selected_clients": [
+            5,
+            19,
+            9,
+            2,
+            6,
+            8,
+            16,
+            7,
+            15,
+            12
+          ]
+        }
+      ],
+      "local_epochs": 1,
+      "model_update_bytes": 40964,
+      "noise_multiplier": 0.0,
+      "parameter_dimension": 10241,
+      "privacy_accounting": {
+        "delta": 1e-05,
+        "epsilon": null,
+        "reason": "Flower 1.30 release lacks the documented cumulative PrivacyAccountant API; deterministic utility noise and without-replacement sampling are not asserted equivalent to a formal accountant mechanism",
+        "status": "NO_FORMAL_EPSILON_REPORTED",
+        "unit_if_future_accounted": "one_SYNTHETIC_CLIENT_PARTITION_contribution"
+      },
+      "rounds": 10,
+      "total_simulated_communication_bytes": 8192800,
+      "wall_seconds": 1.8629911000000021
+    },
+    {
+      "artifact": {
+        "bytes": 44729,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_0.5.pt",
+        "sha256": "42e3607760a31a85d917667c5b775a0ab2de4d131541d32fe73ced543742d519"
+      },
+      "clients_per_round": 10,
+      "clipping_fraction": 0.0,
+      "clipping_norm": 1.0,
+      "design": "NON_IID_TEMPORAL_CATEGORY",
+      "final": {
+        "average_precision": 0.08023964995151245,
+        "brier": 0.15185439586639404,
+        "ece": 0.3249316269605385,
+        "median_update_norm": 0.4397958070039749,
+        "round": 10,
+        "selected_clients": [
+          1,
+          7,
+          11,
+          17,
+          18,
+          13,
+          8,
+          4,
+          10,
+          0
+        ]
+      },
+      "history": [
+        {
+          "average_precision": 0.0911016440655979,
+          "brier": 0.2582817077636719,
+          "ece": 0.477644152228771,
+          "median_update_norm": 0.5759647786617279,
+          "round": 1,
+          "selected_clients": [
+            6,
+            0,
+            2,
+            3,
+            4,
+            11,
+            12,
+            10,
+            16,
+            7
+          ]
+        },
+        {
+          "average_precision": 0.09279308825124034,
+          "brier": 0.2059117704629898,
+          "ece": 0.41818338101672664,
+          "median_update_norm": 0.5712792873382568,
+          "round": 2,
+          "selected_clients": [
+            0,
+            1,
+            13,
+            19,
+            6,
+            10,
+            15,
+            9,
+            2,
+            14
+          ]
+        },
+        {
+          "average_precision": 0.06531397936942644,
+          "brier": 0.19432152807712555,
+          "ece": 0.40149940645620147,
+          "median_update_norm": 0.5117680430412292,
+          "round": 3,
+          "selected_clients": [
+            14,
+            19,
+            0,
+            15,
+            17,
+            7,
+            6,
+            4,
+            1,
+            13
+          ]
+        },
+        {
+          "average_precision": 0.08423022765988009,
+          "brier": 0.15735064446926117,
+          "ece": 0.3528910034161107,
+          "median_update_norm": 0.48333851993083954,
+          "round": 4,
+          "selected_clients": [
+            14,
+            18,
+            19,
+            10,
+            2,
+            16,
+            3,
+            11,
+            15,
+            4
+          ]
+        },
+        {
+          "average_precision": 0.05162664399992611,
+          "brier": 0.1814367175102234,
+          "ece": 0.38239612260014333,
+          "median_update_norm": 0.4393739849328995,
+          "round": 5,
+          "selected_clients": [
+            0,
+            16,
+            10,
+            17,
+            19,
+            9,
+            3,
+            15,
+            11,
+            4
+          ]
+        },
+        {
+          "average_precision": 0.042732986127679035,
+          "brier": 0.2324623018503189,
+          "ece": 0.4378738054372896,
+          "median_update_norm": 0.46016979217529297,
+          "round": 6,
+          "selected_clients": [
+            16,
+            4,
+            13,
+            9,
+            18,
+            7,
+            12,
+            1,
+            19,
+            15
+          ]
+        },
+        {
+          "average_precision": 0.05266653087309388,
+          "brier": 0.1969650834798813,
+          "ece": 0.39299615002561566,
+          "median_update_norm": 0.5272774994373322,
+          "round": 7,
+          "selected_clients": [
+            10,
+            1,
+            4,
+            0,
+            9,
+            5,
+            17,
+            15,
+            6,
+            12
+          ]
+        },
+        {
+          "average_precision": 0.05503566273460911,
+          "brier": 0.18711905181407928,
+          "ece": 0.3763600796882305,
+          "median_update_norm": 0.4610128104686737,
+          "round": 8,
+          "selected_clients": [
+            2,
+            1,
+            10,
+            3,
+            13,
+            14,
+            8,
+            18,
+            0,
+            17
+          ]
+        },
+        {
+          "average_precision": 0.07578826255278781,
+          "brier": 0.16670069098472595,
+          "ece": 0.35455229700391416,
+          "median_update_norm": 0.4392961859703064,
+          "round": 9,
+          "selected_clients": [
+            7,
+            3,
+            10,
+            6,
+            0,
+            2,
+            12,
+            19,
+            16,
+            13
+          ]
+        },
+        {
+          "average_precision": 0.08023964995151245,
+          "brier": 0.15185439586639404,
+          "ece": 0.3249316269605385,
+          "median_update_norm": 0.4397958070039749,
+          "round": 10,
+          "selected_clients": [
+            1,
+            7,
+            11,
+            17,
+            18,
+            13,
+            8,
+            4,
+            10,
+            0
+          ]
+        }
+      ],
+      "local_epochs": 1,
+      "model_update_bytes": 40964,
+      "noise_multiplier": 0.5,
+      "parameter_dimension": 10241,
+      "privacy_accounting": {
+        "delta": 1e-05,
+        "epsilon": null,
+        "reason": "Flower 1.30 release lacks the documented cumulative PrivacyAccountant API; deterministic utility noise and without-replacement sampling are not asserted equivalent to a formal accountant mechanism",
+        "status": "NO_FORMAL_EPSILON_REPORTED",
+        "unit_if_future_accounted": "one_SYNTHETIC_CLIENT_PARTITION_contribution"
+      },
+      "rounds": 10,
+      "total_simulated_communication_bytes": 8192800,
+      "wall_seconds": 1.9443297059999978
+    },
+    {
+      "artifact": {
+        "bytes": 44729,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_1.0.pt",
+        "sha256": "e054cf0bd652a8edfc7222d5c3a2911d9f98a124e87e5753cfb8b514752afa5a"
+      },
+      "clients_per_round": 10,
+      "clipping_fraction": 0.0,
+      "clipping_norm": 1.0,
+      "design": "NON_IID_TEMPORAL_CATEGORY",
+      "final": {
+        "average_precision": 0.06880218008755673,
+        "brier": 0.2558348476886749,
+        "ece": 0.36034894870938033,
+        "median_update_norm": 0.5714579820632935,
+        "round": 10,
+        "selected_clients": [
+          5,
+          1,
+          3,
+          15,
+          17,
+          9,
+          0,
+          6,
+          4,
+          18
+        ]
+      },
+      "history": [
+        {
+          "average_precision": 0.03928003607688265,
+          "brier": 0.20325405895709991,
+          "ece": 0.4129666026981346,
+          "median_update_norm": 0.5873583555221558,
+          "round": 1,
+          "selected_clients": [
+            10,
+            11,
+            6,
+            15,
+            19,
+            12,
+            13,
+            2,
+            14,
+            4
+          ]
+        },
+        {
+          "average_precision": 0.026829417693443734,
+          "brier": 0.16284506022930145,
+          "ece": 0.325587770482993,
+          "median_update_norm": 0.5048375576734543,
+          "round": 2,
+          "selected_clients": [
+            7,
+            14,
+            9,
+            16,
+            18,
+            15,
+            1,
+            19,
+            5,
+            10
+          ]
+        },
+        {
+          "average_precision": 0.030088767431719267,
+          "brier": 0.2332366406917572,
+          "ece": 0.4165635269886411,
+          "median_update_norm": 0.5315867066383362,
+          "round": 3,
+          "selected_clients": [
+            9,
+            4,
+            5,
+            19,
+            0,
+            14,
+            6,
+            18,
+            3,
+            2
+          ]
+        },
+        {
+          "average_precision": 0.02778771316698982,
+          "brier": 0.061263538897037506,
+          "ece": 0.13494040905901686,
+          "median_update_norm": 0.5108360946178436,
+          "round": 4,
+          "selected_clients": [
+            11,
+            5,
+            13,
+            14,
+            10,
+            2,
+            16,
+            18,
+            8,
+            12
+          ]
+        },
+        {
+          "average_precision": 0.03930448234242563,
+          "brier": 0.3482670187950134,
+          "ece": 0.5269923913999902,
+          "median_update_norm": 0.5668335855007172,
+          "round": 5,
+          "selected_clients": [
+            10,
+            6,
+            16,
+            4,
+            15,
+            12,
+            14,
+            8,
+            2,
+            11
+          ]
+        },
+        {
+          "average_precision": 0.04906956310623581,
+          "brier": 0.13310037553310394,
+          "ece": 0.2332097759209751,
+          "median_update_norm": 0.48630060255527496,
+          "round": 6,
+          "selected_clients": [
+            7,
+            13,
+            1,
+            0,
+            9,
+            16,
+            3,
+            2,
+            19,
+            14
+          ]
+        },
+        {
+          "average_precision": 0.04043179596324374,
+          "brier": 0.5124011635780334,
+          "ece": 0.641815068828886,
+          "median_update_norm": 0.45994699001312256,
+          "round": 7,
+          "selected_clients": [
+            6,
+            7,
+            19,
+            9,
+            11,
+            10,
+            17,
+            18,
+            13,
+            8
+          ]
+        },
+        {
+          "average_precision": 0.04547114353237161,
+          "brier": 0.15866719186306,
+          "ece": 0.25801678012298895,
+          "median_update_norm": 0.6111620962619781,
+          "round": 8,
+          "selected_clients": [
+            17,
+            5,
+            10,
+            8,
+            9,
+            6,
+            12,
+            3,
+            15,
+            14
+          ]
+        },
+        {
+          "average_precision": 0.0464859534625872,
+          "brier": 0.4880172610282898,
+          "ece": 0.623938619608548,
+          "median_update_norm": 0.5451484620571136,
+          "round": 9,
+          "selected_clients": [
+            9,
+            16,
+            7,
+            13,
+            5,
+            2,
+            8,
+            15,
+            12,
+            19
+          ]
+        },
+        {
+          "average_precision": 0.06880218008755673,
+          "brier": 0.2558348476886749,
+          "ece": 0.36034894870938033,
+          "median_update_norm": 0.5714579820632935,
+          "round": 10,
+          "selected_clients": [
+            5,
+            1,
+            3,
+            15,
+            17,
+            9,
+            0,
+            6,
+            4,
+            18
+          ]
+        }
+      ],
+      "local_epochs": 1,
+      "model_update_bytes": 40964,
+      "noise_multiplier": 1.0,
+      "parameter_dimension": 10241,
+      "privacy_accounting": {
+        "delta": 1e-05,
+        "epsilon": null,
+        "reason": "Flower 1.30 release lacks the documented cumulative PrivacyAccountant API; deterministic utility noise and without-replacement sampling are not asserted equivalent to a formal accountant mechanism",
+        "status": "NO_FORMAL_EPSILON_REPORTED",
+        "unit_if_future_accounted": "one_SYNTHETIC_CLIENT_PARTITION_contribution"
+      },
+      "rounds": 10,
+      "total_simulated_communication_bytes": 8192800,
+      "wall_seconds": 1.945861193999999
+    },
+    {
+      "artifact": {
+        "bytes": 44729,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_1.5.pt",
+        "sha256": "a7cdeaf8b4e3130f3df6b20dc09c06ec79bf8c1f73c9bda2ac33e2e478768073"
+      },
+      "clients_per_round": 10,
+      "clipping_fraction": 0.0,
+      "clipping_norm": 1.0,
+      "design": "NON_IID_TEMPORAL_CATEGORY",
+      "final": {
+        "average_precision": 0.047022391727550183,
+        "brier": 0.24122102558612823,
+        "ece": 0.2725099198872478,
+        "median_update_norm": 0.5808001458644867,
+        "round": 10,
+        "selected_clients": [
+          4,
+          16,
+          2,
+          0,
+          15,
+          1,
+          12,
+          14,
+          11,
+          17
+        ]
+      },
+      "history": [
+        {
+          "average_precision": 0.03332188354377505,
+          "brier": 0.3695025146007538,
+          "ece": 0.5701524104943071,
+          "median_update_norm": 0.5759647786617279,
+          "round": 1,
+          "selected_clients": [
+            6,
+            4,
+            2,
+            12,
+            11,
+            14,
+            7,
+            0,
+            10,
+            16
+          ]
+        },
+        {
+          "average_precision": 0.03974416376988085,
+          "brier": 0.0547550730407238,
+          "ece": 0.11207504955418893,
+          "median_update_norm": 0.56974658370018,
+          "round": 2,
+          "selected_clients": [
+            13,
+            15,
+            8,
+            19,
+            18,
+            12,
+            11,
+            6,
+            0,
+            17
+          ]
+        },
+        {
+          "average_precision": 0.047028709548285454,
+          "brier": 0.5052556991577148,
+          "ece": 0.6416413597360422,
+          "median_update_norm": 0.5420872569084167,
+          "round": 3,
+          "selected_clients": [
+            8,
+            4,
+            15,
+            0,
+            10,
+            16,
+            7,
+            18,
+            6,
+            9
+          ]
+        },
+        {
+          "average_precision": 0.024788367953699656,
+          "brier": 0.10072077065706253,
+          "ece": 0.1610419067537744,
+          "median_update_norm": 0.6049249470233917,
+          "round": 4,
+          "selected_clients": [
+            7,
+            13,
+            11,
+            8,
+            1,
+            16,
+            14,
+            5,
+            15,
+            18
+          ]
+        },
+        {
+          "average_precision": 0.05616690546148368,
+          "brier": 0.6101239919662476,
+          "ece": 0.7041257496513683,
+          "median_update_norm": 0.5001999586820602,
+          "round": 5,
+          "selected_clients": [
+            2,
+            1,
+            3,
+            9,
+            11,
+            8,
+            12,
+            7,
+            16,
+            19
+          ]
+        },
+        {
+          "average_precision": 0.046623137852170524,
+          "brier": 0.428077757358551,
+          "ece": 0.5018175813535526,
+          "median_update_norm": 0.5941423773765564,
+          "round": 6,
+          "selected_clients": [
+            2,
+            9,
+            10,
+            1,
+            0,
+            18,
+            6,
+            8,
+            5,
+            15
+          ]
+        },
+        {
+          "average_precision": 0.04740308126119072,
+          "brier": 0.4847579896450043,
+          "ece": 0.5636200613204605,
+          "median_update_norm": 0.6147217750549316,
+          "round": 7,
+          "selected_clients": [
+            5,
+            7,
+            18,
+            12,
+            10,
+            0,
+            11,
+            16,
+            1,
+            15
+          ]
+        },
+        {
+          "average_precision": 0.04899419308636406,
+          "brier": 0.21961148083209991,
+          "ece": 0.2546535202045008,
+          "median_update_norm": 0.5356264114379883,
+          "round": 8,
+          "selected_clients": [
+            11,
+            3,
+            9,
+            2,
+            10,
+            12,
+            4,
+            8,
+            17,
+            5
+          ]
+        },
+        {
+          "average_precision": 0.060157387696603906,
+          "brier": 0.24767163395881653,
+          "ece": 0.2714781596622401,
+          "median_update_norm": 0.6035006940364838,
+          "round": 9,
+          "selected_clients": [
+            4,
+            17,
+            11,
+            7,
+            14,
+            0,
+            6,
+            19,
+            1,
+            15
+          ]
+        },
+        {
+          "average_precision": 0.047022391727550183,
+          "brier": 0.24122102558612823,
+          "ece": 0.2725099198872478,
+          "median_update_norm": 0.5808001458644867,
+          "round": 10,
+          "selected_clients": [
+            4,
+            16,
+            2,
+            0,
+            15,
+            1,
+            12,
+            14,
+            11,
+            17
+          ]
+        }
+      ],
+      "local_epochs": 1,
+      "model_update_bytes": 40964,
+      "noise_multiplier": 1.5,
+      "parameter_dimension": 10241,
+      "privacy_accounting": {
+        "delta": 1e-05,
+        "epsilon": null,
+        "reason": "Flower 1.30 release lacks the documented cumulative PrivacyAccountant API; deterministic utility noise and without-replacement sampling are not asserted equivalent to a formal accountant mechanism",
+        "status": "NO_FORMAL_EPSILON_REPORTED",
+        "unit_if_future_accounted": "one_SYNTHETIC_CLIENT_PARTITION_contribution"
+      },
+      "rounds": 10,
+      "total_simulated_communication_bytes": 8192800,
+      "wall_seconds": 2.1438411570000007
+    }
+  ],
+  "secure_aggregation": {
+    "communication_bytes": null,
+    "configuration": {
+      "dropout_tolerance": 3,
+      "num_shares": 10,
+      "reconstruction_threshold": 7
+    },
+    "flower_version": "1.30.0",
+    "parameter_vector_dimension": 10241,
+    "reason": "Official workflow is available, but authenticated execution requires a Flower Grid/SuperLink plus matching client SecAgg+ workflow; this local scientific runner has no authenticated transport context and does not emulate success",
+    "secure_aggregation_is_differential_privacy": false,
+    "status": "BLOCKED_SOFTWARE_DEPENDENCY",
+    "successful_aggregate_verification": false,
+    "wall_clock_overhead_seconds": null,
+    "workflow_class": "SecAggPlusWorkflow"
+  },
+  "status": "PASS_FEDERATED_SIMULATION",
+  "unit_name": "SYNTHETIC_CLIENT_PARTITIONS"
+}

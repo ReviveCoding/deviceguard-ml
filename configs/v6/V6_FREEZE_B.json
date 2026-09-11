@@ -1,0 +1,58 @@
+{
+  "freeze": "B_V6_FINAL_CANONICAL_READOUT",
+  "protocol_id": "deviceguard-v6-wallet-edge-private-20260910",
+  "frozen_at": "2026-09-10T00:00:01Z",
+  "locked_results_generated_before_freeze": false,
+  "locked_readout_authorized": true,
+  "locked_readout_maximum_count": 1,
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "freeze_a_sha256": "726e9f6d2fc3dca33e78bc743db2d0723cebdec9c8f4618af75863d961f8f489",
+  "development_results_sha256": "cb6a537a3a6fba5a704a190ade3c5719e542ead8fb629c52273039690a92b0a0",
+  "coreml_manifest_sha256": "8a28bf0205530cdcb1ba3d298cee8e108949901708d2a6785c40275fd37289608",
+  "host_resource_results_sha256": "d342376fed213b003eabd135b6b990e3377e188838fcc2d63618db9f2a0d6fe8",
+  "federated_results_sha256": "bf143915134fb837dfeed2b0f55a6f3cefb5e93f606c50c035c2f1678f88f8eb",
+  "deployment_candidate": "compact_mlp_distilled",
+  "deployment_candidate_sha256": "7784a1a366d34d3298453b8569a622c9a874572be8b6b8e5a3abc6b05538f8ce",
+  "compact_candidate": "compact_mlp_plain",
+  "compact_candidate_sha256": "837aa7d0374e46664076143bd92eccf3a80d833e3ce89b8ed18c04ae29899289",
+  "comparison_models": {
+    "logistic_regression": "2ced909beb7ab864a5f92798bcd1e7c4e8a27641f07e6c510bbace3e8c147795",
+    "xgboost_edge_cuda": "74a34924f799afcef21aea130a6277bb2cb2b7cf46866f00732085bae7e78f74",
+    "compact_mlp_plain": "837aa7d0374e46664076143bd92eccf3a80d833e3ce89b8ed18c04ae29899289",
+    "compact_mlp_distilled": "7784a1a366d34d3298453b8569a622c9a874572be8b6b8e5a3abc6b05538f8ce"
+  },
+  "distillation_claim": "INCONCLUSIVE_ON_DEVELOPMENT_PAIRED_INTERVAL; no advantage claim unless canonical frozen rule is met",
+  "source_compression_choice": "fp16_cuda",
+  "compression_accuracy_source": "runnable PyTorch source variant, never inferred from Core ML",
+  "novelty_candidate": "isolation_forest",
+  "novelty_budget": 0.005,
+  "channel_a_budget": 0.01,
+  "channel_b_semantics": "novelty-only among transactions not already selected by Channel A",
+  "federated_reporting": {
+    "units": "SYNTHETIC_CLIENT_PARTITIONS",
+    "algorithm": "FedAvg",
+    "designs": ["IID_LIKE", "NON_IID_TEMPORAL_CATEGORY"],
+    "clients": 20,
+    "rounds": 10,
+    "clients_per_round": 10,
+    "dp_noise_grid": [0.0, 0.5, 1.0, 1.5],
+    "formal_epsilon": "NOT_REPORTED_UNLESS_ACCOUNTANT_ASSUMPTIONS_MATCH",
+    "secagg": "official SecAggPlusWorkflow authenticated execution or BLOCKED_SOFTWARE_DEPENDENCY"
+  },
+  "statistics": {
+    "method": "paired contiguous TransactionDT block bootstrap",
+    "blocks": 24,
+    "replicates": 500,
+    "confidence": 0.95,
+    "superiority_rule": "paired interval excludes zero"
+  },
+  "claims": {
+    "coreml_runtime": "BLOCKED_EXTERNAL_MACOS_REQUIRED",
+    "physical_apple_device": "BLOCKED_EXTERNAL",
+    "xcode_compile": "BLOCKED_EXTERNAL",
+    "neural_engine": "BLOCKED_EXTERNAL",
+    "host_benchmarks": "HOST_SIDE_SURROGATE_NOT_APPLE_RUNTIME",
+    "transaction_amount": "DESCRIPTIVE_MAGNITUDE_NOT_CURRENCY_OR_LOSS",
+    "fl_clients": "SYNTHETIC_CLIENT_PARTITIONS_NOT_USERS_OR_DEVICES"
+  }
+}

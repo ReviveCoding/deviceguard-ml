@@ -1,0 +1,558 @@
+{
+  "files": {
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compact_mlp_distilled.pt": {
+      "sha256": "7784a1a366d34d3298453b8569a622c9a874572be8b6b8e5a3abc6b05538f8ce",
+      "size_bytes": 44605
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compact_mlp_plain.pt": {
+      "sha256": "837aa7d0374e46664076143bd92eccf3a80d833e3ce89b8ed18c04ae29899289",
+      "size_bytes": 44557
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/clustered_weight_8bit.pt": {
+      "sha256": "6a69bd19b8e0dfb27b083398625ae0f6b0d131e758914b2ddc2b78543cc187bd",
+      "size_bytes": 44349
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/fp32.pt": {
+      "sha256": "9e133d0b0102a393a1ae73f33f9b9f9254d6da6146615e428ed62aff3b3bec71",
+      "size_bytes": 43825
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/int8_plus_unstructured_prune_50.pt": {
+      "sha256": "f93b862001334b05a91b016d3656911585511819f36c6668ebdc72fc552d8823",
+      "size_bytes": 44597
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/structured_prune_25.pt": {
+      "sha256": "a3fa7d6860dddfe62fc420ec81fd0eed809e43b712d6ec68d109f3fbcecb49dc",
+      "size_bytes": 44325
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/unstructured_prune_50.pt": {
+      "sha256": "3257b268924c99130e12d4c02c472b4a11272bbb440d5ccf94461a396f955b73",
+      "size_bytes": 44349
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/weight_int4_fakequant.pt": {
+      "sha256": "b0c1efbe0cff2bed44d59e5c77f4264db43217384f845b9da936cced3c66aa83",
+      "size_bytes": 44349
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/weight_int8_fakequant.pt": {
+      "sha256": "f04fe2f24ac368a33e5ccb424eabaae8ccab5bd1812d97145ff636ab013837fe",
+      "size_bytes": 44349
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_iid_like_noise_0.0.pt": {
+      "sha256": "0d948c0b7c201f835b9859db423702bb893065443a8c00aa3f6313100f991c52",
+      "size_bytes": 44461
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_0.0.pt": {
+      "sha256": "07233073cd47674060ca7ef71af012e052d146121f7bbcdbd6ab8949c48f978a",
+      "size_bytes": 44729
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_0.5.pt": {
+      "sha256": "42e3607760a31a85d917667c5b775a0ab2de4d131541d32fe73ced543742d519",
+      "size_bytes": 44729
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_1.0.pt": {
+      "sha256": "e054cf0bd652a8edfc7222d5c3a2911d9f98a124e87e5753cfb8b514752afa5a",
+      "size_bytes": 44729
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_1.5.pt": {
+      "sha256": "a7cdeaf8b4e3130f3df6b20dc09c06ec79bf8c1f73c9bda2ac33e2e478768073",
+      "size_bytes": 44729
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/logistic_regression.joblib": {
+      "sha256": "2ced909beb7ab864a5f92798bcd1e7c4e8a27641f07e6c510bbace3e8c147795",
+      "size_bytes": 975
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/novelty/compact_autoencoder.pt": {
+      "sha256": "d337006fd0db3ac374fd4328178fc8c08fd1b8ad03e3d2efa2523a5ed2973c2d",
+      "size_bytes": 5173
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/novelty/isolation_forest.joblib": {
+      "sha256": "fb14892ad6c74dcd4f80e826407e3f3d0991bd5edfd16300ffb31b81c2455953",
+      "size_bytes": 50860877
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/novelty/local_outlier_factor.joblib": {
+      "sha256": "40d722e648e18b54de9d1e171dd9a276f9c64de743eee47dc45b972d825109a3",
+      "size_bytes": 16725642
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/novelty/one_class_svm.joblib": {
+      "sha256": "54ed9fecb5f41c1a67ede5d0c4667cf83ad68ae138c08899b095dc7b11da7dc9",
+      "size_bytes": 48287
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/policy.json": {
+      "sha256": "bcaa61b4877125725f7caeeb96ae9d95c5a3e412c9db9daf8881f4a68d439940",
+      "size_bytes": 244
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/standardizer.npz": {
+      "sha256": "81951b097df0600783388abbb13c80ed4dec9b524911e8cc8ed2382d2588c406",
+      "size_bytes": 612
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/xgboost_edge_cuda.ubj": {
+      "sha256": "74a34924f799afcef21aea130a6277bb2cb2b7cf46866f00732085bae7e78f74",
+      "size_bytes": 5016620
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__CALIBRATION.npy": {
+      "sha256": "deb111de78132f9890fa8e6331a2b9a1f3c4e5d28dc6703292257a018788700c",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__CANDIDATE_SELECTION.npy": {
+      "sha256": "95dbe5ccb21812701ba4ee8419129069ae95dd1c36c31c251b1416cc5b5e2e7a",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__POLICY.npy": {
+      "sha256": "28876cb32a174136b55064e1ad2e7272604b11e1f7354f85f1a89da2f925245d",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__VALIDATION.npy": {
+      "sha256": "ddb1e494a2783109dfcfcffc44effd03170926fff2170641be4e590e7b08639b",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__CALIBRATION.npy": {
+      "sha256": "24a1f96d7bb3d624bc69e07149bc63cd9bf3f89cab0f56f980c535e3c015d80b",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__CANDIDATE_SELECTION.npy": {
+      "sha256": "0b750b927ce1106eca5e013435101942458239c2959071656d5e407d7c45ee28",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__POLICY.npy": {
+      "sha256": "03fdaa7af57e7df036c3a8faa1b7ab78860c0080e4ff2b2888f766d0a7fbf541",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__VALIDATION.npy": {
+      "sha256": "641d7d45c9887bd699e90f542c7329a3d206fa1566447097ff3b6260bd6280ae",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__CALIBRATION.npy": {
+      "sha256": "c3f0eee6f0089b449bdffac1fe0ae6ff77686b2a96d7218ad642e26ba800ad24",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__CANDIDATE_SELECTION.npy": {
+      "sha256": "822c4ca4436ad186c70ea25258cba40623144d9a7beb62adeca01aa97c1d7000",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__POLICY.npy": {
+      "sha256": "74003d2ea24648f0cc3b97c35745a47dbbc2c6096bc5bfa1885b7432a66ea86b",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__VALIDATION.npy": {
+      "sha256": "57d02e10b757e6598cb3897049a60a7b792d07aab50e33007bd470d91227f365",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/novelty_compact_autoencoder__POLICY.npy": {
+      "sha256": "e4299bdec257141d256d866a736e2b3457d4caa2ffde4a852d5c14207b6be332",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/novelty_isolation_forest__POLICY.npy": {
+      "sha256": "b691ed7b09ba69c78b2f331ef08d05d90cd8df7b47bae609a512f7ce27b0fdf5",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/novelty_local_outlier_factor__POLICY.npy": {
+      "sha256": "12087411678deda1eacbd1a85c12c421bcadd4cc18a60d677773878b7ac0e78f",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/novelty_one_class_svm__POLICY.npy": {
+      "sha256": "ae00f2c36fb493d7451bc47f273163464286c2e9c7b561b576d19e4f020c2f14",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__CALIBRATION.npy": {
+      "sha256": "c1c9ac17dc91877daec95a3a943ba947fa495eaf5d403797428875ae75d324b3",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__CANDIDATE_SELECTION.npy": {
+      "sha256": "f3cf11ccbe957d1d75be6617245802a06db4e8164c9778e8f8f11dbc2243eabd",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__POLICY.npy": {
+      "sha256": "78b0f79d812386f2fb2421ff4487a0660153a55919334515eb3c8f3d41583565",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__VALIDATION.npy": {
+      "sha256": "14ac85f4d02306baa0f2fa11feb6ac74f7b9e86c58cb39ed99db20c23afdfbf0",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_distilled__LOCKED_FUTURE_V5.npy": {
+      "sha256": "d44358b06a12e4384ff4eeeceb736558bb5196dbb30b3bb9bad7c1157cdcfede",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_plain__LOCKED_FUTURE_V5.npy": {
+      "sha256": "e537517788e4852dd58bb34e9e14b7c48c88b27c88443a69995cd2c9c0379f16",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/logistic_regression__LOCKED_FUTURE_V5.npy": {
+      "sha256": "43b09705c7dbbe70c2f16db6e3c90655d893b5fe1a58f51a03426b9ffa656db4",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/novelty_isolation_forest__LOCKED_FUTURE_V5.npy": {
+      "sha256": "147a8749aa4df15da6fc91c32ea15457f1c5089023d7d68da1e38a8183679aca",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/xgboost_edge_cuda__LOCKED_FUTURE_V5.npy": {
+      "sha256": "716e3ece58dfa538b43785f2a80bf1aae109a973bfe2f7cb708ad798c9fd0b55",
+      "size_bytes": 236344
+    },
+    "EXPERIMENT_LEDGER_V6.jsonl": {
+      "sha256": "0aea93b088b41dc0538b5b5c1c117ee8d6c040214384bfc5ac8a9b15d009074b",
+      "size_bytes": 794
+    },
+    "FINAL_STATUS_V6.md": {
+      "sha256": "fcbac0b9637370e255a2fd4b6e2b177059e5091b043d14890a164bc886c63585",
+      "size_bytes": 1137
+    },
+    "RUN_STATE_V6.json": {
+      "sha256": "fc72eeaead7edfba1707fd11a68bb166a2c020540782c78cc594710a37489a18",
+      "size_bytes": 971
+    },
+    "apple_handoff/v6/APPLE_RUNTIME_BLOCKERS.md": {
+      "sha256": "521f3861b4bef86d6f72ed8748fe1614879f15595fa9e78da726f924940c5053",
+      "size_bytes": 311
+    },
+    "apple_handoff/v6/COREML_ARTIFACT_MANIFEST.json": {
+      "sha256": "8a28bf0205530cdcb1ba3d298ce8e108949901708d2a6785c40275fd37289608",
+      "size_bytes": 9590
+    },
+    "apple_handoff/v6/MODEL_CONTRACT.md": {
+      "sha256": "a10c468f8a5a5dd63851d025cd12d64d0dc39e944767e6db77091aa6ec42ce9f",
+      "size_bytes": 450
+    },
+    "apple_handoff/v6/ModelRunner.swift": {
+      "sha256": "a37ded2029a0d788c4375b0d2cb3d9521fac504588fe8e00b9eaa568248b88d3",
+      "size_bytes": 768
+    },
+    "apple_handoff/v6/PHYSICAL_DEVICE_BENCHMARK_PLAN.md": {
+      "sha256": "17d34cb7c1eef1f41bbe83b2c21f71f7e96009e74b0bc641df2a59d4d0a77ea5",
+      "size_bytes": 543
+    },
+    "apple_handoff/v6/README.md": {
+      "sha256": "26508ba01f353aedbd98d997f623535176e6d6abbcf389bd59be7d4b25c3a48b",
+      "size_bytes": 267
+    },
+    "apple_handoff/v6/RiskDecisionExample.swift": {
+      "sha256": "17e020e40260d85301fa819a2a8498f6edd09d9ee6bf28dc7dfb75eb536dfa13",
+      "size_bytes": 357
+    },
+    "apple_handoff/v6/XCODE_VALIDATION_CHECKLIST.md": {
+      "sha256": "31d38f7e8c11ee0a0b338b8a849580eef08020b2801d8ff76d4552c71dbbbf9c",
+      "size_bytes": 480
+    },
+    "artifacts/v6/CANONICAL_RESULTS.json": {
+      "sha256": "108325d9b0a56a3ce683baaec1e6b884921d9e4d0a0b01fcfd751fc7dea4aced",
+      "size_bytes": 12364
+    },
+    "artifacts/v6/COREML_ARTIFACT_MANIFEST.json": {
+      "sha256": "8a28bf0205530cdcb1ba3d298ce8e108949901708d2a6785c40275fd37289608",
+      "size_bytes": 9590
+    },
+    "artifacts/v6/DEVELOPMENT_RESULTS.json": {
+      "sha256": "cb6a537a3a6fba5a704a190ade3c5719e542ead8fb629c52273039690a92b0a0",
+      "size_bytes": 19251
+    },
+    "artifacts/v6/ENVIRONMENT_MANIFEST.json": {
+      "sha256": "bba1047f6d24fb6c948367f752bdb5b2c3769e4a25d6554716398185f41d9f02",
+      "size_bytes": 966
+    },
+    "artifacts/v6/EXTERNAL_VALIDATION_STATUS.json": {
+      "sha256": "08929cc5c2f1eacd512a9fbddf29950712e0dc714f194479c02593c2d86f7c3f",
+      "size_bytes": 266
+    },
+    "artifacts/v6/FEDERATED_CANONICAL_RESULTS.json": {
+      "sha256": "d498672270f1927a730f3ad0b3a01e139ebce83dd73e749b0d8efada2dd198ad",
+      "size_bytes": 5170
+    },
+    "artifacts/v6/FEDERATED_RESULTS.json": {
+      "sha256": "bf143915134fb837dfeed2b0f55a6f3cefb5e93f606c50c035c2f1678f88f8eb",
+      "size_bytes": 32634
+    },
+    "artifacts/v6/HOST_RESOURCE_RESULTS.json": {
+      "sha256": "d342376fed213b003eabd135b6b990e3377e188838fcc2d63618db9f2a0d6fe8",
+      "size_bytes": 2238
+    },
+    "artifacts/v6/coreml/CompactMLP_FP16_iOS15.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+      "sha256": "25d62e342224cf285072f66d61fea6be82aeb119799e4af411cdc0c5fb14bc71",
+      "size_bytes": 3502
+    },
+    "artifacts/v6/coreml/CompactMLP_FP16_iOS15.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+      "sha256": "53041aae7560cf4b7e5c97b0523d80a4bba8aab894cffc355929ab83ef8ff083",
+      "size_bytes": 20864
+    },
+    "artifacts/v6/coreml/CompactMLP_FP16_iOS15.mlpackage/Manifest.json": {
+      "sha256": "387b2b134df72dfefaf870c8544450db54c69ddc11c9fa966f7955bc7e556fad",
+      "size_bytes": 617
+    },
+    "artifacts/v6/coreml/CompactMLP_FP32_iOS15.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+      "sha256": "a35cc42162b3e72c47868bc3e2acf4976f8ead78268b3978f1e069eeeb792482",
+      "size_bytes": 2646
+    },
+    "artifacts/v6/coreml/CompactMLP_FP32_iOS15.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+      "sha256": "864373e9c8a468e6e0c4edecc045c318b59e9cd42e52e96869c5ebfd89246ee9",
+      "size_bytes": 41344
+    },
+    "artifacts/v6/coreml/CompactMLP_FP32_iOS15.mlpackage/Manifest.json": {
+      "sha256": "b8674665d4b27327a4fe7c55a24828fae2d65e8de10f15f5edd1102b8bd6c59f",
+      "size_bytes": 617
+    },
+    "artifacts/v6/coreml/CompactMLP_INT4_iOS18.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+      "sha256": "088899c1ef62fa10bc39883d1f9b978ab704fcce99571592ee06efaac13d0133",
+      "size_bytes": 3226
+    },
+    "artifacts/v6/coreml/CompactMLP_INT4_iOS18.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+      "sha256": "d26d1bf699b2aa7ee2c922158426351ee329fe0c790353b0ac62d5d654c94167",
+      "size_bytes": 9568
+    },
+    "artifacts/v6/coreml/CompactMLP_INT4_iOS18.mlpackage/Manifest.json": {
+      "sha256": "5de6b0d50fdb455c2d393b8a33f0020557e6f858cbecd17a3a8862d425a65a09",
+      "size_bytes": 617
+    },
+    "artifacts/v6/coreml/CompactMLP_INT8_iOS16.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+      "sha256": "47e4c91c66d49593793c17853ff0040a1e20ba44e8e90f378c69a39897499a27",
+      "size_bytes": 3563
+    },
+    "artifacts/v6/coreml/CompactMLP_INT8_iOS16.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+      "sha256": "938d5dec667d9d05b5d1d604a44c24184890728d2f815d63904d9095ddb8fba7",
+      "size_bytes": 11648
+    },
+    "artifacts/v6/coreml/CompactMLP_INT8_iOS16.mlpackage/Manifest.json": {
+      "sha256": "c039aaf96c8a7410ab843b437809f98a429117d1ae4b903fd16e31340fe7581d",
+      "size_bytes": 617
+    },
+    "artifacts/v6/coreml/CompactMLP_Palette4_iOS16.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+      "sha256": "8d84d8ecf036a5044c9c63db63f131ca6d081e7c9a17467b4ad9b328315feeb5",
+      "size_bytes": 3428
+    },
+    "artifacts/v6/coreml/CompactMLP_Palette4_iOS16.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+      "sha256": "57229931ff947803726cc6b6764cc24b9dac3493c5c6f380a3df4edae6b4ad71",
+      "size_bytes": 6176
+    },
+    "artifacts/v6/coreml/CompactMLP_Palette4_iOS16.mlpackage/Manifest.json": {
+      "sha256": "0f855dbeabfe80047f4ee14fee38b24cc9d4c28262f51b6c6f263b3815a5005b",
+      "size_bytes": 617
+    },
+    "artifacts/v6/coreml/CompactMLP_Palette8_iOS16.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+      "sha256": "8d833435965839a1adbda22d45c1ff5020638bccd1f5a04988a5c9f8978e849b",
+      "size_bytes": 3431
+    },
+    "artifacts/v6/coreml/CompactMLP_Palette8_iOS16.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+      "sha256": "45b5c7c33c3f56cae58570eb2f3fbd4719c7b41d782e9c644c40e63ad577c209",
+      "size_bytes": 12544
+    },
+    "artifacts/v6/coreml/CompactMLP_Palette8_iOS16.mlpackage/Manifest.json": {
+      "sha256": "a48eae549c16ac73e3ce2938e0277bb3acc4199f998ccd35b58805a0676ed4c0",
+      "size_bytes": 617
+    },
+    "artifacts/v6/coreml/CompactMLP_Sparse_INT8_iOS18.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+      "sha256": "6419f3ec797371637fa603be98d812acc5c4bce5dced3a6c5e7bc0a366f3d341",
+      "size_bytes": 4930
+    },
+    "artifacts/v6/coreml/CompactMLP_Sparse_INT8_iOS18.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+      "sha256": "b2c6cba3790058a8bbfd5e7e7aca2f708118380b61f20754ab71f11ddee438b6",
+      "size_bytes": 7840
+    },
+    "artifacts/v6/coreml/CompactMLP_Sparse_INT8_iOS18.mlpackage/Manifest.json": {
+      "sha256": "4e753a3962d675faf9363f437ac717314e3d3e99839aec2e9e2475938e351139",
+      "size_bytes": 617
+    },
+    "artifacts/v6/coreml/CompactMLP_Sparse_iOS16.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+      "sha256": "61c38253c4ddae4bb8709a087b9b90428f4657317ffaf9598e8aaf8b4073b582",
+      "size_bytes": 3436
+    },
+    "artifacts/v6/coreml/CompactMLP_Sparse_iOS16.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+      "sha256": "dd5f164080ca078ad202bfcb42dad6f7db86dc0748187f78959b2da2dd88a0a3",
+      "size_bytes": 12224
+    },
+    "artifacts/v6/coreml/CompactMLP_Sparse_iOS16.mlpackage/Manifest.json": {
+      "sha256": "c401131739a2a6e72b2f3fc8650ab2656fa4964dc602dfc42e3c5c545d3c55ce",
+      "size_bytes": 617
+    },
+    "artifacts/v6/coreml/LogisticEdge.mlmodel": {
+      "sha256": "b200d40aabd271c925c6714224e5f4483aae280e73e28b9b14f666f1bd37337a",
+      "size_bytes": 1419
+    },
+    "artifacts/v6/novelty_fn_recovery.parquet": {
+      "sha256": "855c75f9c64d9865e61f9961a3462cd8c2417ebd9c9b3382c9c425864cf3fb1c",
+      "size_bytes": 9306
+    },
+    "artifacts/v6/source_compression_locked.parquet": {
+      "sha256": "64137754fe63d03276b79b67f3e4af9d13adc8f683cecd0fb70367a954d7556a",
+      "size_bytes": 12035
+    },
+    "configs/v6/V6_FREEZE_A.json": {
+      "sha256": "726e9f6d2fc3dca33e78bc743db2d0723cebdec9c8f4618af75863d961f8f489",
+      "size_bytes": 1774
+    },
+    "configs/v6/V6_FREEZE_B.json": {
+      "sha256": "9af603273cc0b19d007323ff2dd8326f9943fc834d664cec2ca9f122fcb12602",
+      "size_bytes": 3065
+    },
+    "configs/v6/V6_PROTOCOL.json": {
+      "sha256": "1cd86fb60ecf7e09a6eb84a8ba552b003eaad7d7cebb11cf6086433860f93e14",
+      "size_bytes": 8879
+    },
+    "evidence/v6/BASELINE_V5_V5_POSTHOC_HASH_MANIFEST.json": {
+      "sha256": "b215b63ae9d66f3e70132de975b49c286fd6b280e183bd0fd546684664f45831",
+      "size_bytes": 54766
+    },
+    "evidence/v6/CLAIM_LEDGER_V6.json": {
+      "sha256": "ced3c23e7c7fb768683d23962d6fd6d7e6443b3d2ef2afda66b45dabe8616e67",
+      "size_bytes": 1679
+    },
+    "evidence/v6/CLAIM_REVIEW.md": {
+      "sha256": "4fe893f76a60ecf45eae03a0e356884904226ab3beb468da07d7e44779631b36",
+      "size_bytes": 267
+    },
+    "evidence/v6/ENGINEERING_REVIEW.md": {
+      "sha256": "0a3bac476d07689e1dd25cb1c5eb02fe27c87d5b6814e6562f54406669ff2e6c",
+      "size_bytes": 263
+    },
+    "evidence/v6/LEAKAGE_REVIEW.md": {
+      "sha256": "3a5baa4000accd052ce599f182a948ff62c4f8dfb6e61944f21f562e26aa4c8d",
+      "size_bytes": 230
+    },
+    "evidence/v6/SCIENTIFIC_ADVERSARIAL_REVIEW.md": {
+      "sha256": "036bb6ed2fd9646c339626554413480c422a484c27e7f2f6ba5f1b61ebe0e5cf",
+      "size_bytes": 328
+    },
+    "evidence/v6/V6_FREEZE_A_BINDING.json": {
+      "sha256": "cddbaf43ea4cdad389c4ee6ad349f791872a88b03b3bc4e12438d004bbf2947b",
+      "size_bytes": 470
+    },
+    "reports/v6/APPLE_HANDOFF_REPORT.md": {
+      "sha256": "ff89bbb39141287449f950784688efe5be5d76b4860d5ce111c7bc622551fb68",
+      "size_bytes": 618
+    },
+    "reports/v6/COMMUNICATION_COST_REPORT.md": {
+      "sha256": "ae24b3964d8427c560b0bb25149b9458e7ba302b25b0a6786b79c763447c603f",
+      "size_bytes": 983
+    },
+    "reports/v6/COMPRESSION_FRONTIER.md": {
+      "sha256": "993068190747f0116098981e7d7ba7b18ef1b1e8dc798396f0a9ba20078f4679",
+      "size_bytes": 1501
+    },
+    "reports/v6/COREML_CONVERSION_REPORT.md": {
+      "sha256": "eeb5486db630fd155886b05ccbef48fdd70f6b36203c8cdf0e79c4c68037977a",
+      "size_bytes": 2997
+    },
+    "reports/v6/EDGE_DEPLOYMENT_REPORT.md": {
+      "sha256": "697939377b3df748a78cba3564c18ed0e1d9b10ffffd569b6c3df0d0f4e6c7b8",
+      "size_bytes": 724
+    },
+    "reports/v6/EXECUTIVE_SUMMARY.md": {
+      "sha256": "4478c8c02260befe2d1ff82a450c19d41cef46f144f79a6968eaa6b1245e7cba",
+      "size_bytes": 1008
+    },
+    "reports/v6/FEDERATED_LEARNING_REPORT.md": {
+      "sha256": "7ec363f7f7b9f46e75e4e6264d71f440442a025bd268b9398fe3b7fe3ae94fa4",
+      "size_bytes": 1380
+    },
+    "reports/v6/FN_RECOVERY_REPORT.md": {
+      "sha256": "07ff794f5104fa62cf8eb695e858d2d2b157bcdcba92f98fc2018ea129df1803",
+      "size_bytes": 682
+    },
+    "reports/v6/HOST_RESOURCE_REPORT.md": {
+      "sha256": "656786f958d0ba07131ac3d067f7515f25e629240530123f21bb028574164bab",
+      "size_bytes": 1248
+    },
+    "reports/v6/INTERVIEW_STORY.md": {
+      "sha256": "1e7680b01de597a2fdb7203468e8a443b73d9385360b2546da8a41541a5ecd73",
+      "size_bytes": 786
+    },
+    "reports/v6/LIMITATIONS.md": {
+      "sha256": "ac477c99b44040dfc09d5b267156d8124d887957c25e8c6b4f12cf44edc71194",
+      "size_bytes": 843
+    },
+    "reports/v6/NOVELTY_DETECTION_REPORT.md": {
+      "sha256": "b73ad67fe8c6d630d384a21fce29869ac193eac76bb04b349a6f22e860e0df99",
+      "size_bytes": 790
+    },
+    "reports/v6/PRIVACY_UTILITY_REPORT.md": {
+      "sha256": "00c4b9b42b45a0201d8547abecdb0eef4f1b74783a9339d5d86283771f123f4e",
+      "size_bytes": 725
+    },
+    "reports/v6/REPRODUCIBILITY_HANDOFF.md": {
+      "sha256": "1960d58e7b768a8d03ad7be54c9f86ae2002383e7bf5c2649e38e0a35b293538",
+      "size_bytes": 730
+    },
+    "reports/v6/RESUME_SAFE_BULLETS.md": {
+      "sha256": "6fd02ebb2d0ad0081b35ef2d3cc530574f04004ce9323b273905402eea58e14f",
+      "size_bytes": 937
+    },
+    "reports/v6/SECURE_AGGREGATION_REPORT.md": {
+      "sha256": "a767f255c7bc9ad6eb840e3750a4d6d6f2cd0db18227761533b7534848060d6d",
+      "size_bytes": 597
+    },
+    "scripts/v6_coreml_convert.py": {
+      "sha256": "15a3c204c0c15da010b8b11148bb5c3da2e529cc9e4c6652936a1b3b96edea44",
+      "size_bytes": 11818
+    },
+    "scripts/v6_coreml_verify.py": {
+      "sha256": "f4e79f052755b70b15ca63528fcd7ea8e766ab38e89febb746e9fbcf0d663479",
+      "size_bytes": 1704
+    },
+    "scripts/v6_federated.py": {
+      "sha256": "5a0edbb172b554b7c451879c36addf505fd02b25c8e5fb5f200a1dce8c6575f2",
+      "size_bytes": 10262
+    },
+    "scripts/v6_federated_readout.py": {
+      "sha256": "4d300a76b7615845b98d593a6cd7fa28d27fbabccaf51e634d047e4c3d249986",
+      "size_bytes": 4131
+    },
+    "scripts/v6_finalize.py": {
+      "sha256": "eabf2bd9b392898b17b04df19eac4b7c52783399a14f2e3af66abdbccd526cea",
+      "size_bytes": 23749
+    },
+    "scripts/v6_host_benchmark.py": {
+      "sha256": "bb15552126b5f2ffb20cea2060e423f9c863cb9b444ef7ace5e2b187cc400f5a",
+      "size_bytes": 5545
+    },
+    "scripts/v6_preflight.py": {
+      "sha256": "eb4f8a0ab36432dcd3fae655cb89ad42c2b96eb78d8082e23b1d3e96da79295d",
+      "size_bytes": 4220
+    },
+    "scripts/v6_run.py": {
+      "sha256": "c44975c3742d79b2dba15bf9f05f3c19f803358063c663cfc397929ec3f48f3b",
+      "size_bytes": 27485
+    },
+    "scripts/v6_verify.py": {
+      "sha256": "30f264728adb0795d93ee37ad43a0b19163ff427c1a23d795bd2cda674b9dcc1",
+      "size_bytes": 8724
+    },
+    "src/deviceguard/v6/__init__.py": {
+      "sha256": "61626c77ff555199caabd491d3f53112c5880f2470aea1b47bc5fa491c159e2d",
+      "size_bytes": 253
+    },
+    "src/deviceguard/v6/__pycache__/__init__.cpython-310.pyc": {
+      "sha256": "19a9a43365daa9821d046ad0ce0c21f00bb29742bbafb8cb2ce04a5d15b30b91",
+      "size_bytes": 404
+    },
+    "src/deviceguard/v6/__pycache__/__init__.cpython-311.pyc": {
+      "sha256": "8328d6f4d2cc99df8833635dca53cec9d176e612312b0d91484dcfc344aafbc6",
+      "size_bytes": 409
+    },
+    "src/deviceguard/v6/__pycache__/core.cpython-310.pyc": {
+      "sha256": "3f51817733cb228d7982b9fbb5c24ed0f2ad469c7dd32e716f6ee38d2c30f03d",
+      "size_bytes": 12184
+    },
+    "src/deviceguard/v6/__pycache__/core.cpython-311.pyc": {
+      "sha256": "99df93a41270f6f227508424424054c9130e4f38da0df1ad45bdabb99930979b",
+      "size_bytes": 25378
+    },
+    "src/deviceguard/v6/core.py": {
+      "sha256": "fac6cf5dc36f9dbedb666a2999ec9215668ac0a7f312c06690b333d58a9c6a6a",
+      "size_bytes": 10899
+    },
+    "tests/test_v6_core.py": {
+      "sha256": "8717c399e10e805af547d4778ab05c3a1c3c4fb4ef5f278e9f2331e113ba9f11",
+      "size_bytes": 1577
+    },
+    "tests/test_v6_governance.py": {
+      "sha256": "599771797c960c8fd8e43e13ac0625bf8c3052f1914e028bef72f3e5cb7df135",
+      "size_bytes": 1455
+    }
+  },
+  "manifest": "DEVICEGUARD_V6_CANONICAL_EVIDENCE",
+  "protocol_id": "deviceguard-v6-wallet-edge-private-20260910",
+  "semantic_checks": {
+    "coreml_artifacts": 9,
+    "historical_repo_files": 125,
+    "historical_runtime_files": 143,
+    "reports": 16,
+    "status": "PASS"
+  },
+  "status": "PASS"
+}

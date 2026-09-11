@@ -1,0 +1,291 @@
+{
+  "COREML_CONVERSION_STATIC": "AVAILABLE",
+  "COREML_RUNTIME_EXECUTION": "BLOCKED_EXTERNAL_MACOS_REQUIRED",
+  "NEURAL_ENGINE": "BLOCKED_EXTERNAL",
+  "PHYSICAL_APPLE_DEVICE": "BLOCKED_EXTERNAL",
+  "XCODE_COMPILE": "BLOCKED_EXTERNAL",
+  "artifacts": {
+    "compact_mlp_fp16_ios15": {
+      "bytes": 24983,
+      "compression_operations": [
+        "fp16_compute_and_weights"
+      ],
+      "deployment_target": "iOS15/macOS12",
+      "inputs": [
+        {
+          "name": "features",
+          "type": "multiArrayType"
+        }
+      ],
+      "model_type": "mlProgram",
+      "outputs": [
+        {
+          "name": "risk_logit",
+          "type": "multiArrayType"
+        }
+      ],
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v6-wallet/artifacts/v6/coreml/CompactMLP_FP16_iOS15.mlpackage",
+      "sha256": "af288652ee6f75c8c98128a8dcf21dc863685a419a3f4482a74582bd0c1ddd63",
+      "specification_version": 6
+    },
+    "compact_mlp_fp32_ios15": {
+      "bytes": 44607,
+      "compression_operations": [
+        "none"
+      ],
+      "deployment_target": "iOS15/macOS12",
+      "inputs": [
+        {
+          "name": "features",
+          "type": "multiArrayType"
+        }
+      ],
+      "model_type": "mlProgram",
+      "outputs": [
+        {
+          "name": "risk_logit",
+          "type": "multiArrayType"
+        }
+      ],
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v6-wallet/artifacts/v6/coreml/CompactMLP_FP32_iOS15.mlpackage",
+      "sha256": "5c46ca32d9facc1662ae3b27ee7c328f88819edde9b82a237409c91767235a9b",
+      "specification_version": 6
+    },
+    "compact_mlp_joint_sparse_int8_ios18": {
+      "bytes": 13387,
+      "compression_operations": [
+        "sparse",
+        "int8_joint"
+      ],
+      "deployment_target": "iOS18/macOS15",
+      "inputs": [
+        {
+          "name": "features",
+          "type": "multiArrayType"
+        }
+      ],
+      "model_type": "mlProgram",
+      "outputs": [
+        {
+          "name": "risk_logit",
+          "type": "multiArrayType"
+        }
+      ],
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v6-wallet/artifacts/v6/coreml/CompactMLP_Sparse_INT8_iOS18.mlpackage",
+      "sha256": "0c7965f35247e233ea1d091fbf1a5cd146351467514714763619e69c13cf43ce",
+      "specification_version": 9
+    },
+    "compact_mlp_palettized_4bit_ios16": {
+      "bytes": 10221,
+      "compression_operations": [
+        "palettized_4bit_ios16"
+      ],
+      "deployment_target": "iOS16/macOS13",
+      "inputs": [
+        {
+          "name": "features",
+          "type": "multiArrayType"
+        }
+      ],
+      "model_type": "mlProgram",
+      "outputs": [
+        {
+          "name": "risk_logit",
+          "type": "multiArrayType"
+        }
+      ],
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v6-wallet/artifacts/v6/coreml/CompactMLP_Palette4_iOS16.mlpackage",
+      "sha256": "e95482dffe946d550d5b0cf208e12b6a50c386fc10cd58c8ddcd60078889b666",
+      "specification_version": 7
+    },
+    "compact_mlp_palettized_8bit_ios16": {
+      "bytes": 16592,
+      "compression_operations": [
+        "palettized_8bit_ios16"
+      ],
+      "deployment_target": "iOS16/macOS13",
+      "inputs": [
+        {
+          "name": "features",
+          "type": "multiArrayType"
+        }
+      ],
+      "model_type": "mlProgram",
+      "outputs": [
+        {
+          "name": "risk_logit",
+          "type": "multiArrayType"
+        }
+      ],
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v6-wallet/artifacts/v6/coreml/CompactMLP_Palette8_iOS16.mlpackage",
+      "sha256": "f9e99f65d1e05867d05e25c68e1c516dee9322dc250924aa5f105c431e102ac3",
+      "specification_version": 7
+    },
+    "compact_mlp_sparse_ios16": {
+      "bytes": 16277,
+      "compression_operations": [
+        "sparse_ios16"
+      ],
+      "deployment_target": "iOS16/macOS13",
+      "inputs": [
+        {
+          "name": "features",
+          "type": "multiArrayType"
+        }
+      ],
+      "model_type": "mlProgram",
+      "outputs": [
+        {
+          "name": "risk_logit",
+          "type": "multiArrayType"
+        }
+      ],
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v6-wallet/artifacts/v6/coreml/CompactMLP_Sparse_iOS16.mlpackage",
+      "sha256": "b17a387c9c8c6d345a6dca6b206a0c2fb4f3d24d9c0ff3d7405fdab169e904a6",
+      "specification_version": 7
+    },
+    "compact_mlp_weight_int4_ios18": {
+      "bytes": 13411,
+      "compression_operations": [
+        "int4_per_block_weight_quantization"
+      ],
+      "deployment_target": "iOS18/macOS15",
+      "inputs": [
+        {
+          "name": "features",
+          "type": "multiArrayType"
+        }
+      ],
+      "model_type": "mlProgram",
+      "outputs": [
+        {
+          "name": "risk_logit",
+          "type": "multiArrayType"
+        }
+      ],
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v6-wallet/artifacts/v6/coreml/CompactMLP_INT4_iOS18.mlpackage",
+      "sha256": "086e8a820b3cf18318b050858002a10855505938468302083f5d1f69b2c2bcc4",
+      "specification_version": 9
+    },
+    "compact_mlp_weight_int8_ios16": {
+      "bytes": 15828,
+      "compression_operations": [
+        "weight_int8_ios16"
+      ],
+      "deployment_target": "iOS16/macOS13",
+      "inputs": [
+        {
+          "name": "features",
+          "type": "multiArrayType"
+        }
+      ],
+      "model_type": "mlProgram",
+      "outputs": [
+        {
+          "name": "risk_logit",
+          "type": "multiArrayType"
+        }
+      ],
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v6-wallet/artifacts/v6/coreml/CompactMLP_INT8_iOS16.mlpackage",
+      "sha256": "49b66ed00aa1bd0e488094bc24d66dfefa59175213faba9ce128c1e855e8960c",
+      "specification_version": 7
+    },
+    "logistic_regression_official_sklearn": {
+      "bytes": 1419,
+      "compression_operations": [
+        "none"
+      ],
+      "deployment_target": "converter_native_neuralnetwork",
+      "inputs": [
+        {
+          "name": "TransactionAmt",
+          "type": "doubleType"
+        },
+        {
+          "name": "ProductCD",
+          "type": "doubleType"
+        },
+        {
+          "name": "card1",
+          "type": "doubleType"
+        },
+        {
+          "name": "card2",
+          "type": "doubleType"
+        },
+        {
+          "name": "card3",
+          "type": "doubleType"
+        },
+        {
+          "name": "card4",
+          "type": "doubleType"
+        },
+        {
+          "name": "card5",
+          "type": "doubleType"
+        },
+        {
+          "name": "card6",
+          "type": "doubleType"
+        },
+        {
+          "name": "addr1",
+          "type": "doubleType"
+        },
+        {
+          "name": "addr2",
+          "type": "doubleType"
+        },
+        {
+          "name": "dist1",
+          "type": "doubleType"
+        },
+        {
+          "name": "dist2",
+          "type": "doubleType"
+        },
+        {
+          "name": "P_emaildomain",
+          "type": "doubleType"
+        },
+        {
+          "name": "R_emaildomain",
+          "type": "doubleType"
+        }
+      ],
+      "model_type": "pipelineClassifier",
+      "outputs": [
+        {
+          "name": "fraud_label",
+          "type": "int64Type"
+        },
+        {
+          "name": "fraud_probability",
+          "type": "dictionaryType"
+        }
+      ],
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v6-wallet/artifacts/v6/coreml/LogisticEdge.mlmodel",
+      "sha256": "1e96db72f45d0ccb79e47b8e4274c0c9d92431bbe7a9e5504438a116d47dba22",
+      "specification_version": 1
+    }
+  },
+  "failures": {
+    "xgboost_scientific_official_converter": {
+      "isolated_converter_xgboost_version": "1.4.2",
+      "message": "[23:39:08] ../src/common/json.cc:458: Expecting: \"\"\", got: \"76 \", around character position: 1\n    {L\\0\\0\\0\\0\\0\\0\\0\n    ^~~~~~~~~\nStack trace:\n  [bt] (0) /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/coreml-v6/lib/python3.10/site-packages/xgboost/lib/libxgboost.so(+0x9133f) [0x714eaa69133f]\n  [bt] (1) /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/coreml-v6/lib/python3.10/site-packages/xgboost/lib/libxgboost.so(+0xc1090) [0x714eaa6c1090]\n  [bt] (2) /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/coreml-v6/lib/python3.10/site-packages/xgboost/lib/libxgboost.so(+0xc6c2e) [0x714eaa6c6c2e]\n  [bt] (3) /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/coreml-v6/lib/python3.10/site-packages/xgboost/lib/libxgboost.so(+0xc1fcc) [0x714eaa6c1fcc]\n  [bt] (4) /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/coreml-v6/lib/python3.10/site-packages/xgboost/lib/libxgboost.so(+0xc208e) [0x714eaa6c208e]\n  [bt] (5) /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/coreml-v6/lib/python3.10/site-packages/xgboost/lib/libxgboost.so(+0x1d4789) [0x714eaa7d4789]\n  [bt] (6) /home/bjw-0/.local/share/deviceguard-ml-runtime/envs/coreml-v6/lib/python3.10/site-packages/xgboost/lib/libxgboost.so(XGBoosterLoadModel+0x535) [0x714eaa683135]\n  [bt] (7) /lib/x86_64-linux-gnu/libffi.so.8(+0x7e2e) [0x714f7286be2e]\n  [bt] (8) /lib/x86_64-linux-gnu/libffi.so.8(+0x4493) [0x714f72868493]\n\n",
+      "scientific_xgboost_version": "3.2.0",
+      "separately_trained_model": false,
+      "status": "FAILED_PRESERVED_VERSION_FORMAT_INCOMPATIBILITY",
+      "type": "XGBoostError"
+    }
+  },
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "status": "PASS_STATIC_CONVERSION_INSPECTION",
+  "versions": {
+    "coremltools": "9.0",
+    "sklearn": "1.5.1",
+    "torch": "2.7.1+cu126",
+    "xgboost": "1.4.2"
+  }
+}

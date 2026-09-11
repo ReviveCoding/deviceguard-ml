@@ -1,0 +1,28 @@
+{
+  "coreml": {
+    "conversion_static": "AVAILABLE",
+    "coremltools": "9.0",
+    "environment": "/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/coreml-v6",
+    "manifest_sha256": "36882bfb7be91db7ec7e5f6b16a84442a633fb96d88dd52c775d5e55b4d4b80e",
+    "runtime_execution": "BLOCKED_EXTERNAL_MACOS_REQUIRED",
+    "sklearn": "1.5.1",
+    "torch": "2.7.1+cu126",
+    "xgboost": "1.4.2"
+  },
+  "federated": {
+    "cumulative_privacy_accountant_in_release_namespace": "UNAVAILABLE",
+    "environment": "/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/federated-v6",
+    "fedavg": "AVAILABLE",
+    "fixed_clipping": "AVAILABLE",
+    "flower": "1.30.0",
+    "manifest_sha256": "71de39f678663f7ba7cd43ccc5796667340c1c6bd089830fe57fd17f6c367d92",
+    "message_api_serverapp": "AVAILABLE",
+    "secaggplus_workflow": "AVAILABLE"
+  },
+  "gpu": {
+    "available": true,
+    "bf16": true,
+    "device": "NVIDIA GeForce RTX 4090 Laptop GPU"
+  },
+  "status": "PASS"
+}

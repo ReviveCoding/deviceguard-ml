@@ -1,0 +1,281 @@
+	Ð
+
+features
+*
+ €R
+
+risk_logit	*
+€¢›
+7PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUTDeviceGuard-ML research¢:
++com.github.apple.coremltools.source_dialectTorchScript¢:
+,com.github.apple.coremltools.conversion_date
+2026-09-10¢­
+feature_order›["TransactionAmt", "ProductCD", "card1", "card2", "card3", "card4", "card5", "card6", "addr1", "addr2", "dist1", "dist2", "P_emaildomain", "R_emaildomain"]¢9
+#com.github.apple.coremltools.sourcetorch==2.7.1+cu126¢+
+$com.github.apple.coremltools.version9.0¢1
+runtime_statusBLOCKED_EXTERNAL_MACOS_REQUIRED²Á¼
+main³
+
+features
+
+
+CoreML8‡
+CoreML8û
+risk_logitt
+const 
+features_to_fp16_dtype_0
+*
+val
+
+
+"
+fp16*.
+name&
+
+"
+features_to_fp16_dtype_0ª
+const/
+network_0_weight_to_fp16
+
+
+€
+*@
+val9
+
+
+€
+*"
+@model_path/weights/weight.bin@*.
+name&
+
+"
+network_0_weight_to_fp16›
+const'
+network_0_bias_to_fp16
+
+
+€*;
+val4
+
+
+€*#
+@model_path/weights/weight.bin€*,
+name$
+
+"
+network_0_bias_to_fp16†
+cast%
+dtype
+
+features_to_fp16_dtype_0
+x
+
+
+features&
+features_to_fp16
+
+
+
+*
+name
+
+
+"
+cast_0Ä
+linear
+x
+
+features_to_fp16"
+bias
+
+network_0_bias_to_fp16&
+weight
+
+network_0_weight_to_fp16)
+linear_0_cast_fp16
+
+
+
+€*(
+name 
+
+"
+linear_0_cast_fp16v
+relu
+x
+
+linear_0_cast_fp16(
+input_3_cast_fp16
+
+
+
+€*'
+name
+
+"
+input_3_cast_fp16¦
+constexpr_blockwise_shift_scaleF
+data>
+<:
+
+@
+€*#
+@model_path/weights/weight.binÀF
+scale=
+;9
+
+
+@
+*#
+@model_path/weights/weight.bin€@9
+"network_2_weight_to_fp16_quantized
+
+
+@
+€*8
+name0
+(
+&"$
+"network_2_weight_to_fp16_quantized™
+const&
+network_2_bias_to_fp16
+
+
+
+@*:
+val3
+
+
+
+@*#
+@model_path/weights/weight.binÀH*,
+name$
+
+"
+network_2_bias_to_fp16Î
+linear
+x
+
+input_3_cast_fp16"
+bias
+
+network_2_bias_to_fp160
+weight&
+$
+"network_2_weight_to_fp16_quantized(
+linear_1_cast_fp16
+
+
+
+@*(
+name 
+
+"
+linear_1_cast_fp16q
+relu
+x
+
+linear_1_cast_fp16%
+input_cast_fp16
+
+
+
+@*%
+name
+
+"
+input_cast_fp16
+constexpr_blockwise_shift_scaleE
+data=
+;9
+
+
+@*#
+@model_path/weights/weight.bin€J1
+scale(
+&$
+
+
+
+
+:
+
+_)­)--8
+"network_4_weight_to_fp16_quantized
+
+
+
+@*8
+name0
+(
+&"$
+"network_4_weight_to_fp16_quantized~
+const&
+network_4_bias_to_fp16
+
+
+
+*
+val
+
+
+
+
+:
+•,*,
+name$
+
+"
+network_4_bias_to_fp16Ì
+linear
+x
+
+input_cast_fp16"
+bias
+
+network_4_bias_to_fp160
+weight&
+$
+"network_4_weight_to_fp16_quantized(
+linear_2_cast_fp16
+
+
+
+*(
+name 
+
+"
+linear_2_cast_fp16s
+const
+var_18_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*"
+name
+
+"
+op_18_axes_0„
+squeeze
+x
+
+linear_2_cast_fp16
+axes
+
+var_18_axes_0
+
+risk_logit
+
+
+
+*%
+name
+
+"
+op_18_cast_fp16

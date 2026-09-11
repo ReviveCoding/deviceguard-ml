@@ -1,0 +1,252 @@
+–
+
+features
+*
+†ÄR
+
+risk_logit	*
+†Ä¢õ
+7PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUTDeviceGuard-ML research¢:
++com.github.apple.coremltools.source_dialectTorchScript¢:
+,com.github.apple.coremltools.conversion_date
+2026-09-10¢≠
+feature_orderõ["TransactionAmt", "ProductCD", "card1", "card2", "card3", "card4", "card5", "card6", "addr1", "addr2", "dist1", "dist2", "P_emaildomain", "R_emaildomain"]¢9
+#com.github.apple.coremltools.sourcetorch==2.7.1+cu126¢+
+$com.github.apple.coremltools.version9.0¢1
+runtime_statusBLOCKED_EXTERNAL_MACOS_REQUIRED≤˝ä
+mainÅ
+
+features
+
+
+CoreML5’
+CoreML5…
+risk_logitä
+const
+network_0_bias
+
+Ä*:
+val3
+
+Ä*"
+@model_path/weights/weight.bin@*$
+name
+
+"
+network_0_biasõ
+const'
+network_0_weight
+
+Ä
+*A
+val:
+
+Ä
+*#
+@model_path/weights/weight.binÄ*&
+name
+
+"
+network_0_weightâ
+const
+network_2_bias
+
+
+@*:
+val3
+
+
+@*#
+@model_path/weights/weight.bin¿=*$
+name
+
+"
+network_2_biasõ
+const'
+network_2_weight
+
+@
+Ä*A
+val:
+
+@
+Ä*#
+@model_path/weights/weight.binÄ@*&
+name
+
+"
+network_2_weightp
+const
+network_4_bias
+
+
+*!
+val
+
+
+
+
+
+
+ëí=*$
+name
+
+"
+network_4_biasö
+const&
+network_4_weight
+
+
+@*A
+val:
+
+
+@*$
+@model_path/weights/weight.bin¿¿*&
+name
+
+"
+network_4_weightó
+linear
+x
+
+
+features
+bias
+
+network_0_bias
+weight
+
+network_0_weight
+input_1
+
+
+Ä*
+name
+
+"
+
+linear_0W
+relu
+x
+	
+input_1
+input_3
+
+
+Ä*
+name
+
+"	
+input_3ï
+linear
+x
+	
+input_3
+bias
+
+network_2_bias
+weight
+
+network_2_weight
+input_5
+
+
+@*
+name
+
+"
+
+linear_1R
+relu
+x
+	
+input_5
+input
+
+
+@*
+name
+
+	"
+inputí
+linear
+x	
+
+input
+bias
+
+network_4_bias
+weight
+
+network_4_weight
+var_16
+
+
+*
+name
+
+"
+
+linear_2s
+const
+var_18_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ˇˇˇˇˇˇˇˇˇ*"
+name
+
+"
+op_18_axes_0n
+squeeze
+x
+
+
+var_16
+axes
+
+var_18_axes_0
+
+risk_logit
+
+
+*
+name
+
+	"
+op_18"Î
+	buildInfo›"
+
+
+ "«
+6
+!
+
+"
+coremltools-version
+	
+"
+9.0
+F
+)
+!
+"
+coremltools-component-torch
+
+"
+2.7.1+cu126
+E
+(
+ 
+"
+coremltools-source-dialect
+
+"
+TorchScript

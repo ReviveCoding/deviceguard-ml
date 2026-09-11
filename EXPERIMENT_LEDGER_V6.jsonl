@@ -1,0 +1,8 @@
+{"event": "preflight", "parent": "deviceguard-v6-wallet-edge-private-20260910", "status": "PASS"}
+{"event": "development", "sha256": "cb6a537a3a6fba5a704a190ade3c5719e542ead8fb629c52273039690a92b0a0", "status": "PASS"}
+{"event": "freeze_b", "sha256": "9af603273cc0b19d007323ff2dd8326f9943fc834d664cec2ca9f122fcb12602", "status": "PASS"}
+{"event": "canonical_readout", "sha256": "108325d9b0a56a3ce683baaec1e6b884921d9e4d0a0b01fcfd751fc7dea4aced", "status": "PASS"}
+{"artifacts": 9, "event": "coreml_static", "status": "AVAILABLE"}
+{"event": "dp_accounting", "status": "NO_FORMAL_EPSILON_REPORTED"}
+{"event": "secaggplus", "status": "BLOCKED_SOFTWARE_DEPENDENCY"}
+{"event": "canonical_quality_gates", "mypy": "PASS", "pytest": "76_PASS", "ruff": "PASS", "status": "PASS", "wheel_import": "PASS"}

@@ -1,0 +1,13 @@
+{"phase":"RECOVERY_FRONTIER","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS_RECOVERED_FRONTIER_IDENTIFIED","evidence":"artifacts/v5/POWER_LOSS_RECOVERY_AUDIT.json"}
+{"phase":"ENVIRONMENT_REQUALIFICATION_616_92","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS","evidence":"artifacts/v5/ENVIRONMENT_REQUALIFICATION_616_92.json","retraining":false}
+{"phase":"REUSABLE_MODEL_INTEGRITY","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS_NO_RETRAINING","model_count":9,"evidence":"artifacts/v5/ENVIRONMENT_REQUALIFICATION_616_92.json"}
+{"phase":"TABPFN3_DEVELOPMENT","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS","roles":["CALIBRATION","POLICY","CANDIDATE_SELECTION"],"evidence":"artifacts/v5/TABPFN3_DEVELOPMENT.json"}
+{"phase":"POLICY_QUALIFICATION","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS","evidence":"artifacts/v5/POLICY_QUALIFICATION.json"}
+{"phase":"CANDIDATE_SELECTION","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS","evidence":"artifacts/v5/CANDIDATE_SELECTION_RESULTS.json"}
+{"phase":"FREEZE_B","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS","sha256":"fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94","evidence":"FREEZE_MANIFEST_V5_EDGE_FINAL.json"}
+{"phase":"LOCKED_RAW_INFERENCE","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS_ONE_SHOT","role":"LOCKED_FUTURE_V5","evidence":["artifacts/v5/NON_TABPFN_LOCKED_PREDICTIONS.json","artifacts/v5/TABPFN3_LOCKED_PREDICTION.json"]}
+{"phase":"LOCKED_OUTCOMES_AND_STATISTICS","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS","blocks":24,"replicates":1000,"evidence":"artifacts/v5/CONTROLLED_EDGE_RESULTS.json"}
+{"phase":"APPLE_RUNTIME","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"BLOCKED_EXTERNAL"}
+{"phase":"REPORTS_AND_CLAIMS","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS","evidence":["reports/v5/FINAL_TECHNICAL_REPORT.md","reports/v5/RESUME_SAFE_BULLETS.md","reports/v5/REPRODUCIBILITY_HANDOFF.md","evidence/v5/CLAIM_LEDGER_V5.json"]}
+{"phase":"SOFTWARE_QUALITY","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS","pytest":"54 passed","ruff_format":"PASS","ruff_check":"PASS","mypy":"PASS_40_SOURCE_FILES","build":"PASS_SDIST_AND_WHEEL","installed_wheel_import":"PASS"}
+{"phase":"COMMIT_AND_TAG","protocol_id":"deviceguard-v5-edge-controlled-external-20260907-r2","status":"PASS_ON_FINALIZATION","tag":"v5-edge-controlled-external-validated"}

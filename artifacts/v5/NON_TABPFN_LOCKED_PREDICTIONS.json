@@ -1,0 +1,79 @@
+{
+  "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+  "predictions": {
+    "catboost_edge": {
+      "inference_path": "catboost_gpu_model",
+      "inference_rows_per_second": 4103753.940425119,
+      "inference_seconds": 0.01439023900002212,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/catboost_edge.npy",
+      "rows": 59054,
+      "sha256": "512d1615266f4a1f33514c7a75fcd742f671fcf3b7acdf320c5d8164861f749a"
+    },
+    "ft_transformer_edge": {
+      "inference_path": "torch_cuda",
+      "inference_rows_per_second": 231366.304061891,
+      "inference_seconds": 0.25524027900019064,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/ft_transformer_edge.npy",
+      "rows": 59054,
+      "sha256": "b112146677b035bd4c2e8df6d12660386f99344559a86df1345e36472a0a6e58"
+    },
+    "logistic_edge": {
+      "inference_path": "sklearn_cpu",
+      "inference_rows_per_second": 4013312.8302946645,
+      "inference_seconds": 0.014714526999796362,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/logistic_edge.npy",
+      "rows": 59054,
+      "sha256": "5f998f32c9892273b9ae3b8158c7a19eada1cc552662c0d9eb0874b0d5ac36fb"
+    },
+    "tabm_edge": {
+      "inference_path": "torch_cuda",
+      "inference_rows_per_second": 256190.23772375466,
+      "inference_seconds": 0.23050839300003645,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_edge.npy",
+      "rows": 59054,
+      "sha256": "87554bba3aedf15a3730f23cbe7c4b1822be0e8325e956c9e364c4f4cd8770a6"
+    },
+    "tabm_mini_edge": {
+      "inference_path": "torch_cuda",
+      "inference_rows_per_second": 1685910.6782382214,
+      "inference_seconds": 0.03502795300028083,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_mini_edge.npy",
+      "rows": 59054,
+      "sha256": "0706e1b25e10fdb879fff548c058ece4ef5e0a1327e3787e34c7665ee8622398"
+    },
+    "tabm_mini_edge_distilled": {
+      "inference_path": "torch_cuda",
+      "inference_rows_per_second": 3867731.1147609334,
+      "inference_seconds": 0.01526838299969313,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_mini_edge_distilled.npy",
+      "rows": 59054,
+      "sha256": "e64258705fa65b3bf904d7521148232d98649c117ac15917e2c44554ec55dd0a"
+    },
+    "tabm_mini_edge_plain": {
+      "inference_path": "torch_cuda",
+      "inference_rows_per_second": 3400753.9199773236,
+      "inference_seconds": 0.017364972999985184,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_mini_edge_plain.npy",
+      "rows": 59054,
+      "sha256": "e59c413fd24887348d8e4ee71b6e87fa1670431c46a178e979c8343517dd24c3"
+    },
+    "xgboost_edge": {
+      "inference_path": "xgboost_cuda_dmatrix",
+      "inference_rows_per_second": 547589.896022593,
+      "inference_seconds": 0.10784348000015598,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/xgboost_edge.npy",
+      "rows": 59054,
+      "sha256": "4971bef4c3b83411fc8092681df6aa160ca2206899bfb5096d8e8a1599a616ac"
+    }
+  },
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2",
+  "role": "LOCKED_FUTURE_V5"
+}

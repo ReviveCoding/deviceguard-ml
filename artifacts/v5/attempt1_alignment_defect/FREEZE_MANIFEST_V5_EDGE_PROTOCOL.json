@@ -1,0 +1,244 @@
+{
+  "apple_runtime": "BLOCKED_EXTERNAL",
+  "calibration": {
+    "anti_collapse_minimum_budget_utilization": 0.8,
+    "candidates": [
+      "none",
+      "platt",
+      "isotonic",
+      "beta",
+      "temperature_neural"
+    ],
+    "model_specific": true,
+    "selection": "chronological split within CALIBRATION; Brier then adaptive ECE"
+  },
+  "distillation": {
+    "architecture": {
+      "d_block": 128,
+      "dropout": 0.1,
+      "ensemble_members": 16,
+      "feature_count": 14,
+      "kind": "tabm-mini",
+      "n_blocks": 2
+    },
+    "batch_size": 4096,
+    "control": "same architecture, initialization, shuffle seed, FIT role, and steps",
+    "distillation_weight": 0.4,
+    "epochs": 12,
+    "optimizer": "AdamW(lr=0.002,weight_decay=0.0001)",
+    "primary_outcome": "average_precision_distilled_minus_plain",
+    "seed": 20260957,
+    "soft_target": "v4 FULL teacher probability after frozen v4 beta calibration",
+    "student": "tabm_mini_edge",
+    "student_inference_contract": "IEEE_EDGE_ONLY",
+    "teacher": "immutable v4 B2_XGBOOST_CUDA_IEEE_FULL",
+    "teacher_model_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B2_XGBOOST_CUDA_IEEE_FULL.ubj",
+    "teacher_model_sha256": "1014dadd544396db87b1702b0cf5b16b3eab9b1533dd340bd41f643ea09a34e8",
+    "teacher_policy_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B2_XGBOOST_CUDA_IEEE_FULL.policy.joblib",
+    "teacher_policy_sha256": "94c301372ae733dc450270d523a9744089e9b77a83f34083b335fe9c20cbeec6",
+    "temperature": 2.0
+  },
+  "feature_contract": {
+    "feature_count": 14,
+    "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+    "features": [
+      "TransactionAmt",
+      "ProductCD",
+      "card1",
+      "card2",
+      "card3",
+      "card4",
+      "card5",
+      "card6",
+      "addr1",
+      "addr2",
+      "dist1",
+      "dist2",
+      "P_emaildomain",
+      "R_emaildomain"
+    ],
+    "name": "IEEE_EDGE",
+    "privileged_features_allowed": false,
+    "same_for_all_controlled_models": true,
+    "source": "immutable v4 IEEE_EDGE contract",
+    "source_freeze_sha256": "eed5ba8ab4569d7aac888224ef86f41d084bea9d8f04fb0ada36dd521fe62dae"
+  },
+  "freeze": "A_V5_DATA_PROTOCOL_AND_DESIGN",
+  "friction_budgets": [
+    0.001,
+    0.0025,
+    0.005,
+    0.01,
+    0.02
+  ],
+  "frozen_at": "2026-09-07T19:12:19.122497+00:00",
+  "full_upper_bound": {
+    "aligned_v5_locked_rescore": true,
+    "comparison_semantics": "separate information-budget reference; not controlled ranking",
+    "model_and_policy_remain_immutable": true,
+    "retrain": false,
+    "source": "immutable v4 XGBoost IEEE_FULL result"
+  },
+  "gpu_policy": {
+    "cpu_substitution": false,
+    "max_heavy_gpu_jobs": 1,
+    "physical_gpus": 1
+  },
+  "locked_readout": "PROHIBITED_UNTIL_FREEZE_B",
+  "models": [
+    "logistic_edge",
+    "xgboost_edge",
+    "catboost_edge",
+    "tabm_edge",
+    "tabm_mini_edge",
+    "ft_transformer_edge",
+    "tabpfn3_edge"
+  ],
+  "preprocessing": {
+    "encoder_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v4/encoder.json",
+    "encoder_sha256": "91080a6795e66ce244bb3c0473b292b27186401082e45d9353e7125e80019243",
+    "fit_role_identity": "v5 FIT equals v4 FIT by frozen 50% chronological boundary",
+    "labels_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v4/labels.npy",
+    "labels_sha256": "09fc31959b4ea74cca98d8bc1cdc528482971c3c94c8460b81666966bdb35164",
+    "matrix_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v4/ieee_full_float32.npy",
+    "matrix_sha256": "85d4697ea20af247e3f9feec8e208acb15661f869946acd6ab9e34eb2fb79f7b",
+    "semantics": "v4 FIT-only medians and category maps",
+    "transaction_dt_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v4/transaction_dt.npy",
+    "transaction_dt_sha256": "3fc51209592f644d5e1d4636ef9f917f0b8f702c42b749873d5c0740dde4034a"
+  },
+  "preservation_audit_sha256": "b2f0aa974a6f8af3cec0f99baedba58b1bfd19ef20d2a8ba7541315f5b36fd2d",
+  "preservation_status": "PASS",
+  "primary_friction": 0.01,
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907",
+  "source_hashes": {
+    "ieee-fraud-detection.zip": {
+      "qualified": true,
+      "row_count_excluding_header": null,
+      "sha256": "4cc646da09d0a9b265983ffed775b1f9ee15af5266586df610e04d6adae0b829",
+      "size_bytes": 123856947
+    },
+    "sample_submission.csv": {
+      "qualified": true,
+      "row_count_excluding_header": 506691,
+      "scientific_role": "UNLABELED_NOT_USED_FOR_SCIENTIFIC_EVALUATION",
+      "sha256": "50d7e0d6fcfc6e498efc297001f252101512ccdcb34aefbde6db98f8242a3626",
+      "size_bytes": 6080314
+    },
+    "test_identity.csv": {
+      "qualified": true,
+      "row_count_excluding_header": 141907,
+      "scientific_role": "UNLABELED_NOT_USED_FOR_SCIENTIFIC_EVALUATION",
+      "sha256": "3e5978cb13ca5e72f52babc4349ae0125e14b87ca8bfabe952ab67bb4ff1e10b",
+      "size_bytes": 25797161
+    },
+    "test_transaction.csv": {
+      "qualified": true,
+      "row_count_excluding_header": 506691,
+      "scientific_role": "UNLABELED_NOT_USED_FOR_SCIENTIFIC_EVALUATION",
+      "sha256": "2a8e51f1d335a86025d2b7f45beb9b78d0ab1edd726ef531d8b71a8a0065c011",
+      "size_bytes": 613194934
+    },
+    "train_identity.csv": {
+      "qualified": true,
+      "row_count_excluding_header": 144233,
+      "sha256": "b63c725d8377be90a995268d97f347c17d456b95db45807adcf9f59cd603c37c",
+      "size_bytes": 26529680
+    },
+    "train_transaction.csv": {
+      "qualified": true,
+      "row_count_excluding_header": 590540,
+      "sha256": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642",
+      "size_bytes": 683351067
+    }
+  },
+  "source_manifest": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v4/IEEE_CIS_SOURCE_MANIFEST.json",
+  "source_manifest_sha256": "7a0bac6b3d3f216476a6fb3f368bdc7c95b15b56a08d0eed8f8c64dd0a114f51",
+  "statistics": {
+    "block_count": 24,
+    "comparisons": "all controlled pairs; leader-versus-runner-up governs decision",
+    "controlled_anchor": "xgboost_edge",
+    "interval": 0.95,
+    "method": "paired contiguous TransactionDT block bootstrap",
+    "primary_metrics": [
+      "average_precision",
+      "fraud_capture_at_matched_1pct_legitimate_friction",
+      "recall_at_1pct_fpr"
+    ],
+    "replicates": 1000,
+    "superiority_rule": "95% paired interval excludes zero"
+  },
+  "tabpfn": {
+    "checkpoint_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+    "commercial_deployability": false,
+    "ignore_pretraining_limits": false,
+    "maximum_samples": 1000000,
+    "qualification_sha256": "68887ebc2372f262a381534910329b93ea65c35598d650bee4828cce9b7b058e",
+    "role": "MODERN_FOUNDATION_MODEL_EXTERNAL_BASELINE",
+    "training_rows": 295270,
+    "training_sample_rule": "ALL_FIT_ROWS_CHRONOLOGICAL"
+  },
+  "temporal_protocol": {
+    "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+    "interpretation": "PRESPECIFIED_PREQUENTIAL_TEMPORAL_REANALYSIS; LOCKED_FUTURE_V5 is locked against v5 development but was historically exposed by v4 and is not a previously unseen holdout",
+    "outcome_independent_boundaries": true,
+    "role_boundaries": {
+      "CALIBRATION": 10437996,
+      "CANDIDATE_SELECTION": 13990904,
+      "FIT": 7306520,
+      "POLICY": 12192842,
+      "VALIDATION": 8745772
+    },
+    "role_index": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v5/ieee_cis_roles_v5.parquet",
+    "role_index_sha256": "5049fde4e1e4935a87e8f0d42f69adb2edc989897c6abf501a70de47f79eb00c",
+    "role_indices": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v5/role_indices.npz",
+    "role_indices_sha256": "9886bdde97e04ac2a3eddd65ca02a7082969274d690c38112359965553c49f7b",
+    "roles": {
+      "CALIBRATION": {
+        "fraud_prevalence_descriptive_only": 0.04318081755681241,
+        "row_count": 59054,
+        "transaction_dt_max": 10437996,
+        "transaction_dt_min": 8745798
+      },
+      "CANDIDATE_SELECTION": {
+        "fraud_prevalence_descriptive_only": 0.03134419345006265,
+        "row_count": 59054,
+        "transaction_dt_max": 13990904,
+        "transaction_dt_min": 12192900
+      },
+      "FIT": {
+        "fraud_prevalence_descriptive_only": 0.03350831442408643,
+        "row_count": 295270,
+        "transaction_dt_max": 7306520,
+        "transaction_dt_min": 86400
+      },
+      "LOCKED_FUTURE_V5": {
+        "fraud_prevalence_descriptive_only": 0.03747417617773563,
+        "row_count": 59054,
+        "transaction_dt_max": 15811131,
+        "transaction_dt_min": 13990941
+      },
+      "POLICY": {
+        "fraud_prevalence_descriptive_only": 0.034900260778270735,
+        "row_count": 59054,
+        "transaction_dt_max": 12192842,
+        "transaction_dt_min": 10438003
+      },
+      "VALIDATION": {
+        "fraud_prevalence_descriptive_only": 0.03545907135841772,
+        "row_count": 59054,
+        "transaction_dt_max": 8745772,
+        "transaction_dt_min": 7306535
+      }
+    },
+    "terminal_evaluation_slices": 8
+  },
+  "trial_ceilings": {
+    "catboost_edge": 8,
+    "ft_transformer_edge": 6,
+    "logistic_edge": 1,
+    "tabm_edge": 8,
+    "tabm_mini_edge": 8,
+    "tabpfn3_edge": "official_model_semantics_no_classical_search",
+    "xgboost_edge": 12
+  }
+}

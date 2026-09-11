@@ -1,0 +1,30 @@
+{
+  "prior_tags_moved": false,
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907",
+  "refs": {
+    "v1-open-core-locked": {
+      "actual": "ec05451be5d9b4b0aab8593aea494ca321fc0725",
+      "expected": "ec05451be5d9b4b0aab8593aea494ca321fc0725"
+    },
+    "v2-advanced-locked": {
+      "actual": "dab2cfd9bbf51106a4d1ccaa1357111218bec4ac",
+      "expected": "dab2cfd9bbf51106a4d1ccaa1357111218bec4ac"
+    },
+    "v3-external-closure-partial": {
+      "actual": "615668794324ef05bbbe71e5b21e9ed2abcde6f5",
+      "expected": "615668794324ef05bbbe71e5b21e9ed2abcde6f5"
+    },
+    "v4-authorized-external-validated": {
+      "actual": "19420f930a80ec9dc24f685ee0b83000c410a429",
+      "expected": "19420f930a80ec9dc24f685ee0b83000c410a429"
+    }
+  },
+  "status": "PASS",
+  "v4_external_decision": "CONFIRM_XGBOOST",
+  "v4_model_artifacts_verified": 7,
+  "v4_policy_bundles_verified": 7,
+  "v4_prediction_artifacts_verified": 7,
+  "v4_protected_diff": [],
+  "v4_source_files_verified": 6,
+  "verified_at": "2026-09-07T19:12:18.509908+00:00"
+}

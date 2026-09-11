@@ -1,0 +1,18 @@
+{
+  "classification": "STALE_PRIOR_ATTEMPT",
+  "reason": "Root aliases were byte-identical to attempt1_alignment_defect and predated the corrected r2 successor development run.",
+  "recovery_audit": "artifacts/v5/POWER_LOSS_RECOVERY_AUDIT.json",
+  "source_namespace": "root v5 artifact namespace",
+  "artifacts": {
+    "CANDIDATE_SELECTION_RESULTS.json": "b5b30ad3dbc0458a58e641652b3a9614014e0648860679bac2c4ecb459959924",
+    "CONTROLLED_EDGE_RESULTS.json": "c7e2cf640a6f3fe1ab3efb2481a77b70760f47eb4dfb8c31c29155f6d8835e09",
+    "FREEZE_MANIFEST_V5_EDGE_FINAL.json": "ede72f5f0081721f22c29c6fa2cd0ed09ebf06f48eb3411bc0b6560ed57e7979",
+    "NON_TABPFN_LOCKED_PREDICTIONS.json": "74f4b45ece8434492c304c95a82fc52b60cfa888edfa33f6bc3f139e3e2d75c8",
+    "POLICY_QUALIFICATION.json": "ce3588483c650a9bd09fc72dd24d49b7d8e4991342f252abd722c0d0558a9f74",
+    "TABPFN3_DEVELOPMENT.json": "0c32b6abcddacd43005fdd41b327d82d0a2a44628ea4788d718e41fdbc391464",
+    "TABPFN3_LOCKED_PREDICTION.json": "5dca9dcbc8a47f076b8b3a16c5b4aa23bcf2d0abbdb57af2bf5c809542e6058e"
+  },
+  "current_successor_protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2",
+  "historical_protocol_id": "deviceguard-v5-edge-controlled-external-20260907",
+  "scientific_use": "HISTORICAL_ONLY_NOT_CURRENT_V5_EVIDENCE"
+}

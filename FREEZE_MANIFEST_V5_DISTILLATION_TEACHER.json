@@ -1,0 +1,29 @@
+{
+  "freeze": "V5_DISTILLATION_TEACHER_BEFORE_STUDENT_TRAINING",
+  "frozen_at": "2026-09-07T21:10:59.336963+00:00",
+  "full_matrix_sha256": "11d400a08efb3ac7f1af6b626ea917cd04654bf94e90629762b71b4238971d97",
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2",
+  "student_training_started_before_freeze": false,
+  "teacher_contract": "IEEE_FULL",
+  "teacher_model_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/v5_distillation_teacher_xgboost_full.ubj",
+  "teacher_model_sha256": "4b277f6ba8ab30981493614d48267824e394271af051d083c9b8080030dabbcb",
+  "teacher_num_boost_round": 900,
+  "teacher_parameters": {
+    "colsample_bytree": 0.8,
+    "device": "cuda",
+    "eta": 0.06,
+    "eval_metric": "aucpr",
+    "max_bin": 256,
+    "max_depth": 10,
+    "min_child_weight": 8,
+    "objective": "binary:logistic",
+    "scale_pos_weight": 28.843339397614717,
+    "seed": 20260907,
+    "subsample": 0.9,
+    "tree_method": "hist"
+  },
+  "teacher_use": "DISTILLATION_ONLY_NOT_FULL_UPPER_BOUND",
+  "training_index_sha256": "7aeaa9fb9ea65207c93322c1b9266e871bd2fd84c591e45e4174e6b549e8a513",
+  "training_rows": 295270,
+  "validation_selection": false
+}

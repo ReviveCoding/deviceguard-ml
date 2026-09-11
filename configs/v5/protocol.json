@@ -1,0 +1,13 @@
+{
+  "branch": "v5-edge-controlled-external",
+  "freeze_a": "FREEZE_MANIFEST_V5_EDGE_PROTOCOL.json",
+  "freeze_b": "FREEZE_MANIFEST_V5_EDGE_FINAL.json",
+  "namespaces": [
+    "configs/v5",
+    "artifacts/v5",
+    "evidence/v5",
+    "reports/v5"
+  ],
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2",
+  "successor_of": "deviceguard-v5-edge-controlled-external-20260907"
+}

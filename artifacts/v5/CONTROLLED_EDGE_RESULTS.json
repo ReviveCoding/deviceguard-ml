@@ -1,0 +1,2085 @@
+{
+  "best_controlled_edge_decision": "INCONCLUSIVE_EDGE",
+  "best_controlled_edge_model": "catboost_edge",
+  "distillation": {
+    "decision": "INCONCLUSIVE_DISTILLATION",
+    "statistics": {
+      "average_precision_difference": {
+        "ci_high": 0.0034197317366937456,
+        "ci_low": -0.0012172492246477864,
+        "estimate": 0.0010894158938965226
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.0014358577266945663,
+        "ci_low": -0.006012956578582937,
+        "estimate": -0.002259376412110256
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.0042727383967162205,
+        "ci_low": -0.008044035804034802,
+        "estimate": -0.003163126976954353
+      },
+      "replicates": 1000
+    }
+  },
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+  "full_vs_edge_information_gap": {
+    "aligned_v5_locked_cohort": false,
+    "contract": "IEEE_FULL",
+    "descriptive_average_precision_gap_full_v4_minus_best_edge_v5": 0.38847622401809656,
+    "gap_interpretation": "descriptive information-budget and protocol gap; cohorts differ and no paired causal feature-ablation claim is made",
+    "matched_friction": {
+      "0.001": {
+        "fraud_capture": 0.32583682008368203,
+        "legitimate_friction": 0.0020493003103226183,
+        "review_count": 728,
+        "review_precision": 0.8557692307692307,
+        "review_rate": 0.013697341436339348,
+        "threshold": 0.6996437111828399
+      },
+      "0.0025": {
+        "fraud_capture": 0.4225941422594142,
+        "legitimate_friction": 0.003844877725081484,
+        "review_count": 1005,
+        "review_precision": 0.8039800995024876,
+        "review_rate": 0.018909104592748686,
+        "threshold": 0.44118099154790846
+      },
+      "0.005": {
+        "fraud_capture": 0.473326359832636,
+        "legitimate_friction": 0.006089349493530066,
+        "review_count": 1217,
+        "review_precision": 0.743631881676253,
+        "review_rate": 0.022897890835199157,
+        "threshold": 0.30928663191908545
+      },
+      "0.01": {
+        "fraud_capture": 0.5282426778242678,
+        "legitimate_friction": 0.011280910279680699,
+        "review_count": 1588,
+        "review_precision": 0.6360201511335013,
+        "review_rate": 0.029878266759487477,
+        "threshold": 0.20507090296943814
+      },
+      "0.02": {
+        "fraud_capture": 0.5836820083682008,
+        "legitimate_friction": 0.02035638308253801,
+        "review_count": 2159,
+        "review_precision": 0.5169059749884206,
+        "review_rate": 0.04062164857288002,
+        "threshold": 0.14133223748898496
+      }
+    },
+    "metrics": {
+      "adaptive_ece": 0.002258387723928576,
+      "average_precision": 0.579795263988482,
+      "brier": 0.0212530445086575,
+      "ece": 0.0036171542358123306,
+      "prevalence": 0.03597433629983631,
+      "recall_at_fpr_1pct": 0.5151673640167364,
+      "roc_auc": 0.9089949125170478,
+      "rows": 53149
+    },
+    "model": "immutable_v4_xgboost_full_reference",
+    "model_retrained": false,
+    "not_part_of_controlled_edge_ranking": true,
+    "prediction_sha256": "6aa24ed1aac65f009152277daebae93afbd4c8ca161ffc2e56999817e0a6ded0",
+    "source_protocol": "deviceguard-v4-authorized-external-20260907-r2",
+    "source_role": "LOCKED_FUTURE"
+  },
+  "leader_vs_runner_up": {
+    "average_precision_difference": {
+      "ci_high": 0.025244170278718146,
+      "ci_low": -0.003962872160250067,
+      "estimate": 0.010381798900484657
+    },
+    "leader": "catboost_edge",
+    "runner_up": "tabpfn3_edge"
+  },
+  "paired_statistics": {
+    "catboost_edge__minus__ft_transformer_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.03422616128852606,
+        "ci_low": 0.011432283152056051,
+        "estimate": 0.02275943551913151
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.02349202921250897,
+        "ci_low": -0.00968562379479638,
+        "estimate": 0.007230004518752831
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.02781591056478709,
+        "ci_low": -0.011090094105823324,
+        "estimate": 0.010393131495707184
+      },
+      "replicates": 1000
+    },
+    "catboost_edge__minus__tabm_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.03135792198521606,
+        "ci_low": 0.0036589975097662568,
+        "estimate": 0.01772773433137209
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.05504576307777662,
+        "ci_low": 0.012758074132510372,
+        "estimate": 0.03298689561680976
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.04426760852189799,
+        "ci_low": -0.011885095918762207,
+        "estimate": 0.014008133755083599
+      },
+      "replicates": 1000
+    },
+    "catboost_edge__minus__tabm_mini_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.029717048112199232,
+        "ci_low": 0.0013407960201000382,
+        "estimate": 0.015728158832273215
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.04835083044451993,
+        "ci_low": 0.008227342644102369,
+        "estimate": 0.027564392227745135
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.03641171181911205,
+        "ci_low": -0.020044635740475027,
+        "estimate": 0.010393131495707184
+      },
+      "replicates": 1000
+    },
+    "catboost_edge__minus__tabpfn3_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.025244170278718146,
+        "ci_low": -0.003962872160250067,
+        "estimate": 0.010381798900484657
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.03178373577544508,
+        "ci_low": 0.00364722835270235,
+        "estimate": 0.016719385449615903
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.02697589551522134,
+        "ci_low": -0.015540302034426249,
+        "estimate": 0.004518752824220512
+      },
+      "replicates": 1000
+    },
+    "ft_transformer_edge__minus__tabpfn3_edge": {
+      "average_precision_difference": {
+        "ci_high": -0.0009640608277908978,
+        "ci_low": -0.024747318587768352,
+        "estimate": -0.012377636618646853
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.03237849436187563,
+        "ci_low": -0.010734397453307199,
+        "estimate": 0.009489380930863073
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.019622501770722556,
+        "ci_low": -0.02334733959361273,
+        "estimate": -0.005874378671486671
+      },
+      "replicates": 1000
+    },
+    "logistic_edge__minus__catboost_edge": {
+      "average_precision_difference": {
+        "ci_high": -0.05151729366516382,
+        "ci_low": -0.09169979586189196,
+        "estimate": -0.07083222649948123
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": -0.06477338537076671,
+        "ci_low": -0.1069749030216687,
+        "estimate": -0.08495255309534568
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": -0.04554637211119053,
+        "ci_low": -0.10030146239828579,
+        "estimate": -0.06868504292815183
+      },
+      "replicates": 1000
+    },
+    "logistic_edge__minus__ft_transformer_edge": {
+      "average_precision_difference": {
+        "ci_high": -0.0321002282962324,
+        "ci_low": -0.06594404744400055,
+        "estimate": -0.04807279098034972
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": -0.04835871828185902,
+        "ci_low": -0.10962448087601688,
+        "estimate": -0.07772254857659285
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": -0.030368938361772783,
+        "ci_low": -0.09492542092036234,
+        "estimate": -0.05829191143244465
+      },
+      "replicates": 1000
+    },
+    "logistic_edge__minus__tabm_edge": {
+      "average_precision_difference": {
+        "ci_high": -0.03725276928945951,
+        "ci_low": -0.07016874352561163,
+        "estimate": -0.05310449216810914
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": -0.032409360973716425,
+        "ci_low": -0.07387158950221802,
+        "estimate": -0.05196565747853592
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": -0.03290344570813266,
+        "ci_low": -0.07829629170796168,
+        "estimate": -0.054676909173068236
+      },
+      "replicates": 1000
+    },
+    "logistic_edge__minus__tabm_mini_edge": {
+      "average_precision_difference": {
+        "ci_high": -0.03903426015037029,
+        "ci_low": -0.07190135164562346,
+        "estimate": -0.05510406766720802
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": -0.03716452648475121,
+        "ci_low": -0.07970298176712945,
+        "estimate": -0.05738816086760054
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": -0.040068562543458135,
+        "ci_low": -0.08641830306154664,
+        "estimate": -0.05829191143244465
+      },
+      "replicates": 1000
+    },
+    "logistic_edge__minus__tabpfn3_edge": {
+      "average_precision_difference": {
+        "ci_high": -0.045369564213930735,
+        "ci_low": -0.07552578925728959,
+        "estimate": -0.060450427598996576
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": -0.05138495871666287,
+        "ci_low": -0.08610922176898946,
+        "estimate": -0.06823316764572977
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": -0.0448441279116218,
+        "ci_low": -0.08661965416694974,
+        "estimate": -0.06416629010393132
+      },
+      "replicates": 1000
+    },
+    "logistic_edge__minus__xgboost_edge": {
+      "average_precision_difference": {
+        "ci_high": -0.033626274217371084,
+        "ci_low": -0.07392237085937414,
+        "estimate": -0.051934107945026925
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": -0.04950095118682175,
+        "ci_low": -0.09948990165588541,
+        "estimate": -0.07320379575237235
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": -0.035583173600132564,
+        "ci_low": -0.088879454316864,
+        "estimate": -0.0596475372797108
+      },
+      "replicates": 1000
+    },
+    "tabm_edge__minus__ft_transformer_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.020334987210441375,
+        "ci_low": -0.008855433856102553,
+        "estimate": 0.005031701187759419
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": -0.004469397578152712,
+        "ci_low": -0.049074457399163295,
+        "estimate": -0.025756891098056928
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.01988345619537218,
+        "ci_low": -0.03232323706492451,
+        "estimate": -0.0036150022593764153
+      },
+      "replicates": 1000
+    },
+    "tabm_edge__minus__tabm_mini_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.002206828997343262,
+        "ci_low": -0.006263849877623191,
+        "estimate": -0.0019995754990988768
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.001640547548234582,
+        "ci_low": -0.012796230191392956,
+        "estimate": -0.005422503389064623
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.001730369707195567,
+        "ci_low": -0.01825282283633685,
+        "estimate": -0.0036150022593764153
+      },
+      "replicates": 1000
+    },
+    "tabm_edge__minus__tabpfn3_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.006610796510686925,
+        "ci_low": -0.020649252265248837,
+        "estimate": -0.007345935430887435
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.0029711587390904848,
+        "ci_low": -0.03637811848389158,
+        "estimate": -0.016267510167193855
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.011480977298701225,
+        "ci_low": -0.030703279215738472,
+        "estimate": -0.009489380930863087
+      },
+      "replicates": 1000
+    },
+    "tabm_mini_edge__minus__ft_transformer_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.0225783119418745,
+        "ci_low": -0.006707712489774768,
+        "estimate": 0.007031276686858295
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.0004500380142813093,
+        "ci_low": -0.043098858315357494,
+        "estimate": -0.020334387708992305
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.028105217494826865,
+        "ci_low": -0.02412367975323263,
+        "estimate": 0.0
+      },
+      "replicates": 1000
+    },
+    "tabm_mini_edge__minus__tabpfn3_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.006975822191220543,
+        "ci_low": -0.017300481812814714,
+        "estimate": -0.005346359931788558
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.00854924242424242,
+        "ci_low": -0.029832070196416316,
+        "estimate": -0.010845006778129232
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.01916925481754817,
+        "ci_low": -0.022698204825117124,
+        "estimate": -0.005874378671486671
+      },
+      "replicates": 1000
+    },
+    "xgboost_edge__minus__catboost_edge": {
+      "average_precision_difference": {
+        "ci_high": -0.003567943808267841,
+        "ci_low": -0.03416449484811623,
+        "estimate": -0.018898118554454307
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.003708797453966804,
+        "ci_low": -0.02673050612585251,
+        "estimate": -0.011748757342973329
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.008947482112938747,
+        "ci_low": -0.03000649398326745,
+        "estimate": -0.009037505648441038
+      },
+      "replicates": 1000
+    },
+    "xgboost_edge__minus__ft_transformer_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.021827139569747276,
+        "ci_low": -0.011756324443399564,
+        "estimate": 0.0038613169646772028
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.017537281325526437,
+        "ci_low": -0.026866803251068185,
+        "estimate": -0.004518752824220498
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.023138598547845453,
+        "ci_low": -0.02417270575765088,
+        "estimate": 0.0013556258472661453
+      },
+      "replicates": 1000
+    },
+    "xgboost_edge__minus__tabm_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.019155274861275735,
+        "ci_low": -0.018860020074778803,
+        "estimate": -0.001170384223082216
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.04462883446636987,
+        "ci_low": -0.002830126273391449,
+        "estimate": 0.02123813827383643
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.03167363282560221,
+        "ci_low": -0.02112466328536412,
+        "estimate": 0.004970628106642561
+      },
+      "replicates": 1000
+    },
+    "xgboost_edge__minus__tabm_mini_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.01611790278236647,
+        "ci_low": -0.02056301960773191,
+        "estimate": -0.0031699597221810927
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.038601586316669816,
+        "ci_low": -0.005853073236656571,
+        "estimate": 0.015815634884771806
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.023780278262075835,
+        "ci_low": -0.028702461082248974,
+        "estimate": 0.0013556258472661453
+      },
+      "replicates": 1000
+    },
+    "xgboost_edge__minus__tabpfn3_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.0076268847311737244,
+        "ci_low": -0.022663746374065895,
+        "estimate": -0.00851631965396965
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.022581739891986558,
+        "ci_low": -0.012182881993093688,
+        "estimate": 0.0049706281066425745
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.01629955571340032,
+        "ci_low": -0.023572236812695588,
+        "estimate": -0.004518752824220526
+      },
+      "replicates": 1000
+    }
+  },
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2",
+  "ranking_by_average_precision": [
+    "catboost_edge",
+    "tabpfn3_edge",
+    "tabm_mini_edge",
+    "tabm_edge",
+    "xgboost_edge",
+    "ft_transformer_edge",
+    "logistic_edge"
+  ],
+  "read_at": "2026-09-10T23:52:00.936969+00:00",
+  "results": {
+    "catboost_edge": {
+      "calibrator": "platt",
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "matched_friction": {
+        "0.001": {
+          "fraud_capture": 0.02349751468594668,
+          "legitimate_friction": 0.0010203902112911455,
+          "review_count": 110,
+          "review_precision": 0.4727272727272727,
+          "review_rate": 0.0018627019338232804,
+          "threshold": 0.37330126031737787
+        },
+        "0.0025": {
+          "fraud_capture": 0.043831902394939,
+          "legitimate_friction": 0.0023750461814535284,
+          "review_count": 232,
+          "review_precision": 0.41810344827586204,
+          "review_rate": 0.003928607714972737,
+          "threshold": 0.3252218925758791
+        },
+        "0.005": {
+          "fraud_capture": 0.08450067781292363,
+          "legitimate_friction": 0.005189915729842895,
+          "review_count": 482,
+          "review_precision": 0.3879668049792531,
+          "review_rate": 0.008162021200934738,
+          "threshold": 0.28436667221188733
+        },
+        "0.01": {
+          "fraud_capture": 0.13556258472661545,
+          "legitimate_friction": 0.01037983145968579,
+          "review_count": 890,
+          "review_precision": 0.33707865168539325,
+          "review_rate": 0.015070952010024723,
+          "threshold": 0.24142132557098628
+        },
+        "0.02": {
+          "fraud_capture": 0.2141888838680524,
+          "legitimate_friction": 0.01926426347178973,
+          "review_count": 1569,
+          "review_precision": 0.30210325047801145,
+          "review_rate": 0.026568903037897516,
+          "threshold": 0.1868145281835654
+        }
+      },
+      "metrics": {
+        "adaptive_ece": 0.009919027319622395,
+        "average_precision": 0.19131903997038543,
+        "brier": 0.03308401110863393,
+        "ece": 0.0036466845463583777,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.13014008133755084,
+        "roc_auc": 0.7575350765793099,
+        "rows": 59054
+      },
+      "model": "catboost_edge",
+      "prediction_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/catboost_edge.npz",
+      "prediction_role": "LOCKED_FUTURE_V5",
+      "prediction_sha256": "b4d6f7961bc8214d03be06771e096528276ebf474cab618caaccf079a05980b4",
+      "temporal_slices": [
+        {
+          "adaptive_ece": 0.010352802936880168,
+          "average_precision": 0.21915739754294303,
+          "brier": 0.03367267256599357,
+          "ece": 0.006947957328662249,
+          "prevalence": 0.03887835274993227,
+          "recall_at_fpr_1pct": 0.11498257839721254,
+          "roc_auc": 0.7970954173449919,
+          "rows": 7382,
+          "slice": 0,
+          "transaction_dt_max": 14219413,
+          "transaction_dt_min": 13990941
+        },
+        {
+          "adaptive_ece": 0.013543174890782904,
+          "average_precision": 0.12784825406816308,
+          "brier": 0.024395567329965666,
+          "ece": 0.01047881845322925,
+          "prevalence": 0.02614467623950149,
+          "recall_at_fpr_1pct": 0.09844559585492228,
+          "roc_auc": 0.7701670009665026,
+          "rows": 7382,
+          "slice": 1,
+          "transaction_dt_max": 14417365,
+          "transaction_dt_min": 14219456
+        },
+        {
+          "adaptive_ece": 0.010952013005500362,
+          "average_precision": 0.17814748141347347,
+          "brier": 0.03552505133907293,
+          "ece": 0.003848563104310191,
+          "prevalence": 0.03982660525602818,
+          "recall_at_fpr_1pct": 0.11904761904761904,
+          "roc_auc": 0.7367803780654474,
+          "rows": 7382,
+          "slice": 2,
+          "transaction_dt_max": 14643579,
+          "transaction_dt_min": 14417374
+        },
+        {
+          "adaptive_ece": 0.01625933457494185,
+          "average_precision": 0.2571782783749915,
+          "brier": 0.031234791818803877,
+          "ece": 0.0084697413967463,
+          "prevalence": 0.03657545380655649,
+          "recall_at_fpr_1pct": 0.2222222222222222,
+          "roc_auc": 0.7735645023538724,
+          "rows": 7382,
+          "slice": 3,
+          "transaction_dt_max": 14857875,
+          "transaction_dt_min": 14643649
+        },
+        {
+          "adaptive_ece": 0.01785516729657821,
+          "average_precision": 0.27501798309675296,
+          "brier": 0.030430412480702215,
+          "ece": 0.012500633383114692,
+          "prevalence": 0.03616905987537253,
+          "recall_at_fpr_1pct": 0.15730337078651685,
+          "roc_auc": 0.8153605428211222,
+          "rows": 7382,
+          "slice": 4,
+          "transaction_dt_max": 15085916,
+          "transaction_dt_min": 14857889
+        },
+        {
+          "adaptive_ece": 0.018435455006118238,
+          "average_precision": 0.2275870706322925,
+          "brier": 0.03523364157004026,
+          "ece": 0.006340226250663986,
+          "prevalence": 0.0406393931183961,
+          "recall_at_fpr_1pct": 0.15,
+          "roc_auc": 0.7476059022874895,
+          "rows": 7382,
+          "slice": 5,
+          "transaction_dt_max": 15292005,
+          "transaction_dt_min": 15085930
+        },
+        {
+          "adaptive_ece": 0.012344713234150964,
+          "average_precision": 0.1353882149689144,
+          "brier": 0.036603887942127815,
+          "ece": 0.0070622744236947975,
+          "prevalence": 0.03969651808698008,
+          "recall_at_fpr_1pct": 0.09215017064846416,
+          "roc_auc": 0.7001753672986695,
+          "rows": 7381,
+          "slice": 6,
+          "transaction_dt_max": 15599778,
+          "transaction_dt_min": 15292023
+        },
+        {
+          "adaptive_ece": 0.008916514214640337,
+          "average_precision": 0.17231065534821915,
+          "brier": 0.037577149302590984,
+          "ece": 0.007120270026960607,
+          "prevalence": 0.04186424603712234,
+          "recall_at_fpr_1pct": 0.1262135922330097,
+          "roc_auc": 0.7331515690667605,
+          "rows": 7381,
+          "slice": 7,
+          "transaction_dt_max": 15811131,
+          "transaction_dt_min": 15599791
+        }
+      ]
+    },
+    "ft_transformer_edge": {
+      "calibrator": "beta",
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "matched_friction": {
+        "0.001": {
+          "fraud_capture": 0.009489380930863081,
+          "legitimate_friction": 0.0010555760806460126,
+          "review_count": 81,
+          "review_precision": 0.25925925925925924,
+          "review_rate": 0.0013716259694516882,
+          "threshold": 0.3659906690134014
+        },
+        "0.0025": {
+          "fraud_capture": 0.03434252146407592,
+          "legitimate_friction": 0.002550975528227864,
+          "review_count": 221,
+          "review_precision": 0.3438914027149321,
+          "review_rate": 0.003742337521590409,
+          "threshold": 0.34109147500445636
+        },
+        "0.005": {
+          "fraud_capture": 0.061455038409399004,
+          "legitimate_friction": 0.004890835840326525,
+          "review_count": 414,
+          "review_precision": 0.3285024154589372,
+          "review_rate": 0.007010532732753073,
+          "threshold": 0.31390163037748114
+        },
+        "0.01": {
+          "fraud_capture": 0.12833258020786262,
+          "legitimate_friction": 0.01018630917823402,
+          "review_count": 863,
+          "review_precision": 0.3290845886442642,
+          "review_rate": 0.014613743353540827,
+          "threshold": 0.27637625523773585
+        },
+        "0.02": {
+          "fraud_capture": 0.20289200180750114,
+          "legitimate_friction": 0.019950387924209636,
+          "review_count": 1583,
+          "review_precision": 0.28363866077068856,
+          "review_rate": 0.02680597419311139,
+          "threshold": 0.2158636346548753
+        }
+      },
+      "metrics": {
+        "adaptive_ece": 0.005096089298714002,
+        "average_precision": 0.16855960445125392,
+        "brier": 0.033463186326952124,
+        "ece": 0.0037055001161663964,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.11974694984184366,
+        "roc_auc": 0.7570255611826182,
+        "rows": 59054
+      },
+      "model": "ft_transformer_edge",
+      "prediction_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/ft_transformer_edge.npz",
+      "prediction_role": "LOCKED_FUTURE_V5",
+      "prediction_sha256": "977dc175854ff517229611b6ae8d4d8ff546f5f909a7ec06c36ab1dc75c11c63",
+      "temporal_slices": [
+        {
+          "adaptive_ece": 0.0104167763091308,
+          "average_precision": 0.2147739703570918,
+          "brier": 0.03394491692698927,
+          "ece": 0.009438531978871244,
+          "prevalence": 0.03887835274993227,
+          "recall_at_fpr_1pct": 0.15331010452961671,
+          "roc_auc": 0.7763483633024189,
+          "rows": 7382,
+          "slice": 0,
+          "transaction_dt_max": 14219413,
+          "transaction_dt_min": 13990941
+        },
+        {
+          "adaptive_ece": 0.013307759839362415,
+          "average_precision": 0.1073096110124934,
+          "brier": 0.0248043382112348,
+          "ece": 0.012709078385870393,
+          "prevalence": 0.02614467623950149,
+          "recall_at_fpr_1pct": 0.09326424870466321,
+          "roc_auc": 0.7651669180822456,
+          "rows": 7382,
+          "slice": 1,
+          "transaction_dt_max": 14417365,
+          "transaction_dt_min": 14219456
+        },
+        {
+          "adaptive_ece": 0.010261020383425024,
+          "average_precision": 0.1594307804776917,
+          "brier": 0.03577350899843074,
+          "ece": 0.003239399260555434,
+          "prevalence": 0.03982660525602818,
+          "recall_at_fpr_1pct": 0.09523809523809523,
+          "roc_auc": 0.7267732854993013,
+          "rows": 7382,
+          "slice": 2,
+          "transaction_dt_max": 14643579,
+          "transaction_dt_min": 14417374
+        },
+        {
+          "adaptive_ece": 0.010697865378142414,
+          "average_precision": 0.21038922355414028,
+          "brier": 0.03194741757868152,
+          "ece": 0.009884202355426575,
+          "prevalence": 0.03657545380655649,
+          "recall_at_fpr_1pct": 0.2074074074074074,
+          "roc_auc": 0.7566692184310295,
+          "rows": 7382,
+          "slice": 3,
+          "transaction_dt_max": 14857875,
+          "transaction_dt_min": 14643649
+        },
+        {
+          "adaptive_ece": 0.013300815975999669,
+          "average_precision": 0.21931865907486692,
+          "brier": 0.031126138278744962,
+          "ece": 0.01251505078553817,
+          "prevalence": 0.03616905987537253,
+          "recall_at_fpr_1pct": 0.11235955056179775,
+          "roc_auc": 0.8026096157034909,
+          "rows": 7382,
+          "slice": 4,
+          "transaction_dt_max": 15085916,
+          "transaction_dt_min": 14857889
+        },
+        {
+          "adaptive_ece": 0.012454166017280676,
+          "average_precision": 0.1931952172917869,
+          "brier": 0.035676137298167224,
+          "ece": 0.005109791080347396,
+          "prevalence": 0.0406393931183961,
+          "recall_at_fpr_1pct": 0.16333333333333333,
+          "roc_auc": 0.7281269415419374,
+          "rows": 7382,
+          "slice": 5,
+          "transaction_dt_max": 15292005,
+          "transaction_dt_min": 15085930
+        },
+        {
+          "adaptive_ece": 0.007816512107559452,
+          "average_precision": 0.13036007633784338,
+          "brier": 0.03655150102535028,
+          "ece": 0.0062261111533499615,
+          "prevalence": 0.03969651808698008,
+          "recall_at_fpr_1pct": 0.05802047781569966,
+          "roc_auc": 0.7572070566799436,
+          "rows": 7381,
+          "slice": 6,
+          "transaction_dt_max": 15599778,
+          "transaction_dt_min": 15292023
+        },
+        {
+          "adaptive_ece": 0.008824907306853775,
+          "average_precision": 0.15493499253511478,
+          "brier": 0.037882549322902276,
+          "ece": 0.00814295472990603,
+          "prevalence": 0.04186424603712234,
+          "recall_at_fpr_1pct": 0.05825242718446602,
+          "roc_auc": 0.7579826179911846,
+          "rows": 7381,
+          "slice": 7,
+          "transaction_dt_max": 15811131,
+          "transaction_dt_min": 15599791
+        }
+      ]
+    },
+    "logistic_edge": {
+      "calibrator": "beta",
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "matched_friction": {
+        "0.001": {
+          "fraud_capture": 0.0018075011296882061,
+          "legitimate_friction": 0.0010731690153234462,
+          "review_count": 65,
+          "review_precision": 0.06153846153846154,
+          "review_rate": 0.0011006875063501202,
+          "threshold": 0.15895587417187923
+        },
+        "0.0025": {
+          "fraud_capture": 0.0063262539539087215,
+          "legitimate_friction": 0.0020583733572597245,
+          "review_count": 131,
+          "review_precision": 0.10687022900763359,
+          "review_rate": 0.0022183086666440885,
+          "threshold": 0.15788673940139206
+        },
+        "0.005": {
+          "fraud_capture": 0.022141888838680523,
+          "legitimate_friction": 0.004538977146777854,
+          "review_count": 307,
+          "review_precision": 0.15960912052117263,
+          "review_rate": 0.005198631760761337,
+          "threshold": 0.1562261067438955
+        },
+        "0.01": {
+          "fraud_capture": 0.05061003163126977,
+          "legitimate_friction": 0.009077954293555708,
+          "review_count": 628,
+          "review_precision": 0.17834394904458598,
+          "review_rate": 0.010634334676736546,
+          "threshold": 0.1533522323057008
+        },
+        "0.02": {
+          "fraud_capture": 0.11793944871215545,
+          "legitimate_friction": 0.01778645695888531,
+          "review_count": 1272,
+          "review_precision": 0.20518867924528303,
+          "review_rate": 0.02153960781657466,
+          "threshold": 0.14937876493821137
+        }
+      },
+      "metrics": {
+        "adaptive_ece": 0.008206747149567732,
+        "average_precision": 0.1204868134709042,
+        "brier": 0.03450672962349727,
+        "ece": 0.005711744930974728,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.061455038409399004,
+        "roc_auc": 0.7396777311439137,
+        "rows": 59054
+      },
+      "model": "logistic_edge",
+      "prediction_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/logistic_edge.npz",
+      "prediction_role": "LOCKED_FUTURE_V5",
+      "prediction_sha256": "05b68ed08a586ab5f4589b387a443f3cb1b6bf9a73cbdebc6c341f554fc2dc06",
+      "temporal_slices": [
+        {
+          "adaptive_ece": 0.014853988245003858,
+          "average_precision": 0.1303814664209944,
+          "brier": 0.035610053613730056,
+          "ece": 0.010624027232699847,
+          "prevalence": 0.03887835274993227,
+          "recall_at_fpr_1pct": 0.07317073170731707,
+          "roc_auc": 0.7500379371054356,
+          "rows": 7382,
+          "slice": 0,
+          "transaction_dt_max": 14219413,
+          "transaction_dt_min": 13990941
+        },
+        {
+          "adaptive_ece": 0.021227130277437396,
+          "average_precision": 0.0726751154790334,
+          "brier": 0.02542347532160893,
+          "ece": 0.017526489862226952,
+          "prevalence": 0.02614467623950149,
+          "recall_at_fpr_1pct": 0.04145077720207254,
+          "roc_auc": 0.7430094336698915,
+          "rows": 7382,
+          "slice": 1,
+          "transaction_dt_max": 14417365,
+          "transaction_dt_min": 14219456
+        },
+        {
+          "adaptive_ece": 0.010119769097032643,
+          "average_precision": 0.10874168055519484,
+          "brier": 0.03705788673907668,
+          "ece": 0.005677629284118387,
+          "prevalence": 0.03982660525602818,
+          "recall_at_fpr_1pct": 0.04081632653061224,
+          "roc_auc": 0.7183245899940112,
+          "rows": 7382,
+          "slice": 2,
+          "transaction_dt_max": 14643579,
+          "transaction_dt_min": 14417374
+        },
+        {
+          "adaptive_ece": 0.014076352293660686,
+          "average_precision": 0.11909858024685975,
+          "brier": 0.03415878117514302,
+          "ece": 0.008895246997003042,
+          "prevalence": 0.03657545380655649,
+          "recall_at_fpr_1pct": 0.07407407407407407,
+          "roc_auc": 0.708777809023872,
+          "rows": 7382,
+          "slice": 3,
+          "transaction_dt_max": 14857875,
+          "transaction_dt_min": 14643649
+        },
+        {
+          "adaptive_ece": 0.016384791685105454,
+          "average_precision": 0.16611134101648428,
+          "brier": 0.032640633125324205,
+          "ece": 0.011195977235546696,
+          "prevalence": 0.03616905987537253,
+          "recall_at_fpr_1pct": 0.0749063670411985,
+          "roc_auc": 0.7777762863181389,
+          "rows": 7382,
+          "slice": 4,
+          "transaction_dt_max": 15085916,
+          "transaction_dt_min": 14857889
+        },
+        {
+          "adaptive_ece": 0.014793306429978448,
+          "average_precision": 0.16772268569020662,
+          "brier": 0.03636249294674075,
+          "ece": 0.00879944027745596,
+          "prevalence": 0.0406393931183961,
+          "recall_at_fpr_1pct": 0.08333333333333333,
+          "roc_auc": 0.744252800527158,
+          "rows": 7382,
+          "slice": 5,
+          "transaction_dt_max": 15292005,
+          "transaction_dt_min": 15085930
+        },
+        {
+          "adaptive_ece": 0.011831943056646354,
+          "average_precision": 0.11669674473181244,
+          "brier": 0.036553137511163354,
+          "ece": 0.005954370153483211,
+          "prevalence": 0.03969651808698008,
+          "recall_at_fpr_1pct": 0.05802047781569966,
+          "roc_auc": 0.7567130235980247,
+          "rows": 7381,
+          "slice": 6,
+          "transaction_dt_max": 15599778,
+          "transaction_dt_min": 15292023
+        },
+        {
+          "adaptive_ece": 0.009381952724429286,
+          "average_precision": 0.1328138176354013,
+          "brier": 0.03824816060272123,
+          "ece": 0.004387922833197274,
+          "prevalence": 0.04186424603712234,
+          "recall_at_fpr_1pct": 0.05825242718446602,
+          "roc_auc": 0.7391218296504563,
+          "rows": 7381,
+          "slice": 7,
+          "transaction_dt_max": 15811131,
+          "transaction_dt_min": 15599791
+        }
+      ]
+    },
+    "tabm_edge": {
+      "calibrator": "beta",
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "matched_friction": {
+        "0.001": {
+          "fraud_capture": 0.019430637144148215,
+          "legitimate_friction": 0.0011083548846783132,
+          "review_count": 106,
+          "review_precision": 0.4056603773584906,
+          "review_rate": 0.0017949673180478883,
+          "threshold": 0.33994317779282207
+        },
+        "0.0025": {
+          "fraud_capture": 0.03298689561680976,
+          "legitimate_friction": 0.001970408683872557,
+          "review_count": 185,
+          "review_precision": 0.3945945945945946,
+          "review_rate": 0.0031327259796118806,
+          "threshold": 0.3038798828638292
+        },
+        "0.005": {
+          "fraud_capture": 0.0605512878445549,
+          "legitimate_friction": 0.003888038563712813,
+          "review_count": 355,
+          "review_precision": 0.37746478873239436,
+          "review_rate": 0.006011447150066042,
+          "threshold": 0.2727779864172575
+        },
+        "0.01": {
+          "fraud_capture": 0.10257568910980569,
+          "legitimate_friction": 0.008268679298393766,
+          "review_count": 697,
+          "review_precision": 0.32568149210903874,
+          "review_rate": 0.01180275679886206,
+          "threshold": 0.2455642412033841
+        },
+        "0.02": {
+          "fraud_capture": 0.18978761861726162,
+          "legitimate_friction": 0.016801252616949033,
+          "review_count": 1375,
+          "review_precision": 0.3054545454545455,
+          "review_rate": 0.023283774172791004,
+          "threshold": 0.201907860403053
+        }
+      },
+      "metrics": {
+        "adaptive_ece": 0.007693934618407372,
+        "average_precision": 0.17359130563901334,
+        "brier": 0.03341451065652655,
+        "ece": 0.0049740378277445384,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.11613194758246724,
+        "roc_auc": 0.764366863073935,
+        "rows": 59054
+      },
+      "model": "tabm_edge",
+      "prediction_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_edge.npz",
+      "prediction_role": "LOCKED_FUTURE_V5",
+      "prediction_sha256": "c9262f6fb9db8736d6d28c359ca959e69ad83154e235f832b566158fefbda316",
+      "temporal_slices": [
+        {
+          "adaptive_ece": 0.011230227500433874,
+          "average_precision": 0.19816428167244815,
+          "brier": 0.03424621038396854,
+          "ece": 0.010076606283465251,
+          "prevalence": 0.03887835274993227,
+          "recall_at_fpr_1pct": 0.12195121951219512,
+          "roc_auc": 0.7811296663253555,
+          "rows": 7382,
+          "slice": 0,
+          "transaction_dt_max": 14219413,
+          "transaction_dt_min": 13990941
+        },
+        {
+          "adaptive_ece": 0.013952281287581272,
+          "average_precision": 0.09169434108921426,
+          "brier": 0.025046153363995866,
+          "ece": 0.013121587443518904,
+          "prevalence": 0.02614467623950149,
+          "recall_at_fpr_1pct": 0.08808290155440414,
+          "roc_auc": 0.7648721384210333,
+          "rows": 7382,
+          "slice": 1,
+          "transaction_dt_max": 14417365,
+          "transaction_dt_min": 14219456
+        },
+        {
+          "adaptive_ece": 0.011186248726116448,
+          "average_precision": 0.1523367711172552,
+          "brier": 0.03606958237295061,
+          "ece": 0.009214850207574557,
+          "prevalence": 0.03982660525602818,
+          "recall_at_fpr_1pct": 0.08503401360544217,
+          "roc_auc": 0.7321848462861442,
+          "rows": 7382,
+          "slice": 2,
+          "transaction_dt_max": 14643579,
+          "transaction_dt_min": 14417374
+        },
+        {
+          "adaptive_ece": 0.01350116215391595,
+          "average_precision": 0.22457545229967787,
+          "brier": 0.03199617136670725,
+          "ece": 0.011367604709576496,
+          "prevalence": 0.03657545380655649,
+          "recall_at_fpr_1pct": 0.1814814814814815,
+          "roc_auc": 0.7593147210765321,
+          "rows": 7382,
+          "slice": 3,
+          "transaction_dt_max": 14857875,
+          "transaction_dt_min": 14643649
+        },
+        {
+          "adaptive_ece": 0.01748641186758423,
+          "average_precision": 0.26177120427160466,
+          "brier": 0.030823651337332707,
+          "ece": 0.012046256144491866,
+          "prevalence": 0.03616905987537253,
+          "recall_at_fpr_1pct": 0.1797752808988764,
+          "roc_auc": 0.8174108611600222,
+          "rows": 7382,
+          "slice": 4,
+          "transaction_dt_max": 15085916,
+          "transaction_dt_min": 14857889
+        },
+        {
+          "adaptive_ece": 0.011873364475991816,
+          "average_precision": 0.24234359768986027,
+          "brier": 0.03512095437827757,
+          "ece": 0.006155072078526808,
+          "prevalence": 0.0406393931183961,
+          "recall_at_fpr_1pct": 0.2,
+          "roc_auc": 0.7574555210392544,
+          "rows": 7382,
+          "slice": 5,
+          "transaction_dt_max": 15292005,
+          "transaction_dt_min": 15085930
+        },
+        {
+          "adaptive_ece": 0.010979838386434392,
+          "average_precision": 0.12920251211496095,
+          "brier": 0.03649486766494084,
+          "ece": 0.007780310271690191,
+          "prevalence": 0.03969651808698008,
+          "recall_at_fpr_1pct": 0.05802047781569966,
+          "roc_auc": 0.7551086198661008,
+          "rows": 7381,
+          "slice": 6,
+          "transaction_dt_max": 15599778,
+          "transaction_dt_min": 15292023
+        },
+        {
+          "adaptive_ece": 0.008865516512462104,
+          "average_precision": 0.16574446498375306,
+          "brier": 0.03751946774005253,
+          "ece": 0.0054086727345065855,
+          "prevalence": 0.04186424603712234,
+          "recall_at_fpr_1pct": 0.06472491909385113,
+          "roc_auc": 0.7634572826516716,
+          "rows": 7381,
+          "slice": 7,
+          "transaction_dt_max": 15811131,
+          "transaction_dt_min": 15599791
+        }
+      ]
+    },
+    "tabm_mini_edge": {
+      "calibrator": "beta",
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "matched_friction": {
+        "0.001": {
+          "fraud_capture": 0.019882512426570267,
+          "legitimate_friction": 0.0011787266233880473,
+          "review_count": 111,
+          "review_precision": 0.3963963963963964,
+          "review_rate": 0.0018796355877671283,
+          "threshold": 0.34685974377981504
+        },
+        "0.0025": {
+          "fraud_capture": 0.033438770899231814,
+          "legitimate_friction": 0.0019880016185499904,
+          "review_count": 187,
+          "review_precision": 0.39572192513368987,
+          "review_rate": 0.0031665932874995768,
+          "threshold": 0.31037290796968847
+        },
+        "0.005": {
+          "fraud_capture": 0.06687754179846363,
+          "legitimate_friction": 0.00422230432258405,
+          "review_count": 388,
+          "review_precision": 0.38144329896907214,
+          "review_rate": 0.006570257730213025,
+          "threshold": 0.2742735237945279
+        },
+        "0.01": {
+          "fraud_capture": 0.10799819249887031,
+          "legitimate_friction": 0.008814060273394205,
+          "review_count": 740,
+          "review_precision": 0.32297297297297295,
+          "review_rate": 0.012530903918447522,
+          "threshold": 0.24118536624075448
+        },
+        "0.02": {
+          "fraud_capture": 0.1807501129688206,
+          "legitimate_friction": 0.017504970004046376,
+          "review_count": 1395,
+          "review_precision": 0.2867383512544803,
+          "review_rate": 0.023622447251667966,
+          "threshold": 0.2068703330628286
+        }
+      },
+      "metrics": {
+        "adaptive_ece": 0.0074195835946274605,
+        "average_precision": 0.17559088113811222,
+        "brier": 0.03334741806087976,
+        "ece": 0.004674584022981016,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.11974694984184366,
+        "roc_auc": 0.7608330919969055,
+        "rows": 59054
+      },
+      "model": "tabm_mini_edge",
+      "prediction_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_mini_edge.npz",
+      "prediction_role": "LOCKED_FUTURE_V5",
+      "prediction_sha256": "802a9d464d81f5145c7eb7225dedd9cbcb604ce8081b20040bac678cf3cd06f8",
+      "temporal_slices": [
+        {
+          "adaptive_ece": 0.01015940134140427,
+          "average_precision": 0.21314799839305637,
+          "brier": 0.03393801001903806,
+          "ece": 0.011902336258326533,
+          "prevalence": 0.03887835274993227,
+          "recall_at_fpr_1pct": 0.12195121951219512,
+          "roc_auc": 0.790291538674976,
+          "rows": 7382,
+          "slice": 0,
+          "transaction_dt_max": 14219413,
+          "transaction_dt_min": 13990941
+        },
+        {
+          "adaptive_ece": 0.014710690935286654,
+          "average_precision": 0.09387444452505707,
+          "brier": 0.025055015911441846,
+          "ece": 0.013641126813033092,
+          "prevalence": 0.02614467623950149,
+          "recall_at_fpr_1pct": 0.08290155440414508,
+          "roc_auc": 0.7605081021162874,
+          "rows": 7382,
+          "slice": 1,
+          "transaction_dt_max": 14417365,
+          "transaction_dt_min": 14219456
+        },
+        {
+          "adaptive_ece": 0.011271309736010728,
+          "average_precision": 0.15734408106529066,
+          "brier": 0.035936791206886184,
+          "ece": 0.007199738572887259,
+          "prevalence": 0.03982660525602818,
+          "recall_at_fpr_1pct": 0.08843537414965986,
+          "roc_auc": 0.7271509478509236,
+          "rows": 7382,
+          "slice": 2,
+          "transaction_dt_max": 14643579,
+          "transaction_dt_min": 14417374
+        },
+        {
+          "adaptive_ece": 0.012766243867227342,
+          "average_precision": 0.22830370010434264,
+          "brier": 0.03186660485766249,
+          "ece": 0.009913990387809855,
+          "prevalence": 0.03657545380655649,
+          "recall_at_fpr_1pct": 0.2074074074074074,
+          "roc_auc": 0.7636449089697122,
+          "rows": 7382,
+          "slice": 3,
+          "transaction_dt_max": 14857875,
+          "transaction_dt_min": 14643649
+        },
+        {
+          "adaptive_ece": 0.01802018581297329,
+          "average_precision": 0.255732198938158,
+          "brier": 0.03086561052147435,
+          "ece": 0.013092354466439842,
+          "prevalence": 0.03616905987537253,
+          "recall_at_fpr_1pct": 0.1760299625468165,
+          "roc_auc": 0.8118365746260603,
+          "rows": 7382,
+          "slice": 4,
+          "transaction_dt_max": 15085916,
+          "transaction_dt_min": 14857889
+        },
+        {
+          "adaptive_ece": 0.015345048870612497,
+          "average_precision": 0.2466618112519018,
+          "brier": 0.03495660339330546,
+          "ece": 0.006448657816282253,
+          "prevalence": 0.0406393931183961,
+          "recall_at_fpr_1pct": 0.2,
+          "roc_auc": 0.7457424927045091,
+          "rows": 7382,
+          "slice": 5,
+          "transaction_dt_max": 15292005,
+          "transaction_dt_min": 15085930
+        },
+        {
+          "adaptive_ece": 0.01059245943246407,
+          "average_precision": 0.12769030198512857,
+          "brier": 0.03657589276314028,
+          "ece": 0.005427753203602279,
+          "prevalence": 0.03969651808698008,
+          "recall_at_fpr_1pct": 0.06143344709897611,
+          "roc_auc": 0.742797276943582,
+          "rows": 7381,
+          "slice": 6,
+          "transaction_dt_max": 15599778,
+          "transaction_dt_min": 15292023
+        },
+        {
+          "adaptive_ece": 0.01155618575320022,
+          "average_precision": 0.16030836811058416,
+          "brier": 0.03758582731286404,
+          "ece": 0.005957232709306478,
+          "prevalence": 0.04186424603712234,
+          "recall_at_fpr_1pct": 0.07766990291262135,
+          "roc_auc": 0.7590426807392112,
+          "rows": 7381,
+          "slice": 7,
+          "transaction_dt_max": 15811131,
+          "transaction_dt_min": 15599791
+        }
+      ]
+    },
+    "tabm_mini_edge_distilled": {
+      "calibrator": "platt",
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "matched_friction": {
+        "0.001": {
+          "fraud_capture": 0.0149118843199277,
+          "legitimate_friction": 0.0007037173870973417,
+          "review_count": 73,
+          "review_precision": 0.4520547945205479,
+          "review_rate": 0.0012361567379009042,
+          "threshold": 0.3554651261856766
+        },
+        "0.0025": {
+          "fraud_capture": 0.037957523723452326,
+          "legitimate_friction": 0.0019176298798402561,
+          "review_count": 193,
+          "review_precision": 0.43523316062176165,
+          "review_rate": 0.003268195211162665,
+          "threshold": 0.3089458203762011
+        },
+        "0.005": {
+          "fraud_capture": 0.061455038409399004,
+          "legitimate_friction": 0.004556570081455287,
+          "review_count": 395,
+          "review_precision": 0.34430379746835443,
+          "review_rate": 0.0066887933078199615,
+          "threshold": 0.27917255919722855
+        },
+        "0.01": {
+          "fraud_capture": 0.1016719385449616,
+          "legitimate_friction": 0.008462201579845533,
+          "review_count": 706,
+          "review_precision": 0.31869688385269124,
+          "review_rate": 0.011955159684356691,
+          "threshold": 0.24852589659955074
+        },
+        "0.02": {
+          "fraud_capture": 0.18255761409850882,
+          "legitimate_friction": 0.01727626185323974,
+          "review_count": 1386,
+          "review_precision": 0.29148629148629146,
+          "review_rate": 0.023470044366173334,
+          "threshold": 0.20491532894921863
+        }
+      },
+      "metrics": {
+        "adaptive_ece": 0.005916251462680832,
+        "average_precision": 0.17181628469431257,
+        "brier": 0.03346587762875183,
+        "ece": 0.003618246552411783,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.11387257117035698,
+        "roc_auc": 0.7655057452379452,
+        "rows": 59054
+      },
+      "model": "tabm_mini_edge_distilled",
+      "prediction_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_mini_edge_distilled.npz",
+      "prediction_role": "LOCKED_FUTURE_V5",
+      "prediction_sha256": "a6a4c2dfa087e165845e891f027fe9cc49173e5f34a42fbcd125da327bb25dc8",
+      "temporal_slices": [
+        {
+          "adaptive_ece": 0.01365335378180095,
+          "average_precision": 0.1917241502650347,
+          "brier": 0.03436092854823446,
+          "ece": 0.008855139443045855,
+          "prevalence": 0.03887835274993227,
+          "recall_at_fpr_1pct": 0.11149825783972125,
+          "roc_auc": 0.779741340149735,
+          "rows": 7382,
+          "slice": 0,
+          "transaction_dt_max": 14219413,
+          "transaction_dt_min": 13990941
+        },
+        {
+          "adaptive_ece": 0.013114290261025651,
+          "average_precision": 0.09597798717056455,
+          "brier": 0.024970810215239822,
+          "ece": 0.012531089119261148,
+          "prevalence": 0.02614467623950149,
+          "recall_at_fpr_1pct": 0.07253886010362694,
+          "roc_auc": 0.7756579027976679,
+          "rows": 7382,
+          "slice": 1,
+          "transaction_dt_max": 14417365,
+          "transaction_dt_min": 14219456
+        },
+        {
+          "adaptive_ece": 0.010642765318026381,
+          "average_precision": 0.15195180755534748,
+          "brier": 0.03618336088981332,
+          "ece": 0.00829508934689592,
+          "prevalence": 0.03982660525602818,
+          "recall_at_fpr_1pct": 0.08503401360544217,
+          "roc_auc": 0.7324411000291765,
+          "rows": 7382,
+          "slice": 2,
+          "transaction_dt_max": 14643579,
+          "transaction_dt_min": 14417374
+        },
+        {
+          "adaptive_ece": 0.011408531157056541,
+          "average_precision": 0.21451355631597935,
+          "brier": 0.03205989934832987,
+          "ece": 0.007779507770112637,
+          "prevalence": 0.03657545380655649,
+          "recall_at_fpr_1pct": 0.17407407407407408,
+          "roc_auc": 0.7597162333874933,
+          "rows": 7382,
+          "slice": 3,
+          "transaction_dt_max": 14857875,
+          "transaction_dt_min": 14643649
+        },
+        {
+          "adaptive_ece": 0.016340251529238743,
+          "average_precision": 0.2558477137288434,
+          "brier": 0.03084155480900747,
+          "ece": 0.011138363934263864,
+          "prevalence": 0.03616905987537253,
+          "recall_at_fpr_1pct": 0.17228464419475656,
+          "roc_auc": 0.8181951934642484,
+          "rows": 7382,
+          "slice": 4,
+          "transaction_dt_max": 15085916,
+          "transaction_dt_min": 14857889
+        },
+        {
+          "adaptive_ece": 0.012571143568884433,
+          "average_precision": 0.24644314861247693,
+          "brier": 0.03509116236131414,
+          "ece": 0.005319059140808651,
+          "prevalence": 0.0406393931183961,
+          "recall_at_fpr_1pct": 0.19666666666666666,
+          "roc_auc": 0.7553315918290502,
+          "rows": 7382,
+          "slice": 5,
+          "transaction_dt_max": 15292005,
+          "transaction_dt_min": 15085930
+        },
+        {
+          "adaptive_ece": 0.011182070734769473,
+          "average_precision": 0.12319171873444128,
+          "brier": 0.03666863862891091,
+          "ece": 0.00810786492486964,
+          "prevalence": 0.03969651808698008,
+          "recall_at_fpr_1pct": 0.05460750853242321,
+          "roc_auc": 0.7581084503732693,
+          "rows": 7381,
+          "slice": 6,
+          "transaction_dt_max": 15599778,
+          "transaction_dt_min": 15292023
+        },
+        {
+          "adaptive_ece": 0.008421463461440473,
+          "average_precision": 0.16467023557698154,
+          "brier": 0.03755165356822452,
+          "ece": 0.006062582734150922,
+          "prevalence": 0.04186424603712234,
+          "recall_at_fpr_1pct": 0.061488673139158574,
+          "roc_auc": 0.7628925870198715,
+          "rows": 7381,
+          "slice": 7,
+          "transaction_dt_max": 15811131,
+          "transaction_dt_min": 15599791
+        }
+      ]
+    },
+    "tabm_mini_edge_plain": {
+      "calibrator": "beta",
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "matched_friction": {
+        "0.001": {
+          "fraud_capture": 0.013556258472661545,
+          "legitimate_friction": 0.0008268679298393765,
+          "review_count": 77,
+          "review_precision": 0.38961038961038963,
+          "review_rate": 0.0013038913536762963,
+          "threshold": 0.3493731144880677
+        },
+        "0.0025": {
+          "fraud_capture": 0.03615002259376412,
+          "legitimate_friction": 0.002005594553227424,
+          "review_count": 194,
+          "review_precision": 0.41237113402061853,
+          "review_rate": 0.0032851288651065125,
+          "threshold": 0.30905450360738573
+        },
+        "0.005": {
+          "fraud_capture": 0.06326253953908721,
+          "legitimate_friction": 0.004732499428229623,
+          "review_count": 409,
+          "review_precision": 0.3422982885085575,
+          "review_rate": 0.006925864463033834,
+          "threshold": 0.27656615970126863
+        },
+        "0.01": {
+          "fraud_capture": 0.10393131495707185,
+          "legitimate_friction": 0.008866839077426506,
+          "review_count": 734,
+          "review_precision": 0.3133514986376022,
+          "review_rate": 0.012429301994784434,
+          "threshold": 0.24603668553425453
+        },
+        "0.02": {
+          "fraud_capture": 0.17397198373248984,
+          "legitimate_friction": 0.017452191200014074,
+          "review_count": 1377,
+          "review_precision": 0.27959331880900506,
+          "review_rate": 0.023317641480678702,
+          "threshold": 0.20400872916935175
+        }
+      },
+      "metrics": {
+        "adaptive_ece": 0.006297837734794474,
+        "average_precision": 0.17072686880041604,
+        "brier": 0.033502750117560105,
+        "ece": 0.0043824169385334195,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.11703569814731134,
+        "roc_auc": 0.7633917867929021,
+        "rows": 59054
+      },
+      "model": "tabm_mini_edge_plain",
+      "prediction_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_mini_edge_plain.npz",
+      "prediction_role": "LOCKED_FUTURE_V5",
+      "prediction_sha256": "5d406a5552f3fc0049ffa026e66c196eb9dd7c2fcd3aa10799bfb6304143511e",
+      "temporal_slices": [
+        {
+          "adaptive_ece": 0.013646971102038469,
+          "average_precision": 0.18699015643483938,
+          "brier": 0.034317256063615846,
+          "ece": 0.008530565339745846,
+          "prevalence": 0.03887835274993227,
+          "recall_at_fpr_1pct": 0.10801393728222997,
+          "roc_auc": 0.7828887693890529,
+          "rows": 7382,
+          "slice": 0,
+          "transaction_dt_max": 14219413,
+          "transaction_dt_min": 13990941
+        },
+        {
+          "adaptive_ece": 0.01471377489617459,
+          "average_precision": 0.0934743480489155,
+          "brier": 0.02503688731405779,
+          "ece": 0.01309853038684589,
+          "prevalence": 0.02614467623950149,
+          "recall_at_fpr_1pct": 0.08290155440414508,
+          "roc_auc": 0.7700772697493363,
+          "rows": 7382,
+          "slice": 1,
+          "transaction_dt_max": 14417365,
+          "transaction_dt_min": 14219456
+        },
+        {
+          "adaptive_ece": 0.010555323812194976,
+          "average_precision": 0.15329490641200935,
+          "brier": 0.03616629163675158,
+          "ece": 0.008280320011593576,
+          "prevalence": 0.03982660525602818,
+          "recall_at_fpr_1pct": 0.08843537414965986,
+          "roc_auc": 0.7300273241350717,
+          "rows": 7382,
+          "slice": 2,
+          "transaction_dt_max": 14643579,
+          "transaction_dt_min": 14417374
+        },
+        {
+          "adaptive_ece": 0.012150098899544664,
+          "average_precision": 0.21649881282764996,
+          "brier": 0.03210642451327373,
+          "ece": 0.0088206279446244,
+          "prevalence": 0.03657545380655649,
+          "recall_at_fpr_1pct": 0.17407407407407408,
+          "roc_auc": 0.7565556909552973,
+          "rows": 7382,
+          "slice": 3,
+          "transaction_dt_max": 14857875,
+          "transaction_dt_min": 14643649
+        },
+        {
+          "adaptive_ece": 0.016579851383441417,
+          "average_precision": 0.2532012397241133,
+          "brier": 0.030963351194351972,
+          "ece": 0.010433843958115733,
+          "prevalence": 0.03616905987537253,
+          "recall_at_fpr_1pct": 0.1797752808988764,
+          "roc_auc": 0.8141287726252233,
+          "rows": 7382,
+          "slice": 4,
+          "transaction_dt_max": 15085916,
+          "transaction_dt_min": 14857889
+        },
+        {
+          "adaptive_ece": 0.012250286750501861,
+          "average_precision": 0.2517000406944258,
+          "brier": 0.03509213821586233,
+          "ece": 0.004163197742370901,
+          "prevalence": 0.0406393931183961,
+          "recall_at_fpr_1pct": 0.21,
+          "roc_auc": 0.7559227619316577,
+          "rows": 7382,
+          "slice": 5,
+          "transaction_dt_max": 15292005,
+          "transaction_dt_min": 15085930
+        },
+        {
+          "adaptive_ece": 0.010215622424166276,
+          "average_precision": 0.12353778554597462,
+          "brier": 0.036684393304517164,
+          "ece": 0.010071878217899252,
+          "prevalence": 0.03969651808698008,
+          "recall_at_fpr_1pct": 0.051194539249146756,
+          "roc_auc": 0.7528286523779073,
+          "rows": 7381,
+          "slice": 6,
+          "transaction_dt_max": 15599778,
+          "transaction_dt_min": 15292023
+        },
+        {
+          "adaptive_ece": 0.008865938786288646,
+          "average_precision": 0.15936888216156825,
+          "brier": 0.03765625235091148,
+          "ece": 0.007390857697139892,
+          "prevalence": 0.04186424603712234,
+          "recall_at_fpr_1pct": 0.06472491909385113,
+          "roc_auc": 0.7618995647175972,
+          "rows": 7381,
+          "slice": 7,
+          "transaction_dt_max": 15811131,
+          "transaction_dt_min": 15599791
+        }
+      ]
+    },
+    "tabpfn3_edge": {
+      "calibrator": "beta",
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "matched_friction": {
+        "0.001": {
+          "fraud_capture": 0.024853140533212834,
+          "legitimate_friction": 0.0009500184725814114,
+          "review_count": 109,
+          "review_precision": 0.5045871559633027,
+          "review_rate": 0.0018457682798794324,
+          "threshold": 0.46260978309742345
+        },
+        "0.0025": {
+          "fraud_capture": 0.04518752824220515,
+          "legitimate_friction": 0.002550975528227864,
+          "review_count": 245,
+          "review_precision": 0.40816326530612246,
+          "review_rate": 0.004148745216242761,
+          "threshold": 0.3790102519096593
+        },
+        "0.005": {
+          "fraud_capture": 0.0745594215996385,
+          "legitimate_friction": 0.004679720624197322,
+          "review_count": 431,
+          "review_precision": 0.382830626450116,
+          "review_rate": 0.00729840484979849,
+          "threshold": 0.3278659398202598
+        },
+        "0.01": {
+          "fraud_capture": 0.11884319927699954,
+          "legitimate_friction": 0.009289069509684911,
+          "review_count": 791,
+          "review_precision": 0.3324905183312263,
+          "review_rate": 0.01339452026958377,
+          "threshold": 0.2686735944880037
+        },
+        "0.02": {
+          "fraud_capture": 0.19521012200632626,
+          "legitimate_friction": 0.020618919441952113,
+          "review_count": 1604,
+          "review_precision": 0.26932668329177056,
+          "review_rate": 0.027161580925932197,
+          "threshold": 0.20766338967336223
+        }
+      },
+      "metrics": {
+        "adaptive_ece": 0.004239179738666938,
+        "average_precision": 0.18093724106990078,
+        "brier": 0.03332925193698107,
+        "ece": 0.0024359573652356827,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.12562132851333033,
+        "roc_auc": 0.7778402407781919,
+        "rows": 59054
+      },
+      "model": "tabpfn3_edge",
+      "prediction_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabpfn3_edge.npz",
+      "prediction_role": "LOCKED_FUTURE_V5",
+      "prediction_sha256": "fe0aa492e876adde1ba1ec1a3d890e1924fca23df2692883f2748217860fe0af",
+      "temporal_slices": [
+        {
+          "adaptive_ece": 0.010409879600793571,
+          "average_precision": 0.20598100772432115,
+          "brier": 0.034060325607181065,
+          "ece": 0.007974671783432884,
+          "prevalence": 0.03887835274993227,
+          "recall_at_fpr_1pct": 0.14634146341463414,
+          "roc_auc": 0.796111016984528,
+          "rows": 7382,
+          "slice": 0,
+          "transaction_dt_max": 14219413,
+          "transaction_dt_min": 13990941
+        },
+        {
+          "adaptive_ece": 0.013237803501836194,
+          "average_precision": 0.11986571050437068,
+          "brier": 0.024890766249587477,
+          "ece": 0.012910497102253216,
+          "prevalence": 0.02614467623950149,
+          "recall_at_fpr_1pct": 0.09326424870466321,
+          "roc_auc": 0.7875103515229441,
+          "rows": 7382,
+          "slice": 1,
+          "transaction_dt_max": 14417365,
+          "transaction_dt_min": 14219456
+        },
+        {
+          "adaptive_ece": 0.013617821851665927,
+          "average_precision": 0.17639780584716697,
+          "brier": 0.03570695527517376,
+          "ece": 0.007716393171359888,
+          "prevalence": 0.03982660525602818,
+          "recall_at_fpr_1pct": 0.12244897959183673,
+          "roc_auc": 0.7534596654688964,
+          "rows": 7382,
+          "slice": 2,
+          "transaction_dt_max": 14643579,
+          "transaction_dt_min": 14417374
+        },
+        {
+          "adaptive_ece": 0.011373692979031604,
+          "average_precision": 0.247412680656799,
+          "brier": 0.03150694187168406,
+          "ece": 0.007522374282043746,
+          "prevalence": 0.03657545380655649,
+          "recall_at_fpr_1pct": 0.1814814814814815,
+          "roc_auc": 0.7720001145690122,
+          "rows": 7382,
+          "slice": 3,
+          "transaction_dt_max": 14857875,
+          "transaction_dt_min": 14643649
+        },
+        {
+          "adaptive_ece": 0.007583722137272777,
+          "average_precision": 0.2288960727251497,
+          "brier": 0.031111358659206972,
+          "ece": 0.0067810792558758,
+          "prevalence": 0.03616905987537253,
+          "recall_at_fpr_1pct": 0.14232209737827714,
+          "roc_auc": 0.8251520630834787,
+          "rows": 7382,
+          "slice": 4,
+          "transaction_dt_max": 15085916,
+          "transaction_dt_min": 14857889
+        },
+        {
+          "adaptive_ece": 0.010023492953493612,
+          "average_precision": 0.23534595774082226,
+          "brier": 0.03477589568221784,
+          "ece": 0.006079009147026619,
+          "prevalence": 0.0406393931183961,
+          "recall_at_fpr_1pct": 0.13333333333333333,
+          "roc_auc": 0.788629624399887,
+          "rows": 7382,
+          "slice": 5,
+          "transaction_dt_max": 15292005,
+          "transaction_dt_min": 15085930
+        },
+        {
+          "adaptive_ece": 0.010350831381110313,
+          "average_precision": 0.14709660828378404,
+          "brier": 0.036322228167055395,
+          "ece": 0.009196740499510912,
+          "prevalence": 0.03969651808698008,
+          "recall_at_fpr_1pct": 0.08532423208191127,
+          "roc_auc": 0.75918607808997,
+          "rows": 7381,
+          "slice": 6,
+          "transaction_dt_max": 15599778,
+          "transaction_dt_min": 15292023
+        },
+        {
+          "adaptive_ece": 0.010816500374901153,
+          "average_precision": 0.14251283730982878,
+          "brier": 0.03826061745187324,
+          "ece": 0.00939862359312094,
+          "prevalence": 0.04186424603712234,
+          "recall_at_fpr_1pct": 0.10355987055016182,
+          "roc_auc": 0.7612470072046743,
+          "rows": 7381,
+          "slice": 7,
+          "transaction_dt_max": 15811131,
+          "transaction_dt_min": 15599791
+        }
+      ]
+    },
+    "xgboost_edge": {
+      "calibrator": "platt",
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "matched_friction": {
+        "0.001": {
+          "fraud_capture": 0.019882512426570267,
+          "legitimate_friction": 0.0008620537991942435,
+          "review_count": 93,
+          "review_precision": 0.4731182795698925,
+          "review_rate": 0.0015748298167778643,
+          "threshold": 0.3757559210746446
+        },
+        "0.0025": {
+          "fraud_capture": 0.04970628106642567,
+          "legitimate_friction": 0.0026741260709698986,
+          "review_count": 262,
+          "review_precision": 0.4198473282442748,
+          "review_rate": 0.004436617333288177,
+          "threshold": 0.31618379945795083
+        },
+        "0.005": {
+          "fraud_capture": 0.07907817442385902,
+          "legitimate_friction": 0.004996393448391126,
+          "review_count": 459,
+          "review_precision": 0.3812636165577342,
+          "review_rate": 0.007772547160226234,
+          "threshold": 0.27880515819484464
+        },
+        "0.01": {
+          "fraud_capture": 0.12381382738364212,
+          "legitimate_friction": 0.010203902112911455,
+          "review_count": 854,
+          "review_precision": 0.32084309133489464,
+          "review_rate": 0.014461340468046195,
+          "threshold": 0.2344373795606571
+        },
+        "0.02": {
+          "fraud_capture": 0.20289200180750114,
+          "legitimate_friction": 0.0194577857532415,
+          "review_count": 1555,
+          "review_precision": 0.2887459807073955,
+          "review_rate": 0.026331831882683645,
+          "threshold": 0.18415031891393138
+        }
+      },
+      "metrics": {
+        "adaptive_ece": 0.006657306787656039,
+        "average_precision": 0.17242092141593113,
+        "brier": 0.033505042603606934,
+        "ece": 0.002763356015520184,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.1211025756891098,
+        "roc_auc": 0.7505816142321293,
+        "rows": 59054
+      },
+      "model": "xgboost_edge",
+      "prediction_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/xgboost_edge.npz",
+      "prediction_role": "LOCKED_FUTURE_V5",
+      "prediction_sha256": "a9bc890d1abfe6a08057134e67407cf053107abdcfa33aaedbb3dbbd99c7cac0",
+      "temporal_slices": [
+        {
+          "adaptive_ece": 0.012425074437573989,
+          "average_precision": 0.19146333047667657,
+          "brier": 0.03419987323098067,
+          "ece": 0.007964256396504247,
+          "prevalence": 0.03887835274993227,
+          "recall_at_fpr_1pct": 0.11498257839721254,
+          "roc_auc": 0.7844428402000723,
+          "rows": 7382,
+          "slice": 0,
+          "transaction_dt_max": 14219413,
+          "transaction_dt_min": 13990941
+        },
+        {
+          "adaptive_ece": 0.012200051666580015,
+          "average_precision": 0.12012095042317428,
+          "brier": 0.02451164656428028,
+          "ece": 0.011592760429836264,
+          "prevalence": 0.02614467623950149,
+          "recall_at_fpr_1pct": 0.10880829015544041,
+          "roc_auc": 0.774894286535921,
+          "rows": 7382,
+          "slice": 1,
+          "transaction_dt_max": 14417365,
+          "transaction_dt_min": 14219456
+        },
+        {
+          "adaptive_ece": 0.010277352364273589,
+          "average_precision": 0.19156968426131374,
+          "brier": 0.03520413085826056,
+          "ece": 0.0048441260222504105,
+          "prevalence": 0.03982660525602818,
+          "recall_at_fpr_1pct": 0.1564625850340136,
+          "roc_auc": 0.7502202630487861,
+          "rows": 7382,
+          "slice": 2,
+          "transaction_dt_max": 14643579,
+          "transaction_dt_min": 14417374
+        },
+        {
+          "adaptive_ece": 0.011247004555560896,
+          "average_precision": 0.18398243138823653,
+          "brier": 0.03266471482559755,
+          "ece": 0.004762486820843149,
+          "prevalence": 0.03657545380655649,
+          "recall_at_fpr_1pct": 0.1259259259259259,
+          "roc_auc": 0.7630095717202017,
+          "rows": 7382,
+          "slice": 3,
+          "transaction_dt_max": 14857875,
+          "transaction_dt_min": 14643649
+        },
+        {
+          "adaptive_ece": 0.009472652833820847,
+          "average_precision": 0.24827666798593417,
+          "brier": 0.03133729466388404,
+          "ece": 0.005915390786070591,
+          "prevalence": 0.03616905987537253,
+          "recall_at_fpr_1pct": 0.14232209737827714,
+          "roc_auc": 0.7879015426079312,
+          "rows": 7382,
+          "slice": 4,
+          "transaction_dt_max": 15085916,
+          "transaction_dt_min": 14857889
+        },
+        {
+          "adaptive_ece": 0.015485893132718188,
+          "average_precision": 0.2364106806467675,
+          "brier": 0.03518868718546793,
+          "ece": 0.0077499189938235276,
+          "prevalence": 0.0406393931183961,
+          "recall_at_fpr_1pct": 0.16,
+          "roc_auc": 0.7516861997552481,
+          "rows": 7382,
+          "slice": 5,
+          "transaction_dt_max": 15292005,
+          "transaction_dt_min": 15085930
+        },
+        {
+          "adaptive_ece": 0.009237168049186159,
+          "average_precision": 0.1267836719352782,
+          "brier": 0.0366434512267989,
+          "ece": 0.007585815869749539,
+          "prevalence": 0.03969651808698008,
+          "recall_at_fpr_1pct": 0.07849829351535836,
+          "roc_auc": 0.7091868966633025,
+          "rows": 7381,
+          "slice": 6,
+          "transaction_dt_max": 15599778,
+          "transaction_dt_min": 15292023
+        },
+        {
+          "adaptive_ece": 0.009285891587511176,
+          "average_precision": 0.14558733654261707,
+          "brier": 0.038291615828428154,
+          "ece": 0.00836847573440089,
+          "prevalence": 0.04186424603712234,
+          "recall_at_fpr_1pct": 0.0970873786407767,
+          "roc_auc": 0.7002372270790318,
+          "rows": 7381,
+          "slice": 7,
+          "transaction_dt_max": 15811131,
+          "transaction_dt_min": 15599791
+        }
+      ]
+    }
+  },
+  "role": "LOCKED_FUTURE_V5",
+  "rows": 59054,
+  "tabpfn_foundation_baseline": {
+    "comparison_vs_xgboost_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.022663746374065895,
+        "ci_low": -0.0076268847311737244,
+        "estimate": 0.00851631965396965
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.012182881993093688,
+        "ci_low": -0.022581739891986558,
+        "estimate": -0.0049706281066425745
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.023572236812695588,
+        "ci_low": -0.01629955571340032,
+        "estimate": 0.004518752824220526
+      },
+      "replicates": 1000
+    },
+    "metrics": {
+      "adaptive_ece": 0.004239179738666938,
+      "average_precision": 0.18093724106990078,
+      "brier": 0.03332925193698107,
+      "ece": 0.0024359573652356827,
+      "prevalence": 0.03747417617773563,
+      "recall_at_fpr_1pct": 0.12562132851333033,
+      "roc_auc": 0.7778402407781919,
+      "rows": 59054
+    },
+    "non_commercial": true,
+    "rank": 2
+  }
+}

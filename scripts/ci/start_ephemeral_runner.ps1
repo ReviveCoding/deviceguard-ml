@@ -20,6 +20,7 @@ $env:DG_RUNNER_ASSET = $asset
 $env:WSLENV = "DG_RUNNER_TOKEN/u:DG_RUNNER_URL/u:DG_RUNNER_SHA/u:DG_RUNNER_ASSET/u"
 try {
     wsl -d Ubuntu-22.04 -- bash -lc 'set -euo pipefail; set +x; umask 077; test ! -e /home/bjw-0/actions-runner-deviceguard; mkdir /home/bjw-0/actions-runner-deviceguard; cd /home/bjw-0/actions-runner-deviceguard; curl --fail --location --silent --show-error "$DG_RUNNER_URL" --output "$DG_RUNNER_ASSET"; printf "%s  %s\n" "$DG_RUNNER_SHA" "$DG_RUNNER_ASSET" | sha256sum --check --status; tar xzf "$DG_RUNNER_ASSET"; ./config.sh --url https://github.com/ReviveCoding/deviceguard-ml --token "$DG_RUNNER_TOKEN" --ephemeral --unattended --name "deviceguard-wsl-ephemeral-$(date +%s)" --labels deviceguard,rtx4090,wsl,evidence --disableupdate'
+    if ($LASTEXITCODE -ne 0) { throw "WSL runner download, checksum, or registration failed" }
 } finally {
     Remove-Item Env:DG_RUNNER_TOKEN -ErrorAction SilentlyContinue
 }

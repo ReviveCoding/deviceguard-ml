@@ -1,0 +1,26 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC_ONLY",
+  "checks": {
+    "attempt1_evidence_used": false,
+    "attribution_as_causality": false,
+    "canonical_v5_mutation": false,
+    "causal_overclaim": false,
+    "label_imbalance_ignored": false,
+    "locked_outcomes_define_bins_or_categories": false,
+    "locked_threshold_optimization": false,
+    "mix_shift_ignored": false,
+    "model_retraining": false,
+    "multiple_comparison_pvalue_fishing": false,
+    "prediction_regeneration": false,
+    "small_slice_rankings_reported": false,
+    "transaction_amount_called_currency_or_loss": false,
+    "unsupported_apple_claim": false
+  },
+  "notes": [
+    "Slice support tiers are present on every slice metric row.",
+    "No hypothesis-style p-values were produced; BH FDR was therefore not applicable.",
+    "Mix/within decomposition is descriptive and retains an explicit residual.",
+    "The locked cohort is explicitly not characterized as a new unseen holdout."
+  ],
+  "status": "PASS"
+}

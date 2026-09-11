@@ -1,0 +1,869 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC_ONLY",
+  "byte_identical": true,
+  "checked_at": "2026-09-11T02:50:30.268998+00:00",
+  "files": {
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/tabpfn-v5/tabpfn-v3-classifier-v3_default.ckpt": {
+      "exists": true,
+      "match": true,
+      "sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+      "size_bytes": 212804803
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/catboost_edge.cbm": {
+      "exists": true,
+      "match": true,
+      "sha256": "4da34dcc0cdc7e12ec8e58f5f1bf76276879671bf39b3fed29bdc12df9e22f2b",
+      "size_bytes": 2067880
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/ft_transformer_edge.pt": {
+      "exists": true,
+      "match": true,
+      "sha256": "926c86907f908ea891326dedda62aede5fbf5b0090fc14efbc8d805feef41726",
+      "size_bytes": 932168
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/logistic_edge.joblib": {
+      "exists": true,
+      "match": true,
+      "sha256": "0b01eff3b59dd788147368b8d90d5b134bbc87a843f2302ad292325ef5b562d9",
+      "size_bytes": 975
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/catboost_edge.joblib": {
+      "exists": true,
+      "match": true,
+      "sha256": "46ad3c48ba16e5b48fc053f7d36ccd7a5e2bc669f5b7f46cb5714e203d340e85",
+      "size_bytes": 1230
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/ft_transformer_edge.joblib": {
+      "exists": true,
+      "match": true,
+      "sha256": "1bbbb736770547bd6859897b3a0860693d7b1aabfedd6e2bda414e0e41d6e1aa",
+      "size_bytes": 1230
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/logistic_edge.joblib": {
+      "exists": true,
+      "match": true,
+      "sha256": "8ee0a27f6d41f15673c9175bb39f513d3c406d900409194d9fe9bda724b550e8",
+      "size_bytes": 1230
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_edge.joblib": {
+      "exists": true,
+      "match": true,
+      "sha256": "f206e20af37802e152b1abce968be47617e852506a5a290f7117eabb2e5ec911",
+      "size_bytes": 1230
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge.joblib": {
+      "exists": true,
+      "match": true,
+      "sha256": "2f87414ce1356da20771fc5c5682e18c66f7853c32cae59a7f1fd3bfa6cec268",
+      "size_bytes": 1230
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge_distilled.joblib": {
+      "exists": true,
+      "match": true,
+      "sha256": "cb8f520c9aac8f2623ab6aa6a2464b423bc5475dcf73ba5a64d32b7d3d06a311",
+      "size_bytes": 1246
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge_plain.joblib": {
+      "exists": true,
+      "match": true,
+      "sha256": "eb70ec36f7f5bd185340c8571539d3dde82673d478cd03024017351fd6be6d45",
+      "size_bytes": 1230
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabpfn3_edge.joblib": {
+      "exists": true,
+      "match": true,
+      "sha256": "24b8f37bfe8d1632b35fb493309458fc8766e8dc831cd265fb83f62306270eca",
+      "size_bytes": 1230
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/xgboost_edge.joblib": {
+      "exists": true,
+      "match": true,
+      "sha256": "f500eae25ac4b2736bd26cc5b914672c4b8e8c58828d8a48e8407cc95b5b0d65",
+      "size_bytes": 1230
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_edge.pt": {
+      "exists": true,
+      "match": true,
+      "sha256": "8444b1ce6085ba1ce78de83688cab20f233ed40bd8bcaa8d7a533d08c7ee595b",
+      "size_bytes": 128165
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_mini_edge.pt": {
+      "exists": true,
+      "match": true,
+      "sha256": "f70ccb01f055b6e42d7d2e543fdaba68b7703b0d6bb89dded384ce8814ed715a",
+      "size_bytes": 326578
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_mini_edge_distilled.pt": {
+      "exists": true,
+      "match": true,
+      "sha256": "074bd6854b009735c07bb5b05e87816cbd4d40641db8433694a6481bc394b81b",
+      "size_bytes": 87726
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_mini_edge_plain.pt": {
+      "exists": true,
+      "match": true,
+      "sha256": "e69c754e59a4219ef5336dfa8b73ae97e326610f2ee4424b631219a9cdb02912",
+      "size_bytes": 87610
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabpfn3_edge_spec.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "529806bd42f0abbfb7922548ec89d355d17e8ba2c704fe63360bf252cbcd02ab",
+      "size_bytes": 1372
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/v5_distillation_teacher_xgboost_full.ubj": {
+      "exists": true,
+      "match": true,
+      "sha256": "4b277f6ba8ab30981493614d48267824e394271af051d083c9b8080030dabbcb",
+      "size_bytes": 10194279
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/xgboost_edge.ubj": {
+      "exists": true,
+      "match": true,
+      "sha256": "d042dd04ded0a9bbff7ece8ab63c649b9b174b4632b4a4ecf14e84843bcd7bf8",
+      "size_bytes": 9113358
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/catboost_edge__CALIBRATION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "12de91619130b51be3085e82a928f1a348cbdcc5279590a4a6468fab01d4a61d",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/catboost_edge__CANDIDATE_SELECTION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "f75ef5e752914d481eba1468e945ecc7337e16f32177dbfbe96b2e8194e77488",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/catboost_edge__POLICY.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "03febbb189f18fbdae7957eb853c96244991b8791e81f3811dc35196991078a0",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/ft_transformer_edge__CALIBRATION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "9e25ebbf420127285456891e5c6d7992eaec86152f76843e7e56a28038ad3863",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/ft_transformer_edge__CANDIDATE_SELECTION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "af6c2adc6b6456456aa0357312f9be570d5f74af331327f307fd42f186f77d9c",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/ft_transformer_edge__POLICY.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "56cd267e93c89b8eea17a2e8c20043a4c1fae65c4a85e29a10da77d7b693f9e4",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/logistic_edge__CALIBRATION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "1ff9a7c4b94ea3ef9382f9804cde40d48f65442e09852b8fd48b559d7c8eae90",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/logistic_edge__CANDIDATE_SELECTION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "1cc8179079556fd8e0e2eeb1719f54d514eeefaf952b85979549a080fc069ada",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/logistic_edge__POLICY.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "35bf718c0f47fbf6c1154e41f4029ee8ec5ff3ac5074250648f78b14739f54d9",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_edge__CALIBRATION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "cbb6dfd7874f33d211bb984c213cbc3f958e9eb120b1d65a2d8f7c65f387a017",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_edge__CANDIDATE_SELECTION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "1e7380d3ad8d57ed00bd0c39e76cb81822dee0f4076f13a65aa067a44bf18ae3",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_edge__POLICY.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "df74954f49b2869cfaf04410f8a4291ea1592513164148d9082e3bd5f19cca4c",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_mini_edge__CALIBRATION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "4de407f2969aacafa030e103b619055855871e982a938223128efd8a001403ce",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_mini_edge__CANDIDATE_SELECTION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "f8d5caefe3c6e51e69a68e509cdc04865a2f6c628a998e53f00aac118b3c546f",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_mini_edge__POLICY.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "85e1f825355ceb53c21989ba13f42e5a21443b97e2370157ff613dcb752eadf0",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_mini_edge_distilled__CALIBRATION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "f45221976a3a5d705648711f35fb285b566c6e3543d5a4853ea088a9dc82fba1",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_mini_edge_distilled__CANDIDATE_SELECTION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "222e29b1874d309ff86d2770358bd6737078f360c8ec489968868a2905b8cc0c",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_mini_edge_distilled__POLICY.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "539cb7b0d0506e7a6e63a0c3e592df96684a9b2fa177d69b4cc879584e327a7c",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_mini_edge_plain__CALIBRATION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "9ba1f68cc702bc5eef061d08da791dcc81b8f0945b23ddf2da99c060f69e726a",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_mini_edge_plain__CANDIDATE_SELECTION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "80765adc1b78a71742f6ab278ea4263be86fd71a25d7c385e068831bf2001445",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabm_mini_edge_plain__POLICY.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "f215ea71dac10016484c7ee234d733c53461d3063dcec338b37f7e28852c9e97",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabpfn3_edge__CALIBRATION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "4a4f0880fa648f899b2004ebf5646ef2255481ee85d54c13f78bf520e236898d",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabpfn3_edge__CANDIDATE_SELECTION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "00209464676a38d18564de1c40c5484ebe2a9093870f2384a041b9cfc2579d45",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/tabpfn3_edge__POLICY.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "536ef650089b935210e884d2f05269c0bed660da4ad4b94c232c6c38eec0bd3b",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/xgboost_edge__CALIBRATION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "2533169c7e03d7278a853c5d06479fb92dc88c506655633ad177e2a7d6bd1066",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/xgboost_edge__CANDIDATE_SELECTION.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "64a8c09f91c8408fdef36bbcfc795a6b2ed039050bbd27821746a4c633667710",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/development_scores/xgboost_edge__POLICY.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "7ebfea7fd06bab31bf28a879a84ecec2d2ddab7e95bad07e5cee7c77d9f55196",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/catboost_edge.npz": {
+      "exists": true,
+      "match": true,
+      "sha256": "b4d6f7961bc8214d03be06771e096528276ebf474cab618caaccf079a05980b4",
+      "size_bytes": 894281
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/ft_transformer_edge.npz": {
+      "exists": true,
+      "match": true,
+      "sha256": "977dc175854ff517229611b6ae8d4d8ff546f5f909a7ec06c36ab1dc75c11c63",
+      "size_bytes": 720125
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/logistic_edge.npz": {
+      "exists": true,
+      "match": true,
+      "sha256": "05b68ed08a586ab5f4589b387a443f3cb1b6bf9a73cbdebc6c341f554fc2dc06",
+      "size_bytes": 894177
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_edge.npz": {
+      "exists": true,
+      "match": true,
+      "sha256": "c9262f6fb9db8736d6d28c359ca959e69ad83154e235f832b566158fefbda316",
+      "size_bytes": 720817
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_mini_edge.npz": {
+      "exists": true,
+      "match": true,
+      "sha256": "802a9d464d81f5145c7eb7225dedd9cbcb604ce8081b20040bac678cf3cd06f8",
+      "size_bytes": 719906
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_mini_edge_distilled.npz": {
+      "exists": true,
+      "match": true,
+      "sha256": "a6a4c2dfa087e165845e891f027fe9cc49173e5f34a42fbcd125da327bb25dc8",
+      "size_bytes": 725074
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_mini_edge_plain.npz": {
+      "exists": true,
+      "match": true,
+      "sha256": "5d406a5552f3fc0049ffa026e66c196eb9dd7c2fcd3aa10799bfb6304143511e",
+      "size_bytes": 720331
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabpfn3_edge.npz": {
+      "exists": true,
+      "match": true,
+      "sha256": "fe0aa492e876adde1ba1ec1a3d890e1924fca23df2692883f2748217860fe0af",
+      "size_bytes": 731507
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/xgboost_edge.npz": {
+      "exists": true,
+      "match": true,
+      "sha256": "a9bc890d1abfe6a08057134e67407cf053107abdcfa33aaedbb3dbbd99c7cac0",
+      "size_bytes": 730548
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/catboost_edge.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "512d1615266f4a1f33514c7a75fcd742f671fcf3b7acdf320c5d8164861f749a",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/ft_transformer_edge.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "b112146677b035bd4c2e8df6d12660386f99344559a86df1345e36472a0a6e58",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/logistic_edge.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "5f998f32c9892273b9ae3b8158c7a19eada1cc552662c0d9eb0874b0d5ac36fb",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_edge.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "87554bba3aedf15a3730f23cbe7c4b1822be0e8325e956c9e364c4f4cd8770a6",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_mini_edge.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "0706e1b25e10fdb879fff548c058ece4ef5e0a1327e3787e34c7665ee8622398",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_mini_edge_distilled.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "e64258705fa65b3bf904d7521148232d98649c117ac15917e2c44554ec55dd0a",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_mini_edge_plain.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "e59c413fd24887348d8e4ee71b6e87fa1670431c46a178e979c8343517dd24c3",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabpfn3_edge.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "355577287da7b1a0b608410afc5d14a716a1ec22d07ee81b10ed5323affaf925",
+      "size_bytes": 472560
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/xgboost_edge.npy": {
+      "exists": true,
+      "match": true,
+      "sha256": "4971bef4c3b83411fc8092681df6aa160ca2206899bfb5096d8e8a1599a616ac",
+      "size_bytes": 472560
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/EXPERIMENT_LEDGER_V5.jsonl": {
+      "exists": true,
+      "match": true,
+      "sha256": "1a10fbb8a1ede4ac81475aba5890062e19239e1bd8b43bcf44fbb4c6127ab815",
+      "size_bytes": 2743
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/FINAL_STATUS_V5.md": {
+      "exists": true,
+      "match": true,
+      "sha256": "606d8a1567069ecc044b340f712317964ca5b159b54791cdcfcf3607c5d85ea9",
+      "size_bytes": 2089
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/FREEZE_MANIFEST_V5_DISTILLATION_TEACHER.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "e3bfe2be51f308456f699078dd8b07dce8125c03075f643cbcd7302207aad41e",
+      "size_bytes": 1180
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/FREEZE_MANIFEST_V5_EDGE_FINAL.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "size_bytes": 23825
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/FREEZE_MANIFEST_V5_EDGE_PROTOCOL.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "f8b40206b06f74f546ee4da85017c7cd10838d9a4d65fe15430a8f68a9d6788d",
+      "size_bytes": 10447
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/RUN_STATE_V5.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "3d993c0f86ee41b9c42fdac981d827b46530e5408ae1e33873f03c1221b03cca",
+      "size_bytes": 1383
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/CANDIDATE_SELECTION_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "ea0b6802efb39750ba601a00ab23ea2adf539836aa77601e1bf78e3298bc5f6b",
+      "size_bytes": 3509
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/CONTROLLED_EDGE_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "e56c5e24eef596065d43ea313a7401de0df958ed8cbabe14430ca00ffcb3f801",
+      "size_bytes": 75839
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/DEVELOPMENT_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "cc88bba2a70ddb440e397fef8c67dd77686314101678a62698bd1f361e6d48fa",
+      "size_bytes": 19019
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/ENVIRONMENT_REQUALIFICATION_616_92.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "972599b818fe8ed69ed6dcc24d78fd73b0c656e0c5ada05a6573c6d84b204edf",
+      "size_bytes": 15269
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/FINAL_EVIDENCE_MANIFEST.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "e8fe955950582ee5cbbb1f50f74a12bf6a74d4fce591f3d305ddd5a19c38d02a",
+      "size_bytes": 21722
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/MODEL_RESOURCES_DEVELOPMENT.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "9eb2369aebfaf48ed89bdf17b68f176c3a858969df802edeb30bfef996595066",
+      "size_bytes": 1751
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/NON_TABPFN_LOCKED_PREDICTIONS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "d00943f18481abdb75fbadf28238c41bdbced68ef8392774e3329ff212929aed",
+      "size_bytes": 3553
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/POLICY_QUALIFICATION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "fe79285578cd20d9c2a5444efc45abc802f0f96406445f8b92925249ab639c4e",
+      "size_bytes": 41192
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/POWER_LOSS_RECOVERY_AUDIT.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "5a7086262333b6c24409b506e9d8bb64ecb3fe6ff08d12af64163b06a8f85cc3",
+      "size_bytes": 20625
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/PRESERVATION_AUDIT_V5.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "a1fd8c598e92bed8da26191da0803ac70e8f9b86588675df3f8dc9d42919bc90",
+      "size_bytes": 1058
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/TABPFN3_DEVELOPMENT.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "f5034a61c0cf2d707fb317a5b87c5672379652672ce1dc1f01777b9f94be5a44",
+      "size_bytes": 1559
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/TABPFN3_LOCKED_PREDICTION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "f04b1319c8a2a6eddda35c6acd0df1c93c2f308b61620786175dbdc7b20b66da",
+      "size_bytes": 906
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/TABPFN3_QUALIFICATION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "6d63f02342e368807f9735ed40395a74fbb8bb2cf28e9c535009813aa3ff3ff5",
+      "size_bytes": 5336
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/CANDIDATE_SELECTION_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "b5b30ad3dbc0458a58e641652b3a9614014e0648860679bac2c4ecb459959924",
+      "size_bytes": 3519
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/CONTROLLED_EDGE_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "c7e2cf640a6f3fe1ab3efb2481a77b70760f47eb4dfb8c31c29155f6d8835e09",
+      "size_bytes": 75729
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/DEVELOPMENT_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "5b34663b87b25e37478eb054d6f5e91a2f62209c46f880bf5ccf6d27ade51686",
+      "size_bytes": 18780
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/FREEZE_MANIFEST_V5_EDGE_FINAL.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "ede72f5f0081721f22c29c6fa2cd0ed09ebf06f48eb3411bc0b6560ed57e7979",
+      "size_bytes": 22807
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/FREEZE_MANIFEST_V5_EDGE_PROTOCOL.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "9661ad95aded135616c9f6e66fc797b30756a940c74d3e4c43edcadb1633fa20",
+      "size_bytes": 9335
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/LOCKED_READOUT_FAILURE.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "32ab522eab30814ea7cca779212aa63910a988ef0ba72fba00f8bccf5f4ceb6f",
+      "size_bytes": 1290
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/MODEL_RESOURCES_DEVELOPMENT.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "e8ecb94d5384dfc7476e3fe373de0901fbc85c93b98369f7e9fa2a7673f9ae70",
+      "size_bytes": 1537
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/NON_TABPFN_LOCKED_PREDICTIONS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "74f4b45ece8434492c304c95a82fc52b60cfa888edfa33f6bc3f139e3e2d75c8",
+      "size_bytes": 4028
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/POLICY_QUALIFICATION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "ce3588483c650a9bd09fc72dd24d49b7d8e4991342f252abd722c0d0558a9f74",
+      "size_bytes": 41024
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/PRESERVATION_AUDIT_V5.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "b2f0aa974a6f8af3cec0f99baedba58b1bfd19ef20d2a8ba7541315f5b36fd2d",
+      "size_bytes": 1055
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/TABPFN3_DEVELOPMENT.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "0c32b6abcddacd43005fdd41b327d82d0a2a44628ea4788d718e41fdbc391464",
+      "size_bytes": 1560
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/TABPFN3_LOCKED_PREDICTION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "5dca9dcbc8a47f076b8b3a16c5b4aa23bcf2d0abbdb57af2bf5c809542e6058e",
+      "size_bytes": 902
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/TABPFN3_QUALIFICATION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "68887ebc2372f262a381534910329b93ea65c35598d650bee4828cce9b7b058e",
+      "size_bytes": 5333
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/attempt1_alignment_defect/protocol.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "7f79863cbc9c3b419c83ecfbd9b6f500e0dbc0cb8459f5d20c3ca17e9e34b524",
+      "size_bytes": 319
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/recovery_stale_root_power_loss_20260907/CANDIDATE_SELECTION_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "b5b30ad3dbc0458a58e641652b3a9614014e0648860679bac2c4ecb459959924",
+      "size_bytes": 3519
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/recovery_stale_root_power_loss_20260907/CONTROLLED_EDGE_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "c7e2cf640a6f3fe1ab3efb2481a77b70760f47eb4dfb8c31c29155f6d8835e09",
+      "size_bytes": 75729
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/recovery_stale_root_power_loss_20260907/FREEZE_MANIFEST_V5_EDGE_FINAL.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "ede72f5f0081721f22c29c6fa2cd0ed09ebf06f48eb3411bc0b6560ed57e7979",
+      "size_bytes": 22807
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/recovery_stale_root_power_loss_20260907/NON_TABPFN_LOCKED_PREDICTIONS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "74f4b45ece8434492c304c95a82fc52b60cfa888edfa33f6bc3f139e3e2d75c8",
+      "size_bytes": 4028
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/recovery_stale_root_power_loss_20260907/POLICY_QUALIFICATION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "ce3588483c650a9bd09fc72dd24d49b7d8e4991342f252abd722c0d0558a9f74",
+      "size_bytes": 41024
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/recovery_stale_root_power_loss_20260907/QUARANTINE_MANIFEST.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "9642b108afc5d6dc025fd02bed9d24cc3fa8197604c01808ae85df4f831be989",
+      "size_bytes": 1292
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/recovery_stale_root_power_loss_20260907/TABPFN3_DEVELOPMENT.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "0c32b6abcddacd43005fdd41b327d82d0a2a44628ea4788d718e41fdbc391464",
+      "size_bytes": 1560
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/artifacts/v5/recovery_stale_root_power_loss_20260907/TABPFN3_LOCKED_PREDICTION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "5dca9dcbc8a47f076b8b3a16c5b4aa23bcf2d0abbdb57af2bf5c809542e6058e",
+      "size_bytes": 902
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/configs/v5/protocol.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "8b6b16aaf8fe056f69cceba78b7f2eb787d4f041c6a2b57a8858f53374248aec",
+      "size_bytes": 392
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/evidence/v5/CLAIM_LEDGER_V5.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "c88c81b4464facf6e79f481f4b9e15fbd8e73b663508316489091783377d34dc",
+      "size_bytes": 2740
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/reports/v5/FINAL_TECHNICAL_REPORT.md": {
+      "exists": true,
+      "match": true,
+      "sha256": "2c9a81a84caafa658a66fc29a72d40075eba8ace88d1b8678e19625b9306a0d1",
+      "size_bytes": 5442
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/reports/v5/REPRODUCIBILITY_HANDOFF.md": {
+      "exists": true,
+      "match": true,
+      "sha256": "1dfcc69bf4ea9003544fd2c0d22b1ff8d21d4ed0b404e1e6a5628621021e5651",
+      "size_bytes": 2129
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v5-diagnostics/reports/v5/RESUME_SAFE_BULLETS.md": {
+      "exists": true,
+      "match": true,
+      "sha256": "d4e1d514dfe085e846e51dd759a92ec12199e9f6eca00139e7dc5b904d4c47b6",
+      "size_bytes": 1068
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/.gitattributes": {
+      "exists": true,
+      "match": true,
+      "sha256": "0f57762ff8280fd07bb56bd247475e7e9c9054761f0fd040b3f010fb087a457c",
+      "size_bytes": 246
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/EXPERIMENT_LEDGER_V5.jsonl": {
+      "exists": true,
+      "match": true,
+      "sha256": "1a10fbb8a1ede4ac81475aba5890062e19239e1bd8b43bcf44fbb4c6127ab815",
+      "size_bytes": 2743
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/FINAL_STATUS_V5.md": {
+      "exists": true,
+      "match": true,
+      "sha256": "606d8a1567069ecc044b340f712317964ca5b159b54791cdcfcf3607c5d85ea9",
+      "size_bytes": 2089
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/FREEZE_MANIFEST_V5_DISTILLATION_TEACHER.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "e3bfe2be51f308456f699078dd8b07dce8125c03075f643cbcd7302207aad41e",
+      "size_bytes": 1180
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/FREEZE_MANIFEST_V5_EDGE_FINAL.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+      "size_bytes": 23825
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/FREEZE_MANIFEST_V5_EDGE_PROTOCOL.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "f8b40206b06f74f546ee4da85017c7cd10838d9a4d65fe15430a8f68a9d6788d",
+      "size_bytes": 10447
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/RUN_STATE_V5.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "3d993c0f86ee41b9c42fdac981d827b46530e5408ae1e33873f03c1221b03cca",
+      "size_bytes": 1383
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/CANDIDATE_SELECTION_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "ea0b6802efb39750ba601a00ab23ea2adf539836aa77601e1bf78e3298bc5f6b",
+      "size_bytes": 3509
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/CONTROLLED_EDGE_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "e56c5e24eef596065d43ea313a7401de0df958ed8cbabe14430ca00ffcb3f801",
+      "size_bytes": 75839
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/DEVELOPMENT_RESULTS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "cc88bba2a70ddb440e397fef8c67dd77686314101678a62698bd1f361e6d48fa",
+      "size_bytes": 19019
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/ENVIRONMENT_REQUALIFICATION_616_92.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "972599b818fe8ed69ed6dcc24d78fd73b0c656e0c5ada05a6573c6d84b204edf",
+      "size_bytes": 15269
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/MODEL_RESOURCES_DEVELOPMENT.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "9eb2369aebfaf48ed89bdf17b68f176c3a858969df802edeb30bfef996595066",
+      "size_bytes": 1751
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/NON_TABPFN_LOCKED_PREDICTIONS.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "d00943f18481abdb75fbadf28238c41bdbced68ef8392774e3329ff212929aed",
+      "size_bytes": 3553
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/POLICY_QUALIFICATION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "fe79285578cd20d9c2a5444efc45abc802f0f96406445f8b92925249ab639c4e",
+      "size_bytes": 41192
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/POWER_LOSS_RECOVERY_AUDIT.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "5a7086262333b6c24409b506e9d8bb64ecb3fe6ff08d12af64163b06a8f85cc3",
+      "size_bytes": 20625
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/TABPFN3_DEVELOPMENT.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "f5034a61c0cf2d707fb317a5b87c5672379652672ce1dc1f01777b9f94be5a44",
+      "size_bytes": 1559
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/TABPFN3_LOCKED_PREDICTION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "f04b1319c8a2a6eddda35c6acd0df1c93c2f308b61620786175dbdc7b20b66da",
+      "size_bytes": 906
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/artifacts/v5/TABPFN3_QUALIFICATION.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "6d63f02342e368807f9735ed40395a74fbb8bb2cf28e9c535009813aa3ff3ff5",
+      "size_bytes": 5336
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/configs/v5/protocol.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "8b6b16aaf8fe056f69cceba78b7f2eb787d4f041c6a2b57a8858f53374248aec",
+      "size_bytes": 392
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/evidence/v5/CLAIM_LEDGER_V5.json": {
+      "exists": true,
+      "match": true,
+      "sha256": "c88c81b4464facf6e79f481f4b9e15fbd8e73b663508316489091783377d34dc",
+      "size_bytes": 2740
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/pyproject.toml": {
+      "exists": true,
+      "match": true,
+      "sha256": "52e2dd228f07cf30eef599a9bc0a05c268500ba45f3523daad14b328635a2b71",
+      "size_bytes": 2429
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/reports/v5/FINAL_TECHNICAL_REPORT.md": {
+      "exists": true,
+      "match": true,
+      "sha256": "2c9a81a84caafa658a66fc29a72d40075eba8ace88d1b8678e19625b9306a0d1",
+      "size_bytes": 5442
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/reports/v5/REPRODUCIBILITY_HANDOFF.md": {
+      "exists": true,
+      "match": true,
+      "sha256": "1dfcc69bf4ea9003544fd2c0d22b1ff8d21d4ed0b404e1e6a5628621021e5651",
+      "size_bytes": 2129
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/reports/v5/RESUME_SAFE_BULLETS.md": {
+      "exists": true,
+      "match": true,
+      "sha256": "d4e1d514dfe085e846e51dd759a92ec12199e9f6eca00139e7dc5b904d4c47b6",
+      "size_bytes": 1068
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/scripts/v5_environment_requalify.py": {
+      "exists": true,
+      "match": true,
+      "sha256": "fdca43e9f3e9174182990ba09b289f8530d639d550b553e85ddf515bd432c3a6",
+      "size_bytes": 2723
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/scripts/v5_recovery_audit.py": {
+      "exists": true,
+      "match": true,
+      "sha256": "fbb56e870f51bb510b399f75b779bdb187d110c325c8c231a009367df88362d2",
+      "size_bytes": 28675
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/scripts/v5_verify.py": {
+      "exists": true,
+      "match": true,
+      "sha256": "1dd757fe03ab3bae3b22120fbd5eda6c3dc3408b94704636a6fa70802648d500",
+      "size_bytes": 11070
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/src/deviceguard/v5_models.py": {
+      "exists": true,
+      "match": true,
+      "sha256": "1a44318ac4f4b974959d84f93d1a3409aa4215ffc7a5190e60d61cff886dfe05",
+      "size_bytes": 45363
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/src/deviceguard/v5_protocol.py": {
+      "exists": true,
+      "match": true,
+      "sha256": "3623b81d24582ca9a5adabe60b72e6335267acdb71b01ff85ffe03abc96f9705",
+      "size_bytes": 20449
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/src/deviceguard/v5_tabpfn.py": {
+      "exists": true,
+      "match": true,
+      "sha256": "a6fff86d6c5f4744041b65655c21d88283dadee0b8c99ea9023827b7e48cd7d4",
+      "size_bytes": 12668
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/tests/test_v5_governance.py": {
+      "exists": true,
+      "match": true,
+      "sha256": "02e29c7e42df9dd7a685d81b20f358b062104eb38693cee1e11c4f5fc768597d",
+      "size_bytes": 3282
+    },
+    "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/uv.lock": {
+      "exists": true,
+      "match": true,
+      "sha256": "f52e34b02d4765e11453c6d4e361fc19a39aaef96c7558bf506759c60e2c2eaa",
+      "size_bytes": 388838
+    }
+  },
+  "files_checked": 143,
+  "manifest": "FINAL_CANONICAL_HASH_RECHECK",
+  "mismatches": [],
+  "status": "PASS"
+}

@@ -1,0 +1,8 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC_ONLY",
+  "high_amount_threshold_policy_derived": 261.95,
+  "interaction_status": "PASS",
+  "sample_index_sha256": "60e6d93d7dfe77caed996b19c062eca29363f773d727eeb4e5e5c45ef62d622d",
+  "sample_rows": 20000,
+  "seed": 20260907
+}

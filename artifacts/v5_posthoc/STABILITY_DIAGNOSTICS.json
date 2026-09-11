@@ -1,0 +1,42 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC_ONLY",
+  "contiguous_block_bootstrap_seed_intervals": {
+    "20260907": {
+      "ci_high": 0.2188057098397603,
+      "ci_low": 0.16727921800802253,
+      "replicates": 500
+    },
+    "20260908": {
+      "ci_high": 0.21951458384714356,
+      "ci_low": 0.16365580435925553,
+      "replicates": 500
+    },
+    "20260909": {
+      "ci_high": 0.22210070013993002,
+      "ci_low": 0.1636916935487665,
+      "replicates": 500
+    }
+  },
+  "histogram_bin_sensitivity": {
+    "policy_10_bins_total_variation": 0.019101161648660547,
+    "policy_5_bins_total_variation": 0.01461374335354082
+  },
+  "iid_row_bootstrap_used": false,
+  "support_threshold_sensitivity": [
+    {
+      "eligible_model_slice_rows": 1269,
+      "minimum_fraud": 20,
+      "minimum_n": 750
+    },
+    {
+      "eligible_model_slice_rows": 1125,
+      "minimum_fraud": 30,
+      "minimum_n": 1000
+    },
+    {
+      "eligible_model_slice_rows": 1017,
+      "minimum_fraud": 50,
+      "minimum_n": 1500
+    }
+  ]
+}

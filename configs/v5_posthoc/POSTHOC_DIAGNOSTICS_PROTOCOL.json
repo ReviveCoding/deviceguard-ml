@@ -1,0 +1,199 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC_ONLY",
+  "canonical": {
+    "commit": "be7e28c1cf69058e4235e655ec1d74206e9401cb",
+    "decision": "INCONCLUSIVE_EDGE",
+    "distillation_decision": "INCONCLUSIVE_DISTILLATION",
+    "protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2",
+    "tag": "v5-edge-controlled-external-validated"
+  },
+  "claim_boundaries": {
+    "allowed_classes": [
+      "DESCRIPTIVE_POSTHOC",
+      "EXPLORATORY_POSTHOC",
+      "OPERATIONAL_WHAT_IF",
+      "V6_HYPOTHESIS"
+    ],
+    "prohibited": [
+      "replace_or_reinterpret_canonical_v5_decision",
+      "confirmatory_model_superiority_or_inferiority",
+      "positive_distillation_claim",
+      "causal_claim_from_posthoc_slice",
+      "apple_internal_or_production_behavior",
+      "apple_pay_or_wallet_impact",
+      "production_threshold_claim",
+      "unseen_holdout_claim",
+      "currency_or_loss_interpretation_of_TransactionAmt",
+      "attribution_as_causality",
+      "ensemble_testing_on_locked_data"
+    ]
+  },
+  "created_before_diagnostic_readout": true,
+  "data_roles": {
+    "definition_source": ["DEVELOPMENT", "POLICY"],
+    "evaluation_source": "LOCKED_FUTURE_V5",
+    "locked_outcomes_may_define_slices": false,
+    "prediction_regeneration": false,
+    "retraining": false
+  },
+  "models": {
+    "canonical": [
+      "logistic_edge",
+      "xgboost_edge",
+      "catboost_edge",
+      "tabm_edge",
+      "tabm_mini_edge",
+      "ft_transformer_edge",
+      "tabpfn3_edge"
+    ],
+    "diagnostic_distillation_pair": [
+      "tabm_mini_edge_plain",
+      "tabm_mini_edge_distilled"
+    ],
+    "disagreement_pairs": [
+      ["catboost_edge", "tabpfn3_edge"],
+      ["catboost_edge", "xgboost_edge"],
+      ["catboost_edge", "tabm_mini_edge"]
+    ],
+    "primary_explainability_model": "catboost_edge"
+  },
+  "feature_contract": [
+    "TransactionAmt",
+    "ProductCD",
+    "card1",
+    "card2",
+    "card3",
+    "card4",
+    "card5",
+    "card6",
+    "addr1",
+    "addr2",
+    "dist1",
+    "dist2",
+    "P_emaildomain",
+    "R_emaildomain"
+  ],
+  "support_rules": {
+    "PRIMARY_REPORTABLE_SLICE": {"minimum_fraud": 30, "minimum_legitimate": 100, "minimum_n": 1000},
+    "EXPLORATORY_LOW_SUPPORT": {"minimum_fraud": 15, "minimum_n": 500},
+    "SUPPRESS": "below_exploratory_thresholds",
+    "intersection": {"minimum_fraud": 30, "minimum_n": 1000}
+  },
+  "slice_definitions": {
+    "amount": {
+      "log_bins": "POLICY scale; edges are 0 and positive powers of 10 spanning POLICY observations, with underflow/overflow",
+      "quantiles": [0.0, 0.1, 0.25, 0.5, 0.75, 0.9, 0.99, 1.0],
+      "source": "POLICY only"
+    },
+    "categorical": {
+      "high_cardinality_top_n": 20,
+      "labels": ["TOP_VALUE", "OTHER", "MISSING", "UNSEEN_IN_DEVELOPMENT"],
+      "source": "DEVELOPMENT plus POLICY frequencies without labels"
+    },
+    "distance": {
+      "labels": ["MISSING", "Q0_Q25", "Q25_Q50", "Q50_Q75", "Q75_Q95", "EXTREME_Q95_PLUS"],
+      "quantiles": [0.0, 0.25, 0.5, 0.75, 0.95, 1.0],
+      "source": "POLICY only"
+    },
+    "email_patterns": [
+      "BOTH_MISSING",
+      "P_ONLY",
+      "R_ONLY",
+      "BOTH_PRESENT_EQUAL",
+      "BOTH_PRESENT_DIFFERENT"
+    ],
+    "intersections": [
+      ["temporal_slice", "amount_quantile_bin"],
+      ["ProductCD", "amount_quantile_bin"],
+      ["ProductCD", "missing_feature_count_bin"],
+      ["card4", "card6"],
+      ["email_presence_pattern", "ProductCD"],
+      ["dist1_bin", "amount_quantile_bin"],
+      ["dist2_bin", "amount_quantile_bin"]
+    ],
+    "missingness_count_bins": ["0", "1-2", "3-5", "6+"],
+    "temporal": "the eight canonical terminal temporal slices"
+  },
+  "metrics": {
+    "calibration": ["brier", "ece_10_equal_width", "calibration_intercept", "calibration_slope", "reliability_table"],
+    "common": [
+      "n", "fraud_count", "legitimate_count", "fraud_prevalence", "average_precision", "roc_auc",
+      "recall_at_1pct_fpr", "frozen_policy_fraud_capture", "legitimate_friction", "precision_ppv",
+      "false_positive_rate", "false_negative_rate", "brier", "ece", "mean_score",
+      "score_p50", "score_p90", "score_p95", "score_p99", "fraud_amount_captured",
+      "total_fraud_amount", "amount_weighted_fraud_capture_rate"
+    ],
+    "amount_is_currency": false,
+    "amount_is_loss": false,
+    "interval_level": 0.95
+  },
+  "bootstrap": {
+    "method": "resample contiguous TransactionDT blocks with replacement, then recompute within-slice metric",
+    "replicates": 500,
+    "seeds": [20260907, 20260908, 20260909],
+    "transaction_dt_blocks": 24,
+    "iid_row_bootstrap_prohibited": true
+  },
+  "multiple_comparisons": {
+    "method": "Benjamini-Hochberg",
+    "fdr_q": 0.05,
+    "scope": "each hypothesis-style metric family",
+    "effect_size_and_interval_required": true
+  },
+  "operational_what_if": {
+    "review_capacity_fractions": [0.001, 0.0025, 0.005, 0.01, 0.02, 0.05],
+    "selection_rule": "descending frozen calibrated score; stable row-index tie break",
+    "triage": {
+      "ALLOW": "below review cutoff",
+      "REVIEW": "between review and high-risk cutoffs",
+      "HIGH_RISK_ACTION": "top 20 percent of each fixed review capacity"
+    },
+    "not_canonical_policy": true
+  },
+  "drift": {
+    "categorical": ["missing_rate_change", "total_variation", "jensen_shannon", "unseen_category_rate"],
+    "numeric": ["missing_rate_change", "mean_median_quantile_change", "psi", "wasserstein", "ks"],
+    "reference": "POLICY",
+    "later": "LOCKED_FUTURE_V5",
+    "psi_bins": "POLICY deciles with duplicate-edge collapse and infinite endpoints",
+    "severity": {
+      "INFO": "no conservative threshold exceeded",
+      "WATCH": "PSI>=0.10 or normalized Wasserstein>=0.10 or TV>=0.10 or JS>=0.05",
+      "INVESTIGATE": "PSI>=0.20 or normalized Wasserstein>=0.20 or TV>=0.20 or JS>=0.10",
+      "ESCALATE": "PSI>=0.30 or normalized Wasserstein>=0.30 or TV>=0.30 or JS>=0.20"
+    },
+    "thresholds_are_internal_not_universal": true
+  },
+  "disagreement": {
+    "cohorts": ["BOTH_HIGH_RISK", "CATBOOST_ONLY", "COMPARATOR_ONLY", "NEITHER"],
+    "decision_source": "frozen model policy bundle threshold",
+    "rank_disagreement": "absolute percentile-rank difference",
+    "top_risk_overlap": "Jaccard at each fixed capacity and frozen policy decisions"
+  },
+  "attribution": {
+    "method": "CatBoost native SHAP values",
+    "maximum_locked_rows": 20000,
+    "sampling": "deterministic proportional stratification by label and canonical temporal slice; seed 20260907",
+    "interaction_maximum_rows": 2000,
+    "causal_interpretation": false
+  },
+  "stability": {
+    "bootstrap_seed_sensitivity": true,
+    "histogram_alternatives": ["POLICY quintiles", "POLICY deciles"],
+    "support_threshold_alternatives": [
+      {"minimum_fraud": 20, "minimum_n": 750},
+      {"minimum_fraud": 30, "minimum_n": 1000},
+      {"minimum_fraud": 50, "minimum_n": 1500}
+    ]
+  },
+  "dashboard_pages": [
+    "Executive Overview", "Temporal Performance", "Slice Explorer", "Amount / Value Analysis",
+    "False Positives", "False Negatives", "Model Disagreement", "Calibration", "Drift Monitoring",
+    "Feature Attribution", "Review Capacity / Operational Frontier", "Evidence & Claim Boundaries"
+  ],
+  "static_visuals": [
+    "temporal_ap", "temporal_capture", "slice_friction", "amount_performance", "fp_fn_heatmap",
+    "disagreement_heatmap", "calibration_curves", "operational_frontier", "feature_drift_heatmap",
+    "score_drift", "shap_global", "shap_temporal_drift", "metric_vs_support"
+  ]
+}

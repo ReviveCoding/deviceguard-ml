@@ -1,0 +1,526 @@
+{
+  "artifacts": {
+    "distilled": {
+      "bytes": 44605,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compact_mlp_distilled.pt",
+      "sha256": "7784a1a366d34d3298453b8569a622c9a874572be8b6b8e5a3abc6b05538f8ce"
+    },
+    "logistic": {
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/logistic_regression.joblib",
+      "sha256": "2ced909beb7ab864a5f92798bcd1e7c4e8a27641f07e6c510bbace3e8c147795"
+    },
+    "plain": {
+      "bytes": 44557,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compact_mlp_plain.pt",
+      "sha256": "837aa7d0374e46664076143bd92eccf3a80d833e3ce89b8ed18c04ae29899289"
+    },
+    "xgboost": {
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/xgboost_edge_cuda.ubj",
+      "sha256": "74a34924f799afcef21aea130a6277bb2cb2b7cf46866f00732085bae7e78f74"
+    }
+  },
+  "compression_frontier": [
+    {
+      "artifact": {
+        "bytes": 43825,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/fp32.pt",
+        "sha256": "9e133d0b0102a393a1ae73f33f9b9f9254d6da6146615e428ed62aff3b3bec71"
+      },
+      "average_precision": 0.1323505452896696,
+      "brier": 0.14280467483109208,
+      "decision_flip_rate": 0.0,
+      "ece": 0.29094110756030506,
+      "fraud_capture": 0.09346299297676931,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.007289827456601927,
+      "parameter_count": 10241,
+      "queue_size": 590,
+      "ranking_correlation": 0.9999999999960233,
+      "review_precision": 0.29322033898305083,
+      "roc_auc": 0.74564761269477,
+      "score_correlation": 0.9999999999999939,
+      "serialized_bytes": 43825,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "fp32"
+    },
+    {
+      "artifact": {
+        "bytes": 44349,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/weight_int8_fakequant.pt",
+        "sha256": "f04fe2f24ac368a33e5ccb424eabaae8ccab5bd1812d97145ff636ab013837fe"
+      },
+      "average_precision": 0.13353826210335962,
+      "brier": 0.14303262796973393,
+      "decision_flip_rate": 0.0003048057709892641,
+      "ece": 0.2914923254644496,
+      "fraud_capture": 0.0940032414910859,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.0072723458559865745,
+      "parameter_count": 10241,
+      "queue_size": 590,
+      "ranking_correlation": 0.9999333273476566,
+      "review_precision": 0.29491525423728815,
+      "roc_auc": 0.7455707446518698,
+      "score_correlation": 0.9999380333374365,
+      "serialized_bytes": 44349,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "weight_int8_fakequant"
+    },
+    {
+      "artifact": {
+        "bytes": 44349,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/weight_int4_fakequant.pt",
+        "sha256": "b0c1efbe0cff2bed44d59e5c77f4264db43217384f845b9da936cced3c66aa83"
+      },
+      "average_precision": 0.11343155199847593,
+      "brier": 0.1422259883223397,
+      "decision_flip_rate": 0.004064076946523521,
+      "ece": 0.29380690713257746,
+      "fraud_capture": 0.08103727714748785,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.007691904270755031,
+      "parameter_count": 10241,
+      "queue_size": 590,
+      "ranking_correlation": 0.9676391173547526,
+      "review_precision": 0.2542372881355932,
+      "roc_auc": 0.7321360118016575,
+      "score_correlation": 0.9737730870706115,
+      "serialized_bytes": 44349,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "weight_int4_fakequant"
+    },
+    {
+      "artifact": {
+        "bytes": 44349,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/unstructured_prune_50.pt",
+        "sha256": "3257b268924c99130e12d4c02c472b4a11272bbb440d5ccf94461a396f955b73"
+      },
+      "average_precision": 0.08050426379465109,
+      "brier": 0.2512807947969771,
+      "decision_flip_rate": 0.01618857317031869,
+      "ece": 0.4591001896374703,
+      "fraud_capture": 0.0021609940572663426,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.010244217960596472,
+      "parameter_count": 10241,
+      "queue_size": 590,
+      "ranking_correlation": 0.8456730389657853,
+      "review_precision": 0.006779661016949152,
+      "roc_auc": 0.7104800864027402,
+      "score_correlation": 0.8394587414755192,
+      "serialized_bytes": 44349,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "unstructured_prune_50"
+    },
+    {
+      "artifact": {
+        "bytes": 44325,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/structured_prune_25.pt",
+        "sha256": "a3fa7d6860dddfe62fc420ec81fd0eed809e43b712d6ec68d109f3fbcecb49dc"
+      },
+      "average_precision": 0.11511420563002622,
+      "brier": 0.1647059281490003,
+      "decision_flip_rate": 0.005554238493582145,
+      "ece": 0.3497937821453549,
+      "fraud_capture": 0.08968125337655321,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.007412198660909393,
+      "parameter_count": 10241,
+      "queue_size": 590,
+      "ranking_correlation": 0.8808454977098484,
+      "review_precision": 0.28135593220338984,
+      "roc_auc": 0.7202226740364411,
+      "score_correlation": 0.8774608907864742,
+      "serialized_bytes": 44325,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "structured_prune_25"
+    },
+    {
+      "artifact": {
+        "bytes": 44349,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/clustered_weight_8bit.pt",
+        "sha256": "6a69bd19b8e0dfb27b083398625ae0f6b0d131e758914b2ddc2b78543cc187bd"
+      },
+      "average_precision": 0.1324419442707067,
+      "brier": 0.1429353253100004,
+      "decision_flip_rate": 6.773461577539202e-05,
+      "ece": 0.2910974647187556,
+      "fraud_capture": 0.09346299297676931,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.007289827456601927,
+      "parameter_count": 10241,
+      "queue_size": 590,
+      "ranking_correlation": 0.9999475826448404,
+      "review_precision": 0.29322033898305083,
+      "roc_auc": 0.7455890148606166,
+      "score_correlation": 0.9999545213862745,
+      "serialized_bytes": 44349,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "clustered_weight_8bit"
+    },
+    {
+      "artifact": {
+        "bytes": 44597,
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/int8_plus_unstructured_prune_50.pt",
+        "sha256": "f93b862001334b05a91b016d3656911585511819f36c6668ebdc72fc552d8823"
+      },
+      "average_precision": 0.08059750930282493,
+      "brier": 0.2518825140189971,
+      "decision_flip_rate": 0.016154705862430997,
+      "ece": 0.45975914099580006,
+      "fraud_capture": 0.0021609940572663426,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.010244217960596472,
+      "parameter_count": 10241,
+      "queue_size": 590,
+      "ranking_correlation": 0.8459894317304313,
+      "review_precision": 0.006779661016949152,
+      "roc_auc": 0.7105302078800313,
+      "score_correlation": 0.8400689552532025,
+      "serialized_bytes": 44597,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "int8_plus_unstructured_prune_50"
+    },
+    {
+      "average_precision": 0.13229200298067462,
+      "brier": 0.14279999789246559,
+      "decision_flip_rate": 3.386730788769601e-05,
+      "ece": 0.290936525100479,
+      "fraud_capture": 0.09346299297676931,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.007289827456601927,
+      "parameter_count": 10241,
+      "queue_size": 590,
+      "ranking_correlation": 0.9999997416086756,
+      "review_precision": 0.29322033898305083,
+      "roc_auc": 0.7456436554874994,
+      "score_correlation": 0.9999997714704271,
+      "serialized_bytes": 23317,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "fp16_cuda"
+    },
+    {
+      "reason": "PyTorch 2.14 removed the legacy eager dynamic-quantization path for this module; no silent substitute",
+      "status": "NOT_SUPPORTED",
+      "variant": "dynamic_int8_cpu"
+    }
+  ],
+  "cuda": {
+    "available": true,
+    "bf16": true,
+    "device": "NVIDIA GeForce RTX 4090 Laptop GPU"
+  },
+  "distillation_paired_interval": {
+    "ci_high": 0.02179197288261176,
+    "ci_low": -0.004272923176027998,
+    "estimate": 0.009998591128326267,
+    "replicates": 500
+  },
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "frozen_policy_selection": {
+    "channel_a_budget": 0.01,
+    "channel_b_budget": 0.005,
+    "compact_candidate": "compact_mlp_plain",
+    "novelty_candidate": "isolation_forest",
+    "selected_source_compression": "fp16_cuda",
+    "supervised_candidate": "compact_mlp_distilled"
+  },
+  "model_selection": [
+    {
+      "average_precision": 0.100414812142263,
+      "brier": 0.18291138076163116,
+      "ece": 0.37187150683947195,
+      "fraud_capture": 0.06861156131820638,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.008093981084908134,
+      "model": "logistic_regression",
+      "parameter_count": 15,
+      "queue_size": 590,
+      "review_precision": 0.21525423728813559,
+      "roc_auc": 0.7141896518312099,
+      "serialized_bytes": 975
+    },
+    {
+      "average_precision": 0.17104193046185762,
+      "brier": 0.07188146686637913,
+      "ece": 0.13042574351408914,
+      "fraud_capture": 0.10372771474878444,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.006957677044910232,
+      "model": "xgboost_edge_cuda",
+      "parameter_count": null,
+      "queue_size": 590,
+      "review_precision": 0.3254237288135593,
+      "roc_auc": 0.7760897707297052,
+      "serialized_bytes": 5016620
+    },
+    {
+      "average_precision": 0.13235054435657562,
+      "brier": 0.1428046743080554,
+      "ece": 0.29094110665483064,
+      "fraud_capture": 0.09346299297676931,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.007289827456601927,
+      "model": "compact_mlp_plain",
+      "parameter_count": 10241,
+      "queue_size": 590,
+      "review_precision": 0.29322033898305083,
+      "roc_auc": 0.7456476126947701,
+      "serialized_bytes": 44557
+    },
+    {
+      "average_precision": 0.14234913548490188,
+      "brier": 0.0726325709185061,
+      "ece": 0.1415322999827619,
+      "fraud_capture": 0.10426796326310103,
+      "fraud_count": 1851,
+      "legitimate_count": 57203,
+      "legitimate_friction": 0.006940195444294879,
+      "model": "compact_mlp_distilled",
+      "parameter_count": 10241,
+      "queue_size": 590,
+      "review_precision": 0.3271186440677966,
+      "roc_auc": 0.7486203111851465,
+      "serialized_bytes": 44605
+    }
+  ],
+  "novelty_selection": [
+    {
+      "additional_legitimate_reviews": 249,
+      "fit_seconds": 1.405326776999999,
+      "incremental_reviews": 295,
+      "model": "isolation_forest",
+      "recovered_false_negatives": 46,
+      "recovered_per_1000_reviews": 155.9322033898305
+    },
+    {
+      "additional_legitimate_reviews": 260,
+      "fit_seconds": 27.382055112000003,
+      "incremental_reviews": 295,
+      "model": "local_outlier_factor",
+      "recovered_false_negatives": 35,
+      "recovered_per_1000_reviews": 118.64406779661017
+    },
+    {
+      "additional_legitimate_reviews": 267,
+      "fit_seconds": 0.273770564000003,
+      "incremental_reviews": 295,
+      "model": "one_class_svm",
+      "recovered_false_negatives": 28,
+      "recovered_per_1000_reviews": 94.91525423728814
+    },
+    {
+      "additional_legitimate_reviews": 273,
+      "fit_seconds": 1.653929883999993,
+      "incremental_reviews": 295,
+      "model": "compact_autoencoder",
+      "recovered_false_negatives": 22,
+      "recovered_per_1000_reviews": 74.57627118644068
+    }
+  ],
+  "predictions": {
+    "compact_mlp_distilled": {
+      "CALIBRATION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__CALIBRATION.npy",
+        "rows": 59054,
+        "sha256": "deb111de78132f9890fa8e6331a2b9a1f3c4e5d28dc6703292257a018788700c"
+      },
+      "CANDIDATE_SELECTION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__CANDIDATE_SELECTION.npy",
+        "rows": 59054,
+        "sha256": "95dbe5ccb21812701ba4ee8419129069ae95dd1c36c31c251b1416cc5b5e2e7a"
+      },
+      "POLICY": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__POLICY.npy",
+        "rows": 59054,
+        "sha256": "28876cb32a174136b55064e1ad2e7272604b11e1f7354f85f1a89da2f925245d"
+      },
+      "VALIDATION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__VALIDATION.npy",
+        "rows": 59054,
+        "sha256": "ddb1e494a2783109dfcfcffc44effd03170926fff2170641be4e590e7b08639b"
+      }
+    },
+    "compact_mlp_plain": {
+      "CALIBRATION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__CALIBRATION.npy",
+        "rows": 59054,
+        "sha256": "24a1f96d7bb3d624bc69e07149bc63cd9bf3f89cab0f56f980c535e3c015d80b"
+      },
+      "CANDIDATE_SELECTION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__CANDIDATE_SELECTION.npy",
+        "rows": 59054,
+        "sha256": "0b750b927ce1106eca5e013435101942458239c2959071656d5e407d7c45ee28"
+      },
+      "POLICY": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__POLICY.npy",
+        "rows": 59054,
+        "sha256": "03fdaa7af57e7df036c3a8faa1b7ab78860c0080e4ff2b2888f766d0a7fbf541"
+      },
+      "VALIDATION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__VALIDATION.npy",
+        "rows": 59054,
+        "sha256": "641d7d45c9887bd699e90f542c7329a3d206fa1566447097ff3b6260bd6280ae"
+      }
+    },
+    "logistic_regression": {
+      "CALIBRATION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__CALIBRATION.npy",
+        "rows": 59054,
+        "sha256": "c3f0eee6f0089b449bdffac1fe0ae6ff77686b2a96d7218ad642e26ba800ad24"
+      },
+      "CANDIDATE_SELECTION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__CANDIDATE_SELECTION.npy",
+        "rows": 59054,
+        "sha256": "822c4ca4436ad186c70ea25258cba40623144d9a7beb62adeca01aa97c1d7000"
+      },
+      "POLICY": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__POLICY.npy",
+        "rows": 59054,
+        "sha256": "74003d2ea24648f0cc3b97c35745a47dbbc2c6096bc5bfa1885b7432a66ea86b"
+      },
+      "VALIDATION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__VALIDATION.npy",
+        "rows": 59054,
+        "sha256": "57d02e10b757e6598cb3897049a60a7b792d07aab50e33007bd470d91227f365"
+      }
+    },
+    "xgboost_edge_cuda": {
+      "CALIBRATION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__CALIBRATION.npy",
+        "rows": 59054,
+        "sha256": "c1c9ac17dc91877daec95a3a943ba947fa495eaf5d403797428875ae75d324b3"
+      },
+      "CANDIDATE_SELECTION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__CANDIDATE_SELECTION.npy",
+        "rows": 59054,
+        "sha256": "f3cf11ccbe957d1d75be6617245802a06db4e8164c9778e8f8f11dbc2243eabd"
+      },
+      "POLICY": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__POLICY.npy",
+        "rows": 59054,
+        "sha256": "78b0f79d812386f2fb2421ff4487a0660153a55919334515eb3c8f3d41583565"
+      },
+      "VALIDATION": {
+        "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__VALIDATION.npy",
+        "rows": 59054,
+        "sha256": "14ac85f4d02306baa0f2fa11feb6ac74f7b9e86c58cb39ed99db20c23afdfbf0"
+      }
+    }
+  },
+  "protocol_id": "deviceguard-v6-wallet-edge-private-20260910",
+  "stage": "DEVELOPMENT_ONLY_NO_CANONICAL_READOUT",
+  "standardizer": {
+    "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/standardizer.npz",
+    "sha256": "81951b097df0600783388abbb13c80ed4dec9b524911e8cc8ed2382d2588c406"
+  },
+  "training": {
+    "architecture_search": [
+      {
+        "epochs": 6,
+        "hidden": [
+          128,
+          64
+        ],
+        "parameters": 10241,
+        "peak_cuda_allocation_bytes": 26438656,
+        "seconds": 0.9378890859999984,
+        "updates": 438,
+        "validation_ap": 0.13437691975782268
+      },
+      {
+        "epochs": 6,
+        "hidden": [
+          64,
+          32
+        ],
+        "parameters": 3073,
+        "peak_cuda_allocation_bytes": 22228992,
+        "seconds": 0.9511584980000016,
+        "updates": 438,
+        "validation_ap": 0.13268143377257557
+      },
+      {
+        "epochs": 6,
+        "hidden": [
+          32,
+          16
+        ],
+        "parameters": 1025,
+        "peak_cuda_allocation_bytes": 18897920,
+        "seconds": 1.2418046069999988,
+        "updates": 438,
+        "validation_ap": 0.12994262153881525
+      }
+    ],
+    "distilled": {
+      "epochs": 12,
+      "parameters": 10241,
+      "peak_cuda_allocation_bytes": 34883584,
+      "seconds": 2.2309479590000016,
+      "updates": 876
+    },
+    "logistic": {
+      "seconds": 0.2802745220000009,
+      "trials": 1
+    },
+    "matched_pair": true,
+    "plain": {
+      "epochs": 12,
+      "parameters": 10241,
+      "peak_cuda_allocation_bytes": 34883584,
+      "seconds": 1.8200636370000005,
+      "updates": 876
+    },
+    "selected_hidden": [
+      128,
+      64
+    ],
+    "selected_xgboost_trial": 2,
+    "teacher_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/v5_distillation_teacher_xgboost_full.ubj",
+    "teacher_sha256": "4b277f6ba8ab30981493614d48267824e394271af051d083c9b8080030dabbcb",
+    "xgboost_trials": [
+      {
+        "best_iteration": 196,
+        "parameters": {
+          "eta": 0.1,
+          "max_depth": 4,
+          "min_child_weight": 4
+        },
+        "seconds": 0.9738186090000003,
+        "validation_ap": 0.1835548605169009
+      },
+      {
+        "best_iteration": 92,
+        "parameters": {
+          "eta": 0.08,
+          "max_depth": 6,
+          "min_child_weight": 6
+        },
+        "seconds": 0.5663600200000012,
+        "validation_ap": 0.18663824328563616
+      },
+      {
+        "best_iteration": 599,
+        "parameters": {
+          "eta": 0.06,
+          "max_depth": 8,
+          "min_child_weight": 8
+        },
+        "seconds": 2.742836222000001,
+        "validation_ap": 0.2142455185921609
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "protocol_id": "deviceguard-v6-wallet-edge-private-20260910",
+  "created_before_v6_evaluation_readout": true,
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "parent": {
+    "tag": "v5-operational-diagnostics-validated",
+    "commit": "400d1c42371083880ec6c3ba7400cae2ac4130e4"
+  },
+  "data": {
+    "source": "IEEE-CIS public train_transaction/train_identity previously exposed in V4/V5",
+    "roles": ["FIT", "VALIDATION", "CALIBRATION", "POLICY", "CANDIDATE_SELECTION", "LOCKED_FUTURE_V5"],
+    "role_source": "immutable V5 chronological role_indices.npz",
+    "development_authorized": ["FIT", "VALIDATION", "CALIBRATION", "POLICY", "CANDIDATE_SELECTION"],
+    "canonical_evaluation": "LOCKED_FUTURE_V5",
+    "locked_outcomes_may_change_design": false,
+    "feature_contract": {
+      "name": "IEEE_EDGE",
+      "count": 14,
+      "features": ["TransactionAmt", "ProductCD", "card1", "card2", "card3", "card4", "card5", "card6", "addr1", "addr2", "dist1", "dist2", "P_emaildomain", "R_emaildomain"],
+      "sha256": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "preprocessing": "immutable V5 FIT-only ordinal/median representation; read-only reuse"
+    }
+  },
+  "supervised": {
+    "models": ["logistic_regression", "xgboost_edge_cuda", "compact_mlp_plain", "compact_mlp_distilled"],
+    "trial_ceilings": {"logistic_regression": 1, "xgboost_edge_cuda": 3, "compact_mlp_architectures": 3, "distillation": 1},
+    "compact_architectures": [[32, 16], [64, 32], [128, 64]],
+    "architecture_selection": "highest VALIDATION average precision; ties choose fewer parameters",
+    "batch_size": 4096,
+    "architecture_search_epochs": 6,
+    "final_student_epochs": 12,
+    "optimizer": "AdamW(lr=0.001, weight_decay=0.0001)",
+    "seed": 20260910,
+    "teacher": "immutable frozen V5 source-aligned IEEE_FULL XGBoost teacher",
+    "teacher_frozen_before_students": true,
+    "distillation_temperature": 2.0,
+    "distillation_weight": 0.35,
+    "matched_student_rule": "same selected architecture, initialization, seed, batches, shuffle, optimizer, updates and FIT rows; only teacher soft-target loss differs",
+    "promotion": "CANDIDATE_SELECTION AP leader subject to <=100000 trainable parameters and no greater than 0.02 absolute Brier degradation versus logistic; ties within 0.001 AP choose smaller serialized model",
+    "distillation_advantage_rule": "paired 95% contiguous-time block bootstrap interval for AP(distilled-plain) must exclude zero"
+  },
+  "source_compression": {
+    "model": "promoted compact PyTorch student",
+    "variants": ["fp32", "fp16_cuda", "dynamic_int8_cpu", "weight_int8_fakequant", "weight_int4_fakequant", "unstructured_prune_50", "structured_prune_25", "int8_plus_unstructured_prune_50", "clustered_weight_8bit"],
+    "unsupported_policy": "record NOT_SUPPORTED with exact reason; never substitute",
+    "sparsity": {"unstructured": 0.5, "structured_output_channels": 0.25},
+    "cluster_count": 256,
+    "metrics": ["average_precision", "roc_auc", "brier", "ece", "fraud_capture", "legitimate_friction", "pearson_score_correlation", "spearman_rank_correlation", "decision_flip_rate", "parameter_count", "serialized_bytes"]
+  },
+  "coreml": {
+    "isolated_environment": "$DEVICEGUARD_RUNTIME_ROOT/envs/coreml-v6",
+    "runtime_execution": "BLOCKED_EXTERNAL_MACOS_REQUIRED",
+    "physical_device": "BLOCKED_EXTERNAL",
+    "logistic": "official sklearn converter",
+    "xgboost": "official converter; preserve direct failure; isolated compatibility candidate only if frozen scientific-model conversion fails",
+    "pytorch": "official unified conversion API from TorchScript",
+    "variants": ["fp32_mlprogram_ios15", "fp16_mlprogram_ios15", "weight_int8_ios16", "weight_int4_ios18", "palettized_8bit_ios16", "palettized_4bit_ios16", "sparse_ios16", "joint_sparse_int8_ios18"],
+    "inspection": ["path", "sha256", "bytes", "specification_version", "model_type", "deployment_target", "inputs", "outputs", "compression_operations", "metadata"]
+  },
+  "host_benchmarks": {
+    "label": "HOST_SIDE_SURROGATE_NOT_APPLE_RUNTIME",
+    "cpu_batch1_warmup": 100,
+    "cpu_batch1_measured_calls": 1000,
+    "latency_quantiles": [0.5, 0.95, 0.99],
+    "throughput_batch": 4096,
+    "gpu_models": ["compact_mlp_plain", "compact_mlp_distilled"],
+    "gpu_batch1_calls": 1000,
+    "measure": ["load_seconds", "rss_bytes", "latency", "throughput", "peak_cuda_allocation"]
+  },
+  "novelty": {
+    "training_population": "legitimate FIT rows only",
+    "candidates": {
+      "isolation_forest": {"estimators": 200, "max_samples": 20000},
+      "local_outlier_factor": {"neighbors": 35, "novelty": true, "max_fit_rows": 50000},
+      "one_class_svm": {"kernel": "rbf", "nu": 0.01, "gamma": "scale", "max_fit_rows": 20000},
+      "compact_autoencoder": {"architecture": [14, 8, 4, 8, 14], "epochs": 10, "batch_size": 4096}
+    },
+    "selection": "on POLICY only, maximize recovered supervised false negatives per 1000 incremental reviews at 0.005 budget; ties choose faster method",
+    "additional_review_budgets": [0.001, 0.0025, 0.005, 0.01],
+    "primary_budget": 0.005,
+    "queue": "novelty-only among rows not selected by frozen supervised channel",
+    "claims": "anomaly score is not a discovered fraud class"
+  },
+  "policy": {
+    "channel_a_budget": 0.01,
+    "channel_a": "descending supervised risk among all POLICY rows",
+    "channel_b": "descending frozen novelty score among rows not selected by A",
+    "threshold_source": "POLICY",
+    "locked_ensemble_fit": false
+  },
+  "drift_conditioning": {
+    "class": "DESCRIPTIVE_EXPLORATORY_NOT_CAUSAL",
+    "regimes": ["high_feature_drift_period", "lower_drift_period", "missing_heavy", "high_amount", "rare_or_unseen_category", "eight_temporal_slices"]
+  },
+  "federated": {
+    "units": "SYNTHETIC_CLIENT_PARTITIONS",
+    "environment": "$DEVICEGUARD_RUNTIME_ROOT/envs/federated-v6",
+    "framework": "current stable Flower Message API / ServerApp where feasible",
+    "designs": ["IID_LIKE", "NON_IID_TEMPORAL_CATEGORY"],
+    "clients": 20,
+    "rounds": 10,
+    "clients_per_round": 10,
+    "sampling": "deterministic round-seeded without replacement",
+    "local_epochs": 1,
+    "local_batch_size": 2048,
+    "algorithm": "FedAvg",
+    "fedprox": "NOT_PRESPECIFIED_NOT_RUN",
+    "partition_hashes_required": true,
+    "metrics": ["global_ap", "brier", "ece", "round_convergence", "median_client_ap", "worst_supported_client_ap", "client_dispersion", "rounds_to_target", "model_bytes", "update_bytes", "total_simulated_communication"]
+  },
+  "differential_privacy": {
+    "unit": "one SYNTHETIC_CLIENT_PARTITION contribution",
+    "noise_multipliers": [0.0, 0.5, 1.0, 1.5],
+    "clipping_norm": 1.0,
+    "rounds": 10,
+    "clients_per_round": 10,
+    "population_size": 20,
+    "delta": 0.00001,
+    "accounting": "Flower cumulative client-level RDP/PRV accountant only when stable-population, sampling-without-replacement and Gaussian-mechanism assumptions match; noise=0 has no finite epsilon",
+    "formal_claim_scope": "synthetic-client contribution unit only; never Apple-user-level"
+  },
+  "secure_aggregation": {
+    "method": "official Flower SecAgg+ only",
+    "clients": 10,
+    "reconstruction_threshold": 7,
+    "dropout_tolerance": 3,
+    "verification": "successful authenticated aggregate or BLOCKED_SOFTWARE_DEPENDENCY",
+    "not_dp": true
+  },
+  "external_validation": {
+    "optional": true,
+    "selection_before_outcomes": true,
+    "minimum_provenance": ["dataset_id", "name", "version", "license", "source_url", "target", "row_count", "feature_semantics", "sha256", "frozen_preprocessing"],
+    "fallback": "NOT_RUN_NO_SUITABLE_AUTH_FREE_DATASET"
+  },
+  "canonical_statistics": {
+    "method": "paired contiguous TransactionDT block bootstrap",
+    "blocks": 24,
+    "replicates": 500,
+    "confidence": 0.95,
+    "primary_metrics": ["average_precision", "fraud_capture_at_1pct_legitimate_friction", "brier"],
+    "secondary_metrics": ["roc_auc", "ece", "amount_weighted_descriptive_capture"],
+    "superiority": "95% paired interval excludes zero",
+    "locked_readout_count": 1
+  },
+  "claim_boundaries": {
+    "allowed": ["PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT", "HOST_SIDE_SURROGATE_NOT_APPLE_RUNTIME", "SYNTHETIC_CLIENT_PARTITIONS", "BLOCKED_EXTERNAL", "NOT_SUPPORTED", "negative_result"],
+    "prohibited": ["virgin_or_newly_unseen_holdout", "prospective_validation", "Apple_proprietary_data_or_architecture", "Apple_Pay_or_Wallet_impact", "physical_Apple_latency_without_measurement", "CoreML_runtime_from_conversion", "Neural_Engine_performance", "GPU_use_without_CUDA_evidence", "real_users_or_devices_in_FL", "privacy_beyond_accountant_assumptions", "SecAgg_equals_DP", "TransactionAmt_currency_or_loss", "anomaly_score_equals_new_fraud_class", "post_evaluation_tuning"]
+  }
+}

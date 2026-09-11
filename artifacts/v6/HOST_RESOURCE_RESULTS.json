@@ -1,0 +1,77 @@
+{
+  "cpu_warmup": 100,
+  "label": "HOST_SIDE_SURROGATE_NOT_APPLE_RUNTIME",
+  "measured_calls": 1000,
+  "not_apple_runtime": true,
+  "not_iphone_or_mac_or_neural_engine": true,
+  "rows": [
+    {
+      "calls": 1000,
+      "device": "CPU",
+      "load_seconds": 0.0739527570000007,
+      "model": "logistic_regression",
+      "p50_ms": 0.055002,
+      "p95_ms": 0.19345605,
+      "p99_ms": 0.541025549999999,
+      "process_max_rss_bytes": 860536832,
+      "throughput_rows_per_second": 7181542.594031501
+    },
+    {
+      "calls": 1000,
+      "device": "CPU",
+      "load_seconds": 2.3788510379999934,
+      "model": "xgboost_edge",
+      "p50_ms": 0.5204365,
+      "p95_ms": 0.75673635,
+      "p99_ms": 0.84195492,
+      "process_max_rss_bytes": 988725248,
+      "throughput_rows_per_second": 133103.02004781525
+    },
+    {
+      "calls": 1000,
+      "device": "CPU",
+      "load_seconds": 0.013036214999999629,
+      "model": "compact_mlp_plain",
+      "p50_ms": 0.0212225,
+      "p95_ms": 0.0262801,
+      "p99_ms": 0.04360558999999999,
+      "process_max_rss_bytes": 993456128,
+      "throughput_rows_per_second": 709158.5857640707
+    },
+    {
+      "calls": 1000,
+      "device": "CUDA_HOST_SURROGATE",
+      "load_seconds": null,
+      "model": "compact_mlp_plain",
+      "p50_ms": 0.14496399999999998,
+      "p95_ms": 0.4613329999999998,
+      "p99_ms": 1.0360137599999981,
+      "peak_cuda_allocation_bytes": 12985856,
+      "throughput_rows_per_second": 176004.11615863245
+    },
+    {
+      "calls": 1000,
+      "device": "CPU",
+      "load_seconds": 0.0015820910000172717,
+      "model": "compact_mlp_distilled",
+      "p50_ms": 0.020506999999999997,
+      "p95_ms": 0.023119549999999996,
+      "p99_ms": 0.0425329,
+      "process_max_rss_bytes": 1140781056,
+      "throughput_rows_per_second": 1554479.260840031
+    },
+    {
+      "calls": 1000,
+      "device": "CUDA_HOST_SURROGATE",
+      "load_seconds": null,
+      "model": "compact_mlp_distilled",
+      "p50_ms": 0.16419450000000002,
+      "p95_ms": 0.28932254999999996,
+      "p99_ms": 0.3845428999999998,
+      "peak_cuda_allocation_bytes": 12985856,
+      "throughput_rows_per_second": 10770331.103434522
+    }
+  ],
+  "status": "PASS",
+  "throughput_batch": 4096
+}

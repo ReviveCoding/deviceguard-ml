@@ -1,0 +1,329 @@
+{
+  "amount_semantics": "DESCRIPTIVE_MAGNITUDE_NOT_CURRENCY_OR_LOSS",
+  "compact_candidate": "compact_mlp_plain",
+  "deployment_candidate": "compact_mlp_distilled",
+  "distillation_decision": "INCONCLUSIVE_DISTILLATION",
+  "distillation_paired_interval": {
+    "ci_high": 0.003446413876584324,
+    "ci_low": -0.004422185122890177,
+    "estimate": -0.0008419934555700115,
+    "replicates": 500
+  },
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "freeze_b_sha256": "9af603273cc0b19d007323ff2dd8326f9943fc834d664cec2ca9f122fcb12602",
+  "locked_readout_count": 1,
+  "novelty_candidate": "isolation_forest",
+  "novelty_fn_recovery": [
+    {
+      "additional_legitimate_friction": 0.0010203902112911455,
+      "additional_legitimate_reviews": 58,
+      "budget": 0.001,
+      "fn_recovery_fraction": 0.0004930966469428008,
+      "fraud_recovered_per_1000_incremental_reviews": 16.949152542372882,
+      "overlap_with_supervised_queue": 0,
+      "queue_size": 649,
+      "recovered_labeled_fraud": 1,
+      "review_precision": 0.28659476117103233,
+      "supervised_false_negatives": 2028,
+      "total_labeled_fraud_capture": 0.08404880253050158,
+      "transaction_amount_descriptively_recovered": 150.0
+    },
+    {
+      "additional_legitimate_friction": 0.0025157896588729966,
+      "additional_legitimate_reviews": 143,
+      "budget": 0.0025,
+      "fn_recovery_fraction": 0.0019723865877712033,
+      "fraud_recovered_per_1000_incremental_reviews": 27.210884353741495,
+      "overlap_with_supervised_queue": 0,
+      "queue_size": 737,
+      "recovered_labeled_fraud": 4,
+      "review_precision": 0.2564450474898236,
+      "supervised_false_negatives": 2028,
+      "total_labeled_fraud_capture": 0.08540442837776774,
+      "transaction_amount_descriptively_recovered": 5259.06005859375
+    },
+    {
+      "additional_legitimate_friction": 0.0048204641016167905,
+      "additional_legitimate_reviews": 274,
+      "budget": 0.005,
+      "fn_recovery_fraction": 0.010355029585798817,
+      "fraud_recovered_per_1000_incremental_reviews": 71.1864406779661,
+      "overlap_with_supervised_queue": 0,
+      "queue_size": 885,
+      "recovered_labeled_fraud": 21,
+      "review_precision": 0.2327683615819209,
+      "supervised_false_negatives": 2028,
+      "total_labeled_fraud_capture": 0.09308630817894262,
+      "transaction_amount_descriptively_recovered": 12659.742109775543
+    },
+    {
+      "additional_legitimate_friction": 0.009570556464523847,
+      "additional_legitimate_reviews": 544,
+      "budget": 0.01,
+      "fn_recovery_fraction": 0.022682445759368838,
+      "fraud_recovered_per_1000_incremental_reviews": 77.96610169491525,
+      "overlap_with_supervised_queue": 0,
+      "queue_size": 1180,
+      "recovered_labeled_fraud": 46,
+      "review_precision": 0.19576271186440677,
+      "supervised_false_negatives": 2028,
+      "total_labeled_fraud_capture": 0.1043831902394939,
+      "transaction_amount_descriptively_recovered": 16505.1031165123
+    }
+  ],
+  "novelty_prediction": {
+    "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/novelty_isolation_forest__LOCKED_FUTURE_V5.npy",
+    "rows": 59054,
+    "sha256": "147a8749aa4df15da6fc91c32ea15457f1c5089023d7d68da1e38a8183679aca"
+  },
+  "predictions": {
+    "compact_mlp_distilled": {
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_distilled__LOCKED_FUTURE_V5.npy",
+      "rows": 59054,
+      "sha256": "d44358b06a12e4384ff4eeeceb736558bb5196dbb30b3bb9bad7c1157cdcfede"
+    },
+    "compact_mlp_plain": {
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_plain__LOCKED_FUTURE_V5.npy",
+      "rows": 59054,
+      "sha256": "e537517788e4852dd58bb34e9e14b7c48c88b27c88443a69995cd2c9c0379f16"
+    },
+    "logistic_regression": {
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/logistic_regression__LOCKED_FUTURE_V5.npy",
+      "rows": 59054,
+      "sha256": "43b09705c7dbbe70c2f16db6e3c90655d893b5fe1a58f51a03426b9ffa656db4"
+    },
+    "xgboost_edge_cuda": {
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/xgboost_edge_cuda__LOCKED_FUTURE_V5.npy",
+      "rows": 59054,
+      "sha256": "716e3ece58dfa538b43785f2a80bf1aae109a973bfe2f7cb708ad798c9fd0b55"
+    }
+  },
+  "protocol_id": "deviceguard-v6-wallet-edge-private-20260910",
+  "results": {
+    "compact_mlp_distilled": {
+      "amount_weighted_descriptive_capture": 0.06815096974226181,
+      "ap_uncertainty": {
+        "ci_high": 0.1968499732281231,
+        "ci_low": 0.13835756868671653,
+        "replicates": 500
+      },
+      "average_precision": 0.1660824370157367,
+      "brier": 0.07559011485032721,
+      "ece": 0.14287609397590753,
+      "fraud_capture": 0.08359692724807953,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.007125138544360585,
+      "queue_size": 590,
+      "review_precision": 0.3135593220338983,
+      "roc_auc": 0.7592114654292116
+    },
+    "compact_mlp_plain": {
+      "amount_weighted_descriptive_capture": 0.06320393384888844,
+      "ap_uncertainty": {
+        "ci_high": 0.1995742890430767,
+        "ci_low": 0.13760650729246313,
+        "replicates": 500
+      },
+      "average_precision": 0.1669244304713067,
+      "brier": 0.14823831476652977,
+      "ece": 0.29633466229820987,
+      "fraud_capture": 0.08224130140081337,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.0071779173483928855,
+      "queue_size": 590,
+      "review_precision": 0.30847457627118646,
+      "roc_auc": 0.7576593361208714
+    },
+    "logistic_regression": {
+      "amount_weighted_descriptive_capture": 0.03754573190713961,
+      "ap_uncertainty": {
+        "ci_high": 0.15261791092717414,
+        "ci_low": 0.10844160631467689,
+        "replicates": 500
+      },
+      "average_precision": 0.12876411191298248,
+      "brier": 0.19253037148329713,
+      "ece": 0.37889350005592537,
+      "fraud_capture": 0.06416629010393131,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.007881634735490228,
+      "queue_size": 590,
+      "review_precision": 0.24067796610169492,
+      "roc_auc": 0.742535982818166
+    },
+    "xgboost_edge_cuda": {
+      "amount_weighted_descriptive_capture": 0.06000237205669288,
+      "ap_uncertainty": {
+        "ci_high": 0.20375779470965028,
+        "ci_low": 0.15736018924540277,
+        "replicates": 500
+      },
+      "average_precision": 0.1805660481021356,
+      "brier": 0.07662765366857334,
+      "ece": 0.12958910542519786,
+      "fraud_capture": 0.09805693628558518,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.0065621646346827114,
+      "queue_size": 590,
+      "review_precision": 0.3677966101694915,
+      "roc_auc": 0.7517387451903337
+    }
+  },
+  "role": "LOCKED_FUTURE_V5",
+  "rows": 59054,
+  "source_compression": [
+    {
+      "average_precision": 0.16692443156807332,
+      "brier": 0.1482383151220867,
+      "decision_flip_rate": 0.0,
+      "ece": 0.29633466292265054,
+      "fraud_capture": 0.08224130140081337,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.0071779173483928855,
+      "queue_size": 590,
+      "ranking_correlation": 0.9999999999941,
+      "review_precision": 0.30847457627118646,
+      "roc_auc": 0.7576593400957776,
+      "score_correlation": 0.9999999999999934,
+      "serialized_bytes": 43825,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "fp32"
+    },
+    {
+      "average_precision": 0.16713395434846992,
+      "brier": 0.14863168113365155,
+      "decision_flip_rate": 0.00016933653943848004,
+      "ece": 0.2970525895992084,
+      "fraud_capture": 0.08224130140081337,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.0071779173483928855,
+      "queue_size": 590,
+      "ranking_correlation": 0.9999294250299876,
+      "review_precision": 0.30847457627118646,
+      "roc_auc": 0.7574425765379909,
+      "score_correlation": 0.9999401226908532,
+      "serialized_bytes": 44349,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "weight_int8_fakequant"
+    },
+    {
+      "average_precision": 0.15543222443993268,
+      "brier": 0.14415751824249054,
+      "decision_flip_rate": 0.0034205980966572967,
+      "ece": 0.2943825925766666,
+      "fraud_capture": 0.07727067329417081,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.007371439629844654,
+      "queue_size": 590,
+      "ranking_correlation": 0.9635737237192551,
+      "review_precision": 0.28983050847457625,
+      "roc_auc": 0.7482333867425575,
+      "score_correlation": 0.9710038529460454,
+      "serialized_bytes": 44349,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "weight_int4_fakequant"
+    },
+    {
+      "average_precision": 0.113747091775528,
+      "brier": 0.251935387669272,
+      "decision_flip_rate": 0.011176211602939683,
+      "ece": 0.4572319218336084,
+      "fraud_capture": 0.04970628106642567,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.0084446086451681,
+      "queue_size": 590,
+      "ranking_correlation": 0.8500256391722569,
+      "review_precision": 0.1864406779661017,
+      "roc_auc": 0.7290610668252241,
+      "score_correlation": 0.846272672022017,
+      "serialized_bytes": 44349,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "unstructured_prune_50"
+    },
+    {
+      "average_precision": 0.1444787397049021,
+      "brier": 0.16928087595097546,
+      "decision_flip_rate": 0.005351034646255969,
+      "ece": 0.3512222471263705,
+      "fraud_capture": 0.08721192950745595,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.006984395066941117,
+      "queue_size": 590,
+      "ranking_correlation": 0.8825538911883032,
+      "review_precision": 0.3271186440677966,
+      "roc_auc": 0.7336502072877789,
+      "score_correlation": 0.879705501962449,
+      "serialized_bytes": 44325,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "structured_prune_25"
+    },
+    {
+      "average_precision": 0.16723166903275413,
+      "brier": 0.14830988205485132,
+      "decision_flip_rate": 0.00023707115521387205,
+      "ece": 0.2964219484122227,
+      "fraud_capture": 0.08314505196565748,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.007142731479038019,
+      "queue_size": 590,
+      "ranking_correlation": 0.9999343684309203,
+      "review_precision": 0.31186440677966104,
+      "roc_auc": 0.7576700882420423,
+      "score_correlation": 0.9999464704154446,
+      "serialized_bytes": 44349,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "clustered_weight_8bit"
+    },
+    {
+      "average_precision": 0.11395396851271936,
+      "brier": 0.2526266708128198,
+      "decision_flip_rate": 0.011311680834490466,
+      "ece": 0.4579832303641275,
+      "fraud_capture": 0.048802530501581565,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.008479794514522968,
+      "queue_size": 590,
+      "ranking_correlation": 0.8503901604822243,
+      "review_precision": 0.18305084745762712,
+      "roc_auc": 0.7292206791821993,
+      "score_correlation": 0.8468276997001013,
+      "serialized_bytes": 44597,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "int8_plus_unstructured_prune_50"
+    },
+    {
+      "average_precision": 0.16671412173365313,
+      "brier": 0.14823899443036417,
+      "decision_flip_rate": 3.386730788769601e-05,
+      "ece": 0.2963352701410187,
+      "fraud_capture": 0.08224130140081337,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.0071779173483928855,
+      "queue_size": 590,
+      "ranking_correlation": 0.9999996591878559,
+      "review_precision": 0.30847457627118646,
+      "roc_auc": 0.7576606597646236,
+      "score_correlation": 0.9999997761330801,
+      "serialized_bytes": 23317,
+      "status": "RUNNABLE_SOURCE",
+      "variant": "fp16_cuda"
+    },
+    {
+      "reason": "PyTorch 2.14 removed the legacy eager dynamic-quantization path for this module; no silent substitute",
+      "status": "NOT_SUPPORTED",
+      "variant": "dynamic_int8_cpu"
+    }
+  ]
+}

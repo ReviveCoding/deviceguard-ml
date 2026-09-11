@@ -1,0 +1,9 @@
+{
+  "status": "FROZEN_BEFORE_V6_EVALUATION_READOUT",
+  "protocol_id": "deviceguard-v6-wallet-edge-private-20260910",
+  "files": {
+    "configs/v6/V6_PROTOCOL.json": "1cd86fb60ecf7e09a6eb84a8ba552b003eaad7d7cebb11cf6086433860f93e14",
+    "configs/v6/V6_FREEZE_A.json": "726e9f6d2fc3dca33e78bc743db2d0723cebdec9c8f4618af75863d961f8f489",
+    "evidence/v6/BASELINE_V5_V5_POSTHOC_HASH_MANIFEST.json": "b215b63ae9d66f3e70132de975b49c286fd6b280e183bd0fd546684664f45831"
+  }
+}

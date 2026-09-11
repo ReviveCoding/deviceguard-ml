@@ -1,0 +1,19 @@
+{
+  "coreml_runtime": "BLOCKED_EXTERNAL_MACOS_REQUIRED",
+  "coreml_static": "AVAILABLE",
+  "deployment_candidate": "compact_mlp_distilled",
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "formal_dp_epsilon": null,
+  "freeze_b_sha256": "9af603273cc0b19d007323ff2dd8326f9943fc834d664cec2ca9f122fcb12602",
+  "locked_readout_count": 1,
+  "novelty_candidate": "isolation_forest",
+  "parent_commit": {
+    "compact_mlp_distilled": "7784a1a366d34d3298453b8569a622c9a874572be8b6b8e5a3abc6b05538f8ce",
+    "compact_mlp_plain": "837aa7d0374e46664076143bd92eccf3a80d833e3ce89b8ed18c04ae29899289",
+    "logistic_regression": "2ced909beb7ab864a5f92798bcd1e7c4e8a27641f07e6c510bbace3e8c147795",
+    "xgboost_edge_cuda": "74a34924f799afcef21aea130a6277bb2cb2b7cf46866f00732085bae7e78f74"
+  },
+  "protocol_id": "deviceguard-v6-wallet-edge-private-20260910",
+  "secagg": "BLOCKED_SOFTWARE_DEPENDENCY",
+  "status": "CANONICAL_VALIDATED_READY_TO_COMMIT"
+}

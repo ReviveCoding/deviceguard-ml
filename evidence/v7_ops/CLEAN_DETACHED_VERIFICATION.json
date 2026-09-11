@@ -1,13 +1,36 @@
 {
-  "checkout": "/home/bjw-0/.local/share/deviceguard-ml-runtime/tmp/v7-ops-detached-5644e64",
-  "commit": "5644e641933bd3cb557cc23363369525a0578ffa",
-  "core_autocrlf": false,
-  "environment": "/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/v7_ops_full",
+  "commands_executed": [
+    "python -m ruff format --check src tests scripts dashboard/v7_ops/app.py",
+    "python -m ruff check src tests scripts dashboard/v7_ops/app.py",
+    "python -m mypy src",
+    "python -m pytest -q",
+    "python scripts/v5_verify.py --verify",
+    "python scripts/v5_posthoc_verify.py",
+    "python scripts/v6_verify.py --verify",
+    "python scripts/v6_posthoc_verify.py --verify",
+    "python scripts/v6_reproducibility_repair_verify.py",
+    "python scripts/v7_verify.py --verify",
+    "python scripts/v7_posthoc_verify.py at v7-wallet-privacy-deployment-diagnostics-validated",
+    "python dashboard/v7_ops/app.py --smoke",
+    "python scripts/v7_ops_verify.py",
+    "python scripts/v7_ops_evidence.py --verify-preservation",
+    "git ls-files '*.csv' '*.zip' '*.pyc' '*/__pycache__/*'"
+  ],
+  "commit_binding_model": "A tracked file cannot permanently contain its own eventual commit SHA. This attestation is intentionally commit-agnostic; the exact verified repair commit SHA and gate summary are bound in the annotated v7-wallet-operational-deepdive-repaired tag message after exact-commit verification.",
+  "environment": {
+    "checkout_type": "fresh detached LF checkout",
+    "core_autocrlf": false,
+    "python_environment": "/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/v7_ops_full",
+    "runtime_root": "/home/bjw-0/.local/share/deviceguard-ml-runtime"
+  },
   "gates": {
     "dashboard_load_smoke": "PASS_17_PAGES_NO_SERVER_LEFT_RUNNING",
-    "pytest": "PASS_113_TESTS_1_DEPENDENCY_DEPRECATION_WARNING",
+    "failure_taxonomy_support_contract": "PASS_48_COHORTS",
+    "forbidden_tracked_csv_zip_pyc_or_pycache": "PASS_NONE",
+    "frozen_alert_contract": "PASS_METRIC_SPECIFIC_THRESHOLDS_BEFORE_AGGREGATION",
+    "pytest": "PASS_115_TESTS_1_DEPENDENCY_DEPRECATION_WARNING",
     "ruff_check": "PASS",
-    "ruff_format_check": "PASS_116_FILES",
+    "ruff_format_check": "PASS_117_FILES",
     "strict_mypy": "PASS_52_SOURCE_FILES",
     "v5_canonical_verifier": "PASS",
     "v5_posthoc_verifier": "PASS",
@@ -18,8 +41,19 @@
     "v7_ops_verifier": "PASS_V7_OPERATIONAL_DEEPDIVE_VERIFICATION",
     "v7_posthoc_verifier_at_sealed_tag": "PASS_V7_POSTHOC_VERIFICATION"
   },
-  "historical_branch_fixture": "Local v2-advanced-external tracking branch created from origin/v2-advanced-external for the repository's historical branch-integrity test.",
-  "sealed_tag_verification_note": "The legacy V7 post-hoc verifier was executed at v7-wallet-privacy-deployment-diagnostics-validated because its intentional scope guard rejects all files added after that sealed tag, including v7_ops.",
-  "status": "PASS_CLEAN_DETACHED_CHECKOUT_VERIFICATION",
-  "worktree_clean_after_verification": true
+  "mutation_contract": {
+    "canonical_or_existing_posthoc_files_modified": false,
+    "runtime_inputs_modified": false,
+    "runtime_records_verified": 48
+  },
+  "parent_tag_bindings": {
+    "v7_wallet_operational_deepdive_validated": "5debfc5680cbd9755335a483fe6203868e5617be",
+    "v7_wallet_privacy_deployment_diagnostics_validated": "654a72963e2f348a1be6c28996ea787148803f5f"
+  },
+  "status": "PASS_CLEAN_DETACHED_CONTENT_VERIFICATION",
+  "tested_content_scope": "All tracked repair source, scripts, tests, affected v7_ops Parquet/JSON artifacts, reports, dashboard, evidence contracts, and read-only sealed runtime inputs. The exact final commit is rechecked after finalization without modifying tracked files.",
+  "test_counts": {
+    "passed": 115,
+    "warnings": 1
+  }
 }

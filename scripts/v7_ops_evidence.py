@@ -22,6 +22,7 @@ TAGS = {
     ),
     "v7-wallet-privacy-deployment-validated": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df",
     BASE: "654a72963e2f348a1be6c28996ea787148803f5f",
+    "v7-wallet-operational-deepdive-validated": "5debfc5680cbd9755335a483fe6203868e5617be",
 }
 ALLOWED = (
     "configs/v7_ops/",
@@ -153,10 +154,37 @@ def manifest(repo: Path) -> dict[str, Any]:
     return result
 
 
+def verify_preservation(repo: Path, runtime: Path) -> dict[str, Any]:
+    """Verify parent bindings and runtime bytes without modifying tracked evidence."""
+    recorded = json.loads((repo / "evidence/v7_ops/PARENT_PRESERVATION.json").read_text())
+    initial_runtime = recorded["audits"][0]["runtime_records"]
+    current_runtime = runtime_records(runtime)
+    tags = {
+        name: {"expected": expected, "actual": git(repo, "rev-parse", f"{name}^{{}}")}
+        for name, expected in TAGS.items()
+    }
+    changed = git(repo, "diff", "--name-only", f"{BASE}..HEAD").splitlines()
+    out_of_scope = [path for path in changed if not path.startswith(ALLOWED)]
+    passed = (
+        all(row["expected"] == row["actual"] for row in tags.values())
+        and current_runtime == initial_runtime
+        and not out_of_scope
+    )
+    return {
+        "status": "PASS_READ_ONLY_PARENT_RUNTIME_PRESERVATION" if passed else "FAIL",
+        "all_parent_tags_match": all(row["expected"] == row["actual"] for row in tags.values()),
+        "runtime_records_verified": len(current_runtime),
+        "runtime_bytes_unchanged_from_initial": current_runtime == initial_runtime,
+        "out_of_scope_changed_paths": out_of_scope,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--phase", choices=("initial", "final"))
-    parser.add_argument("--manifest", action="store_true")
+    modes = parser.add_mutually_exclusive_group(required=True)
+    modes.add_argument("--phase", choices=("initial", "final"))
+    modes.add_argument("--manifest", action="store_true")
+    modes.add_argument("--verify-preservation", action="store_true")
     args = parser.parse_args()
     repo = Path(os.environ.get("DEVICEGUARD_REPO", Path.cwd())).resolve()
     runtime = Path(
@@ -169,7 +197,7 @@ def main() -> None:
     elif args.manifest:
         result = manifest(repo)
     else:
-        parser.error("choose --phase or --manifest")
+        result = verify_preservation(repo, runtime)
     print(json.dumps({"status": result["status"]}, indent=2))
 
 

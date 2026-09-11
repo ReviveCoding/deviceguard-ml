@@ -6,14 +6,14 @@
       "sha256": "e161f82a315c3aa2205b778c4f0bfa3ce3def9ba5bf6de39c61420ca10d138f3"
     },
     {
-      "bytes": 684,
+      "bytes": 1371,
       "path": "reports/v7_ops/DATA_QUALITY_CONTRACT.md",
-      "sha256": "81e5556f105439846b184cc903719a69a90c1da6fa2deba21f9d980f3a469296"
+      "sha256": "9455f77d4af51d8bcd61d4967582ddfda98af3a26e99b839afa729bd174e474d"
     },
     {
-      "bytes": 8351,
+      "bytes": 11177,
       "path": "reports/v7_ops/FINAL_OPERATIONAL_DEEPDIVE.md",
-      "sha256": "07b654b20b222861ac782010f67d1a70707d0a86678c87cecc775f6726b9a923"
+      "sha256": "08e5f3e7a3b8dfe7cad5a066bee8a481713f3e24eb8f6246386847519658348c"
     },
     {
       "bytes": 660,

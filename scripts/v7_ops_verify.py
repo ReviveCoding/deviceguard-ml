@@ -11,8 +11,12 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
+import pandas as pd
+
 BASE = "v7-wallet-privacy-deployment-diagnostics-validated"
-FINAL_TAG = "v7-wallet-operational-deepdive-validated"
+VALIDATED_TAG = "v7-wallet-operational-deepdive-validated"
+VALIDATED_COMMIT = "5debfc5680cbd9755335a483fe6203868e5617be"
+REPAIR_TAG = "v7-wallet-operational-deepdive-repaired"
 ALLOWED = (
     "configs/v7_ops/",
     "artifacts/v7_ops/",
@@ -105,6 +109,54 @@ def verify(repo: Path) -> dict[str, Any]:
         all((repo / "artifacts/v7_ops" / name).is_file() for name in required_tables),
         "required tables",
     )
+    taxonomy = pd.read_parquet(repo / "artifacts/v7_ops/failure_taxonomy.parquet")
+    require((taxonomy["support"] >= 0).all(), "negative failure cohort support")
+    require(
+        (taxonomy["support"] <= taxonomy["parent_error_support"]).all(),
+        "failure cohort exceeds parent error support",
+    )
+    for (_, _), group in taxonomy.assign(error_type=taxonomy["cohort"].str[:2]).groupby(
+        ["model", "error_type"]
+    ):
+        require(group["parent_error_support"].nunique() == 1, "inconsistent error denominator")
+
+    alerts = pd.read_parquet(repo / "artifacts/v7_ops/monitoring_alerts.parquet")
+    metric_rows = alerts[alerts["metric"] != "aggregate_feature_health"]
+    alert_thresholds = freeze["data_quality_alerts"]
+    require(set(metric_rows["metric"]) == set(alert_thresholds), "alert metric contract")
+    severity = {"INFO": 0, "WATCH": 1, "INVESTIGATE": 2, "ESCALATE": 3}
+    for row in metric_rows.itertuples(index=False):
+        frozen = alert_thresholds[row.metric]
+        expected = (
+            "ESCALATE"
+            if row.value >= frozen["ESCALATE"]
+            else "INVESTIGATE"
+            if row.value >= frozen["INVESTIGATE"]
+            else "WATCH"
+            if row.value >= frozen["WATCH"]
+            else "INFO"
+        )
+        require(row.alert_level == expected, f"incorrect frozen alert mapping: {row.metric}")
+        require(row.watch_threshold == frozen["WATCH"], "WATCH threshold mismatch")
+        require(row.investigate_threshold == frozen["INVESTIGATE"], "INVESTIGATE mismatch")
+        require(row.escalate_threshold == frozen["ESCALATE"], "ESCALATE threshold mismatch")
+    first_aggregate = alerts.index[alerts["metric"] == "aggregate_feature_health"].min()
+    require(
+        bool(
+            (alerts.index[alerts["metric"] != "aggregate_feature_health"] < first_aggregate).all()
+        ),
+        "aggregate alerts precede metric-specific alerts",
+    )
+    health_metrics = metric_rows[
+        metric_rows["window"].isna() & (metric_rows["domain"] == "DATA_CONTRACT")
+    ]
+    for row in alerts[alerts["metric"] == "aggregate_feature_health"].itertuples(index=False):
+        maximum = (
+            health_metrics.loc[health_metrics["subject"] == row.subject, "alert_level"]
+            .map(severity)
+            .max()
+        )
+        require(severity[row.alert_level] == maximum, "feature aggregate severity mismatch")
     dashboard = (repo / "dashboard/v7_ops/index.html").read_text()
     require(dashboard.count("<button") == 17, "dashboard page count")
     smoke = json.loads((repo / "evidence/v7_ops/DASHBOARD_LOAD_SMOKE.json").read_text())
@@ -124,9 +176,20 @@ def verify(repo: Path) -> dict[str, Any]:
         git(repo, "rev-parse", f"{BASE}^{{}}") == "654a72963e2f348a1be6c28996ea787148803f5f",
         "base tag moved",
     )
+    require(
+        git(repo, "rev-parse", f"{VALIDATED_TAG}^{{}}") == VALIDATED_COMMIT,
+        "validated V7 ops tag moved",
+    )
     tags = git(repo, "tag", "--points-at", "HEAD").splitlines()
-    if FINAL_TAG in git(repo, "tag", "--list", FINAL_TAG).splitlines():
-        require(FINAL_TAG in tags, "final tag does not point at HEAD")
+    if REPAIR_TAG in git(repo, "tag", "--list", REPAIR_TAG).splitlines():
+        require(REPAIR_TAG in tags, "repair tag does not point at HEAD")
+    tracked = git(repo, "ls-files").splitlines()
+    forbidden = [
+        path
+        for path in tracked
+        if path.lower().endswith((".csv", ".zip", ".pyc")) or "__pycache__/" in path
+    ]
+    require(not forbidden, f"forbidden tracked data/cache artifacts: {forbidden}")
 
     manifest = json.loads((repo / "evidence/v7_ops/EVIDENCE_MANIFEST.json").read_text())
     require(manifest["status"] == "PASS_EVIDENCE_MANIFEST", "evidence manifest")
@@ -143,6 +206,10 @@ def verify(repo: Path) -> dict[str, Any]:
         "parent_files_modified": False,
         "runtime_inputs_modified": False,
         "prohibited_operations_detected": False,
+        "failure_taxonomy_support_contract": "PASS",
+        "frozen_alert_contract": "PASS",
+        "validated_tag_preserved": True,
+        "forbidden_tracked_artifacts": 0,
     }
 
 

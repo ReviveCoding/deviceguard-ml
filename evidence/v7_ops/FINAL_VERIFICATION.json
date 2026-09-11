@@ -1,9 +1,13 @@
 {
   "dashboard_pages": 17,
-  "manifest_records": 61,
+  "failure_taxonomy_support_contract": "PASS",
+  "forbidden_tracked_artifacts": 0,
+  "frozen_alert_contract": "PASS",
+  "manifest_records": 62,
   "parent_files_modified": false,
   "prohibited_operations_detected": false,
   "required_tables": 23,
   "runtime_inputs_modified": false,
-  "status": "PASS_V7_OPERATIONAL_DEEPDIVE_VERIFICATION"
+  "status": "PASS_V7_OPERATIONAL_DEEPDIVE_VERIFICATION",
+  "validated_tag_preserved": true
 }

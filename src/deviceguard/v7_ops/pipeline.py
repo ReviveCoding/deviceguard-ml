@@ -55,6 +55,7 @@ CAPACITY = [0.001, 0.0025, 0.005, 0.01, 0.02, 0.05]
 TOP_FRACTIONS = [0.001, 0.0025, 0.005, 0.01, 0.02, 0.05, 0.10]
 COST_FRACTIONS = [0.0, 0.0005, *CAPACITY, 0.10, 0.20, 0.50, 1.0]
 COST_RATIOS = [1, 5, 10, 25, 50, 100]
+SEVERITY_ORDER = {"INFO": 0, "WATCH": 1, "INVESTIGATE": 2, "ESCALATE": 3}
 
 
 def sha256(path: Path) -> str:
@@ -83,6 +84,50 @@ def write_table(root: Path, name: str, rows: list[dict[str, Any]]) -> None:
     path = root / name
     path.parent.mkdir(parents=True, exist_ok=True)
     frame.to_parquet(path, index=False, compression="zstd")
+
+
+def alert_level(value: float, watch: float, investigate: float, escalate: float) -> str:
+    if value >= escalate:
+        return "ESCALATE"
+    if value >= investigate:
+        return "INVESTIGATE"
+    if value >= watch:
+        return "WATCH"
+    return "INFO"
+
+
+def metric_alert_level(value: float, metric: str, thresholds: dict[str, dict[str, float]]) -> str:
+    frozen = thresholds[metric]
+    return alert_level(value, frozen["WATCH"], frozen["INVESTIGATE"], frozen["ESCALATE"])
+
+
+def maximum_severity(levels: list[str]) -> str:
+    return max(levels, key=SEVERITY_ORDER.__getitem__)
+
+
+def alert_row(
+    domain: str,
+    subject: str,
+    window: int | None,
+    metric: str,
+    value: float,
+    thresholds: dict[str, dict[str, float]],
+) -> dict[str, Any]:
+    frozen = thresholds[metric]
+    return {
+        "domain": domain,
+        "subject": subject,
+        "window": window,
+        "metric": metric,
+        "value": value,
+        "alert_level": metric_alert_level(value, metric, thresholds),
+        "watch_threshold": frozen["WATCH"],
+        "investigate_threshold": frozen["INVESTIGATE"],
+        "escalate_threshold": frozen["ESCALATE"],
+        "threshold_source": (
+            "OPERATIONS_FREEZE.json; internal diagnostic, not Apple or industry standard"
+        ),
+    }
 
 
 def stable_windows(times: np.ndarray, count: int = 8) -> list[np.ndarray]:
@@ -314,7 +359,11 @@ def temporal_stability(data: dict[str, Any], artifact: Path) -> list[dict[str, A
     return rows
 
 
-def feature_health(data: dict[str, Any], artifact: Path) -> tuple[list[dict[str, Any]], np.ndarray]:
+def feature_health(
+    data: dict[str, Any],
+    artifact: Path,
+    alert_thresholds: dict[str, dict[str, float]],
+) -> tuple[list[dict[str, Any]], np.ndarray]:
     windows = stable_windows(data["times"])
     first, last = windows[0], windows[-1]
     raw, raw_fit = data["raw"], data["raw_fit"]
@@ -356,22 +405,33 @@ def feature_health(data: dict[str, Any], artifact: Path) -> tuple[list[dict[str,
                 or row["normalized_wasserstein_first_vs_last"] >= 0.25
             ):
                 high_features.add(feature)
-        alert_inputs = [float(row["missingness_absolute_change"])]
+        metric_levels = [
+            metric_alert_level(
+                float(row["missingness_absolute_change"]),
+                "missingness_absolute_change",
+                alert_thresholds,
+            )
+        ]
         if row.get("unseen_category_rate") is not None:
-            alert_inputs.append(float(row["unseen_category_rate"]))
+            metric_levels.append(
+                metric_alert_level(
+                    float(row["unseen_category_rate"]),
+                    "unseen_category_rate",
+                    alert_thresholds,
+                )
+            )
         if row.get("development_range_violation_rate") is not None:
-            alert_inputs.append(float(row["development_range_violation_rate"]))
-        maximum = max(alert_inputs)
-        row["alert_level"] = (
-            "ESCALATE"
-            if maximum >= 0.10
-            else "INVESTIGATE"
-            if maximum >= 0.03
-            else "WATCH"
-            if maximum >= 0.01
-            else "INFO"
+            metric_levels.append(
+                metric_alert_level(
+                    float(row["development_range_violation_rate"]),
+                    "development_range_violation_rate",
+                    alert_thresholds,
+                )
+            )
+        row["alert_level"] = maximum_severity(metric_levels)
+        row["alert_threshold_source"] = (
+            "maximum severity after metric-specific OPERATIONS_FREEZE.json thresholds"
         )
-        row["alert_threshold_source"] = "internal diagnostic; not Apple or industry standard"
         rows.append(row)
     high_mask = np.zeros(len(raw), dtype=bool)
     for feature in high_features:
@@ -1112,50 +1172,76 @@ def label_delay(artifact: Path) -> list[dict[str, Any]]:
     return rows
 
 
-def alert_level(value: float, watch: float, investigate: float, escalate: float) -> str:
-    if value >= escalate:
-        return "ESCALATE"
-    if value >= investigate:
-        return "INVESTIGATE"
-    if value >= watch:
-        return "WATCH"
-    return "INFO"
-
-
 def monitoring_alerts(
     monitoring_rows: list[dict[str, Any]],
     data_rows: list[dict[str, Any]],
     health_rows: list[dict[str, Any]],
     artifact: Path,
+    alert_thresholds: dict[str, dict[str, float]],
 ) -> list[dict[str, Any]]:
     alerts: list[dict[str, Any]] = []
     for row in monitoring_rows:
-        value = float(row["score_psi"])
         alerts.append(
-            {
-                "domain": "SCORE",
-                "subject": row["model"],
-                "window": row["window"],
-                "metric": "score_psi",
-                "value": value,
-                "alert_level": alert_level(value, 0.10, 0.20, 0.30),
-                "threshold_source": "internal diagnostic; not Apple or industry standard",
-            }
+            alert_row(
+                "SCORE",
+                str(row["model"]),
+                int(row["window"]),
+                "score_psi",
+                float(row["score_psi"]),
+                alert_thresholds,
+            )
         )
     frame = pd.DataFrame(data_rows)
     for _, row in frame.iterrows():
-        if pd.notna(row.get("normalized_wasserstein")):
-            value = abs(float(row["normalized_wasserstein"]))
+        if pd.notna(row.get("p10_normalized_shift")):
+            value = max(
+                abs(float(row["p10_normalized_shift"])),
+                abs(float(row["p50_normalized_shift"])),
+                abs(float(row["p90_normalized_shift"])),
+            )
             alerts.append(
-                {
-                    "domain": "DATA",
-                    "subject": row["feature"],
-                    "window": int(row["window"]),
-                    "metric": "numeric_normalized_wasserstein",
-                    "value": value,
-                    "alert_level": alert_level(value, 0.10, 0.25, 0.50),
-                    "threshold_source": "internal diagnostic; not Apple or industry standard",
-                }
+                alert_row(
+                    "DATA",
+                    str(row["feature"]),
+                    int(row["window"]),
+                    "numeric_quantile_normalized_shift",
+                    value,
+                    alert_thresholds,
+                )
+            )
+    for row in health_rows:
+        feature = str(row["feature"])
+        alerts.append(
+            alert_row(
+                "DATA_CONTRACT",
+                feature,
+                None,
+                "missingness_absolute_change",
+                float(row["missingness_absolute_change"]),
+                alert_thresholds,
+            )
+        )
+        if row.get("unseen_category_rate") is not None:
+            alerts.append(
+                alert_row(
+                    "DATA_CONTRACT",
+                    feature,
+                    None,
+                    "unseen_category_rate",
+                    float(row["unseen_category_rate"]),
+                    alert_thresholds,
+                )
+            )
+        if row.get("development_range_violation_rate") is not None:
+            alerts.append(
+                alert_row(
+                    "DATA_CONTRACT",
+                    feature,
+                    None,
+                    "development_range_violation_rate",
+                    float(row["development_range_violation_rate"]),
+                    alert_thresholds,
+                )
             )
     alerts.extend(
         {
@@ -1165,6 +1251,9 @@ def monitoring_alerts(
             "metric": "aggregate_feature_health",
             "value": None,
             "alert_level": row["alert_level"],
+            "watch_threshold": None,
+            "investigate_threshold": None,
+            "escalate_threshold": None,
             "threshold_source": row["alert_threshold_source"],
         }
         for row in health_rows
@@ -1257,9 +1346,11 @@ def main() -> dict[str, Any]:
     )
     artifact = repo / "artifacts/v7_ops"
     report = repo / "reports/v7_ops"
+    freeze = json.loads((repo / "configs/v7_ops/OPERATIONS_FREEZE.json").read_text())
+    alert_thresholds = freeze["data_quality_alerts"]
     artifact.mkdir(parents=True, exist_ok=True)
     data = load_internal(repo, runtime)
-    health, high_drift = feature_health(data, artifact)
+    health, high_drift = feature_health(data, artifact, alert_thresholds)
     monitoring_rows = monitoring(data, artifact)
     rolling_data_rows = rolling_data_monitoring(data, artifact)
     result = {
@@ -1278,7 +1369,7 @@ def main() -> dict[str, Any]:
         "monitoring": monitoring_rows,
         "rolling_data_monitoring": rolling_data_rows,
         "monitoring_alerts": monitoring_alerts(
-            monitoring_rows, rolling_data_rows, health, artifact
+            monitoring_rows, rolling_data_rows, health, artifact, alert_thresholds
         ),
         "calibration": calibration_slices(data, artifact),
         "champion_challenger": champion_challenger(data, artifact),

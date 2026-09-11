@@ -23,7 +23,8 @@ try {
 } finally {
     Remove-Item Env:DG_RUNNER_TOKEN -ErrorAction SilentlyContinue
 }
-$runner = Start-Process -FilePath "wsl.exe" -ArgumentList @("-d","Ubuntu-22.04","--","bash","-lc","cd /home/bjw-0/actions-runner-deviceguard && exec ./run.sh") -WindowStyle Hidden -PassThru
+$runnerArguments = @("-d", "Ubuntu-22.04", "--", "bash", "-lc", '"cd /home/bjw-0/actions-runner-deviceguard && exec ./run.sh"')
+$runner = Start-Process -FilePath "wsl.exe" -ArgumentList $runnerArguments -WindowStyle Hidden -PassThru
 $online = $false
 for ($attempt = 0; $attempt -lt 60 -and -not $online; $attempt++) {
     Start-Sleep -Seconds 2

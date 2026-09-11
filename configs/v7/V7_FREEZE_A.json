@@ -1,0 +1,60 @@
+{
+  "calibration": {
+    "fit_role": "CALIBRATION",
+    "methods": ["identity", "temperature", "platt", "isotonic"],
+    "selection": "minimum Brier; within 0.001 minimum ECE; then identity, temperature, Platt, isotonic complexity order",
+    "source": "immutable V6 compact_mlp_distilled"
+  },
+  "canonical_metrics": [
+    "average_precision", "roc_auc", "brier", "ece", "calibration_slope",
+    "calibration_intercept", "fraud_capture", "legitimate_friction", "review_precision"
+  ],
+  "claim_boundaries_frozen": true,
+  "coreml_xgboost_trial_ceiling": 3,
+  "created_before_v7_evaluation_results": true,
+  "external_dataset_selection": "metadata_only eligibility then highest rows then lowest OpenML ID",
+  "external_metrics": ["average_precision", "roc_auc", "brier", "ece", "false_positive", "false_negative"],
+  "federated": {
+    "clients_per_round": 20,
+    "designs": ["IID_LIKE", "NON_IID_TEMPORAL_CATEGORY"],
+    "local_epochs": 1,
+    "population_size": 20,
+    "rounds": 5,
+    "sampling": "FULL_POPULATION_UNIFORM_FEDAVG",
+    "unit": "SYNTHETIC_CLIENT_PARTITIONS"
+  },
+  "formal_dp": {
+    "accountant": "Flower RdpAccountant",
+    "clipping_norm": 1.0,
+    "delta": 0.00001,
+    "neighboring_relation": "ADD_OR_REMOVE_ONE",
+    "noise_grid": [1.0, 2.0, 4.0, 8.0],
+    "sampling_method": "NO_AMPLIFICATION"
+  },
+  "parent_baseline_sha256": "d20199605f9b697016ab79025ba464e0262be4fd3ac4eb5eb5e41e1554ed6b31",
+  "parent_repair_binding_sha256": "1825994fd15218476a4dc8d7947db810ca638fed4835ab2f8539b8962b9114e9",
+  "phase0_qualification_sha256": "bb23728a7c76b3ee913c5d7143814c6c29e1231921073fa1c271f925b19f811d",
+  "policy": {
+    "legitimate_friction": 0.01,
+    "threshold_role": "POLICY"
+  },
+  "privacy_portfolio_rule": "among formal configurations with epsilon <= 10 maximize AP; otherwise NO_CONFIGURATION_MET_TARGET",
+  "protocol_id": "deviceguard-v7-wallet-privacy-deployment-20260911",
+  "protocol_sha256": "0f54e0fec0f4fe80e65f50143980761c616e574e10f94bf098088b9152d00a75",
+  "secaggplus": {
+    "clipping_range": 8.0,
+    "dropout_tolerance": 3,
+    "max_weight": 1000.0,
+    "modulus_range": 4294967296,
+    "num_shares": 15,
+    "quantization_range": 4194304,
+    "reconstruction_threshold": 11,
+    "rounds": 5
+  },
+  "statistics": {
+    "blocks": 24,
+    "confidence": 0.95,
+    "method": "contiguous TransactionDT block bootstrap",
+    "replicates": 500
+  }
+}

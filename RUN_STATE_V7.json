@@ -1,0 +1,9 @@
+{
+  "apple_runtime": "BLOCKED_EXTERNAL_MACOS_REQUIRED",
+  "canonical_readout_count": 1,
+  "deployment_candidate": "xgboost_coreml_compat_v7",
+  "protocol_id": "deviceguard-v7-wallet-privacy-deployment-20260911",
+  "reproducibility_parent": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+  "scientific_parent": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+  "status": "CANONICAL_COMPLETE"
+}

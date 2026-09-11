@@ -1,0 +1,35 @@
+{
+  "calibration": [
+    "identity",
+    "temperature",
+    "platt",
+    "isotonic"
+  ],
+  "dataset_id": 42175,
+  "dataset_name": "CreditCardFraudDetection",
+  "default_target": "Class",
+  "download_url": "https://openml.org/data/v1/download/21756045/CreditCardFraudDetection.arff",
+  "friction": 0.01,
+  "license": "Public",
+  "metrics": [
+    "average_precision",
+    "roc_auc",
+    "brier",
+    "ece",
+    "false_positive",
+    "false_negative"
+  ],
+  "models": [
+    "logistic",
+    "compact_neural",
+    "xgboost"
+  ],
+  "openml_md5": "f9af8fd7966f2d2b8a3e5e67158a7757",
+  "rows": 284807,
+  "seed": 20260911,
+  "selection_rule": "calibration minimum Brier; within 0.001 minimum ECE; simpler method tie-break",
+  "selection_sha256": "bf3423e6dd6996fd2a9df9c848e69e9a2fbd7c3719a068cb1e25eea1cca42176",
+  "split": "chronological by Time: 60% train, 15% calibration, 10% policy, 15% evaluation",
+  "status": "FROZEN_BEFORE_EXTERNAL_OUTCOME_DOWNLOAD",
+  "version": 1
+}

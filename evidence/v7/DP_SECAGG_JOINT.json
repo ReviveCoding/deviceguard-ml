@@ -1,0 +1,33 @@
+{
+  "communication_limitation": "model payload bytes measured; protocol metadata/share byte counts unavailable from Flower Simulation Engine telemetry",
+  "comparisons": [
+    {
+      "baseline_vs_secagg_AP_absolute_difference": 2.230809261842548e-05,
+      "baseline_wall_seconds": 43.62994104800009,
+      "design": "IID_LIKE",
+      "dp_epsilon": 5.377728336819822,
+      "dp_secagg_wall_seconds": 42.016193753999914,
+      "dp_wall_seconds": 33.489568727999995,
+      "epsilon_identical": true,
+      "joint_epsilon": 5.377728336819822,
+      "joint_wall_overhead_ratio_over_dp": 1.2546053995276139,
+      "secagg_wall_overhead_ratio": 1.02321862871383,
+      "secagg_wall_seconds": 44.6429684499999
+    },
+    {
+      "baseline_vs_secagg_AP_absolute_difference": 0.00013433090137331127,
+      "baseline_wall_seconds": 38.731612727999845,
+      "design": "NON_IID_TEMPORAL_CATEGORY",
+      "dp_epsilon": 5.377728336819822,
+      "dp_secagg_wall_seconds": 42.64382823999995,
+      "dp_wall_seconds": 36.21454249999988,
+      "epsilon_identical": true,
+      "joint_epsilon": 5.377728336819822,
+      "joint_wall_overhead_ratio_over_dp": 1.1775332586349831,
+      "secagg_wall_overhead_ratio": 1.178444201421127,
+      "secagg_wall_seconds": 45.643044431000135
+    }
+  ],
+  "privacy_interpretation": "SecAgg+ does not provide epsilon; joint epsilon is solely the matched DP mechanism",
+  "status": "PASS_MATCHED_DP_SECAGGPLUS"
+}

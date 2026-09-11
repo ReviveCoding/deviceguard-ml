@@ -1,0 +1,294 @@
+{
+  "cuda": {
+    "bf16_supported": true,
+    "cuda_available": true,
+    "device_count": 1,
+    "nvidia_smi": "0, NVIDIA GeForce RTX 4090 Laptop GPU, 16376 MiB, 616.92",
+    "torch_cuda_version": "13.0",
+    "torch_version": "2.14.0+cu130"
+  },
+  "external_runtime_artifact_count": 47,
+  "external_runtime_artifacts": {
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compact_mlp_distilled.pt": {
+      "sha256": "7784a1a366d34d3298453b8569a622c9a874572be8b6b8e5a3abc6b05538f8ce",
+      "size_bytes": 44605
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compact_mlp_plain.pt": {
+      "sha256": "837aa7d0374e46664076143bd92eccf3a80d833e3ce89b8ed18c04ae29899289",
+      "size_bytes": 44557
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/clustered_weight_8bit.pt": {
+      "sha256": "6a69bd19b8e0dfb27b083398625ae0f6b0d131e758914b2ddc2b78543cc187bd",
+      "size_bytes": 44349
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/fp32.pt": {
+      "sha256": "9e133d0b0102a393a1ae73f33f9b9f9254d6da6146615e428ed62aff3b3bec71",
+      "size_bytes": 43825
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/int8_plus_unstructured_prune_50.pt": {
+      "sha256": "f93b862001334b05a91b016d3656911585511819f36c6668ebdc72fc552d8823",
+      "size_bytes": 44597
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/structured_prune_25.pt": {
+      "sha256": "a3fa7d6860dddfe62fc420ec81fd0eed809e43b712d6ec68d109f3fbcecb49dc",
+      "size_bytes": 44325
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/unstructured_prune_50.pt": {
+      "sha256": "3257b268924c99130e12d4c02c472b4a11272bbb440d5ccf94461a396f955b73",
+      "size_bytes": 44349
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/weight_int4_fakequant.pt": {
+      "sha256": "b0c1efbe0cff2bed44d59e5c77f4264db43217384f845b9da936cced3c66aa83",
+      "size_bytes": 44349
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/compression/weight_int8_fakequant.pt": {
+      "sha256": "f04fe2f24ac368a33e5ccb424eabaae8ccab5bd1812d97145ff636ab013837fe",
+      "size_bytes": 44349
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_iid_like_noise_0.0.pt": {
+      "sha256": "0d948c0b7c201f835b9859db423702bb893065443a8c00aa3f6313100f991c52",
+      "size_bytes": 44461
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_0.0.pt": {
+      "sha256": "07233073cd47674060ca7ef71af012e052d146121f7bbcdbd6ab8949c48f978a",
+      "size_bytes": 44729
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_0.5.pt": {
+      "sha256": "42e3607760a31a85d917667c5b775a0ab2de4d131541d32fe73ced543742d519",
+      "size_bytes": 44729
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_1.0.pt": {
+      "sha256": "e054cf0bd652a8edfc7222d5c3a2911d9f98a124e87e5753cfb8b514752afa5a",
+      "size_bytes": 44729
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/federated/fedavg_non_iid_temporal_category_noise_1.5.pt": {
+      "sha256": "a7cdeaf8b4e3130f3df6b20dc09c06ec79bf8c1f73c9bda2ac33e2e478768073",
+      "size_bytes": 44729
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/logistic_regression.joblib": {
+      "sha256": "2ced909beb7ab864a5f92798bcd1e7c4e8a27641f07e6c510bbace3e8c147795",
+      "size_bytes": 975
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/novelty/compact_autoencoder.pt": {
+      "sha256": "d337006fd0db3ac374fd4328178fc8c08fd1b8ad03e3d2efa2523a5ed2973c2d",
+      "size_bytes": 5173
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/novelty/isolation_forest.joblib": {
+      "sha256": "fb14892ad6c74dcd4f80e826407e3f3d0991bd5edfd16300ffb31b81c2455953",
+      "size_bytes": 50860877
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/novelty/local_outlier_factor.joblib": {
+      "sha256": "40d722e648e18b54de9d1e171dd9a276f9c64de743eee47dc45b972d825109a3",
+      "size_bytes": 16725642
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/novelty/one_class_svm.joblib": {
+      "sha256": "54ed9fecb5f41c1a67ede5d0c4667cf83ad68ae138c08899b095dc7b11da7dc9",
+      "size_bytes": 48287
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/policy.json": {
+      "sha256": "bcaa61b4877125725f7caeeb96ae9d95c5a3e412c9db9daf8881f4a68d439940",
+      "size_bytes": 244
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/standardizer.npz": {
+      "sha256": "81951b097df0600783388abbb13c80ed4dec9b524911e8cc8ed2382d2588c406",
+      "size_bytes": 612
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v6/xgboost_edge_cuda.ubj": {
+      "sha256": "74a34924f799afcef21aea130a6277bb2cb2b7cf46866f00732085bae7e78f74",
+      "size_bytes": 5016620
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__CALIBRATION.npy": {
+      "sha256": "deb111de78132f9890fa8e6331a2b9a1f3c4e5d28dc6703292257a018788700c",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__CANDIDATE_SELECTION.npy": {
+      "sha256": "95dbe5ccb21812701ba4ee8419129069ae95dd1c36c31c251b1416cc5b5e2e7a",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__POLICY.npy": {
+      "sha256": "28876cb32a174136b55064e1ad2e7272604b11e1f7354f85f1a89da2f925245d",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_distilled__VALIDATION.npy": {
+      "sha256": "ddb1e494a2783109dfcfcffc44effd03170926fff2170641be4e590e7b08639b",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__CALIBRATION.npy": {
+      "sha256": "24a1f96d7bb3d624bc69e07149bc63cd9bf3f89cab0f56f980c535e3c015d80b",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__CANDIDATE_SELECTION.npy": {
+      "sha256": "0b750b927ce1106eca5e013435101942458239c2959071656d5e407d7c45ee28",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__POLICY.npy": {
+      "sha256": "03fdaa7af57e7df036c3a8faa1b7ab78860c0080e4ff2b2888f766d0a7fbf541",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/compact_mlp_plain__VALIDATION.npy": {
+      "sha256": "641d7d45c9887bd699e90f542c7329a3d206fa1566447097ff3b6260bd6280ae",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__CALIBRATION.npy": {
+      "sha256": "c3f0eee6f0089b449bdffac1fe0ae6ff77686b2a96d7218ad642e26ba800ad24",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__CANDIDATE_SELECTION.npy": {
+      "sha256": "822c4ca4436ad186c70ea25258cba40623144d9a7beb62adeca01aa97c1d7000",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__POLICY.npy": {
+      "sha256": "74003d2ea24648f0cc3b97c35745a47dbbc2c6096bc5bfa1885b7432a66ea86b",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/logistic_regression__VALIDATION.npy": {
+      "sha256": "57d02e10b757e6598cb3897049a60a7b792d07aab50e33007bd470d91227f365",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/novelty_compact_autoencoder__POLICY.npy": {
+      "sha256": "e4299bdec257141d256d866a736e2b3457d4caa2ffde4a852d5c14207b6be332",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/novelty_isolation_forest__POLICY.npy": {
+      "sha256": "b691ed7b09ba69c78b2f331ef08d05d90cd8df7b47bae609a512f7ce27b0fdf5",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/novelty_local_outlier_factor__POLICY.npy": {
+      "sha256": "12087411678deda1eacbd1a85c12c421bcadd4cc18a60d677773878b7ac0e78f",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/novelty_one_class_svm__POLICY.npy": {
+      "sha256": "ae00f2c36fb493d7451bc47f273163464286c2e9c7b561b576d19e4f020c2f14",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__CALIBRATION.npy": {
+      "sha256": "c1c9ac17dc91877daec95a3a943ba947fa495eaf5d403797428875ae75d324b3",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__CANDIDATE_SELECTION.npy": {
+      "sha256": "f3cf11ccbe957d1d75be6617245802a06db4e8164c9778e8f8f11dbc2243eabd",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__POLICY.npy": {
+      "sha256": "78b0f79d812386f2fb2421ff4487a0660153a55919334515eb3c8f3d41583565",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/development_scores/xgboost_edge_cuda__VALIDATION.npy": {
+      "sha256": "14ac85f4d02306baa0f2fa11feb6ac74f7b9e86c58cb39ed99db20c23afdfbf0",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_distilled__LOCKED_FUTURE_V5.npy": {
+      "sha256": "d44358b06a12e4384ff4eeeceb736558bb5196dbb30b3bb9bad7c1157cdcfede",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_plain__LOCKED_FUTURE_V5.npy": {
+      "sha256": "e537517788e4852dd58bb34e9e14b7c48c88b27c88443a69995cd2c9c0379f16",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/logistic_regression__LOCKED_FUTURE_V5.npy": {
+      "sha256": "43b09705c7dbbe70c2f16db6e3c90655d893b5fe1a58f51a03426b9ffa656db4",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/novelty_isolation_forest__LOCKED_FUTURE_V5.npy": {
+      "sha256": "147a8749aa4df15da6fc91c32ea15457f1c5089023d7d68da1e38a8183679aca",
+      "size_bytes": 236344
+    },
+    "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/xgboost_edge_cuda__LOCKED_FUTURE_V5.npy": {
+      "sha256": "716e3ece58dfa538b43785f2a80bf1aae109a973bfe2f7cb708ad798c9fd0b55",
+      "size_bytes": 236344
+    }
+  },
+  "historical_jobs": [],
+  "manifest_bindings": {
+    "v5_canonical": {
+      "path": "artifacts/v5/FINAL_EVIDENCE_MANIFEST.json",
+      "sha256": "e8fe955950582ee5cbbb1f50f74a12bf6a74d4fce591f3d305ddd5a19c38d02a"
+    },
+    "v5_posthoc": {
+      "path": "artifacts/v5_posthoc/POSTHOC_EVIDENCE_MANIFEST.json",
+      "sha256": "85b15253ceb7c64e4180e34655415fb3525726cedfea49ae8b3e91781b854873"
+    },
+    "v6_canonical": {
+      "path": "evidence/v6/V6_EVIDENCE_MANIFEST.json",
+      "sha256": "1dd7f0df608dd0052e1066f4782b3e61eeda9d465de8333b362fa16e23a94b9e"
+    },
+    "v6_posthoc": {
+      "path": "evidence/v6_posthoc/POSTHOC_EVIDENCE_MANIFEST.json",
+      "sha256": "534359650f09d6fae8eaef01c9ca1d1596c4d6174063249af81dd6b748007bb4"
+    },
+    "v6_repair": {
+      "path": "evidence/v6_repair/REPRODUCIBILITY_REPAIR_MANIFEST.json",
+      "sha256": "12c02fb612a5798f2fe215e108478d68b54eaa686d2bb1b33f88c1260e8a4d3c"
+    },
+    "v6_v5_baseline": {
+      "path": "evidence/v6/BASELINE_V5_V5_POSTHOC_HASH_MANIFEST.json",
+      "sha256": "b215b63ae9d66f3e70132de975b49c286fd6b280e183bd0fd546684664f45831"
+    }
+  },
+  "reproducibility_parent": {
+    "commit": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+    "tag": "v6-wallet-edge-private-diagnostics-reproducibility-repaired"
+  },
+  "scientific_parent": {
+    "commit": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+    "tag": "v6-wallet-edge-private-diagnostics-validated"
+  },
+  "status": "PASS_V7_BASELINE_PARENT_IMMUTABLE",
+  "upstream_primary_sources": [
+    "https://flower.ai/docs/framework/1.35/en/ref-api/flwr.serverapp.strategy.DifferentialPrivacyClientSideFixedClipping.html",
+    "https://flower.ai/docs/framework/ref-api/flwr.serverapp.RdpAccountant.html",
+    "https://flower.ai/docs/examples/flower-secure-aggregation.html",
+    "https://apple.github.io/coremltools/docs-guides/source/xgboost-conversion.html"
+  ],
+  "v6_canonical": {
+    "commit": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+    "tag": "v6-wallet-edge-private-validated"
+  },
+  "verifiers": [
+    {
+      "command": [
+        "scripts/v5_verify.py",
+        "--verify"
+      ],
+      "status": "PASS",
+      "stdout": "{\"status\": \"PASS\", \"protocol_id\": \"deviceguard-v5-edge-controlled-external-20260907-r2\"}\n"
+    },
+    {
+      "command": [
+        "scripts/v5_posthoc_verify.py"
+      ],
+      "status": "PASS",
+      "stdout": "{\n  \"canonical_files_verified\": 143,\n  \"posthoc_files_verified\": 90,\n  \"required_reports_verified\": 15,\n  \"required_tables_verified\": 14,\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "command": [
+        "scripts/v6_verify.py",
+        "--verify"
+      ],
+      "status": "PASS",
+      "stdout": "{\"status\": \"PASS\", \"files\": 136, \"reports\": 16, \"coreml_artifacts\": 9, \"historical_repo_files\": 125, \"historical_runtime_files\": 143}\n"
+    },
+    {
+      "command": [
+        "scripts/v6_posthoc_verify.py",
+        "--verify"
+      ],
+      "status": "PASS",
+      "stdout": "{\"status\": \"PASS\", \"canonical_files_verified\": 136, \"tables\": 11, \"reports\": 11, \"posthoc_files_verified\": 44}\n"
+    },
+    {
+      "command": [
+        "scripts/v6_coreml_verify.py"
+      ],
+      "status": "PASS",
+      "stdout": "{\"status\": \"PASS_STATIC_ONLY\", \"artifacts\": [\"compact_mlp_fp16_ios15\", \"compact_mlp_fp32_ios15\", \"compact_mlp_joint_sparse_int8_ios18\", \"compact_mlp_palettized_4bit_ios16\", \"compact_mlp_palettized_8bit_ios16\", \"compact_mlp_sparse_ios16\", \"compact_mlp_weight_int4_ios18\", \"compact_mlp_weight_int8_ios16\", \"logistic_regression_official_sklearn\"], \"runtime\": \"BLOCKED_EXTERNAL_MACOS_REQUIRED\"}\n"
+    },
+    {
+      "command": [
+        "scripts/v6_reproducibility_repair_verify.py"
+      ],
+      "status": "PASS",
+      "stdout": "{\"canonical_manifest_sha256\": \"1dd7f0df608dd0052e1066f4782b3e61eeda9d465de8333b362fa16e23a94b9e\", \"canonical_tag_backed_records\": 85, \"canonical_tag_commit\": \"12a04143406f1bdfd6baa98882b9c6ef77c08d4d\", \"canonical_transient_exclusions\": 4, \"diagnostics_tag_commit\": \"0018ad2d329c9cb2d59b505af8128d5efda4834d\", \"external_runtime_entries_verified\": 47, \"posthoc_manifest_sha256\": \"534359650f09d6fae8eaef01c9ca1d1596c4d6174063249af81dd6b748007bb4\", \"posthoc_tag_backed_records\": 42, \"posthoc_transient_exclusions\": 2, \"scientific_change\": false, \"status\": \"PASS_REPRODUCIBILITY_REPAIR_NO_SCIENTIFIC_CHANGE\", \"total_transient_exclusions\": 6}\n"
+    }
+  ]
+}

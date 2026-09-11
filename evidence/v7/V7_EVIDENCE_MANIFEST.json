@@ -1,0 +1,762 @@
+{
+  "bytecode_excluded": true,
+  "external_runtime_record_count": 48,
+  "external_runtime_records": [
+    {
+      "bytes": 156437875,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/v7/openml_42175_v1/CreditCardFraudDetection.arff",
+      "sha256": "62416dc7dc34cf7abda5db818e8db92e91152fb2085340f7681bd6f0fe6130ce"
+    },
+    {
+      "bytes": 1137,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/compact_calibrator.joblib",
+      "sha256": "d121729f29f556122344e7b3bcaf1f0b6931a3264b361d928598c742bc3a72e7"
+    },
+    {
+      "bytes": 9521,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/external_compact_mlp.pt",
+      "sha256": "7f9da181ab787974a4afe4e659037b4572a5d182ffd34040a0d639c914f9c029"
+    },
+    {
+      "bytes": 937,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/external_compact_neural_calibrator.joblib",
+      "sha256": "244db83ad61c7f4a30e36b850437d7935b27153c11de86fca89dee04698de6e2"
+    },
+    {
+      "bytes": 2113,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/external_logistic.joblib",
+      "sha256": "40f608ab4f82b50675260f89399d7f10e993ab9a983de4de576002eb908c8edf"
+    },
+    {
+      "bytes": 873,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/external_logistic_calibrator.joblib",
+      "sha256": "d987ff8c0f0b816baec279780b2d2c63735a00e33a05321cf7d098dec44d91e2"
+    },
+    {
+      "bytes": 951760,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/external_xgboost.json",
+      "sha256": "4e29301db7ca2e7986c83dd57318fcd37169eacef4c37afd8e62ae4712a08aad"
+    },
+    {
+      "bytes": 873,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/external_xgboost_calibrator.joblib",
+      "sha256": "2bc72747190b760dc81cabb1168c1f0fb1e594866257c990073ec82f8a2ae4b1"
+    },
+    {
+      "bytes": 1265,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_calibrator.joblib",
+      "sha256": "5eefa6313d3b32d3eea04bd165cf716a8a0b099ba0fe3e3b7dc2804f92dbc2f1"
+    },
+    {
+      "bytes": 4959876,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_v7.json",
+      "sha256": "db5b699519b02c8a2cb148a7a1023e333914a89e87d89185703dbb536c875641"
+    },
+    {
+      "bytes": 99975,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/v7_calibrated_scores.npz",
+      "sha256": "20625ca4d003adedc15117bf9edc3512c9df1cc7c25c5815c42fc97b1b169632"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/xgboost_coreml_compat_raw.npy",
+      "sha256": "f6bfdd5b398db0c5c1a5fedf337cd98ac5f94a9dec15262990d4f8b29ee14bef"
+    },
+    {
+      "bytes": 658,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/coreml_qualification.json",
+      "sha256": "5e3a727aecb3f09c9ba66a135f42efcda13b95ea5db6df4567029d6014c89862"
+    },
+    {
+      "bytes": 1962,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/coreml_xgb_qualification.mlmodel",
+      "sha256": "d79a907277147478bf5a9c08225a2eaad0fff3d65ef169f2faf9efbd92670ee7"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/compact_calibrated__CALIBRATION.npy",
+      "sha256": "35e44fccf663afc5cae0d964536d693478457fd3c53ebd94f89c7a96e80f2970"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/compact_calibrated__CANDIDATE_SELECTION.npy",
+      "sha256": "d25062338b2454734d1fe9117773c356bc4db25e25cb2d474b71b72ff424da64"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/compact_calibrated__POLICY.npy",
+      "sha256": "bccdea4425660d45fd2169affe3b0c96aae234e35e4d7d8dc12083ead23b5ebe"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/compact_calibrated__VALIDATION.npy",
+      "sha256": "1912fe81e65fe5726c02575c3043713fba00da24c4a90bd448ea03a70fce25c1"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/compact_raw__CALIBRATION.npy",
+      "sha256": "deb111de78132f9890fa8e6331a2b9a1f3c4e5d28dc6703292257a018788700c"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/compact_raw__CANDIDATE_SELECTION.npy",
+      "sha256": "95dbe5ccb21812701ba4ee8419129069ae95dd1c36c31c251b1416cc5b5e2e7a"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/compact_raw__POLICY.npy",
+      "sha256": "28876cb32a174136b55064e1ad2e7272604b11e1f7354f85f1a89da2f925245d"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/compact_raw__VALIDATION.npy",
+      "sha256": "ddb1e494a2783109dfcfcffc44effd03170926fff2170641be4e590e7b08639b"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/xgboost_coreml_compat_calibrated__CALIBRATION.npy",
+      "sha256": "3dc526e18bb7a25c928a0281e8c3fa7408a4ba5292551c60432c9784dae54e8c"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/xgboost_coreml_compat_calibrated__CANDIDATE_SELECTION.npy",
+      "sha256": "929c60a638b73f02676451ab459ca38c278823e40e1f2de5097a7fdc46924668"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/xgboost_coreml_compat_calibrated__POLICY.npy",
+      "sha256": "7665b54eaead8faeec3a447714af8fa5c99f8732233b16ca8d9260d7c8b6730a"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/xgboost_coreml_compat_calibrated__VALIDATION.npy",
+      "sha256": "ae24a7e072d689e60f312ec8069189ca6a56e482e38a355f820a508b1c5595f9"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/xgboost_coreml_compat_raw__CALIBRATION.npy",
+      "sha256": "38ef05334bee4a85a93c633712b0d0bedfbfced88201fe8333576fd2e9a9c42b"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/xgboost_coreml_compat_raw__CANDIDATE_SELECTION.npy",
+      "sha256": "172429261071cf7b227a752c4a531de18997f580bf368046c920c4c7ee8297fd"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/xgboost_coreml_compat_raw__POLICY.npy",
+      "sha256": "3a0cc3fdd840da2be6a28f9d52a9299462ecf187c13b1a96d558958712af6baa"
+    },
+    {
+      "bytes": 236344,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/development_scores/xgboost_coreml_compat_raw__VALIDATION.npy",
+      "sha256": "c8c622eac23ae0ee5101a17448fb5a44d9044a6053b954c9e7fb29ed53ffda67"
+    },
+    {
+      "bytes": 41520,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/external_predictions.npz",
+      "sha256": "b29bbfbb36822405773c605d3b24d5c29935cc7a27222f74f163488ab39223d1"
+    },
+    {
+      "bytes": 2577,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__IID_LIKE__noise_2.json",
+      "sha256": "8fdbfd5f411450e05b17311fac23c97ad391bcdac46f6c522f2047595afe0438"
+    },
+    {
+      "bytes": 2589,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+      "sha256": "62f6f6ee180d3d282d15b3e793c42c0c56640948f7011ce797b579dfa036236d"
+    },
+    {
+      "bytes": 5715,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_1.json",
+      "sha256": "f6455fd2d41173f52990ab3832e9eb5cb7e11a0f15f70b8bbaf9cb867e204928"
+    },
+    {
+      "bytes": 5709,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_2.json",
+      "sha256": "ea81c0c3ff8f6111facbe7259f758f2bb5e9c83e55676c5df4a72fefe632f3ef"
+    },
+    {
+      "bytes": 5706,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_4.json",
+      "sha256": "f4b4ed59712fdb6af8cb4911a6b1253aaf196e779d192f271082b8fcc9696d85"
+    },
+    {
+      "bytes": 5696,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_8.json",
+      "sha256": "bf0d76f592d0ecb00e0d08d5a9f30833925f965fccb23038852af033be994676"
+    },
+    {
+      "bytes": 5724,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_1.json",
+      "sha256": "27badb8d4debe19762cbb9920333fb5cd2779e1fbb9f77abe8647899643cbd71"
+    },
+    {
+      "bytes": 5734,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+      "sha256": "fe73e9ef85d3558f5e9ca6a0e01bbf1c1e73e5abf79e7b0c33bbe72e285ee83f"
+    },
+    {
+      "bytes": 5721,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_4.json",
+      "sha256": "0c0a5b82c6cce897bbf94d4450667832709d3616093d8c48e8bbb5596778b0c2"
+    },
+    {
+      "bytes": 5702,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_8.json",
+      "sha256": "c5f7273d00bbda7ff0096a936e7af82f25090a7b1717da79a074be166b9ef1e5"
+    },
+    {
+      "bytes": 5717,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__IID_LIKE__noise_2.json",
+      "sha256": "e513abbfd50dcefb865af77dffde0321897f0a80da4199d092e12b3d208ca68c"
+    },
+    {
+      "bytes": 5726,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+      "sha256": "65f1861da1890ad36da4fcebc7c1a40629f4f5f04c36bc94ec6eedb18c826f51"
+    },
+    {
+      "bytes": 2574,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__IID_LIKE__noise_2.json",
+      "sha256": "7e0b7897c14d5f2b8664135ec957d08eb6340d7711786e0cdff7dda6a3a0a94c"
+    },
+    {
+      "bytes": 2594,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+      "sha256": "8a39e2d49956b23cb0b956626142506095f08f990fefedf36abacfc5f09923f7"
+    },
+    {
+      "bytes": 6351,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/flower_qualification.json",
+      "sha256": "30aef2633a61caef8db66a7eea6fdb22a7f1ef6c89cc551b069f19e5dd43108a"
+    },
+    {
+      "bytes": 301,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/openml_qualification.json",
+      "sha256": "9ee50e5b376e0a0509e3f7fe6f46b39b197ac7529f34860c4e158f2ddbd20b09"
+    },
+    {
+      "bytes": 378,
+      "domain": "EXTERNAL_RUNTIME",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/secagg_qualification.json",
+      "sha256": "fa40347dab43f01d50c9d1358f1f433df041901525c8b016bdfc25008536d06e"
+    }
+  ],
+  "repository_record_count": 76,
+  "repository_records": [
+    {
+      "bytes": 385,
+      "domain": "REPOSITORY",
+      "path": "apple_handoff/v7/CALIBRATION_CONTRACT.md",
+      "sha256": "0484053802dd9ae42d2cd960d245bf0e3fba8d0adefb2d5c88936d488c50eb2c"
+    },
+    {
+      "bytes": 1043,
+      "domain": "REPOSITORY",
+      "path": "apple_handoff/v7/COREML_ARTIFACT_MANIFEST.json",
+      "sha256": "3a42861ea20128e10f7b8d82b0a962c4c6d6a87f5367720c15c9578ff5589c11"
+    },
+    {
+      "bytes": 367,
+      "domain": "REPOSITORY",
+      "path": "apple_handoff/v7/MODEL_CONTRACT.md",
+      "sha256": "292dae6531955d6695b7581757f26b51775da0cced58e2ee49d0dbd55353c7bb"
+    },
+    {
+      "bytes": 514,
+      "domain": "REPOSITORY",
+      "path": "apple_handoff/v7/ModelRunner.swift",
+      "sha256": "eeee731a0c14314bcf86f031f96a9b7b549fab93aee29239aceb6dcb07ab5101"
+    },
+    {
+      "bytes": 501,
+      "domain": "REPOSITORY",
+      "path": "apple_handoff/v7/PHYSICAL_DEVICE_BENCHMARK_PLAN.md",
+      "sha256": "e1561b8a16b9074e1c814a97f73205beacf4805fe75247f4184db5b56a16f617"
+    },
+    {
+      "bytes": 462,
+      "domain": "REPOSITORY",
+      "path": "apple_handoff/v7/PRIVACY_CONTRACT.md",
+      "sha256": "ccd8b24830f6edddb7e10046792bf98440019ff03e99ac442033db0452df4c14"
+    },
+    {
+      "bytes": 298,
+      "domain": "REPOSITORY",
+      "path": "apple_handoff/v7/README.md",
+      "sha256": "2514e9d514c5f4af597d88e820edec64682c64752fd6efd08214dccee47e346f"
+    },
+    {
+      "bytes": 571,
+      "domain": "REPOSITORY",
+      "path": "apple_handoff/v7/RiskDecisionExample.swift",
+      "sha256": "d9d8d0f160e8d54bd2935be39a742a1374a8b6f9f92efaecce3e445dd7dfad0e"
+    },
+    {
+      "bytes": 495,
+      "domain": "REPOSITORY",
+      "path": "apple_handoff/v7/XCODE_VALIDATION_CHECKLIST.md",
+      "sha256": "a9341cd2b425e1ba24a1307e6c03952352d324c64010ba150bbfb367844f1d12"
+    },
+    {
+      "bytes": 12162,
+      "domain": "REPOSITORY",
+      "path": "artifacts/v7/CALIBRATION_DEVELOPMENT.json",
+      "sha256": "8cfbcea95c6de05a3d96d6a5f58b6a64a059f5b883df98eaff845b9f2d3d96a2"
+    },
+    {
+      "bytes": 10732,
+      "domain": "REPOSITORY",
+      "path": "artifacts/v7/CANONICAL_RESULTS.json",
+      "sha256": "4b0e594a3b7bd7d609b52cd52e24e57947ab9c807c9e741eaea85eed49f3c93a"
+    },
+    {
+      "bytes": 2357,
+      "domain": "REPOSITORY",
+      "path": "artifacts/v7/COREML_STATIC_EVIDENCE.json",
+      "sha256": "362fda94d4b130c77a30f5fc1eb226dfd186a2e90d6c5d2737c43215eb6dc640"
+    },
+    {
+      "bytes": 13941,
+      "domain": "REPOSITORY",
+      "path": "artifacts/v7/COREML_XGBOOST_DEVELOPMENT.json",
+      "sha256": "30ea2efdf74891f84b965ec822622065501ba6ee0c196c54583b10788a0f156c"
+    },
+    {
+      "bytes": 7602,
+      "domain": "REPOSITORY",
+      "path": "artifacts/v7/PRIVACY_UTILITY_FRONTIER.json",
+      "sha256": "47b1fea924dc650f720655ef465599acb17b8c2833fa51ad39ec42c98f315634"
+    },
+    {
+      "bytes": 2724806,
+      "domain": "REPOSITORY",
+      "path": "artifacts/v7/coreml/xgboost_coreml_compat_v7.mlmodel",
+      "sha256": "6a6c86a5304b893b7140ab7d73c1b72e59478e046d09ff69f15786cf883e0863"
+    },
+    {
+      "bytes": 969,
+      "domain": "REPOSITORY",
+      "path": "configs/v7/EXTERNAL_DATASET_FREEZE.json",
+      "sha256": "a2e6e1eb0a568ffb68238e5773c0d9b3a0d5f2db1d15955c6e0720c417d4be9c"
+    },
+    {
+      "bytes": 2388,
+      "domain": "REPOSITORY",
+      "path": "configs/v7/V7_FREEZE_A.json",
+      "sha256": "be9e285944fcc17dea3bc2743fd9632d3bba1ad4d2b10db87920745b56406728"
+    },
+    {
+      "bytes": 7029,
+      "domain": "REPOSITORY",
+      "path": "configs/v7/V7_FREEZE_B.json",
+      "sha256": "5bd14b75a30e9d3a57097d24a74d8f279279ad759368791aca08b9cf6246b17d"
+    },
+    {
+      "bytes": 3926,
+      "domain": "REPOSITORY",
+      "path": "configs/v7/V7_PROTOCOL.json",
+      "sha256": "0f54e0fec0f4fe80e65f50143980761c616e574e10f94bf098088b9152d00a75"
+    },
+    {
+      "bytes": 266,
+      "domain": "REPOSITORY",
+      "path": "dashboard/v7/README.md",
+      "sha256": "baf27a67c1fe3b04ced19383af97a01464fe9b1567f03e293b914e397aae20d7"
+    },
+    {
+      "bytes": 2256,
+      "domain": "REPOSITORY",
+      "path": "dashboard/v7/app.py",
+      "sha256": "8027121fdc2e5b87f17885ae58f21adda3cf7b6640a3e6e75272f5a8d8cb78ab"
+    },
+    {
+      "bytes": 1125,
+      "domain": "REPOSITORY",
+      "path": "evidence/v7/CLAIM_LEDGER_V7.json",
+      "sha256": "50c885a5ad8bc6a078624afb34812d6e6992825d8beb1e1a25202b4fd236efb7"
+    },
+    {
+      "bytes": 1431,
+      "domain": "REPOSITORY",
+      "path": "evidence/v7/DP_SECAGG_JOINT.json",
+      "sha256": "35f88914fa412502f0093e1ab13d9bd79b9b9fd84bc7cbf532d10961c37e3f9c"
+    },
+    {
+      "bytes": 85810,
+      "domain": "REPOSITORY",
+      "path": "evidence/v7/FLOWER_DP_EVIDENCE.json",
+      "sha256": "06d68d48afb70e51a3df452d84485752a5f15e1e57db1a2ac001f9a6355f2ca4"
+    },
+    {
+      "bytes": 487,
+      "domain": "REPOSITORY",
+      "path": "evidence/v7/PARENT_REPRODUCIBILITY_REPAIR.json",
+      "sha256": "1825994fd15218476a4dc8d7947db810ca638fed4835ab2f8539b8962b9114e9"
+    },
+    {
+      "bytes": 9338,
+      "domain": "REPOSITORY",
+      "path": "evidence/v7/PHASE0_QUALIFICATION.json",
+      "sha256": "bb23728a7c76b3ee913c5d7143814c6c29e1231921073fa1c271f925b19f811d"
+    },
+    {
+      "bytes": 1571,
+      "domain": "REPOSITORY",
+      "path": "evidence/v7/SECAGGPLUS_COMPLETION.json",
+      "sha256": "4971c0ca541ee8047734d4029ee86b891b2af9c50258ae65bc7684ea45c31ddc"
+    },
+    {
+      "bytes": 15588,
+      "domain": "REPOSITORY",
+      "path": "evidence/v7/V7_BASELINE_MANIFEST.json",
+      "sha256": "d20199605f9b697016ab79025ba464e0262be4fd3ac4eb5eb5e41e1554ed6b31"
+    },
+    {
+      "bytes": 651,
+      "domain": "REPOSITORY",
+      "path": "evidence/v7/V7_FREEZE_A_BINDING.json",
+      "sha256": "edd6cfc0d736098d760d8031749b53a3df8df9d1495be91f7fc99801e16ecdd2"
+    },
+    {
+      "bytes": 6098,
+      "domain": "REPOSITORY",
+      "path": "external_validation/v7/DATASET_SELECTION.json",
+      "sha256": "bf3423e6dd6996fd2a9df9c848e69e9a2fbd7c3719a068cb1e25eea1cca42176"
+    },
+    {
+      "bytes": 17678,
+      "domain": "REPOSITORY",
+      "path": "external_validation/v7/EXTERNAL_VALIDATION.json",
+      "sha256": "26dc797c04a927a5a9c7dac36a2734929607f9daed2af05806877eda1a394f55"
+    },
+    {
+      "bytes": 101,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/deviceguard_fl/LICENSE",
+      "sha256": "1252d9f2ebff68ae47520f549385b3a99a7b0001f1042807b0a344ba0d632f32"
+    },
+    {
+      "bytes": 39,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/deviceguard_fl/dgfl/__init__.py",
+      "sha256": "5242bf4f6767fa9816f47dc2e28f2e731bf283572533fd42a727c85b52366e6a"
+    },
+    {
+      "bytes": 3581,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/deviceguard_fl/dgfl/client_app.py",
+      "sha256": "a0b11591c37b72eb4a6a46ecf47fd1ee0a48e497b6b4677d18d5c5a14760289c"
+    },
+    {
+      "bytes": 1952,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/deviceguard_fl/dgfl/data.py",
+      "sha256": "7031ff5c8aaaec56267743cdebe8ae9515ec83777b41c106efe09d2c45780b6d"
+    },
+    {
+      "bytes": 8237,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/deviceguard_fl/dgfl/server_app.py",
+      "sha256": "f7494b2f862904c57a8e8ce4a551d22aac2d133da717218e2319edba00183c79"
+    },
+    {
+      "bytes": 1614,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/deviceguard_fl/pyproject.toml",
+      "sha256": "e40f8ab3703056b4842783c968f787bc3009397bd75f9f3e0319b2831594999f"
+    },
+    {
+      "bytes": 168,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/qualification/LICENSE",
+      "sha256": "a41849c2bc4c1ed9024528de62c2c6f5be32b981c13a65aed59169d12277b64c"
+    },
+    {
+      "bytes": 47,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/qualification/dgqual/__init__.py",
+      "sha256": "2c5a4d5599bfac60857314792bf14c110fa719e8555f9274282b1d0fd97376a9"
+    },
+    {
+      "bytes": 1124,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/qualification/dgqual/client_app.py",
+      "sha256": "70f2bd724c8b4e094de45cf53a1f1a29b261c158ce139a6a5228c40be4625908"
+    },
+    {
+      "bytes": 2602,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/qualification/dgqual/server_app.py",
+      "sha256": "a3ef29b3fcac72b8468202f4143764688912d7686809a52a3b1ca92fab480c04"
+    },
+    {
+      "bytes": 1438,
+      "domain": "REPOSITORY",
+      "path": "federated_v7/qualification/pyproject.toml",
+      "sha256": "d5a5dc6d6d6ffa74f7696fbed2bcb03c1f4062ec11d0363f0d347e7e1c4cce53"
+    },
+    {
+      "bytes": 377,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/APPLE_HANDOFF_REPORT.md",
+      "sha256": "6b75b412e3aec8c88784721356c21979da520488a96ceba944af0ef41e222fdd"
+    },
+    {
+      "bytes": 886,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/CALIBRATION_REPORT.md",
+      "sha256": "9cb8fd80fffc3a4f3e744b36b28b07bfb1980771632553e43aadb43e6705e2bc"
+    },
+    {
+      "bytes": 792,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/COREML_XGBOOST_REPORT.md",
+      "sha256": "acfd76584753d840080ef7733da29d3440341fddce255b08ea21e04cde8c94ab"
+    },
+    {
+      "bytes": 588,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/DEPLOYMENT_FRONTIER.md",
+      "sha256": "3032f04ed980880b95773e58ed6f1dd94b1f11133e4ff5c329354eb7b3d44bfc"
+    },
+    {
+      "bytes": 687,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/DP_SECAGG_JOINT_REPORT.md",
+      "sha256": "56690cfa64dcb8697dae4c7bdae36435020456bc9b4d6cf53706d9d7897a08cd"
+    },
+    {
+      "bytes": 1464,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/EXECUTIVE_SUMMARY.md",
+      "sha256": "5278a14a938b7c6fe1a88fbf27a2c78f6c6053f2ebe258c06d19ff4f18ed5560"
+    },
+    {
+      "bytes": 1177,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/EXTERNAL_VALIDATION_REPORT.md",
+      "sha256": "56609f74ad4b1ec8c7094c71d27862560fdcaaf7155402354ef819bdafd96662"
+    },
+    {
+      "bytes": 617,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/FEDERATED_SYSTEMS_REPORT.md",
+      "sha256": "33bcd5d04ca680c478f2f99792b6b92d1506e6d1de6d264372836444f2a5c774"
+    },
+    {
+      "bytes": 566,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/FORMAL_DP_REPORT.md",
+      "sha256": "0e0d5d5b017808bb35111c7b4bae27160a57be78d3578443cffab92e85fffc54"
+    },
+    {
+      "bytes": 779,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/INTERVIEW_STORY.md",
+      "sha256": "f5f2afda37f09e1b0f3081656add45f673ac5bffe1a86ca4481185cee8f7251d"
+    },
+    {
+      "bytes": 690,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/LIMITATIONS.md",
+      "sha256": "c7535fc871aa041f2eda26fd2943b2f2746d42c26a53b111e0d4a27c25f1e84a"
+    },
+    {
+      "bytes": 1455,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/PRIVACY_UTILITY_FRONTIER.md",
+      "sha256": "bcfb61f677429a03e8c2c9b52920528857b1f256723af05712207ae9a5684ac8"
+    },
+    {
+      "bytes": 568,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/REPRODUCIBILITY_HANDOFF.md",
+      "sha256": "83893455bb35e1d1dc2ff4cf4b917b82b3dd0876e4e997282f2d0e2fe6f1dd0f"
+    },
+    {
+      "bytes": 888,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/RESUME_SAFE_BULLETS.md",
+      "sha256": "1ebc5a7643ebe56a290b1d34d25624785570121adba70cfb90333c7e36009a83"
+    },
+    {
+      "bytes": 596,
+      "domain": "REPOSITORY",
+      "path": "reports/v7/SECAGGPLUS_REPORT.md",
+      "sha256": "221a54da1a2c6ff7929027c8dff04a411d271830efbc85d4b94cecd9adb12e82"
+    },
+    {
+      "bytes": 56,
+      "domain": "REPOSITORY",
+      "path": "src/deviceguard/v7/__init__.py",
+      "sha256": "e1297245f8c0a9d334c893b4c6f76d8ee3236360e17901c12d2d4535161ef045"
+    },
+    {
+      "bytes": 6723,
+      "domain": "REPOSITORY",
+      "path": "src/deviceguard/v7/core.py",
+      "sha256": "0d4e4ccf83cdeeb698b8e4940edd1df3d478004b22ef5c0dc6f6280d9bf7df99"
+    },
+    {
+      "bytes": 8491,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_canonical.py",
+      "sha256": "833d4237d3c3a334ed8d18036f5b2bf3209db147630cbef7ce0d8665bbeb1dca"
+    },
+    {
+      "bytes": 3392,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_coreml_verify.py",
+      "sha256": "528b96e0dff4c91ec83fa6ce2c775e966ccfd206abf2e5d03557e392a8296c49"
+    },
+    {
+      "bytes": 10482,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_development.py",
+      "sha256": "c2420aec3fb75b6c4378d6bc39b9c8b6012e77823b9bb5b7ce3d157e51260f04"
+    },
+    {
+      "bytes": 5940,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_external_select.py",
+      "sha256": "b2878767da121b6064bef5aad6903e65acb30ed2269965fce787bb3e79e6af18"
+    },
+    {
+      "bytes": 11175,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_external_validate.py",
+      "sha256": "20a1aaed6989ae55a13b59cf52dc80e06981d197762e6d0fd290ff48d35c0411"
+    },
+    {
+      "bytes": 9034,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_finalize_federated.py",
+      "sha256": "f791d6acb447440432463d425a391e8250c88a688d04481b1e6fb8a64d475c5b"
+    },
+    {
+      "bytes": 5637,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_freeze_b.py",
+      "sha256": "3cfb23e69f36f3735d1b78ba633d449aebfbed3f455546f94b6e6df933f1ee89"
+    },
+    {
+      "bytes": 3135,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_manifest.py",
+      "sha256": "4ae805ac9a928e1872c458f2082e5f13f055b53f421b6465841b9de06d254b90"
+    },
+    {
+      "bytes": 6326,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_preflight.py",
+      "sha256": "5c0a43a1c1c44fb19e4c354b007083cf74cf9fa89a1ec4c3faf9ea390fa9725d"
+    },
+    {
+      "bytes": 8132,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_qualify.py",
+      "sha256": "b25a382b32fa83ab3707824291dd9e8987ff4dbfadb90ba487028f4fd19b5efe"
+    },
+    {
+      "bytes": 24426,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_report.py",
+      "sha256": "e2c74bef806660d99ecece3b9d9d15ba6c9ad31495b3d5b03ae11612c19d0461"
+    },
+    {
+      "bytes": 1841,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_run_federated.py",
+      "sha256": "8eef74dbab722a6e3b857c66a4a22a9aaf585c42db9c4df6343d3b5347074da4"
+    },
+    {
+      "bytes": 5987,
+      "domain": "REPOSITORY",
+      "path": "scripts/v7_verify.py",
+      "sha256": "f28805937f556b7b0af861ab511e1e61a0398212227ccb00eb256e55fc4b4f6e"
+    },
+    {
+      "bytes": 4061,
+      "domain": "REPOSITORY",
+      "path": "tests/test_v7_contracts.py",
+      "sha256": "4facbdb024ef5ce245ab5abbdcc121b289e0dc2fc6be18d969c7f19c7ba766bc"
+    },
+    {
+      "bytes": 386,
+      "domain": "REPOSITORY",
+      "path": "RUN_STATE_V7.json",
+      "sha256": "818528fbaf6c99388526f8b8e35a67ea50648102f255fd5637d6f919a04df7d0"
+    },
+    {
+      "bytes": 615,
+      "domain": "REPOSITORY",
+      "path": "EXPERIMENT_LEDGER_V7.jsonl",
+      "sha256": "9ae86fcda489b6667aee7d0d2e86782c61d33cd1a4c5ab70c57f769f6c8812af"
+    },
+    {
+      "bytes": 1004,
+      "domain": "REPOSITORY",
+      "path": "FINAL_STATUS_V7.md",
+      "sha256": "1a089404a5cb62b43a994152937b085389f4ee43c9790fc5ecc439ef92af3f45"
+    }
+  ],
+  "reproducibility_parent": {
+    "commit": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+    "tag": "v6-wallet-edge-private-diagnostics-reproducibility-repaired"
+  },
+  "scientific_parent": {
+    "commit": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+    "tag": "v6-wallet-edge-private-diagnostics-validated"
+  },
+  "status": "SEALED_CANONICAL_V7"
+}

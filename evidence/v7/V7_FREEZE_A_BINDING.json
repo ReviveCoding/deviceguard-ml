@@ -1,0 +1,11 @@
+{
+  "created_before_v7_evaluation_results": true,
+  "freeze_a_path": "configs/v7/V7_FREEZE_A.json",
+  "freeze_a_sha256": "be9e285944fcc17dea3bc2743fd9632d3bba1ad4d2b10db87920745b56406728",
+  "parent_baseline_sha256": "d20199605f9b697016ab79025ba464e0262be4fd3ac4eb5eb5e41e1554ed6b31",
+  "phase0_qualification_sha256": "bb23728a7c76b3ee913c5d7143814c6c29e1231921073fa1c271f925b19f811d",
+  "protocol_sha256": "0f54e0fec0f4fe80e65f50143980761c616e574e10f94bf098088b9152d00a75",
+  "reproducibility_parent_commit": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+  "scientific_parent_commit": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+  "status": "FROZEN"
+}

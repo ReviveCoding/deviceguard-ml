@@ -1,0 +1,77 @@
+{
+  "calibrated_compact_v7": {
+    "calibration_policy": {
+      "calibrator_sha256": "d121729f29f556122344e7b3bcaf1f0b6931a3264b361d928598c742bc3a72e7",
+      "location": "separate governed scalar contract; isotonic not embedded"
+    },
+    "historical_v6_artifact_modified": false,
+    "inputs": [
+      "features"
+    ],
+    "model_type": "mlProgram",
+    "outputs": [
+      "risk_logit"
+    ],
+    "specification_version": 6,
+    "static_source": {
+      "bytes": 24983,
+      "files": [
+        {
+          "bytes": 3502,
+          "path": "Data/com.apple.CoreML/model.mlmodel",
+          "sha256": "25d62e342224cf285072f66d61fea6be82aeb119799e4af411cdc0c5fb14bc71"
+        },
+        {
+          "bytes": 20864,
+          "path": "Data/com.apple.CoreML/weights/weight.bin",
+          "sha256": "53041aae7560cf4b7e5c97b0523d80a4bba8aab894cffc355929ab83ef8ff083"
+        },
+        {
+          "bytes": 617,
+          "path": "Manifest.json",
+          "sha256": "387b2b134df72dfefaf870c8544450db54c69ddc11c9fa966f7955bc7e556fad"
+        }
+      ],
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/artifacts/v6/coreml/CompactMLP_FP16_iOS15.mlpackage",
+      "tree_sha256": "43313441ceeac3e8ca6dbd3309bffde6e082b234108dd2cb94208b0547afa972"
+    }
+  },
+  "combined_pipeline_fabricated": false,
+  "coremltools_version": "8.3.0",
+  "neural_engine": "BLOCKED_EXTERNAL",
+  "physical_apple_device": "BLOCKED_EXTERNAL",
+  "runtime": "BLOCKED_EXTERNAL_MACOS_REQUIRED",
+  "status": "PASS_STATIC_COREML_LINUX",
+  "xcode_compile": "BLOCKED_EXTERNAL",
+  "xgboost_coreml_compat_v7": {
+    "bytes": 2724806,
+    "calibration_policy": {
+      "calibrator_sha256": "5eefa6313d3b32d3eea04bd165cf716a8a0b099ba0fe3e3b7dc2804f92dbc2f1",
+      "location": "separate governed scalar contract"
+    },
+    "inputs": [
+      "TransactionAmt",
+      "ProductCD",
+      "card1",
+      "card2",
+      "card3",
+      "card4",
+      "card5",
+      "card6",
+      "addr1",
+      "addr2",
+      "dist1",
+      "dist2",
+      "P_emaildomain",
+      "R_emaildomain"
+    ],
+    "model_type": "treeEnsembleClassifier",
+    "outputs": [
+      "fraud",
+      "classProbability"
+    ],
+    "path": "artifacts/v7/coreml/xgboost_coreml_compat_v7.mlmodel",
+    "sha256": "6a6c86a5304b893b7140ab7d73c1b72e59478e046d09ff69f15786cf883e0863",
+    "specification_version": 1
+  }
+}

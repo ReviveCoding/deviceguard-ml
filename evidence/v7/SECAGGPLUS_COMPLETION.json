@@ -1,0 +1,47 @@
+{
+  "matched_runs": [
+    {
+      "failures": 0,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__IID_LIKE__noise_2.json",
+      "rounds": 5,
+      "sha256": "7e0b7897c14d5f2b8664135ec957d08eb6340d7711786e0cdff7dda6a3a0a94c"
+    },
+    {
+      "failures": 0,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__IID_LIKE__noise_2.json",
+      "rounds": 5,
+      "sha256": "e513abbfd50dcefb865af77dffde0321897f0a80da4199d092e12b3d208ca68c"
+    },
+    {
+      "failures": 0,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+      "rounds": 5,
+      "sha256": "8a39e2d49956b23cb0b956626142506095f08f990fefedf36abacfc5f09923f7"
+    },
+    {
+      "failures": 0,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+      "rounds": 5,
+      "sha256": "65f1861da1890ad36da4fcebc7c1a40629f4f5f04c36bc94ec6eedb18c826f51"
+    }
+  ],
+  "qualification": {
+    "aggregate": [
+      3.0000000000000004,
+      6.000000000000001
+    ],
+    "aggregate_sha256": "ceaf8063e9256f228377e81de2da928dfd4550e1bb15e164c76f5c0387a69ea2",
+    "expected": [
+      3.0,
+      6.0
+    ],
+    "failures": 0,
+    "max_abs_error": 8.881784197001252e-16,
+    "metrics": {},
+    "results_received_after_unmask": 5,
+    "round": 1,
+    "status": "PASS_SECAGGPLUS_AGGREGATE_COMPLETED"
+  },
+  "secagg_provides_epsilon": false,
+  "status": "PASS_ACTUAL_SECAGGPLUS"
+}

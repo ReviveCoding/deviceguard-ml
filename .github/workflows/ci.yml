@@ -1,31 +1,29 @@
-name: cpu-quality
-
-on:
-  push:
-  pull_request:
-
+name: DeviceGuard Windows Portability CI
+on: {pull_request: {branches: [main]}, push: {branches: [main]}, workflow_dispatch: {}}
+permissions: {contents: read}
+concurrency: {group: "windows-portability-${{ github.workflow }}-${{ github.ref }}", cancel-in-progress: true}
 jobs:
-  test:
-    runs-on: ubuntu-latest
+  windows-portability:
+    name: DeviceGuard / Windows Portability
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env: {PYTHONDONTWRITEBYTECODE: "1", PIP_DISABLE_PIP_VERSION_CHECK: "1"}
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
-        with:
-          enable-cache: true
-      - run: uv sync --extra dev --frozen
-      - run: uv run ruff format --check .
-      - run: uv run ruff check .
-      - run: uv run mypy src/deviceguard
-      - run: uv run pytest --cov=deviceguard --cov-report=term-missing
-      - run: uv build
-      - name: Import installed wheel
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97  # v7.0.0
+        with: {python-version: "3.11"}
+      - run: python -m pip install build==1.6.0 hatchling==1.27.0 numpy==2.2.6 pandas==2.3.3 pyarrow==22.0.0 pytest==9.1.1 pyyaml==6.0.3 scikit-learn==1.9.0 scipy==1.17.1
+      - run: python scripts/ci/hosted_gate.py --platform windows --output ci-results/windows-portability.json
+      - run: python -m build --no-isolation
+      - name: Fresh wheel install and import
+        shell: pwsh
         run: |
-          uv venv /tmp/deviceguard-wheel
-          uv pip install --python /tmp/deviceguard-wheel/bin/python dist/*.whl
-          /tmp/deviceguard-wheel/bin/python -c 'import deviceguard; print(deviceguard.__version__)'
-
-  gpu-manual-note:
-    if: ${{ false }}
-    runs-on: self-hosted
-    steps:
-      - run: echo 'Enable only on an authorized CUDA self-hosted runner; execute deviceguard qualify.'
+          python -m venv "$env:RUNNER_TEMP\deviceguard-wheel"
+          & "$env:RUNNER_TEMP\deviceguard-wheel\Scripts\python.exe" -m pip install --no-deps (Get-ChildItem dist\*.whl).FullName
+          Push-Location $env:RUNNER_TEMP
+          & "$env:RUNNER_TEMP\deviceguard-wheel\Scripts\python.exe" -c "import deviceguard; print(deviceguard.__version__)"
+          Pop-Location
+      - if: always() && hashFiles('ci-results/windows-portability.json') != ''
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+        with: {name: windows-portability-result, path: ci-results/windows-portability.json, retention-days: 7}

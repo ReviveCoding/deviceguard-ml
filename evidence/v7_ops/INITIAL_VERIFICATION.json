@@ -1,0 +1,51 @@
+{
+  "phase": "before_v7_ops_derived_analysis_execution",
+  "checks": [
+    {
+      "name": "v5_canonical",
+      "command": "scripts/v5_verify.py --verify",
+      "status": "PASS",
+      "detail": "deviceguard-v5-edge-controlled-external-20260907-r2"
+    },
+    {
+      "name": "v5_posthoc",
+      "command": "scripts/v5_posthoc_verify.py",
+      "status": "PASS",
+      "detail": "143 canonical files and 90 post-hoc files verified"
+    },
+    {
+      "name": "v6_canonical",
+      "command": "scripts/v6_verify.py --verify",
+      "status": "PASS",
+      "detail": "136 files, 16 reports, 9 Core ML artifacts, 125 historical repository files, and 143 runtime files verified"
+    },
+    {
+      "name": "v6_posthoc",
+      "command": "scripts/v6_posthoc_verify.py --verify",
+      "status": "PASS",
+      "detail": "136 canonical files and 44 post-hoc files verified"
+    },
+    {
+      "name": "v6_reproducibility_repair",
+      "command": "scripts/v6_reproducibility_repair_verify.py",
+      "status": "PASS_REPRODUCIBILITY_REPAIR_NO_SCIENTIFIC_CHANGE",
+      "detail": "85 canonical tag-backed records, 42 post-hoc tag-backed records, and 47 external-runtime entries verified"
+    },
+    {
+      "name": "v7_canonical_legacy_worktree_verifier",
+      "command": "scripts/v7_verify.py --verify",
+      "status": "EXPECTED_PLATFORM_PATH_FAILURE",
+      "detail": "clean Windows checkout has CRLF-smudged Swift bytes; canonical Git blobs are verified in the detached-LF gate"
+    },
+    {
+      "name": "v7_posthoc",
+      "command": "scripts/v7_posthoc_verify.py",
+      "status": "PASS_V7_POSTHOC_VERIFICATION",
+      "detail": "18 post-hoc records and dashboard runtime smoke verified; canonical files unmodified"
+    }
+  ],
+  "freeze_completed_before_derived_result": true,
+  "freeze_path": "configs/v7_ops/OPERATIONS_FREEZE.json",
+  "scientific_mismatch_detected": false,
+  "status": "PASS_WITH_DOCUMENTED_LEGACY_CRLF_WORKTREE_LIMITATION"
+}

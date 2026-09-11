@@ -1,0 +1,16 @@
+{
+  "analysis_mode": "POST_HOC_OPERATIONAL_ONLY",
+  "base": "v7-wallet-privacy-deployment-diagnostics-validated",
+  "freeze": "configs/v7_ops/OPERATIONS_FREEZE.json",
+  "input_policy": "sealed V5/V6/V7 predictions, labels, models, and Flower evidence are read-only",
+  "prohibitions": [
+    "model_retraining",
+    "recalibration",
+    "canonical_prediction_regeneration",
+    "canonical_model_selection",
+    "historical_ensemble_evaluation",
+    "causal_or_prospective_claims"
+  ],
+  "protocol_id": "deviceguard-v7-operational-deepdive-20260911",
+  "status": "FROZEN_BEFORE_DERIVED_RESULTS"
+}

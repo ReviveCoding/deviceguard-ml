@@ -1,0 +1,123 @@
+{
+  "base_tag": "v7-wallet-privacy-deployment-diagnostics-validated",
+  "claim_boundaries": {
+    "allowed": [
+      "DESCRIPTIVE_POSTHOC",
+      "EXPLORATORY_POSTHOC",
+      "OPERATIONAL_WHAT_IF",
+      "SCENARIO_ONLY_NOT_REAL_DOLLARS",
+      "SCENARIO_ONLY_LABEL_DELAY",
+      "EXTERNAL_PUBLIC_METHOD_VALIDATION_POSTHOC",
+      "FUTURE_HYPOTHESIS"
+    ],
+    "prohibited": [
+      "causal_improvement",
+      "new_canonical_superiority",
+      "production_threshold_recommendation",
+      "Apple_production_policy",
+      "real_dollar_loss",
+      "real_label_delay",
+      "new_holdout_claim",
+      "ensemble_superiority",
+      "Apple_runtime_validation"
+    ]
+  },
+  "cost_scenarios": {
+    "false_positive_cost": 1,
+    "false_negative_cost_ratios": [1, 5, 10, 25, 50, 100],
+    "label": "SCENARIO_ONLY_NOT_REAL_DOLLARS",
+    "normalization": "sum(FP + ratio*FN) / row_count"
+  },
+  "data_quality_alerts": {
+    "development_range_violation_rate": {"INFO": 0.0, "WATCH": 0.001, "INVESTIGATE": 0.01, "ESCALATE": 0.05},
+    "missingness_absolute_change": {"INFO": 0.0, "WATCH": 0.01, "INVESTIGATE": 0.03, "ESCALATE": 0.10},
+    "numeric_quantile_normalized_shift": {"INFO": 0.0, "WATCH": 0.10, "INVESTIGATE": 0.25, "ESCALATE": 0.50},
+    "score_psi": {"INFO": 0.0, "WATCH": 0.10, "INVESTIGATE": 0.20, "ESCALATE": 0.30},
+    "unseen_category_rate": {"INFO": 0.0, "WATCH": 0.001, "INVESTIGATE": 0.01, "ESCALATE": 0.05}
+  },
+  "drift": {
+    "attribution_drift": "absolute change in mean absolute native XGBoost contribution",
+    "categorical": ["unseen_category_rate", "risk_band_population_shift"],
+    "high_drift_feature_rule": "feature PSI >= 0.20 or absolute normalized Wasserstein >= 0.25",
+    "numeric": ["PSI_10_reference_quantile_bins_epsilon_1e-6", "Wasserstein_normalized_by_reference_IQR", "p10_p50_p90_shift"],
+    "reference": "first contiguous locked temporal window"
+  },
+  "failure_cohorts": {
+    "case_table_maximum_per_cohort": 200,
+    "high_amount": "locked TransactionAmt >= locked p90",
+    "high_confidence_fp": "FP score >= FP p90",
+    "high_drift": "row has an extreme-bin value in a feature meeting the frozen high-drift rule",
+    "late_period": "last two contiguous temporal windows",
+    "lowest_score_fraud": "FN score <= FN p10",
+    "missing_heavy": "raw missing count >= locked p90",
+    "model_disagreement": "missed by model and selected by at least one other primary model at the same frozen review budget",
+    "rare_or_unseen_category": "any categorical value unseen in FIT or with FIT support < 100"
+  },
+  "label_delay": {
+    "lags_days": [1, 3, 7, 14, 30],
+    "label": "SCENARIO_ONLY_LABEL_DELAY",
+    "matured_label_metrics": ["AP", "AUC", "Brier", "ECE", "capture", "precision", "FP_FN"],
+    "pre_maturity_metrics": ["input_drift", "missingness", "score_drift", "review_rate"]
+  },
+  "minimum_support": {
+    "exploratory": {"fraud": 15, "rows": 500},
+    "primary": {"fraud": 30, "rows": 1000},
+    "rule": "suppress metric summaries below exploratory; do not rank exploratory slices"
+  },
+  "models": [
+    "v5_catboost",
+    "v6_compact_raw",
+    "v7_compact_calibrated",
+    "v7_portable_xgboost"
+  ],
+  "monitoring_metrics": {
+    "data": ["row_count", "fraud_prevalence_if_available", "missingness", "unseen_categories", "numeric_quantile_shifts"],
+    "quality": ["AP", "AUC", "Brier", "ECE", "frozen_policy_capture", "frozen_policy_friction", "precision"],
+    "scores": ["mean", "p50", "p90", "p95", "p99", "PSI", "Wasserstein", "risk_band_population"]
+  },
+  "operating_budget_grid": {
+    "cost_curve_review_fractions": [0.0, 0.0005, 0.001, 0.0025, 0.005, 0.01, 0.02, 0.05, 0.10, 0.20, 0.50, 1.0],
+    "review_capacity_fractions": [0.001, 0.0025, 0.005, 0.01, 0.02, 0.05],
+    "top_rank_fractions": [0.001, 0.0025, 0.005, 0.01, 0.02, 0.05, 0.10]
+  },
+  "policy_scenario": {
+    "actions": ["ALLOW", "REVIEW", "HIGH_RISK_ACTION"],
+    "boundary": "generic diagnostic scenario; HIGH_RISK_ACTION is not an Apple block policy",
+    "high_risk_fraction": 0.001,
+    "review_fraction": 0.01
+  },
+  "prespecified_slices": {
+    "amount": "locked TransactionAmt reference quartiles plus p90 tail",
+    "categorical": ["ProductCD", "addr1", "addr2"],
+    "distance": ["dist1", "dist2"],
+    "missingness": "raw row missing-count reference quartiles plus p90 tail",
+    "score_bands": {"deciles": 10, "ventiles": 20},
+    "temporal_windows": "8 stable contiguous equal-row windows in source TransactionDT order"
+  },
+  "statistics": {
+    "bootstrap_replicates": 1000,
+    "confidence_level": 0.95,
+    "fdr": "Benjamini-Hochberg at q=0.05 when exploratory p-values are generated",
+    "method": "paired contiguous temporal block bootstrap",
+    "random_seed": 20260911,
+    "temporal_blocks": 24
+  },
+  "threshold_stability": {
+    "descriptive_counterfactual_label": "DO_NOT_USE_FOR_RETUNING",
+    "diagnostic_same_friction": "stable top-k within each temporal window, where k=floor(frozen overall legitimate-friction*window legitimate count)",
+    "frozen_thresholds": "canonical threshold for V5 and V7 models; immutable V6 stable top-1-percent threshold reconstructed exactly from sealed scores",
+    "threshold_displacement": "diagnostic same-friction threshold minus frozen threshold"
+  },
+  "transaction_amount_boundary": "TransactionAmt is an anonymized transaction-amount field; never describe it as currency or loss",
+  "version": "deviceguard-v7-ops-freeze-1",
+  "write_boundary": [
+    "configs/v7_ops/",
+    "artifacts/v7_ops/",
+    "reports/v7_ops/",
+    "evidence/v7_ops/",
+    "dashboard/v7_ops/",
+    "src/deviceguard/v7_ops/",
+    "scripts/v7_ops_*.py",
+    "tests/test_v7_ops_*.py"
+  ]
+}

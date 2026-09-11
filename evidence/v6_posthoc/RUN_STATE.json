@@ -1,0 +1,12 @@
+{
+  "analysis_classes": [
+    "DESCRIPTIVE_POSTHOC",
+    "EXPLORATORY_POSTHOC",
+    "OPERATIONAL_WHAT_IF",
+    "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+    "V7_HYPOTHESIS"
+  ],
+  "canonical_commit": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+  "canonical_modified": false,
+  "status": "POSTHOC_VALIDATED_READY_TO_COMMIT"
+}

@@ -1,0 +1,9 @@
+{
+  "analysis_class": "DESCRIPTIVE_POSTHOC",
+  "source": "dashboard/v6_posthoc/app.py",
+  "read_only": true,
+  "plotly": "7.0.0_AVAILABLE",
+  "streamlit": "BLOCKED_SOFTWARE_DEPENDENCY_NOT_INSTALLED_IN_ISOLATED_POSTHOC_ENVIRONMENT",
+  "runtime_launched": false,
+  "canonical_environment_modified": false
+}

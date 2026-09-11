@@ -1,0 +1,47 @@
+{
+  "analysis_class": "OPERATIONAL_WHAT_IF",
+  "deployment": [
+    "package size",
+    "host surrogate",
+    "Core ML conversion integrity"
+  ],
+  "federated": [
+    "round convergence",
+    "participating synthetic clients",
+    "update norms",
+    "client dispersion",
+    "communication cost"
+  ],
+  "input_health": [
+    "schema",
+    "missingness",
+    "unseen_categories",
+    "feature drift"
+  ],
+  "novelty": [
+    "anomaly score drift",
+    "novelty queue size",
+    "novelty-only yield",
+    "overlap"
+  ],
+  "outcome": [
+    "AP",
+    "fraud capture",
+    "legitimate friction",
+    "amount-weighted descriptive capture",
+    "FN recovery"
+  ],
+  "privacy": [
+    "clipping fraction",
+    "accountant status",
+    "epsilon/delta only if formal",
+    "SecAgg+ status"
+  ],
+  "read_only": true,
+  "supervised": [
+    "score drift",
+    "calibration",
+    "review rate",
+    "slice metrics"
+  ]
+}

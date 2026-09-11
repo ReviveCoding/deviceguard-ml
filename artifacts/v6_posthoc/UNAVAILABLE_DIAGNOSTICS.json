@@ -1,0 +1,7 @@
+{
+  "analysis_class": "DESCRIPTIVE_POSTHOC",
+  "centralized_vs_federated_row_error_cohorts": "NOT_RUN_CANONICAL_FEDERATED_SCORES_NOT_PERSISTED_AND_POSTHOC_FREEZE_PROHIBITS_REGENERATION",
+  "compressed_row_level_slice_flips": "NOT_RUN_CANONICAL_SCORES_NOT_PERSISTED_AND_POSTHOC_FREEZE_PROHIBITS_REGENERATION",
+  "dp_epsilon_utility_frontier": "NOT_AVAILABLE_NO_FORMAL_ACCOUNTANT",
+  "secure_aggregation_overhead": "NOT_AVAILABLE_AUTHENTICATED_SECAGGPLUS_BLOCKED"
+}

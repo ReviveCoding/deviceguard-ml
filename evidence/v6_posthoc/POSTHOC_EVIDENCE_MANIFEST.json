@@ -1,0 +1,194 @@
+{
+  "analysis_classes": [
+    "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+    "DESCRIPTIVE_POSTHOC",
+    "EXPLORATORY_POSTHOC",
+    "OPERATIONAL_WHAT_IF",
+    "V7_HYPOTHESIS"
+  ],
+  "files": {
+    "artifacts/v6_posthoc/CROSS_GENERATION_SUMMARY.json": {
+      "sha256": "e2522c33a3da287a088758c01e1b02cfae303f8aa2fec0cf06191357ec131d7c",
+      "size_bytes": 2669
+    },
+    "artifacts/v6_posthoc/DASHBOARD_STATUS.json": {
+      "sha256": "d83710dd701f90ef77b06760835de7eb137e0045352350c89bf803aea3a98304",
+      "size_bytes": 305
+    },
+    "artifacts/v6_posthoc/MONITORING_SPECIFICATION.json": {
+      "sha256": "67bb553b91560164aa30d21c35f68461273161015a3026c1abd1f9c79630dc3a",
+      "size_bytes": 905
+    },
+    "artifacts/v6_posthoc/UNAVAILABLE_DIAGNOSTICS.json": {
+      "sha256": "5e8b9fe1103e6bf32f4111a18221a2f52e0a9a8a8744247086408328361e6a12",
+      "size_bytes": 464
+    },
+    "artifacts/v6_posthoc/compression_calibration_frontier.parquet": {
+      "sha256": "7f2d2d45252174476ba13494fa16b48f20970248e21bc0a7a3992baea67d8bc2",
+      "size_bytes": 12671
+    },
+    "artifacts/v6_posthoc/coreml_size_quality_frontier.parquet": {
+      "sha256": "66db34781617fe84dde3381a19924332687ee5a18a5354b37f502644ef357c05",
+      "size_bytes": 6730
+    },
+    "artifacts/v6_posthoc/drift_conditioned_novelty.parquet": {
+      "sha256": "86a4bd522f24b5e78d982069cda3a970808fee1b41657690790ffb926ddc1317",
+      "size_bytes": 5575
+    },
+    "artifacts/v6_posthoc/federated_privacy_frontier.parquet": {
+      "sha256": "f9704c2dace103cc673bbd9391852fb7a504fc38e73440bec574a2def0a405ff",
+      "size_bytes": 12290
+    },
+    "artifacts/v6_posthoc/federated_round_convergence.parquet": {
+      "sha256": "e13dca1469dacabafcc06d837407113be835969398c7fb93133f8a1ece844c97",
+      "size_bytes": 8240
+    },
+    "artifacts/v6_posthoc/host_quality_frontier.parquet": {
+      "sha256": "59e21ef163878e9b176b1c1bbb005764e7679bc1884f358c3381dc5929d26129",
+      "size_bytes": 7554
+    },
+    "artifacts/v6_posthoc/model_disagreement.parquet": {
+      "sha256": "e7778ddd1bd7199ca07201c3bd6fa7295a145061596ec1c977b27f92245fe160",
+      "size_bytes": 5593
+    },
+    "artifacts/v6_posthoc/novelty_cohorts.parquet": {
+      "sha256": "da41ee745392a02f640825c45066cc7c3a023f5cbc7461e2de299f38a5ed934e",
+      "size_bytes": 5545
+    },
+    "artifacts/v6_posthoc/slice_metrics.parquet": {
+      "sha256": "35a6df020b80f15f0c75bdda140b1180635ce2ab58cf179cc58eaeac91a3642e",
+      "size_bytes": 22216
+    },
+    "artifacts/v6_posthoc/v5_v6_matched_slice_metrics.parquet": {
+      "sha256": "8ee76d52996bd89e99e213ab12aa8013249bb58ccfc8ac6515c2b2846aa7afe4",
+      "size_bytes": 24187
+    },
+    "artifacts/v6_posthoc/v5_v6_overall_comparison.parquet": {
+      "sha256": "4833aa9376d91292dd870a0cbf63712e1902cd12a6fe29d3ab1db4bc39f6e34e",
+      "size_bytes": 10737
+    },
+    "configs/v6_posthoc/POSTHOC_DIAGNOSTICS_FREEZE.json": {
+      "sha256": "f6dc767556435eebceb965337d32e6ebeed51ebc9548f8101caba5c552397c3d",
+      "size_bytes": 891
+    },
+    "configs/v6_posthoc/POSTHOC_DIAGNOSTICS_PROTOCOL.json": {
+      "sha256": "52f79267dd0dcce293b8caa5bc54bc23dc35d945fd887acc43233726724964a3",
+      "size_bytes": 4255
+    },
+    "dashboard/v6_posthoc/app.py": {
+      "sha256": "f3292c784cbeec5f511fe7db7bc865212c2ac5b75d1dfc163d5941b91c2e3b8b",
+      "size_bytes": 2244
+    },
+    "evidence/v6_posthoc/BASELINE_CANONICAL_V6_BINDING.json": {
+      "sha256": "6babbc728cf6f580ce80c7d082e7b89aae02f0b3d835472381081b504057f122",
+      "size_bytes": 450
+    },
+    "evidence/v6_posthoc/CANONICAL_PRESERVATION_REVIEW.md": {
+      "sha256": "496df09c8fac7ec4842c8e06086ccc50167c2d553e4190a5bf3c9f1dc97eaafb",
+      "size_bytes": 198
+    },
+    "evidence/v6_posthoc/ENGINEERING_REVIEW.md": {
+      "sha256": "cb4866ab8401e97da61361ec072b27db5d6ff47c25c1d35ccddd43abc6667ce4",
+      "size_bytes": 203
+    },
+    "evidence/v6_posthoc/EXPERIMENT_LEDGER.jsonl": {
+      "sha256": "aa7a022dfb11d0e06212bdc7f69a6af9335c0139be3780188205063d09d77a84",
+      "size_bytes": 319
+    },
+    "evidence/v6_posthoc/POSTHOC_CLAIM_LEDGER.json": {
+      "sha256": "bbbdcd69f95807d1c4dca66a1f449f0f80f097b08e8fe680c6ad25ae9faf445c",
+      "size_bytes": 1221
+    },
+    "evidence/v6_posthoc/RUN_STATE.json": {
+      "sha256": "a5e2b3264776733c0772118f484e474267537364e0869bece3f5fd654455f8a1",
+      "size_bytes": 323
+    },
+    "evidence/v6_posthoc/SCIENTIFIC_ADVERSARIAL_REVIEW.md": {
+      "sha256": "3b7beb5a3eeb39993dbbde56ae6c2ceae8349c6ce6cc8cdee0f94d131bd738de",
+      "size_bytes": 340
+    },
+    "reports/v6_posthoc/DEPLOYMENT_QUALITY_FRONTIER.md": {
+      "sha256": "4deba7cf2c45bb9e2b4156dda75bf969e65090706ea6dbce71b88873e870f142",
+      "size_bytes": 1819
+    },
+    "reports/v6_posthoc/EXECUTIVE_SUMMARY.md": {
+      "sha256": "e667f10234ef150c8c0028f48d040bec75f65b3fd7aaba370151775499cd1cb8",
+      "size_bytes": 797
+    },
+    "reports/v6_posthoc/FEDERATED_PRIVACY_DIAGNOSTICS.md": {
+      "sha256": "ae561daa679cc33f08f142eeada7322421d1d4ef78266051988312281d58d04e",
+      "size_bytes": 1188
+    },
+    "reports/v6_posthoc/FINAL_STATUS.md": {
+      "sha256": "c439a42b2c906ffb9b82d62c6f15e75deda753b30022385c270fcdc6f3e04666",
+      "size_bytes": 757
+    },
+    "reports/v6_posthoc/INTERVIEW_STORY.md": {
+      "sha256": "344cb6a32f2cb68ee2ed291e56ef04039b052e116fb5f93068186d0c463cdc47",
+      "size_bytes": 718
+    },
+    "reports/v6_posthoc/LIMITATIONS.md": {
+      "sha256": "2d4ccfa217d6fdac62662722484ce55d514222299256f79068858aab83ff6618",
+      "size_bytes": 696
+    },
+    "reports/v6_posthoc/MATCHED_V5_V6_DIAGNOSTICS.md": {
+      "sha256": "d016a79213ec8fa43080d92f590bcf035ff499d8b52db936f92f54dea416cd63",
+      "size_bytes": 798
+    },
+    "reports/v6_posthoc/MONITORING_SPECIFICATION.md": {
+      "sha256": "0dbd60663e87b929791e34edce0ddb38ad62ef27c6eec0ee4a74dfcf5b3eb40e",
+      "size_bytes": 997
+    },
+    "reports/v6_posthoc/NOVELTY_COHORT_DIAGNOSTICS.md": {
+      "sha256": "623bcd01b007e9683f416d49de6068f1631c506d0ce58962d925742b2f6b02ce",
+      "size_bytes": 608
+    },
+    "reports/v6_posthoc/REPRODUCIBILITY_HANDOFF.md": {
+      "sha256": "a2b4704bff0c7f3ae292bf0607138a098ed9a367f3e90d0b187bebc371dbd21c",
+      "size_bytes": 718
+    },
+    "reports/v6_posthoc/RESUME_SAFE_BULLETS.md": {
+      "sha256": "29a9bb5ad2ac49786cc1d6b20423dcaf729265e2d4bf6ccfd78a051021a2ca95",
+      "size_bytes": 885
+    },
+    "scripts/v6_posthoc_finalize.py": {
+      "sha256": "45a8b3affc16471fd81bb78db2f79f5aa1bc3e32773576728517e57ad0462943",
+      "size_bytes": 14453
+    },
+    "scripts/v6_posthoc_run.py": {
+      "sha256": "165d3eb0ab0720a81be32bf9efea222f73e5c506e3ba77fdca22c92639e218d6",
+      "size_bytes": 17319
+    },
+    "scripts/v6_posthoc_verify.py": {
+      "sha256": "c1b1d03767e7523e21cf2f7dda643396a6bffd5a02a0b2a31f650b9e6e040f01",
+      "size_bytes": 6063
+    },
+    "src/deviceguard/v6_posthoc/__init__.py": {
+      "sha256": "e39529e6f4aecb2f309dedfeea199c1afb8dcf9bec36ee371f5115acfadee4c3",
+      "size_bytes": 171
+    },
+    "src/deviceguard/v6_posthoc/__pycache__/__init__.cpython-310.pyc": {
+      "sha256": "69ef87133c403118893074f60e33da8b1b26697253cf890ef7b111d0a3cf383b",
+      "size_bytes": 355
+    },
+    "src/deviceguard/v6_posthoc/__pycache__/core.cpython-310.pyc": {
+      "sha256": "71e8cd2f15d63c5a6c3dc7e32e475ecae89739bd7206b5b3576bdad262645f9e",
+      "size_bytes": 926
+    },
+    "src/deviceguard/v6_posthoc/core.py": {
+      "sha256": "a5d16a6ba6a7f65d07b76198715c1e5d3f58a629b77a5f5002de749e4018df60",
+      "size_bytes": 713
+    },
+    "tests/test_v6_posthoc_governance.py": {
+      "sha256": "468957c0fcef76a1153bc07e18afa89bb616b67f0cc7a84ec70f212d70b14468",
+      "size_bytes": 1795
+    }
+  },
+  "semantic_checks": {
+    "canonical_files_verified": 136,
+    "reports": 11,
+    "status": "PASS",
+    "tables": 11
+  },
+  "status": "PASS"
+}

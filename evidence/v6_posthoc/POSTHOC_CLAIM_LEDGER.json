@@ -1,0 +1,41 @@
+{
+  "allowed_classes": [
+    "DESCRIPTIVE_POSTHOC",
+    "EXPLORATORY_POSTHOC",
+    "OPERATIONAL_WHAT_IF",
+    "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+    "V7_HYPOTHESIS"
+  ],
+  "findings": [
+    {
+      "claim": "novelty queue recovered 21 labeled supervised false negatives",
+      "class": "DESCRIPTIVE_POSTHOC",
+      "source": "artifacts/v6_posthoc/novelty_cohorts.parquet"
+    },
+    {
+      "claim": "high-drift FN recovery fraction 0.0174; lower-drift 0.0031",
+      "class": "EXPLORATORY_POSTHOC",
+      "source": "artifacts/v6_posthoc/drift_conditioned_novelty.parquet"
+    },
+    {
+      "claim": "V5 AP 0.1913; V6 AP 0.1661",
+      "class": "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+      "source": "artifacts/v6_posthoc/v5_v6_overall_comparison.parquet"
+    }
+  ],
+  "prohibited": [
+    "Apple_Pay_impact",
+    "Apple_production_behavior",
+    "physical_Apple_latency",
+    "CoreML_runtime_execution",
+    "Neural_Engine_performance",
+    "causal_V6_improvement",
+    "previously_unseen_holdout",
+    "anomaly_score_equals_novel_fraud_class",
+    "real_users_or_devices_in_FL",
+    "privacy_beyond_accountant_assumptions",
+    "SecAgg_equals_DP",
+    "TransactionAmt_currency_or_loss"
+  ],
+  "status": "PASS"
+}

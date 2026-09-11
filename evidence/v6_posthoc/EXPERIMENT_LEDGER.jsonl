@@ -1,0 +1,4 @@
+{"event": "protocol_freeze", "status": "PASS"}
+{"event": "read_only_diagnostics", "status": "PASS"}
+{"event": "unavailable_evidence_fail_closed", "status": "PASS"}
+{"build": "PASS", "canonical_preservation": "PASS", "event": "final_quality_gates", "mypy": "PASS", "pytest": "80_PASS", "ruff": "PASS", "status": "PASS"}

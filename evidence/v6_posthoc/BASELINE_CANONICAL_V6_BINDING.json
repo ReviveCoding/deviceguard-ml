@@ -1,0 +1,10 @@
+{
+  "status": "PASS_POST_TAG_VERIFIED",
+  "canonical_commit": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+  "canonical_tag": "v6-wallet-edge-private-validated",
+  "canonical_manifest": "evidence/v6/V6_EVIDENCE_MANIFEST.json",
+  "canonical_manifest_sha256": "1dd7f0df608dd0052e1066f4782b3e61eeda9d465de8333b362fa16e23a94b9e",
+  "canonical_files_hash_bound": 136,
+  "canonical_verifier_after_tag": "PASS",
+  "canonical_modification_prohibited": true
+}

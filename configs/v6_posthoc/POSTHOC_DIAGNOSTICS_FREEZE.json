@@ -1,0 +1,17 @@
+{
+  "freeze": "V6_POSTHOC_DIAGNOSTICS_BEFORE_READOUT",
+  "protocol_id": "deviceguard-v6-posthoc-operational-diagnostics-20260911",
+  "frozen_at": "2026-09-11T00:00:00Z",
+  "created_before_posthoc_readout": true,
+  "protocol_sha256": "52f79267dd0dcce293b8caa5bc54bc23dc35d945fd887acc43233726724964a3",
+  "baseline_canonical_binding_sha256": "6babbc728cf6f580ce80c7d082e7b89aae02f0b3d835472381081b504057f122",
+  "canonical_commit": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+  "canonical_tag": "v6-wallet-edge-private-validated",
+  "canonical_v6_modification": false,
+  "retraining": false,
+  "prediction_regeneration": false,
+  "locked_ensemble_fit": false,
+  "results_may_change_canonical_decision": false,
+  "analysis_classes": ["DESCRIPTIVE_POSTHOC", "EXPLORATORY_POSTHOC", "OPERATIONAL_WHAT_IF", "DESCRIPTIVE_CROSS_GENERATION_POSTHOC", "V7_HYPOTHESIS"],
+  "claim_boundaries": "FROZEN"
+}

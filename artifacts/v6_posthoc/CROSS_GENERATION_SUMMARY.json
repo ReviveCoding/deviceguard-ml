@@ -1,0 +1,78 @@
+{
+  "analysis_class": "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+  "canonical_v6_commit": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+  "causal": false,
+  "confirmatory": false,
+  "overall": [
+    {
+      "amount_weighted_descriptive_capture": 0.07943659021393938,
+      "analysis_class": "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+      "average_precision": 0.19131903997038543,
+      "brier": 0.03308401110863393,
+      "ece": 0.004264754900430871,
+      "false_negative": 1913,
+      "false_positive": 590,
+      "fraud_capture": 0.13556258472661545,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.01037983145968579,
+      "model": "V5_catboost_edge",
+      "n": 59054,
+      "review_efficiency_per_1000": 337.07865168539325,
+      "review_precision": 0.33707865168539325,
+      "roc_auc": 0.7575350765793099
+    },
+    {
+      "amount_weighted_descriptive_capture": 0.06815096956494368,
+      "analysis_class": "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+      "average_precision": 0.1660824370157367,
+      "brier": 0.07559011485032721,
+      "ece": 0.14287609397590753,
+      "false_negative": 2028,
+      "false_positive": 405,
+      "fraud_capture": 0.08359692724807953,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.007125138544360585,
+      "model": "V6_compact_mlp_distilled",
+      "n": 59054,
+      "review_efficiency_per_1000": 313.5593220338983,
+      "review_precision": 0.3135593220338983,
+      "roc_auc": 0.7592114654292116
+    },
+    {
+      "amount_weighted_descriptive_capture": 0.10522702087868215,
+      "analysis_class": "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+      "average_precision": 0.1660824370157367,
+      "brier": 0.07559011485032721,
+      "ece": 0.14287609397590753,
+      "false_negative": 2007,
+      "false_positive": 679,
+      "fraud_capture": 0.09308630817894262,
+      "fraud_count": 2213,
+      "legitimate_count": 56841,
+      "legitimate_friction": 0.011945602645977375,
+      "model": "V6_supervised_plus_novelty",
+      "n": 59054,
+      "review_efficiency_per_1000": 232.7683615819209,
+      "review_precision": 0.2327683615819209,
+      "roc_auc": 0.7592114654292116
+    }
+  ],
+  "temporal_ap_volatility": {
+    "V5_catboost_edge": 0.0543048477824925,
+    "V6_compact_mlp_distilled": 0.05891696545901517
+  },
+  "worst_supported_slice": {
+    "V5_catboost_edge": {
+      "average_precision": 0.02977098324785838,
+      "slice_family": "dist1_bin",
+      "slice_value": "Q50_Q75"
+    },
+    "V6_compact_mlp_distilled": {
+      "average_precision": 0.030233356136156186,
+      "slice_family": "ProductCD",
+      "slice_value": "W"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "protocol_id": "deviceguard-v6-posthoc-operational-diagnostics-20260911",
+  "created_before_posthoc_readout": true,
+  "canonical": {
+    "commit": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+    "tag": "v6-wallet-edge-private-validated",
+    "evidence_manifest": "evidence/v6/V6_EVIDENCE_MANIFEST.json",
+    "evidence_manifest_sha256": "1dd7f0df608dd0052e1066f4782b3e61eeda9d465de8333b362fa16e23a94b9e",
+    "files": 136,
+    "modification_prohibited": true
+  },
+  "analysis_classes": [
+    "DESCRIPTIVE_POSTHOC",
+    "EXPLORATORY_POSTHOC",
+    "OPERATIONAL_WHAT_IF",
+    "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+    "V7_HYPOTHESIS"
+  ],
+  "common_slice_source": "configs/v5_posthoc/POSTHOC_DIAGNOSTICS_PROTOCOL.json",
+  "common_slices": {
+    "temporal": "8 equal-count canonical terminal slices",
+    "amount_quantiles": [0.0, 0.1, 0.25, 0.5, 0.75, 0.9, 0.99, 1.0],
+    "categorical": ["ProductCD", "card4", "card6"],
+    "email_patterns": ["BOTH_MISSING", "P_ONLY", "R_ONLY", "BOTH_PRESENT_EQUAL", "BOTH_PRESENT_DIFFERENT"],
+    "missingness_bins": ["0", "1-2", "3-5", "6+"],
+    "distance_address": ["dist1", "dist2", "addr1", "addr2"],
+    "intersections": [["temporal_slice", "amount_bin"], ["ProductCD", "missingness_bin"], ["card4", "card6"], ["email_pattern", "ProductCD"]]
+  },
+  "support": {
+    "PRIMARY_REPORTABLE_SLICE": {"minimum_n": 1000, "minimum_fraud": 30, "minimum_legitimate": 100},
+    "EXPLORATORY_LOW_SUPPORT": {"minimum_n": 500, "minimum_fraud": 15},
+    "SUPPRESS": "below thresholds; no exposed performance metric"
+  },
+  "v6_diagnostics": [
+    "compact_vs_xgboost_disagreement",
+    "compressed_vs_uncompressed_decision_flips",
+    "novelty_recovered_false_negative_cohorts",
+    "novelty_only_false_positives",
+    "novelty_usefulness_by_temporal_and_drift_slice",
+    "calibration_by_compression_variant",
+    "host_resource_by_quality_frontier",
+    "coreml_package_size_by_source_quality_frontier",
+    "federated_iid_vs_non_iid",
+    "synthetic_client_dispersion",
+    "dp_epsilon_utility_only_if_formal",
+    "secure_aggregation_communication_overhead",
+    "federated_round_convergence_stability",
+    "centralized_vs_federated_error_cohorts"
+  ],
+  "cross_generation": {
+    "label": "DESCRIPTIVE_CROSS_GENERATION_POSTHOC",
+    "models": {"v5": "catboost_edge", "v6": "compact_mlp_distilled"},
+    "metrics": ["average_precision", "fraud_capture", "legitimate_friction", "brier", "ece", "false_positive", "false_negative", "amount_weighted_descriptive_capture", "worst_supported_slice", "temporal_volatility", "missingness_behavior", "drift_conditioned_performance", "review_efficiency"],
+    "confirmatory": false,
+    "causal": false
+  },
+  "two_channel_comparison": ["supervised_only", "supervised_plus_novelty_queue"],
+  "deployment_frontier": ["quality", "serialized_source_bytes", "host_surrogate_latency", "coreml_static_package_bytes"],
+  "monitoring": {
+    "input_health": ["schema", "missingness", "unseen_categories", "feature_drift"],
+    "supervised": ["score_drift", "calibration", "review_rate", "slice_metrics"],
+    "novelty": ["anomaly_score_drift", "queue_size", "novelty_only_yield", "supervised_overlap"],
+    "deployment": ["package_size", "host_resource_surrogate", "conversion_integrity"],
+    "federated": ["round_convergence", "participating_synthetic_clients", "update_norms", "client_dispersion", "communication_cost"],
+    "privacy": ["clipping_fraction", "accountant", "epsilon_delta", "secaggplus_status"],
+    "outcome": ["average_precision", "fraud_capture", "legitimate_friction", "amount_weighted_descriptive_capture", "false_negative_recovery"]
+  },
+  "uncertainty": {"method": "contiguous TransactionDT block bootstrap", "blocks": 24, "replicates": 500},
+  "dashboard": {"framework": "read-only Streamlit/Plotly", "writes_or_model_execution": false},
+  "prohibited": [
+    "Apple_Pay_impact",
+    "Apple_production_behavior",
+    "physical_Apple_latency",
+    "CoreML_runtime_execution",
+    "Neural_Engine_performance",
+    "causal_V6_improvement",
+    "previously_unseen_holdout",
+    "anomaly_score_equals_novel_fraud_class",
+    "real_users_or_devices_in_FL",
+    "privacy_beyond_accountant_assumptions",
+    "SecAgg_equals_DP",
+    "TransactionAmt_currency_or_loss"
+  ]
+}

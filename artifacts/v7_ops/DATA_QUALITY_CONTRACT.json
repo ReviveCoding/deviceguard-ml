@@ -1,0 +1,78 @@
+{
+  "alert_taxonomy": [
+    "INFO",
+    "WATCH",
+    "INVESTIGATE",
+    "ESCALATE"
+  ],
+  "checks": [
+    "schema",
+    "feature_order",
+    "missingness",
+    "nonfinite_values",
+    "development_range_violations",
+    "unseen_categories",
+    "major_quantile_shifts",
+    "score_distribution_shifts"
+  ],
+  "feature_order": {
+    "encoded_width": 14,
+    "expected": [
+      "TransactionAmt",
+      "ProductCD",
+      "card1",
+      "card2",
+      "card3",
+      "card4",
+      "card5",
+      "card6",
+      "addr1",
+      "addr2",
+      "dist1",
+      "dist2",
+      "P_emaildomain",
+      "R_emaildomain"
+    ],
+    "matches": true
+  },
+  "nonfinite": {
+    "encoded_count": 0,
+    "score_counts": {
+      "v5_catboost": 0,
+      "v6_compact_raw": 0,
+      "v7_compact_calibrated": 0,
+      "v7_portable_xgboost": 0
+    }
+  },
+  "row_alignment": {
+    "all_match": true,
+    "labels": 59054,
+    "scores": {
+      "v5_catboost": 59054,
+      "v6_compact_raw": 59054,
+      "v7_compact_calibrated": 59054,
+      "v7_portable_xgboost": 59054
+    }
+  },
+  "schema": {
+    "present": true,
+    "required_raw_features": [
+      "TransactionAmt",
+      "ProductCD",
+      "card1",
+      "card2",
+      "card3",
+      "card4",
+      "card5",
+      "card6",
+      "addr1",
+      "addr2",
+      "dist1",
+      "dist2",
+      "P_emaildomain",
+      "R_emaildomain"
+    ]
+  },
+  "status": "PASS_WITH_DIAGNOSTIC_ALERTS_REVIEW_REQUIRED",
+  "threshold_boundary": "internal diagnostic thresholds; not Apple or industry standards"
+}

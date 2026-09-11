@@ -1,0 +1,66 @@
+{
+  "records": [
+    {
+      "bytes": 798,
+      "path": "reports/v7_ops/CLAIM_BOUNDARIES.md",
+      "sha256": "e161f82a315c3aa2205b778c4f0bfa3ce3def9ba5bf6de39c61420ca10d138f3"
+    },
+    {
+      "bytes": 684,
+      "path": "reports/v7_ops/DATA_QUALITY_CONTRACT.md",
+      "sha256": "81e5556f105439846b184cc903719a69a90c1da6fa2deba21f9d980f3a469296"
+    },
+    {
+      "bytes": 8351,
+      "path": "reports/v7_ops/FINAL_OPERATIONAL_DEEPDIVE.md",
+      "sha256": "07b654b20b222861ac782010f67d1a70707d0a86678c87cecc775f6726b9a923"
+    },
+    {
+      "bytes": 660,
+      "path": "reports/v7_ops/FUTURE_HYPOTHESES.md",
+      "sha256": "1476e79e953becdac0f35c9ff63fc2d1c099ff03928505d98858120d9ad59bf8"
+    },
+    {
+      "bytes": 2828,
+      "path": "reports/v7_ops/MONITORING_RUNBOOK.md",
+      "sha256": "a281faed023ef9a7f29753cebaa51ecded5e395690061be24e120c037e643a9e"
+    },
+    {
+      "bytes": 764,
+      "path": "reports/v7_ops/REPRODUCIBILITY_HANDOFF.md",
+      "sha256": "a334d369e0043081034818a9f9c8d20e0f2bab851c47457d4544cc61d0ec6257"
+    },
+    {
+      "bytes": 93135,
+      "path": "reports/v7_ops/figures/cumulative_gain.png",
+      "sha256": "0dfd0d3da1b8ec14e27d83b95996a94a05462efab85248119711242c8bb99118"
+    },
+    {
+      "bytes": 84803,
+      "path": "reports/v7_ops/figures/lift_curve.png",
+      "sha256": "1c45fdea8cd11a92c20791d6537f855d707b174c05a8af29d67dfabbbd718a6b"
+    },
+    {
+      "bytes": 238493,
+      "path": "reports/v7_ops/figures/rolling_monitoring.png",
+      "sha256": "9c28ee1621558a6b25b44632a945ddfb48d32a1685ee647dde814d2806d87c64"
+    },
+    {
+      "bytes": 229,
+      "path": "dashboard/v7_ops/README.md",
+      "sha256": "426f38f603645b08a66f4b639724897bf78cddc6abe45760f9bd6adb3282b0f4"
+    },
+    {
+      "bytes": 2602,
+      "path": "dashboard/v7_ops/app.py",
+      "sha256": "cf51b4be517c2f6f7cc88ca6bdc59171e5a1a53bd14ea46e0b74d9ef534d866c"
+    },
+    {
+      "bytes": 7059,
+      "path": "dashboard/v7_ops/index.html",
+      "sha256": "fce6a5087fff5d1a9ce5c07b05f7fe676861221ee976b81ee0ac7b973279f358"
+    }
+  ],
+  "required_missing": [],
+  "status": "PASS_REPORT_INVENTORY"
+}

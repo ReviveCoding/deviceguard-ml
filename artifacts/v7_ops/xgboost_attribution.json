@@ -1,0 +1,926 @@
+{
+  "drift_attribution_comparison": [
+    {
+      "attribution_drift_late_minus_early": -0.007189154624938965,
+      "early_mean_absolute_contribution": 0.3788135051727295,
+      "feature": "TransactionAmt",
+      "feature_normalized_wasserstein_first_vs_last": 0.46156981884800546,
+      "feature_psi_first_vs_last": 0.028305591760430165,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.3716243505477905
+    },
+    {
+      "attribution_drift_late_minus_early": -0.03554435074329376,
+      "early_mean_absolute_contribution": 0.1422346532344818,
+      "feature": "ProductCD",
+      "feature_normalized_wasserstein_first_vs_last": null,
+      "feature_psi_first_vs_last": null,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.10669030249118805
+    },
+    {
+      "attribution_drift_late_minus_early": -0.00402812659740448,
+      "early_mean_absolute_contribution": 0.21653351187705994,
+      "feature": "card1",
+      "feature_normalized_wasserstein_first_vs_last": 0.011588476673764529,
+      "feature_psi_first_vs_last": 0.012485011266790351,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.21250538527965546
+    },
+    {
+      "attribution_drift_late_minus_early": 0.0062691569328308105,
+      "early_mean_absolute_contribution": 0.1506638526916504,
+      "feature": "card2",
+      "feature_normalized_wasserstein_first_vs_last": 0.01469187852966805,
+      "feature_psi_first_vs_last": 0.019837487084717574,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.1569330096244812
+    },
+    {
+      "attribution_drift_late_minus_early": -0.022244565188884735,
+      "early_mean_absolute_contribution": 0.1421574205160141,
+      "feature": "card3",
+      "feature_normalized_wasserstein_first_vs_last": 0.1649958692306692,
+      "feature_psi_first_vs_last": 0.03789124298939402,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.11991285532712936
+    },
+    {
+      "attribution_drift_late_minus_early": -0.0005029141902923584,
+      "early_mean_absolute_contribution": 0.03341545909643173,
+      "feature": "card4",
+      "feature_normalized_wasserstein_first_vs_last": null,
+      "feature_psi_first_vs_last": null,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.032912544906139374
+    },
+    {
+      "attribution_drift_late_minus_early": 0.0019382908940315247,
+      "early_mean_absolute_contribution": 0.07724364101886749,
+      "feature": "card5",
+      "feature_normalized_wasserstein_first_vs_last": 0.017668412198618404,
+      "feature_psi_first_vs_last": 0.012334338529338101,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.07918193191289902
+    },
+    {
+      "attribution_drift_late_minus_early": 0.002520650625228882,
+      "early_mean_absolute_contribution": 0.2500963807106018,
+      "feature": "card6",
+      "feature_normalized_wasserstein_first_vs_last": null,
+      "feature_psi_first_vs_last": null,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.2526170313358307
+    },
+    {
+      "attribution_drift_late_minus_early": 0.0008755326271057129,
+      "early_mean_absolute_contribution": 0.15283961594104767,
+      "feature": "addr1",
+      "feature_normalized_wasserstein_first_vs_last": 0.03753368966474944,
+      "feature_psi_first_vs_last": 0.016772280759754656,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.15371514856815338
+    },
+    {
+      "attribution_drift_late_minus_early": -0.0002449790481477976,
+      "early_mean_absolute_contribution": 0.0012968123191967607,
+      "feature": "addr2",
+      "feature_normalized_wasserstein_first_vs_last": 0.03743637330804801,
+      "feature_psi_first_vs_last": 0.0004676647707439302,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.001051833271048963
+    },
+    {
+      "attribution_drift_late_minus_early": 0.008420951664447784,
+      "early_mean_absolute_contribution": 0.09093359857797623,
+      "feature": "dist1",
+      "feature_normalized_wasserstein_first_vs_last": 0.04899630515244626,
+      "feature_psi_first_vs_last": 0.0139259828912536,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.09935455024242401
+    },
+    {
+      "attribution_drift_late_minus_early": -0.004914961755275726,
+      "early_mean_absolute_contribution": 0.01781492680311203,
+      "feature": "dist2",
+      "feature_normalized_wasserstein_first_vs_last": 0.04965222676475522,
+      "feature_psi_first_vs_last": 0.0059368182380393104,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.012899965047836304
+    },
+    {
+      "attribution_drift_late_minus_early": 0.0019307732582092285,
+      "early_mean_absolute_contribution": 0.1882575899362564,
+      "feature": "P_emaildomain",
+      "feature_normalized_wasserstein_first_vs_last": null,
+      "feature_psi_first_vs_last": null,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.19018836319446564
+    },
+    {
+      "attribution_drift_late_minus_early": -0.01568359136581421,
+      "early_mean_absolute_contribution": 0.4631601572036743,
+      "feature": "R_emaildomain",
+      "feature_normalized_wasserstein_first_vs_last": null,
+      "feature_psi_first_vs_last": null,
+      "interpretation": "distribution/attribution association; not causal",
+      "late_mean_absolute_contribution": 0.4474765658378601
+    }
+  ],
+  "interpretation": "associational contribution diagnostics; not causal",
+  "max_absolute_margin_additivity_error": 3.5762786865234375e-06,
+  "max_absolute_prediction_replay_difference": 0.0,
+  "method": "native_xgboost_pred_contribs",
+  "model_sha256": "db5b699519b02c8a2cb148a7a1023e333914a89e87d89185703dbb536c875641",
+  "profiles": [
+    {
+      "feature": "TransactionAmt",
+      "mean_absolute_contribution": 0.37181055545806885,
+      "mean_contribution": -0.18630586564540863,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "ProductCD",
+      "mean_absolute_contribution": 0.11829176545143127,
+      "mean_contribution": -0.0038721791934221983,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "card1",
+      "mean_absolute_contribution": 0.21784347295761108,
+      "mean_contribution": -0.16594922542572021,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "card2",
+      "mean_absolute_contribution": 0.15473739802837372,
+      "mean_contribution": -0.09310338646173477,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "card3",
+      "mean_absolute_contribution": 0.1313895732164383,
+      "mean_contribution": -0.08267126232385635,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "card4",
+      "mean_absolute_contribution": 0.03335073962807655,
+      "mean_contribution": -0.007959915325045586,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "card5",
+      "mean_absolute_contribution": 0.07845372706651688,
+      "mean_contribution": -0.039945684373378754,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "card6",
+      "mean_absolute_contribution": 0.2516755163669586,
+      "mean_contribution": -0.07828109711408615,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "addr1",
+      "mean_absolute_contribution": 0.15297389030456543,
+      "mean_contribution": -0.12882570922374725,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "addr2",
+      "mean_absolute_contribution": 0.0011682246113196015,
+      "mean_contribution": -0.0007101161172613502,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "dist1",
+      "mean_absolute_contribution": 0.09528274834156036,
+      "mean_contribution": -0.05351424589753151,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "dist2",
+      "mean_absolute_contribution": 0.014131510630249977,
+      "mean_contribution": -0.005996501538902521,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "P_emaildomain",
+      "mean_absolute_contribution": 0.18661236763000488,
+      "mean_contribution": -0.08168840408325195,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "R_emaildomain",
+      "mean_absolute_contribution": 0.4526033103466034,
+      "mean_contribution": -0.22132034599781036,
+      "profile": "global",
+      "support": 59054
+    },
+    {
+      "feature": "TransactionAmt",
+      "mean_absolute_contribution": 0.38323158025741577,
+      "mean_contribution": -0.10849049687385559,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "ProductCD",
+      "mean_absolute_contribution": 0.5837380290031433,
+      "mean_contribution": 0.5765395164489746,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "card1",
+      "mean_absolute_contribution": 0.1255786418914795,
+      "mean_contribution": -0.009333578869700432,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "card2",
+      "mean_absolute_contribution": 0.07486846297979355,
+      "mean_contribution": -0.007726169191300869,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "card3",
+      "mean_absolute_contribution": 0.41441813111305237,
+      "mean_contribution": 0.3924882411956787,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "card4",
+      "mean_absolute_contribution": 0.023916590958833694,
+      "mean_contribution": 0.00026022043311968446,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "card5",
+      "mean_absolute_contribution": 0.05614389851689339,
+      "mean_contribution": -0.021494613960385323,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "card6",
+      "mean_absolute_contribution": 0.3816233277320862,
+      "mean_contribution": 0.29748988151550293,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "addr1",
+      "mean_absolute_contribution": 0.030391952022910118,
+      "mean_contribution": 0.007064372766762972,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "addr2",
+      "mean_absolute_contribution": 0.001527312328107655,
+      "mean_contribution": -0.0006346678710542619,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "dist1",
+      "mean_absolute_contribution": 0.02674722485244274,
+      "mean_contribution": 0.02674722485244274,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "dist2",
+      "mean_absolute_contribution": 0.03304208815097809,
+      "mean_contribution": 0.009263064712285995,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "P_emaildomain",
+      "mean_absolute_contribution": 0.12660910189151764,
+      "mean_contribution": 0.1221395805478096,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "R_emaildomain",
+      "mean_absolute_contribution": 1.0643482208251953,
+      "mean_contribution": 1.0622422695159912,
+      "profile": "false_positive",
+      "support": 346
+    },
+    {
+      "feature": "TransactionAmt",
+      "mean_absolute_contribution": 0.34831953048706055,
+      "mean_contribution": -0.09488391876220703,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "ProductCD",
+      "mean_absolute_contribution": 0.24694083631038666,
+      "mean_contribution": 0.1565483957529068,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "card1",
+      "mean_absolute_contribution": 0.22833867371082306,
+      "mean_contribution": -0.14415545761585236,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "card2",
+      "mean_absolute_contribution": 0.13337421417236328,
+      "mean_contribution": -0.06097166985273361,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "card3",
+      "mean_absolute_contribution": 0.2092503160238266,
+      "mean_contribution": 0.0009237664635293186,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "card4",
+      "mean_absolute_contribution": 0.02993195876479149,
+      "mean_contribution": -0.0070034353993833065,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "card5",
+      "mean_absolute_contribution": 0.06981531530618668,
+      "mean_contribution": -0.03367722034454346,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "card6",
+      "mean_absolute_contribution": 0.28303825855255127,
+      "mean_contribution": -0.0012262527598068118,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "addr1",
+      "mean_absolute_contribution": 0.11004481464624405,
+      "mean_contribution": -0.08521538227796555,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "addr2",
+      "mean_absolute_contribution": 0.003093237057328224,
+      "mean_contribution": -0.0021142109762877226,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "dist1",
+      "mean_absolute_contribution": 0.06297337263822556,
+      "mean_contribution": -0.008756580762565136,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "dist2",
+      "mean_absolute_contribution": 0.042338792234659195,
+      "mean_contribution": -0.025775231420993805,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "P_emaildomain",
+      "mean_absolute_contribution": 0.1840299814939499,
+      "mean_contribution": -0.03581854701042175,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "R_emaildomain",
+      "mean_absolute_contribution": 0.5934547185897827,
+      "mean_contribution": 0.19989535212516785,
+      "profile": "false_negative",
+      "support": 2002
+    },
+    {
+      "feature": "TransactionAmt",
+      "mean_absolute_contribution": 0.400439977645874,
+      "mean_contribution": 0.3190031945705414,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "ProductCD",
+      "mean_absolute_contribution": 0.0645260438323021,
+      "mean_contribution": -0.03708474338054657,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "card1",
+      "mean_absolute_contribution": 0.20438256859779358,
+      "mean_contribution": -0.16595123708248138,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "card2",
+      "mean_absolute_contribution": 0.1659674346446991,
+      "mean_contribution": -0.10808899253606796,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "card3",
+      "mean_absolute_contribution": 0.05344284698367119,
+      "mean_contribution": -0.05155351012945175,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "card4",
+      "mean_absolute_contribution": 0.022297879680991173,
+      "mean_contribution": -0.00378700764849782,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "card5",
+      "mean_absolute_contribution": 0.05572046339511871,
+      "mean_contribution": -0.027520110830664635,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "card6",
+      "mean_absolute_contribution": 0.24749206006526947,
+      "mean_contribution": 0.04613108187913895,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "addr1",
+      "mean_absolute_contribution": 0.15260475873947144,
+      "mean_contribution": -0.13840524852275848,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "addr2",
+      "mean_absolute_contribution": 0.0009051930392161012,
+      "mean_contribution": 0.00034115774906240404,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "dist1",
+      "mean_absolute_contribution": 0.09336452931165695,
+      "mean_contribution": -0.059028152376413345,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "dist2",
+      "mean_absolute_contribution": 0.0128368204459548,
+      "mean_contribution": 0.0045745037496089935,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "P_emaildomain",
+      "mean_absolute_contribution": 0.2428596466779709,
+      "mean_contribution": -0.1167876273393631,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "R_emaildomain",
+      "mean_absolute_contribution": 0.4638541340827942,
+      "mean_contribution": -0.40577396750450134,
+      "profile": "high_TransactionAmt",
+      "support": 5946
+    },
+    {
+      "feature": "TransactionAmt",
+      "mean_absolute_contribution": 0.3788135051727295,
+      "mean_contribution": -0.19813145697116852,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "ProductCD",
+      "mean_absolute_contribution": 0.1422346532344818,
+      "mean_contribution": -0.013438827358186245,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "card1",
+      "mean_absolute_contribution": 0.21653351187705994,
+      "mean_contribution": -0.16454245150089264,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "card2",
+      "mean_absolute_contribution": 0.1506638526916504,
+      "mean_contribution": -0.08803769946098328,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "card3",
+      "mean_absolute_contribution": 0.1421574205160141,
+      "mean_contribution": -0.08696875721216202,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "card4",
+      "mean_absolute_contribution": 0.03341545909643173,
+      "mean_contribution": -0.00896447990089655,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "card5",
+      "mean_absolute_contribution": 0.07724364101886749,
+      "mean_contribution": -0.03971882909536362,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "card6",
+      "mean_absolute_contribution": 0.2500963807106018,
+      "mean_contribution": -0.07756152004003525,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "addr1",
+      "mean_absolute_contribution": 0.15283961594104767,
+      "mean_contribution": -0.1276245415210724,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "addr2",
+      "mean_absolute_contribution": 0.0012968123191967607,
+      "mean_contribution": -0.0008314542355947196,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "dist1",
+      "mean_absolute_contribution": 0.09093359857797623,
+      "mean_contribution": -0.0499429814517498,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "dist2",
+      "mean_absolute_contribution": 0.01781492680311203,
+      "mean_contribution": -0.00925539992749691,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "P_emaildomain",
+      "mean_absolute_contribution": 0.1882575899362564,
+      "mean_contribution": -0.0824892520904541,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "R_emaildomain",
+      "mean_absolute_contribution": 0.4631601572036743,
+      "mean_contribution": -0.17489053308963776,
+      "profile": "early_temporal",
+      "support": 14764
+    },
+    {
+      "feature": "TransactionAmt",
+      "mean_absolute_contribution": 0.3716243505477905,
+      "mean_contribution": -0.18132543563842773,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "ProductCD",
+      "mean_absolute_contribution": 0.10669030249118805,
+      "mean_contribution": -0.0036616832949221134,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "card1",
+      "mean_absolute_contribution": 0.21250538527965546,
+      "mean_contribution": -0.1608581691980362,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "card2",
+      "mean_absolute_contribution": 0.1569330096244812,
+      "mean_contribution": -0.0984983742237091,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "card3",
+      "mean_absolute_contribution": 0.11991285532712936,
+      "mean_contribution": -0.08001989126205444,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "card4",
+      "mean_absolute_contribution": 0.032912544906139374,
+      "mean_contribution": -0.006324335001409054,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "card5",
+      "mean_absolute_contribution": 0.07918193191289902,
+      "mean_contribution": -0.039951033890247345,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "card6",
+      "mean_absolute_contribution": 0.2526170313358307,
+      "mean_contribution": -0.08330634981393814,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "addr1",
+      "mean_absolute_contribution": 0.15371514856815338,
+      "mean_contribution": -0.12936291098594666,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "addr2",
+      "mean_absolute_contribution": 0.001051833271048963,
+      "mean_contribution": -0.0006395640084519982,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "dist1",
+      "mean_absolute_contribution": 0.09935455024242401,
+      "mean_contribution": -0.057368289679288864,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "dist2",
+      "mean_absolute_contribution": 0.012899965047836304,
+      "mean_contribution": -0.005249031353741884,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "P_emaildomain",
+      "mean_absolute_contribution": 0.19018836319446564,
+      "mean_contribution": -0.08503567427396774,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "R_emaildomain",
+      "mean_absolute_contribution": 0.4474765658378601,
+      "mean_contribution": -0.24879801273345947,
+      "profile": "late_temporal",
+      "support": 14762
+    },
+    {
+      "feature": "TransactionAmt",
+      "mean_absolute_contribution": 0.3661988377571106,
+      "mean_contribution": -0.33464550971984863,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "ProductCD",
+      "mean_absolute_contribution": 0.40187376737594604,
+      "mean_contribution": 0.38061287999153137,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "card1",
+      "mean_absolute_contribution": 0.2572506368160248,
+      "mean_contribution": -0.1993592530488968,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "card2",
+      "mean_absolute_contribution": 0.12233329564332962,
+      "mean_contribution": -0.08332483470439911,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "card3",
+      "mean_absolute_contribution": 0.39487379789352417,
+      "mean_contribution": 0.019115647301077843,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "card4",
+      "mean_absolute_contribution": 0.028386473655700684,
+      "mean_contribution": -0.00950985960662365,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "card5",
+      "mean_absolute_contribution": 0.08257152140140533,
+      "mean_contribution": -0.06494837254285812,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "card6",
+      "mean_absolute_contribution": 0.34509313106536865,
+      "mean_contribution": -0.06790650635957718,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "addr1",
+      "mean_absolute_contribution": 0.029939856380224228,
+      "mean_contribution": -0.012893835082650185,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "addr2",
+      "mean_absolute_contribution": 0.0015246981056407094,
+      "mean_contribution": 6.44236133666709e-05,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "dist1",
+      "mean_absolute_contribution": 0.029947422444820404,
+      "mean_contribution": 0.02721920795738697,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "dist2",
+      "mean_absolute_contribution": 0.05587983503937721,
+      "mean_contribution": -0.0326588936150074,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "P_emaildomain",
+      "mean_absolute_contribution": 0.2087899148464203,
+      "mean_contribution": -0.08334355801343918,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "R_emaildomain",
+      "mean_absolute_contribution": 0.7089673280715942,
+      "mean_contribution": 0.581416666507721,
+      "profile": "missing_heavy",
+      "support": 6828
+    },
+    {
+      "feature": "TransactionAmt",
+      "mean_absolute_contribution": 0.386658251285553,
+      "mean_contribution": -0.341320276260376,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "ProductCD",
+      "mean_absolute_contribution": 0.10439720004796982,
+      "mean_contribution": 0.03356264904141426,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "card1",
+      "mean_absolute_contribution": 0.23041710257530212,
+      "mean_contribution": -0.20477138459682465,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "card2",
+      "mean_absolute_contribution": 0.16997984051704407,
+      "mean_contribution": -0.12701189517974854,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "card3",
+      "mean_absolute_contribution": 0.07597804814577103,
+      "mean_contribution": -0.050285112112760544,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "card4",
+      "mean_absolute_contribution": 0.01830034703016281,
+      "mean_contribution": -0.006930011324584484,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "card5",
+      "mean_absolute_contribution": 0.056265659630298615,
+      "mean_contribution": -0.03179061412811279,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "card6",
+      "mean_absolute_contribution": 0.20304787158966064,
+      "mean_contribution": 0.006479987408965826,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "addr1",
+      "mean_absolute_contribution": 0.1375003308057785,
+      "mean_contribution": -0.12537749111652374,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "addr2",
+      "mean_absolute_contribution": 0.000907227979041636,
+      "mean_contribution": 0.0004820760805159807,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "dist1",
+      "mean_absolute_contribution": 0.05932918190956116,
+      "mean_contribution": -0.04154784232378006,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "dist2",
+      "mean_absolute_contribution": 0.03075709380209446,
+      "mean_contribution": -0.015263083390891552,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "P_emaildomain",
+      "mean_absolute_contribution": 0.24238935112953186,
+      "mean_contribution": -0.11270122975111008,
+      "profile": "high_drift",
+      "support": 835
+    },
+    {
+      "feature": "R_emaildomain",
+      "mean_absolute_contribution": 0.42528653144836426,
+      "mean_contribution": -0.23378343880176544,
+      "profile": "high_drift",
+      "support": 835
+    }
+  ],
+  "sealed_raw_sha256": "f6bfdd5b398db0c5c1a5fedf337cd98ac5f94a9dec15262990d4f8b29ee14bef",
+  "tree_iteration_range": [
+    0,
+    235
+  ]
+}

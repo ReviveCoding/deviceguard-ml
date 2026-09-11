@@ -1,0 +1,882 @@
+{
+  "audits": [
+    {
+      "all_tags_match": true,
+      "base_tree": "ff06275ecf890244b5561a3398cec5d5185b1478",
+      "head": "654a72963e2f348a1be6c28996ea787148803f5f",
+      "parent_worktree_out_of_scope_changes": [],
+      "phase": "initial",
+      "runtime_records": [
+        {
+          "bytes": 895398,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v5/role_indices.npz",
+          "sha256": "31ed19dc63a5941bf7d70172bddf9aabb97e025cf7796ec11f175b5084fa8e90"
+        },
+        {
+          "bytes": 590668,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/labels.npy",
+          "sha256": "a9f60eb78d0ac386e5cb2ac4daaaabfaab40e64dac67aeb4ebaeca1bb11a78b5"
+        },
+        {
+          "bytes": 4724448,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_dt.npy",
+          "sha256": "618689017f59c72e2464e65b0de68e72bf5678b074a1ea32c8c911a545993aa3"
+        },
+        {
+          "bytes": 4724448,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_id.npy",
+          "sha256": "49eeb079af6f0448f760efa401c8fd80b97157d53efb2e9c8dce06baedcd944c"
+        },
+        {
+          "bytes": 33070368,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/ieee_edge_float32.npy",
+          "sha256": "d9f0466444079872cca5cab156c644023d3f729fc314f55c3615d465f2e8ec79"
+        },
+        {
+          "bytes": 72740953,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v4/train_transaction.parquet",
+          "sha256": "8587d6c097f8f64adc370698a6f2566c5cdc3d85cc2861b57cdbf838d80cb9fa"
+        },
+        {
+          "bytes": 894281,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/catboost_edge.npz",
+          "sha256": "b4d6f7961bc8214d03be06771e096528276ebf474cab618caaccf079a05980b4"
+        },
+        {
+          "bytes": 236344,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_distilled__LOCKED_FUTURE_V5.npy",
+          "sha256": "d44358b06a12e4384ff4eeeceb736558bb5196dbb30b3bb9bad7c1157cdcfede"
+        },
+        {
+          "bytes": 99975,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/v7_calibrated_scores.npz",
+          "sha256": "20625ca4d003adedc15117bf9edc3512c9df1cc7c25c5815c42fc97b1b169632"
+        },
+        {
+          "bytes": 236344,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/xgboost_coreml_compat_raw.npy",
+          "sha256": "f6bfdd5b398db0c5c1a5fedf337cd98ac5f94a9dec15262990d4f8b29ee14bef"
+        },
+        {
+          "bytes": 4959876,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_v7.json",
+          "sha256": "db5b699519b02c8a2cb148a7a1023e333914a89e87d89185703dbb536c875641"
+        },
+        {
+          "bytes": 41520,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/external_predictions.npz",
+          "sha256": "b29bbfbb36822405773c605d3b24d5c29935cc7a27222f74f163488ab39223d1"
+        },
+        {
+          "bytes": 156437875,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/v7/openml_42175_v1/CreditCardFraudDetection.arff",
+          "sha256": "62416dc7dc34cf7abda5db818e8db92e91152fb2085340f7681bd6f0fe6130ce"
+        },
+        {
+          "bytes": 2577,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__IID_LIKE__noise_2.json",
+          "sha256": "8fdbfd5f411450e05b17311fac23c97ad391bcdac46f6c522f2047595afe0438"
+        },
+        {
+          "bytes": 2589,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "62f6f6ee180d3d282d15b3e793c42c0c56640948f7011ce797b579dfa036236d"
+        },
+        {
+          "bytes": 5715,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_1.json",
+          "sha256": "f6455fd2d41173f52990ab3832e9eb5cb7e11a0f15f70b8bbaf9cb867e204928"
+        },
+        {
+          "bytes": 5709,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_2.json",
+          "sha256": "ea81c0c3ff8f6111facbe7259f758f2bb5e9c83e55676c5df4a72fefe632f3ef"
+        },
+        {
+          "bytes": 5706,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_4.json",
+          "sha256": "f4b4ed59712fdb6af8cb4911a6b1253aaf196e779d192f271082b8fcc9696d85"
+        },
+        {
+          "bytes": 5696,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_8.json",
+          "sha256": "bf0d76f592d0ecb00e0d08d5a9f30833925f965fccb23038852af033be994676"
+        },
+        {
+          "bytes": 5724,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_1.json",
+          "sha256": "27badb8d4debe19762cbb9920333fb5cd2779e1fbb9f77abe8647899643cbd71"
+        },
+        {
+          "bytes": 5734,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "fe73e9ef85d3558f5e9ca6a0e01bbf1c1e73e5abf79e7b0c33bbe72e285ee83f"
+        },
+        {
+          "bytes": 5721,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_4.json",
+          "sha256": "0c0a5b82c6cce897bbf94d4450667832709d3616093d8c48e8bbb5596778b0c2"
+        },
+        {
+          "bytes": 5702,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_8.json",
+          "sha256": "c5f7273d00bbda7ff0096a936e7af82f25090a7b1717da79a074be166b9ef1e5"
+        },
+        {
+          "bytes": 5717,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__IID_LIKE__noise_2.json",
+          "sha256": "e513abbfd50dcefb865af77dffde0321897f0a80da4199d092e12b3d208ca68c"
+        },
+        {
+          "bytes": 5726,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "65f1861da1890ad36da4fcebc7c1a40629f4f5f04c36bc94ec6eedb18c826f51"
+        },
+        {
+          "bytes": 2574,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__IID_LIKE__noise_2.json",
+          "sha256": "7e0b7897c14d5f2b8664135ec957d08eb6340d7711786e0cdff7dda6a3a0a94c"
+        },
+        {
+          "bytes": 2594,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "8a39e2d49956b23cb0b956626142506095f08f990fefedf36abacfc5f09923f7"
+        }
+      ],
+      "tags": {
+        "v5-edge-controlled-external-validated": {
+          "actual": "be7e28c1cf69058e4235e655ec1d74206e9401cb",
+          "expected": "be7e28c1cf69058e4235e655ec1d74206e9401cb"
+        },
+        "v5-operational-diagnostics-validated": {
+          "actual": "400d1c42371083880ec6c3ba7400cae2ac4130e4",
+          "expected": "400d1c42371083880ec6c3ba7400cae2ac4130e4"
+        },
+        "v6-wallet-edge-private-diagnostics-reproducibility-repaired": {
+          "actual": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+          "expected": "89af8e90a8affcee0dcac5922b775e29f28060aa"
+        },
+        "v6-wallet-edge-private-diagnostics-validated": {
+          "actual": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+          "expected": "0018ad2d329c9cb2d59b505af8128d5efda4834d"
+        },
+        "v6-wallet-edge-private-validated": {
+          "actual": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+          "expected": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d"
+        },
+        "v7-wallet-privacy-deployment-diagnostics-validated": {
+          "actual": "654a72963e2f348a1be6c28996ea787148803f5f",
+          "expected": "654a72963e2f348a1be6c28996ea787148803f5f"
+        },
+        "v7-wallet-privacy-deployment-validated": {
+          "actual": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df",
+          "expected": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df"
+        }
+      }
+    },
+    {
+      "all_tags_match": true,
+      "base_tree": "ff06275ecf890244b5561a3398cec5d5185b1478",
+      "head": "654a72963e2f348a1be6c28996ea787148803f5f",
+      "parent_worktree_out_of_scope_changes": [],
+      "phase": "final",
+      "runtime_bytes_unchanged_from_initial": true,
+      "runtime_records": [
+        {
+          "bytes": 895398,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v5/role_indices.npz",
+          "sha256": "31ed19dc63a5941bf7d70172bddf9aabb97e025cf7796ec11f175b5084fa8e90"
+        },
+        {
+          "bytes": 590668,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/labels.npy",
+          "sha256": "a9f60eb78d0ac386e5cb2ac4daaaabfaab40e64dac67aeb4ebaeca1bb11a78b5"
+        },
+        {
+          "bytes": 4724448,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_dt.npy",
+          "sha256": "618689017f59c72e2464e65b0de68e72bf5678b074a1ea32c8c911a545993aa3"
+        },
+        {
+          "bytes": 4724448,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_id.npy",
+          "sha256": "49eeb079af6f0448f760efa401c8fd80b97157d53efb2e9c8dce06baedcd944c"
+        },
+        {
+          "bytes": 33070368,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/ieee_edge_float32.npy",
+          "sha256": "d9f0466444079872cca5cab156c644023d3f729fc314f55c3615d465f2e8ec79"
+        },
+        {
+          "bytes": 72740953,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v4/train_transaction.parquet",
+          "sha256": "8587d6c097f8f64adc370698a6f2566c5cdc3d85cc2861b57cdbf838d80cb9fa"
+        },
+        {
+          "bytes": 894281,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/catboost_edge.npz",
+          "sha256": "b4d6f7961bc8214d03be06771e096528276ebf474cab618caaccf079a05980b4"
+        },
+        {
+          "bytes": 236344,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_distilled__LOCKED_FUTURE_V5.npy",
+          "sha256": "d44358b06a12e4384ff4eeeceb736558bb5196dbb30b3bb9bad7c1157cdcfede"
+        },
+        {
+          "bytes": 99975,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/v7_calibrated_scores.npz",
+          "sha256": "20625ca4d003adedc15117bf9edc3512c9df1cc7c25c5815c42fc97b1b169632"
+        },
+        {
+          "bytes": 236344,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/xgboost_coreml_compat_raw.npy",
+          "sha256": "f6bfdd5b398db0c5c1a5fedf337cd98ac5f94a9dec15262990d4f8b29ee14bef"
+        },
+        {
+          "bytes": 4959876,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_v7.json",
+          "sha256": "db5b699519b02c8a2cb148a7a1023e333914a89e87d89185703dbb536c875641"
+        },
+        {
+          "bytes": 41520,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/external_predictions.npz",
+          "sha256": "b29bbfbb36822405773c605d3b24d5c29935cc7a27222f74f163488ab39223d1"
+        },
+        {
+          "bytes": 156437875,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/v7/openml_42175_v1/CreditCardFraudDetection.arff",
+          "sha256": "62416dc7dc34cf7abda5db818e8db92e91152fb2085340f7681bd6f0fe6130ce"
+        },
+        {
+          "bytes": 2577,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__IID_LIKE__noise_2.json",
+          "sha256": "8fdbfd5f411450e05b17311fac23c97ad391bcdac46f6c522f2047595afe0438"
+        },
+        {
+          "bytes": 2589,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "62f6f6ee180d3d282d15b3e793c42c0c56640948f7011ce797b579dfa036236d"
+        },
+        {
+          "bytes": 5715,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_1.json",
+          "sha256": "f6455fd2d41173f52990ab3832e9eb5cb7e11a0f15f70b8bbaf9cb867e204928"
+        },
+        {
+          "bytes": 5709,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_2.json",
+          "sha256": "ea81c0c3ff8f6111facbe7259f758f2bb5e9c83e55676c5df4a72fefe632f3ef"
+        },
+        {
+          "bytes": 5706,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_4.json",
+          "sha256": "f4b4ed59712fdb6af8cb4911a6b1253aaf196e779d192f271082b8fcc9696d85"
+        },
+        {
+          "bytes": 5696,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_8.json",
+          "sha256": "bf0d76f592d0ecb00e0d08d5a9f30833925f965fccb23038852af033be994676"
+        },
+        {
+          "bytes": 5724,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_1.json",
+          "sha256": "27badb8d4debe19762cbb9920333fb5cd2779e1fbb9f77abe8647899643cbd71"
+        },
+        {
+          "bytes": 5734,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "fe73e9ef85d3558f5e9ca6a0e01bbf1c1e73e5abf79e7b0c33bbe72e285ee83f"
+        },
+        {
+          "bytes": 5721,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_4.json",
+          "sha256": "0c0a5b82c6cce897bbf94d4450667832709d3616093d8c48e8bbb5596778b0c2"
+        },
+        {
+          "bytes": 5702,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_8.json",
+          "sha256": "c5f7273d00bbda7ff0096a936e7af82f25090a7b1717da79a074be166b9ef1e5"
+        },
+        {
+          "bytes": 5717,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__IID_LIKE__noise_2.json",
+          "sha256": "e513abbfd50dcefb865af77dffde0321897f0a80da4199d092e12b3d208ca68c"
+        },
+        {
+          "bytes": 5726,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "65f1861da1890ad36da4fcebc7c1a40629f4f5f04c36bc94ec6eedb18c826f51"
+        },
+        {
+          "bytes": 2574,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__IID_LIKE__noise_2.json",
+          "sha256": "7e0b7897c14d5f2b8664135ec957d08eb6340d7711786e0cdff7dda6a3a0a94c"
+        },
+        {
+          "bytes": 2594,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "8a39e2d49956b23cb0b956626142506095f08f990fefedf36abacfc5f09923f7"
+        }
+      ],
+      "tags": {
+        "v5-edge-controlled-external-validated": {
+          "actual": "be7e28c1cf69058e4235e655ec1d74206e9401cb",
+          "expected": "be7e28c1cf69058e4235e655ec1d74206e9401cb"
+        },
+        "v5-operational-diagnostics-validated": {
+          "actual": "400d1c42371083880ec6c3ba7400cae2ac4130e4",
+          "expected": "400d1c42371083880ec6c3ba7400cae2ac4130e4"
+        },
+        "v6-wallet-edge-private-diagnostics-reproducibility-repaired": {
+          "actual": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+          "expected": "89af8e90a8affcee0dcac5922b775e29f28060aa"
+        },
+        "v6-wallet-edge-private-diagnostics-validated": {
+          "actual": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+          "expected": "0018ad2d329c9cb2d59b505af8128d5efda4834d"
+        },
+        "v6-wallet-edge-private-validated": {
+          "actual": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+          "expected": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d"
+        },
+        "v7-wallet-privacy-deployment-diagnostics-validated": {
+          "actual": "654a72963e2f348a1be6c28996ea787148803f5f",
+          "expected": "654a72963e2f348a1be6c28996ea787148803f5f"
+        },
+        "v7-wallet-privacy-deployment-validated": {
+          "actual": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df",
+          "expected": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df"
+        }
+      }
+    },
+    {
+      "all_tags_match": true,
+      "base_tree": "ff06275ecf890244b5561a3398cec5d5185b1478",
+      "head": "5300e9b3164b9a46486ccf6850acbc66457dd7fb",
+      "parent_worktree_out_of_scope_changes": [
+        "rtifacts/v7_ops/OPERATIONS_RESULTS.json"
+      ],
+      "phase": "final",
+      "runtime_bytes_unchanged_from_initial": true,
+      "runtime_records": [
+        {
+          "bytes": 895398,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v5/role_indices.npz",
+          "sha256": "31ed19dc63a5941bf7d70172bddf9aabb97e025cf7796ec11f175b5084fa8e90"
+        },
+        {
+          "bytes": 590668,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/labels.npy",
+          "sha256": "a9f60eb78d0ac386e5cb2ac4daaaabfaab40e64dac67aeb4ebaeca1bb11a78b5"
+        },
+        {
+          "bytes": 4724448,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_dt.npy",
+          "sha256": "618689017f59c72e2464e65b0de68e72bf5678b074a1ea32c8c911a545993aa3"
+        },
+        {
+          "bytes": 4724448,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_id.npy",
+          "sha256": "49eeb079af6f0448f760efa401c8fd80b97157d53efb2e9c8dce06baedcd944c"
+        },
+        {
+          "bytes": 33070368,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/ieee_edge_float32.npy",
+          "sha256": "d9f0466444079872cca5cab156c644023d3f729fc314f55c3615d465f2e8ec79"
+        },
+        {
+          "bytes": 72740953,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v4/train_transaction.parquet",
+          "sha256": "8587d6c097f8f64adc370698a6f2566c5cdc3d85cc2861b57cdbf838d80cb9fa"
+        },
+        {
+          "bytes": 894281,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/catboost_edge.npz",
+          "sha256": "b4d6f7961bc8214d03be06771e096528276ebf474cab618caaccf079a05980b4"
+        },
+        {
+          "bytes": 236344,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_distilled__LOCKED_FUTURE_V5.npy",
+          "sha256": "d44358b06a12e4384ff4eeeceb736558bb5196dbb30b3bb9bad7c1157cdcfede"
+        },
+        {
+          "bytes": 99975,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/v7_calibrated_scores.npz",
+          "sha256": "20625ca4d003adedc15117bf9edc3512c9df1cc7c25c5815c42fc97b1b169632"
+        },
+        {
+          "bytes": 236344,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/xgboost_coreml_compat_raw.npy",
+          "sha256": "f6bfdd5b398db0c5c1a5fedf337cd98ac5f94a9dec15262990d4f8b29ee14bef"
+        },
+        {
+          "bytes": 4959876,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_v7.json",
+          "sha256": "db5b699519b02c8a2cb148a7a1023e333914a89e87d89185703dbb536c875641"
+        },
+        {
+          "bytes": 41520,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/external_predictions.npz",
+          "sha256": "b29bbfbb36822405773c605d3b24d5c29935cc7a27222f74f163488ab39223d1"
+        },
+        {
+          "bytes": 156437875,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/v7/openml_42175_v1/CreditCardFraudDetection.arff",
+          "sha256": "62416dc7dc34cf7abda5db818e8db92e91152fb2085340f7681bd6f0fe6130ce"
+        },
+        {
+          "bytes": 2577,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__IID_LIKE__noise_2.json",
+          "sha256": "8fdbfd5f411450e05b17311fac23c97ad391bcdac46f6c522f2047595afe0438"
+        },
+        {
+          "bytes": 2589,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "62f6f6ee180d3d282d15b3e793c42c0c56640948f7011ce797b579dfa036236d"
+        },
+        {
+          "bytes": 5715,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_1.json",
+          "sha256": "f6455fd2d41173f52990ab3832e9eb5cb7e11a0f15f70b8bbaf9cb867e204928"
+        },
+        {
+          "bytes": 5709,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_2.json",
+          "sha256": "ea81c0c3ff8f6111facbe7259f758f2bb5e9c83e55676c5df4a72fefe632f3ef"
+        },
+        {
+          "bytes": 5706,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_4.json",
+          "sha256": "f4b4ed59712fdb6af8cb4911a6b1253aaf196e779d192f271082b8fcc9696d85"
+        },
+        {
+          "bytes": 5696,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_8.json",
+          "sha256": "bf0d76f592d0ecb00e0d08d5a9f30833925f965fccb23038852af033be994676"
+        },
+        {
+          "bytes": 5724,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_1.json",
+          "sha256": "27badb8d4debe19762cbb9920333fb5cd2779e1fbb9f77abe8647899643cbd71"
+        },
+        {
+          "bytes": 5734,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "fe73e9ef85d3558f5e9ca6a0e01bbf1c1e73e5abf79e7b0c33bbe72e285ee83f"
+        },
+        {
+          "bytes": 5721,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_4.json",
+          "sha256": "0c0a5b82c6cce897bbf94d4450667832709d3616093d8c48e8bbb5596778b0c2"
+        },
+        {
+          "bytes": 5702,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_8.json",
+          "sha256": "c5f7273d00bbda7ff0096a936e7af82f25090a7b1717da79a074be166b9ef1e5"
+        },
+        {
+          "bytes": 5717,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__IID_LIKE__noise_2.json",
+          "sha256": "e513abbfd50dcefb865af77dffde0321897f0a80da4199d092e12b3d208ca68c"
+        },
+        {
+          "bytes": 5726,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "65f1861da1890ad36da4fcebc7c1a40629f4f5f04c36bc94ec6eedb18c826f51"
+        },
+        {
+          "bytes": 2574,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__IID_LIKE__noise_2.json",
+          "sha256": "7e0b7897c14d5f2b8664135ec957d08eb6340d7711786e0cdff7dda6a3a0a94c"
+        },
+        {
+          "bytes": 2594,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "8a39e2d49956b23cb0b956626142506095f08f990fefedf36abacfc5f09923f7"
+        }
+      ],
+      "tags": {
+        "v5-edge-controlled-external-validated": {
+          "actual": "be7e28c1cf69058e4235e655ec1d74206e9401cb",
+          "expected": "be7e28c1cf69058e4235e655ec1d74206e9401cb"
+        },
+        "v5-operational-diagnostics-validated": {
+          "actual": "400d1c42371083880ec6c3ba7400cae2ac4130e4",
+          "expected": "400d1c42371083880ec6c3ba7400cae2ac4130e4"
+        },
+        "v6-wallet-edge-private-diagnostics-reproducibility-repaired": {
+          "actual": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+          "expected": "89af8e90a8affcee0dcac5922b775e29f28060aa"
+        },
+        "v6-wallet-edge-private-diagnostics-validated": {
+          "actual": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+          "expected": "0018ad2d329c9cb2d59b505af8128d5efda4834d"
+        },
+        "v6-wallet-edge-private-validated": {
+          "actual": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+          "expected": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d"
+        },
+        "v7-wallet-privacy-deployment-diagnostics-validated": {
+          "actual": "654a72963e2f348a1be6c28996ea787148803f5f",
+          "expected": "654a72963e2f348a1be6c28996ea787148803f5f"
+        },
+        "v7-wallet-privacy-deployment-validated": {
+          "actual": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df",
+          "expected": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df"
+        }
+      }
+    },
+    {
+      "all_tags_match": true,
+      "base_tree": "ff06275ecf890244b5561a3398cec5d5185b1478",
+      "head": "5300e9b3164b9a46486ccf6850acbc66457dd7fb",
+      "parent_worktree_out_of_scope_changes": [],
+      "phase": "final",
+      "runtime_bytes_unchanged_from_initial": true,
+      "runtime_records": [
+        {
+          "bytes": 895398,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v5/role_indices.npz",
+          "sha256": "31ed19dc63a5941bf7d70172bddf9aabb97e025cf7796ec11f175b5084fa8e90"
+        },
+        {
+          "bytes": 590668,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/labels.npy",
+          "sha256": "a9f60eb78d0ac386e5cb2ac4daaaabfaab40e64dac67aeb4ebaeca1bb11a78b5"
+        },
+        {
+          "bytes": 4724448,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_dt.npy",
+          "sha256": "618689017f59c72e2464e65b0de68e72bf5678b074a1ea32c8c911a545993aa3"
+        },
+        {
+          "bytes": 4724448,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_id.npy",
+          "sha256": "49eeb079af6f0448f760efa401c8fd80b97157d53efb2e9c8dce06baedcd944c"
+        },
+        {
+          "bytes": 33070368,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/ieee_edge_float32.npy",
+          "sha256": "d9f0466444079872cca5cab156c644023d3f729fc314f55c3615d465f2e8ec79"
+        },
+        {
+          "bytes": 72740953,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v4/train_transaction.parquet",
+          "sha256": "8587d6c097f8f64adc370698a6f2566c5cdc3d85cc2861b57cdbf838d80cb9fa"
+        },
+        {
+          "bytes": 894281,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/catboost_edge.npz",
+          "sha256": "b4d6f7961bc8214d03be06771e096528276ebf474cab618caaccf079a05980b4"
+        },
+        {
+          "bytes": 236344,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_distilled__LOCKED_FUTURE_V5.npy",
+          "sha256": "d44358b06a12e4384ff4eeeceb736558bb5196dbb30b3bb9bad7c1157cdcfede"
+        },
+        {
+          "bytes": 99975,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/v7_calibrated_scores.npz",
+          "sha256": "20625ca4d003adedc15117bf9edc3512c9df1cc7c25c5815c42fc97b1b169632"
+        },
+        {
+          "bytes": 236344,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/xgboost_coreml_compat_raw.npy",
+          "sha256": "f6bfdd5b398db0c5c1a5fedf337cd98ac5f94a9dec15262990d4f8b29ee14bef"
+        },
+        {
+          "bytes": 4959876,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_v7.json",
+          "sha256": "db5b699519b02c8a2cb148a7a1023e333914a89e87d89185703dbb536c875641"
+        },
+        {
+          "bytes": 41520,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/external_predictions.npz",
+          "sha256": "b29bbfbb36822405773c605d3b24d5c29935cc7a27222f74f163488ab39223d1"
+        },
+        {
+          "bytes": 156437875,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/v7/openml_42175_v1/CreditCardFraudDetection.arff",
+          "sha256": "62416dc7dc34cf7abda5db818e8db92e91152fb2085340f7681bd6f0fe6130ce"
+        },
+        {
+          "bytes": 2577,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__IID_LIKE__noise_2.json",
+          "sha256": "8fdbfd5f411450e05b17311fac23c97ad391bcdac46f6c522f2047595afe0438"
+        },
+        {
+          "bytes": 2589,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "62f6f6ee180d3d282d15b3e793c42c0c56640948f7011ce797b579dfa036236d"
+        },
+        {
+          "bytes": 5715,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_1.json",
+          "sha256": "f6455fd2d41173f52990ab3832e9eb5cb7e11a0f15f70b8bbaf9cb867e204928"
+        },
+        {
+          "bytes": 5709,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_2.json",
+          "sha256": "ea81c0c3ff8f6111facbe7259f758f2bb5e9c83e55676c5df4a72fefe632f3ef"
+        },
+        {
+          "bytes": 5706,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_4.json",
+          "sha256": "f4b4ed59712fdb6af8cb4911a6b1253aaf196e779d192f271082b8fcc9696d85"
+        },
+        {
+          "bytes": 5696,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_8.json",
+          "sha256": "bf0d76f592d0ecb00e0d08d5a9f30833925f965fccb23038852af033be994676"
+        },
+        {
+          "bytes": 5724,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_1.json",
+          "sha256": "27badb8d4debe19762cbb9920333fb5cd2779e1fbb9f77abe8647899643cbd71"
+        },
+        {
+          "bytes": 5734,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "fe73e9ef85d3558f5e9ca6a0e01bbf1c1e73e5abf79e7b0c33bbe72e285ee83f"
+        },
+        {
+          "bytes": 5721,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_4.json",
+          "sha256": "0c0a5b82c6cce897bbf94d4450667832709d3616093d8c48e8bbb5596778b0c2"
+        },
+        {
+          "bytes": 5702,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_8.json",
+          "sha256": "c5f7273d00bbda7ff0096a936e7af82f25090a7b1717da79a074be166b9ef1e5"
+        },
+        {
+          "bytes": 5717,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__IID_LIKE__noise_2.json",
+          "sha256": "e513abbfd50dcefb865af77dffde0321897f0a80da4199d092e12b3d208ca68c"
+        },
+        {
+          "bytes": 5726,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "65f1861da1890ad36da4fcebc7c1a40629f4f5f04c36bc94ec6eedb18c826f51"
+        },
+        {
+          "bytes": 2574,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__IID_LIKE__noise_2.json",
+          "sha256": "7e0b7897c14d5f2b8664135ec957d08eb6340d7711786e0cdff7dda6a3a0a94c"
+        },
+        {
+          "bytes": 2594,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "8a39e2d49956b23cb0b956626142506095f08f990fefedf36abacfc5f09923f7"
+        }
+      ],
+      "tags": {
+        "v5-edge-controlled-external-validated": {
+          "actual": "be7e28c1cf69058e4235e655ec1d74206e9401cb",
+          "expected": "be7e28c1cf69058e4235e655ec1d74206e9401cb"
+        },
+        "v5-operational-diagnostics-validated": {
+          "actual": "400d1c42371083880ec6c3ba7400cae2ac4130e4",
+          "expected": "400d1c42371083880ec6c3ba7400cae2ac4130e4"
+        },
+        "v6-wallet-edge-private-diagnostics-reproducibility-repaired": {
+          "actual": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+          "expected": "89af8e90a8affcee0dcac5922b775e29f28060aa"
+        },
+        "v6-wallet-edge-private-diagnostics-validated": {
+          "actual": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+          "expected": "0018ad2d329c9cb2d59b505af8128d5efda4834d"
+        },
+        "v6-wallet-edge-private-validated": {
+          "actual": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+          "expected": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d"
+        },
+        "v7-wallet-privacy-deployment-diagnostics-validated": {
+          "actual": "654a72963e2f348a1be6c28996ea787148803f5f",
+          "expected": "654a72963e2f348a1be6c28996ea787148803f5f"
+        },
+        "v7-wallet-privacy-deployment-validated": {
+          "actual": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df",
+          "expected": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df"
+        }
+      }
+    },
+    {
+      "all_tags_match": true,
+      "base_tree": "ff06275ecf890244b5561a3398cec5d5185b1478",
+      "head": "5644e641933bd3cb557cc23363369525a0578ffa",
+      "parent_worktree_out_of_scope_changes": [],
+      "phase": "final",
+      "runtime_bytes_unchanged_from_initial": true,
+      "runtime_records": [
+        {
+          "bytes": 895398,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v5/role_indices.npz",
+          "sha256": "31ed19dc63a5941bf7d70172bddf9aabb97e025cf7796ec11f175b5084fa8e90"
+        },
+        {
+          "bytes": 590668,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/labels.npy",
+          "sha256": "a9f60eb78d0ac386e5cb2ac4daaaabfaab40e64dac67aeb4ebaeca1bb11a78b5"
+        },
+        {
+          "bytes": 4724448,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_dt.npy",
+          "sha256": "618689017f59c72e2464e65b0de68e72bf5678b074a1ea32c8c911a545993aa3"
+        },
+        {
+          "bytes": 4724448,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_id.npy",
+          "sha256": "49eeb079af6f0448f760efa401c8fd80b97157d53efb2e9c8dce06baedcd944c"
+        },
+        {
+          "bytes": 33070368,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/ieee_edge_float32.npy",
+          "sha256": "d9f0466444079872cca5cab156c644023d3f729fc314f55c3615d465f2e8ec79"
+        },
+        {
+          "bytes": 72740953,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v4/train_transaction.parquet",
+          "sha256": "8587d6c097f8f64adc370698a6f2566c5cdc3d85cc2861b57cdbf838d80cb9fa"
+        },
+        {
+          "bytes": 894281,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/catboost_edge.npz",
+          "sha256": "b4d6f7961bc8214d03be06771e096528276ebf474cab618caaccf079a05980b4"
+        },
+        {
+          "bytes": 236344,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v6/locked_scores/compact_mlp_distilled__LOCKED_FUTURE_V5.npy",
+          "sha256": "d44358b06a12e4384ff4eeeceb736558bb5196dbb30b3bb9bad7c1157cdcfede"
+        },
+        {
+          "bytes": 99975,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/v7_calibrated_scores.npz",
+          "sha256": "20625ca4d003adedc15117bf9edc3512c9df1cc7c25c5815c42fc97b1b169632"
+        },
+        {
+          "bytes": 236344,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/canonical_scores/xgboost_coreml_compat_raw.npy",
+          "sha256": "f6bfdd5b398db0c5c1a5fedf337cd98ac5f94a9dec15262990d4f8b29ee14bef"
+        },
+        {
+          "bytes": 4959876,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_v7.json",
+          "sha256": "db5b699519b02c8a2cb148a7a1023e333914a89e87d89185703dbb536c875641"
+        },
+        {
+          "bytes": 41520,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/external_predictions.npz",
+          "sha256": "b29bbfbb36822405773c605d3b24d5c29935cc7a27222f74f163488ab39223d1"
+        },
+        {
+          "bytes": 156437875,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/v7/openml_42175_v1/CreditCardFraudDetection.arff",
+          "sha256": "62416dc7dc34cf7abda5db818e8db92e91152fb2085340f7681bd6f0fe6130ce"
+        },
+        {
+          "bytes": 2577,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__IID_LIKE__noise_2.json",
+          "sha256": "8fdbfd5f411450e05b17311fac23c97ad391bcdac46f6c522f2047595afe0438"
+        },
+        {
+          "bytes": 2589,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/baseline__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "62f6f6ee180d3d282d15b3e793c42c0c56640948f7011ce797b579dfa036236d"
+        },
+        {
+          "bytes": 5715,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_1.json",
+          "sha256": "f6455fd2d41173f52990ab3832e9eb5cb7e11a0f15f70b8bbaf9cb867e204928"
+        },
+        {
+          "bytes": 5709,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_2.json",
+          "sha256": "ea81c0c3ff8f6111facbe7259f758f2bb5e9c83e55676c5df4a72fefe632f3ef"
+        },
+        {
+          "bytes": 5706,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_4.json",
+          "sha256": "f4b4ed59712fdb6af8cb4911a6b1253aaf196e779d192f271082b8fcc9696d85"
+        },
+        {
+          "bytes": 5696,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__IID_LIKE__noise_8.json",
+          "sha256": "bf0d76f592d0ecb00e0d08d5a9f30833925f965fccb23038852af033be994676"
+        },
+        {
+          "bytes": 5724,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_1.json",
+          "sha256": "27badb8d4debe19762cbb9920333fb5cd2779e1fbb9f77abe8647899643cbd71"
+        },
+        {
+          "bytes": 5734,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "fe73e9ef85d3558f5e9ca6a0e01bbf1c1e73e5abf79e7b0c33bbe72e285ee83f"
+        },
+        {
+          "bytes": 5721,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_4.json",
+          "sha256": "0c0a5b82c6cce897bbf94d4450667832709d3616093d8c48e8bbb5596778b0c2"
+        },
+        {
+          "bytes": 5702,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp__NON_IID_TEMPORAL_CATEGORY__noise_8.json",
+          "sha256": "c5f7273d00bbda7ff0096a936e7af82f25090a7b1717da79a074be166b9ef1e5"
+        },
+        {
+          "bytes": 5717,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__IID_LIKE__noise_2.json",
+          "sha256": "e513abbfd50dcefb865af77dffde0321897f0a80da4199d092e12b3d208ca68c"
+        },
+        {
+          "bytes": 5726,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/dp_secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "65f1861da1890ad36da4fcebc7c1a40629f4f5f04c36bc94ec6eedb18c826f51"
+        },
+        {
+          "bytes": 2574,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__IID_LIKE__noise_2.json",
+          "sha256": "7e0b7897c14d5f2b8664135ec957d08eb6340d7711786e0cdff7dda6a3a0a94c"
+        },
+        {
+          "bytes": 2594,
+          "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v7/federated/secagg__NON_IID_TEMPORAL_CATEGORY__noise_2.json",
+          "sha256": "8a39e2d49956b23cb0b956626142506095f08f990fefedf36abacfc5f09923f7"
+        }
+      ],
+      "tags": {
+        "v5-edge-controlled-external-validated": {
+          "actual": "be7e28c1cf69058e4235e655ec1d74206e9401cb",
+          "expected": "be7e28c1cf69058e4235e655ec1d74206e9401cb"
+        },
+        "v5-operational-diagnostics-validated": {
+          "actual": "400d1c42371083880ec6c3ba7400cae2ac4130e4",
+          "expected": "400d1c42371083880ec6c3ba7400cae2ac4130e4"
+        },
+        "v6-wallet-edge-private-diagnostics-reproducibility-repaired": {
+          "actual": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+          "expected": "89af8e90a8affcee0dcac5922b775e29f28060aa"
+        },
+        "v6-wallet-edge-private-diagnostics-validated": {
+          "actual": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+          "expected": "0018ad2d329c9cb2d59b505af8128d5efda4834d"
+        },
+        "v6-wallet-edge-private-validated": {
+          "actual": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+          "expected": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d"
+        },
+        "v7-wallet-privacy-deployment-diagnostics-validated": {
+          "actual": "654a72963e2f348a1be6c28996ea787148803f5f",
+          "expected": "654a72963e2f348a1be6c28996ea787148803f5f"
+        },
+        "v7-wallet-privacy-deployment-validated": {
+          "actual": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df",
+          "expected": "0f910d80a7cdf2d2ffa0a0a2b5538b57f45593df"
+        }
+      }
+    }
+  ],
+  "base": "v7-wallet-privacy-deployment-diagnostics-validated",
+  "status": "PASS_PARENT_AND_RUNTIME_BYTES_UNCHANGED"
+}

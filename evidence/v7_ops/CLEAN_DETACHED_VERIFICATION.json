@@ -1,0 +1,25 @@
+{
+  "checkout": "/home/bjw-0/.local/share/deviceguard-ml-runtime/tmp/v7-ops-detached-5644e64",
+  "commit": "5644e641933bd3cb557cc23363369525a0578ffa",
+  "core_autocrlf": false,
+  "environment": "/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/v7_ops_full",
+  "gates": {
+    "dashboard_load_smoke": "PASS_17_PAGES_NO_SERVER_LEFT_RUNNING",
+    "pytest": "PASS_113_TESTS_1_DEPENDENCY_DEPRECATION_WARNING",
+    "ruff_check": "PASS",
+    "ruff_format_check": "PASS_116_FILES",
+    "strict_mypy": "PASS_52_SOURCE_FILES",
+    "v5_canonical_verifier": "PASS",
+    "v5_posthoc_verifier": "PASS",
+    "v6_canonical_verifier": "PASS",
+    "v6_posthoc_verifier": "PASS",
+    "v6_reproducibility_repair_verifier": "PASS_REPRODUCIBILITY_REPAIR_NO_SCIENTIFIC_CHANGE",
+    "v7_canonical_verifier": "PASS_V7_CANONICAL_VERIFICATION",
+    "v7_ops_verifier": "PASS_V7_OPERATIONAL_DEEPDIVE_VERIFICATION",
+    "v7_posthoc_verifier_at_sealed_tag": "PASS_V7_POSTHOC_VERIFICATION"
+  },
+  "historical_branch_fixture": "Local v2-advanced-external tracking branch created from origin/v2-advanced-external for the repository's historical branch-integrity test.",
+  "sealed_tag_verification_note": "The legacy V7 post-hoc verifier was executed at v7-wallet-privacy-deployment-diagnostics-validated because its intentional scope guard rejects all files added after that sealed tag, including v7_ops.",
+  "status": "PASS_CLEAN_DETACHED_CHECKOUT_VERIFICATION",
+  "worktree_clean_after_verification": true
+}

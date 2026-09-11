@@ -1,0 +1,9 @@
+{
+  "dashboard_pages": 17,
+  "manifest_records": 61,
+  "parent_files_modified": false,
+  "prohibited_operations_detected": false,
+  "required_tables": 23,
+  "runtime_inputs_modified": false,
+  "status": "PASS_V7_OPERATIONAL_DEEPDIVE_VERIFICATION"
+}

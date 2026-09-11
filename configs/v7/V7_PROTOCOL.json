@@ -1,0 +1,107 @@
+{
+  "calibration": {
+    "candidates": ["identity", "temperature", "platt", "isotonic"],
+    "fit_role": "CALIBRATION",
+    "nonfinite_policy": "REJECT",
+    "selection": ["minimum_brier", "within_0.001_minimum_ece", "simpler_parametric"],
+    "source_model": "immutable_v6_compact_mlp_distilled"
+  },
+  "canonical_statistics": {
+    "blocks": 24,
+    "confidence": 0.95,
+    "method": "contiguous_TransactionDT_block_bootstrap",
+    "replicates": 500
+  },
+  "claim_boundaries": {
+    "allowed": [
+      "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+      "EXTERNAL_PUBLIC_METHOD_VALIDATION",
+      "SYNTHETIC_CLIENT_PARTITIONS",
+      "Core_ML_static_conversion_on_Linux",
+      "negative_results"
+    ],
+    "prohibited": [
+      "virgin_holdout", "prospective_validation", "Apple_proprietary_data",
+      "Apple_production_impact", "physical_Apple_latency_without_measurement",
+      "Core_ML_runtime_from_conversion", "formal_privacy_without_matching_event_ledger",
+      "SecAgg_equals_DP", "synthetic_clients_as_people_or_devices", "post_readout_tuning"
+    ]
+  },
+  "coreml_xgboost": {
+    "candidate_name": "xgboost_coreml_compat_v7",
+    "conversion": "ct.converters.xgboost.convert",
+    "deployment_selection": "maximize_candidate_selection_AP_subject_to_Brier_not_more_than_0.01_worse_than_calibrated_compact_then_smaller_source_bytes",
+    "runtime": "BLOCKED_EXTERNAL_MACOS_REQUIRED",
+    "trials": [
+      {"eta": 0.08, "max_depth": 4, "num_boost_round": 300},
+      {"eta": 0.05, "max_depth": 6, "num_boost_round": 450},
+      {"eta": 0.03, "max_depth": 8, "num_boost_round": 600}
+    ]
+  },
+  "created_before_v7_evaluation_results": true,
+  "data": {
+    "canonical_role": "LOCKED_FUTURE_V5",
+    "development_roles": ["FIT", "VALIDATION", "CALIBRATION", "POLICY", "CANDIDATE_SELECTION"],
+    "feature_contract": "IEEE_EDGE_14_IMMUTABLE_V5",
+    "role_indices": "immutable V5 chronological role_indices.npz"
+  },
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "external_validation": {
+    "eligibility": {
+      "binary_target": true,
+      "minimum_minority_examples": 100,
+      "minimum_rows": 20000,
+      "no_ieee_cis_overlap": true,
+      "public_active_verified": true,
+      "semantic_scope": "transaction_payment_or_card_fraud_not_credit_scoring"
+    },
+    "selection": ["highest_row_count", "lowest_OpenML_dataset_id"],
+    "split": "chronological_if_true_time_feature_else_seeded_stratified",
+    "seed": 20260911
+  },
+  "federated": {
+    "clients_per_round": 20,
+    "designs": ["IID_LIKE", "NON_IID_TEMPORAL_CATEGORY"],
+    "local_batch_size": 2048,
+    "local_epochs": 1,
+    "population_size": 20,
+    "rounds": 5,
+    "sampling": "FULL_POPULATION_UNIFORM_FEDAVG",
+    "seed": 20260911,
+    "unit": "SYNTHETIC_CLIENT_PARTITIONS"
+  },
+  "formal_dp": {
+    "accountant": "Flower_RdpAccountant",
+    "clipping_norm": 1.0,
+    "delta": 0.00001,
+    "neighboring_relation": "ADD_OR_REMOVE_ONE",
+    "noise_multipliers": [1.0, 2.0, 4.0, 8.0],
+    "portfolio_epsilon_budget": 10.0,
+    "sampling_method": "NO_AMPLIFICATION",
+    "strategy": "DifferentialPrivacyClientSideFixedClipping_plus_fixedclipping_mod"
+  },
+  "policy": {
+    "legitimate_friction_budget": 0.01,
+    "threshold_role": "POLICY"
+  },
+  "protocol_id": "deviceguard-v7-wallet-privacy-deployment-20260911",
+  "reproducibility_parent": {
+    "commit": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+    "tag": "v6-wallet-edge-private-diagnostics-reproducibility-repaired"
+  },
+  "secaggplus": {
+    "clipping_range": 8.0,
+    "clients": 20,
+    "dropout_tolerance": 3,
+    "max_weight": 1000.0,
+    "modulus_range": 4294967296,
+    "num_shares": 15,
+    "quantization_range": 4194304,
+    "reconstruction_threshold": 11,
+    "rounds": 5
+  },
+  "scientific_parent": {
+    "commit": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+    "tag": "v6-wallet-edge-private-diagnostics-validated"
+  }
+}

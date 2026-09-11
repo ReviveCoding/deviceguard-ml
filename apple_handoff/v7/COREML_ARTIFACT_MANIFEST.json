@@ -1,0 +1,39 @@
+{
+  "artifacts": [
+    {
+      "bytes": 2724806,
+      "calibration": "separate CALIBRATION_CONTRACT.md isotonic mapping",
+      "feature_order": [
+        "TransactionAmt",
+        "ProductCD",
+        "card1",
+        "card2",
+        "card3",
+        "card4",
+        "card5",
+        "card6",
+        "addr1",
+        "addr2",
+        "dist1",
+        "dist2",
+        "P_emaildomain",
+        "R_emaildomain"
+      ],
+      "name": "xgboost_coreml_compat_v7",
+      "outputs": [
+        "fraud",
+        "classProbability"
+      ],
+      "path": "artifacts/v7/coreml/xgboost_coreml_compat_v7.mlmodel",
+      "sha256": "6a6c86a5304b893b7140ab7d73c1b72e59478e046d09ff69f15786cf883e0863"
+    },
+    {
+      "calibration": "separate CALIBRATION_CONTRACT.md isotonic mapping",
+      "historical_artifact_unchanged": true,
+      "name": "compact_mlp_distilled_static_source",
+      "path": "artifacts/v6/coreml/CompactMLP_FP16_iOS15.mlpackage"
+    }
+  ],
+  "coreml_runtime": "BLOCKED_EXTERNAL_MACOS_REQUIRED",
+  "status": "STATIC_ONLY_LINUX"
+}

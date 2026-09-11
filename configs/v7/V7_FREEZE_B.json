@@ -1,0 +1,185 @@
+{
+  "bindings": [
+    {
+      "bytes": 3926,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/configs/v7/V7_PROTOCOL.json",
+      "sha256": "0f54e0fec0f4fe80e65f50143980761c616e574e10f94bf098088b9152d00a75"
+    },
+    {
+      "bytes": 2388,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/configs/v7/V7_FREEZE_A.json",
+      "sha256": "be9e285944fcc17dea3bc2743fd9632d3bba1ad4d2b10db87920745b56406728"
+    },
+    {
+      "bytes": 651,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/evidence/v7/V7_FREEZE_A_BINDING.json",
+      "sha256": "edd6cfc0d736098d760d8031749b53a3df8df9d1495be91f7fc99801e16ecdd2"
+    },
+    {
+      "bytes": 12162,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/artifacts/v7/CALIBRATION_DEVELOPMENT.json",
+      "sha256": "8cfbcea95c6de05a3d96d6a5f58b6a64a059f5b883df98eaff845b9f2d3d96a2"
+    },
+    {
+      "bytes": 13941,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/artifacts/v7/COREML_XGBOOST_DEVELOPMENT.json",
+      "sha256": "30ea2efdf74891f84b965ec822622065501ba6ee0c196c54583b10788a0f156c"
+    },
+    {
+      "bytes": 2724806,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/artifacts/v7/coreml/xgboost_coreml_compat_v7.mlmodel",
+      "sha256": "6a6c86a5304b893b7140ab7d73c1b72e59478e046d09ff69f15786cf883e0863"
+    },
+    {
+      "bytes": 7602,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/artifacts/v7/PRIVACY_UTILITY_FRONTIER.json",
+      "sha256": "47b1fea924dc650f720655ef465599acb17b8c2833fa51ad39ec42c98f315634"
+    },
+    {
+      "bytes": 85810,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/evidence/v7/FLOWER_DP_EVIDENCE.json",
+      "sha256": "06d68d48afb70e51a3df452d84485752a5f15e1e57db1a2ac001f9a6355f2ca4"
+    },
+    {
+      "bytes": 1571,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/evidence/v7/SECAGGPLUS_COMPLETION.json",
+      "sha256": "4971c0ca541ee8047734d4029ee86b891b2af9c50258ae65bc7684ea45c31ddc"
+    },
+    {
+      "bytes": 1431,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/evidence/v7/DP_SECAGG_JOINT.json",
+      "sha256": "35f88914fa412502f0093e1ab13d9bd79b9b9fd84bc7cbf532d10961c37e3f9c"
+    },
+    {
+      "bytes": 6098,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/external_validation/v7/DATASET_SELECTION.json",
+      "sha256": "bf3423e6dd6996fd2a9df9c848e69e9a2fbd7c3719a068cb1e25eea1cca42176"
+    },
+    {
+      "bytes": 17678,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/external_validation/v7/EXTERNAL_VALIDATION.json",
+      "sha256": "26dc797c04a927a5a9c7dac36a2734929607f9daed2af05806877eda1a394f55"
+    },
+    {
+      "bytes": 969,
+      "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/configs/v7/EXTERNAL_DATASET_FREEZE.json",
+      "sha256": "a2e6e1eb0a568ffb68238e5773c0d9b3a0d5f2db1d15955c6e0720c417d4be9c"
+    },
+    {
+      "bytes": 1137,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/compact_calibrator.joblib",
+      "sha256": "d121729f29f556122344e7b3bcaf1f0b6931a3264b361d928598c742bc3a72e7"
+    },
+    {
+      "bytes": 4959876,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_v7.json",
+      "sha256": "db5b699519b02c8a2cb148a7a1023e333914a89e87d89185703dbb536c875641"
+    },
+    {
+      "bytes": 1265,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_calibrator.joblib",
+      "sha256": "5eefa6313d3b32d3eea04bd165cf716a8a0b099ba0fe3e3b7dc2804f92dbc2f1"
+    },
+    {
+      "bytes": 156437875,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/v7/openml_42175_v1/CreditCardFraudDetection.arff",
+      "sha256": "62416dc7dc34cf7abda5db818e8db92e91152fb2085340f7681bd6f0fe6130ce"
+    }
+  ],
+  "canonical_role": "LOCKED_FUTURE_V5",
+  "claim_boundaries": {
+    "allowed": [
+      "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+      "EXTERNAL_PUBLIC_METHOD_VALIDATION",
+      "static Core ML conversion on Linux",
+      "formal synthetic-client-partition DP under exact ledger assumptions",
+      "actual Flower SecAgg+ Simulation Engine completion"
+    ],
+    "prohibited": [
+      "virgin holdout",
+      "prospective validation",
+      "untouched outcome",
+      "Apple production validation",
+      "Core ML runtime execution",
+      "synthetic partitions described as people or devices",
+      "SecAgg provides epsilon"
+    ]
+  },
+  "compact_calibration": {
+    "method": "isotonic",
+    "selection_role": "CALIBRATION",
+    "threshold": 0.22192981839179995,
+    "threshold_role": "POLICY"
+  },
+  "deployment_selection": {
+    "compact_candidate_metrics": {
+      "average_precision": 0.12536559282345977,
+      "brier": 0.028877891523105423,
+      "calibration_intercept": -0.3442336650767749,
+      "calibration_slope": 0.9459130055154702,
+      "ece": 0.006047998455299558,
+      "fraud_capture": 0.11237169097784981,
+      "legitimate_friction": 0.008758281908291523,
+      "queue_size": 709,
+      "review_precision": 0.2933709449929478,
+      "roc_auc": 0.747468560814621
+    },
+    "criterion": "maximize CANDIDATE_SELECTION AP subject to Brier <= calibrated compact Brier + 0.01; then smaller source bytes",
+    "selected": "xgboost_coreml_compat_v7",
+    "selected_before_locked_readout": true,
+    "xgboost_candidate_metrics": {
+      "average_precision": 0.16129219670652883,
+      "brier": 0.0280633025434598,
+      "calibration_intercept": -0.24320366709952762,
+      "calibration_slope": 0.9635040561941381,
+      "ece": 0.004697916878201504,
+      "fraud_capture": 0.11399243652079957,
+      "legitimate_friction": 0.006625526633218537,
+      "queue_size": 590,
+      "review_precision": 0.3576271186440678,
+      "roc_auc": 0.7749655933105554
+    }
+  },
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "external_dataset": {
+    "openml_id": 42175,
+    "version": 1
+  },
+  "formal_dp": {
+    "accountant": "Flower RdpAccountant",
+    "aggregation": "uniform one weight per partition",
+    "clipping_norm": 1.0,
+    "delta": 1e-05,
+    "neighboring_relation": "ADD_OR_REMOVE_ONE_SYNTHETIC_CLIENT_PARTITION",
+    "noise_grid": [
+      1.0,
+      2.0,
+      4.0,
+      8.0
+    ],
+    "population": 20,
+    "rounds": 5,
+    "sample": 20,
+    "sampling_method": "NO_AMPLIFICATION"
+  },
+  "locked_readout_limit": 1,
+  "protocol_id": "deviceguard-v7-wallet-privacy-deployment-20260911",
+  "secagg": {
+    "dropout_tolerance": 3,
+    "num_shares": 15,
+    "reconstruction_threshold": 11,
+    "rounds": 5
+  },
+  "statistics": {
+    "confidence": 0.95,
+    "method": "24 contiguous TransactionDT-block bootstrap",
+    "replicates": 500
+  },
+  "status": "FROZEN_BEFORE_CANONICAL_IEEE_CIS_READOUT",
+  "xgboost_calibration": {
+    "method": "isotonic",
+    "selection_role": "CALIBRATION",
+    "threshold": 0.33536586165428167,
+    "threshold_role": "POLICY"
+  }
+}

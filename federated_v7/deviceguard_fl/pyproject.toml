@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "deviceguard-v7-fl"
+version = "0.1.0"
+description = "DeviceGuard V7 matched DP and SecAgg study"
+license = {file = "LICENSE"}
+dependencies = ["flwr[simulation]>=1.36.0", "numpy>=2.0", "scikit-learn>=1.6"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["dgfl"]
+
+[tool.flwr.app]
+publisher = "deviceguard"
+fab-format-version = 1
+flwr-version-target = "1.36.0"
+
+[tool.flwr.app.components]
+serverapp = "dgfl.server_app:app"
+clientapp = "dgfl.client_app:app"
+
+[tool.flwr.app.config]
+mode = "baseline"
+design = "IID_LIKE"
+noise-multiplier = 2.0
+clipping-norm = 1.0
+num-server-rounds = 5
+num-sampled-clients = 20
+num-shares = 15
+reconstruction-threshold = 11
+learning-rate = 0.05
+local-batch-size = 2048
+
+
+#######################################################################
+# CONFIGURATION MIGRATION NOTICE:
+#
+# What was previously called "federation config" for SuperLink
+# connections in pyproject.toml has been renamed and moved.
+#
+# These settings are now **SuperLink connection configuration**
+# and are defined in the Flower configuration file.
+#
+# The entries below are commented out intentionally and are kept
+# only as a migration reference.
+#
+# Docs: https://flower.ai/docs/framework/ref-flower-configuration.html
+#######################################################################
+
+# [tool.flwr.federations.local-simulation]
+# options.num-supernodes = 20
+# options.backend.client-resources.num-cpus = 1
+# options.backend.client-resources.num-gpus = 0.0
+
+# [tool.flwr.federations]
+# default = "local-simulation"
+

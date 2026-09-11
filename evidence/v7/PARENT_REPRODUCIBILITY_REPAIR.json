@@ -1,0 +1,12 @@
+{
+  "interpretation": "The reproducibility repair changed verifier metadata semantics only and introduced no scientific result change.",
+  "reproducibility_parent": {
+    "commit": "89af8e90a8affcee0dcac5922b775e29f28060aa",
+    "tag": "v6-wallet-edge-private-diagnostics-reproducibility-repaired"
+  },
+  "scientific_parent": {
+    "commit": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+    "tag": "v6-wallet-edge-private-diagnostics-validated"
+  },
+  "scientific_result_change": false
+}

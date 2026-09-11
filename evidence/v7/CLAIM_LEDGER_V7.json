@@ -1,0 +1,37 @@
+{
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "prohibited": [
+    "virgin holdout",
+    "prospective validation",
+    "untouched outcome",
+    "Apple production validation",
+    "Apple proprietary data",
+    "Core ML runtime execution on Linux",
+    "physical Apple-device performance",
+    "synthetic partitions are users or devices",
+    "SecAgg provides epsilon",
+    "total communication bytes measured"
+  ],
+  "supported": [
+    {
+      "claim": "CALIBRATION_SELECTED_ON_CALIBRATION_ONLY",
+      "evidence": "artifacts/v7/CALIBRATION_DEVELOPMENT.json"
+    },
+    {
+      "claim": "STATIC_COREML_XGBOOST_CONVERSION_PASS",
+      "evidence": "artifacts/v7/COREML_XGBOOST_DEVELOPMENT.json"
+    },
+    {
+      "claim": "FORMAL_RDP_EVENT_LEDGER_REPLAY_PASS",
+      "evidence": "evidence/v7/FLOWER_DP_EVIDENCE.json"
+    },
+    {
+      "claim": "ACTUAL_SECAGGPLUS_SIMULATION_COMPLETED",
+      "evidence": "evidence/v7/SECAGGPLUS_COMPLETION.json"
+    },
+    {
+      "claim": "EXTERNAL_PUBLIC_METHOD_VALIDATION",
+      "evidence": "external_validation/v7/EXTERNAL_VALIDATION.json"
+    }
+  ]
+}

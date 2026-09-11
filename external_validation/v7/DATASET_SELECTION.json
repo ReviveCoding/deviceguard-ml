@@ -1,0 +1,179 @@
+{
+  "algorithm": "eligible candidate with highest row count, then lowest OpenML dataset ID",
+  "candidates": [
+    {
+      "dataset_id": 45955,
+      "default_target": null,
+      "download_url": "https://openml.org/data/v1/download/22120398/Credit_Card_Fraud_.arff",
+      "eligible": false,
+      "license": "Public Domain (CC0)",
+      "name": "Credit_Card_Fraud_",
+      "openml_md5": "d39aaa477e7fc9ab87d30adb4a481434",
+      "published_minority_count": null,
+      "reasons": [
+        "no_default_binary_target",
+        "binary_target_not_established_by_metadata"
+      ],
+      "rows": 1000000,
+      "status": "active",
+      "version": 1
+    },
+    {
+      "dataset_id": 46637,
+      "default_target": "isFraud",
+      "download_url": "https://openml.org/data/v1/download/22121330/IEEE-CIS_Fraud_Detection.arff",
+      "eligible": false,
+      "license": "Kaggle and IEEE CIS",
+      "name": "IEEE-CIS_Fraud_Detection",
+      "openml_md5": "74fe961c8d288f1db73cfbf4a2c4b811",
+      "published_minority_count": null,
+      "reasons": [
+        "overlap_with_IEEE_CIS",
+        "binary_target_not_established_by_metadata"
+      ],
+      "rows": 590540,
+      "status": "active",
+      "version": 1
+    },
+    {
+      "dataset_id": 46858,
+      "default_target": "isFraud",
+      "download_url": "https://openml.org/data/v1/download/22124421/IEEE-CIS_Fraud_Detection.arff",
+      "eligible": false,
+      "license": "Kaggle and IEEE CIS",
+      "name": "IEEE-CIS_Fraud_Detection",
+      "openml_md5": "c61486155714ac7b9975dcdb96a060b9",
+      "published_minority_count": 20663,
+      "reasons": [
+        "overlap_with_IEEE_CIS"
+      ],
+      "rows": 590540,
+      "status": "active",
+      "version": 2
+    },
+    {
+      "dataset_id": 42175,
+      "default_target": "Class",
+      "download_url": "https://openml.org/data/v1/download/21756045/CreditCardFraudDetection.arff",
+      "eligible": true,
+      "license": "Public",
+      "name": "CreditCardFraudDetection",
+      "openml_md5": "f9af8fd7966f2d2b8a3e5e67158a7757",
+      "published_minority_count": 492,
+      "reasons": [],
+      "rows": 284807,
+      "status": "active",
+      "version": 1
+    },
+    {
+      "dataset_id": 42397,
+      "default_target": "Class",
+      "download_url": "https://openml.org/data/v1/download/21829702/CreditCardFraudDetection.arff",
+      "eligible": true,
+      "license": "English",
+      "name": "CreditCardFraudDetection",
+      "openml_md5": "f9544642717dc57d30c6505a422da240",
+      "published_minority_count": 492,
+      "reasons": [],
+      "rows": 284807,
+      "status": "active",
+      "version": 2
+    },
+    {
+      "dataset_id": 43627,
+      "default_target": null,
+      "download_url": "https://openml.org/data/v1/download/22102452/credit-card-fraud-detection.arff",
+      "eligible": false,
+      "license": "Database: Open Database, Contents: Database Contents",
+      "name": "credit-card-fraud-detection",
+      "openml_md5": "d7d4434708894b1d786706505defd2fe",
+      "published_minority_count": 492,
+      "reasons": [
+        "no_default_binary_target",
+        "binary_target_not_established_by_metadata"
+      ],
+      "rows": 284807,
+      "status": "active",
+      "version": 1
+    },
+    {
+      "dataset_id": 44235,
+      "default_target": "Class",
+      "download_url": "https://openml.org/data/v1/download/22106820/Credit_Card_Fraud_Detection.arff",
+      "eligible": false,
+      "license": "Unknown",
+      "name": "Credit_Card_Fraud_Detection",
+      "openml_md5": "c947c4733404d6c72d8002122adbd43f",
+      "published_minority_count": null,
+      "reasons": [
+        "no_explicit_license_metadata",
+        "binary_target_not_established_by_metadata"
+      ],
+      "rows": 284807,
+      "status": "active",
+      "version": 1
+    },
+    {
+      "dataset_id": 46455,
+      "default_target": "class",
+      "download_url": "https://openml.org/data/v1/download/22121069/Credit_Card_Fraud_Classification.arff",
+      "eligible": false,
+      "license": "CC BY 4.0",
+      "name": "Credit_Card_Fraud_Classification",
+      "openml_md5": "496bb53f16ed0378a09b4b37e0c95d29",
+      "published_minority_count": 49,
+      "reasons": [
+        "fewer_than_100_published_minority_examples"
+      ],
+      "rows": 28480,
+      "status": "active",
+      "version": 5
+    },
+    {
+      "dataset_id": 46568,
+      "default_target": "class",
+      "download_url": "https://openml.org/data/v1/download/22121249/Credit_Card_Fraud.arff",
+      "eligible": false,
+      "license": "CC BY 4.0",
+      "name": "Credit_Card_Fraud",
+      "openml_md5": "f6179a49c892da56951713cd1481e0a4",
+      "published_minority_count": 49,
+      "reasons": [
+        "fewer_than_100_published_minority_examples"
+      ],
+      "rows": 28480,
+      "status": "active",
+      "version": 1
+    }
+  ],
+  "eligibility": {
+    "anonymous_download": true,
+    "auditable_id_version": true,
+    "binary_target": true,
+    "exclude_IEEE_CIS": true,
+    "explicit_provenance_and_license": true,
+    "minimum_published_minority": 100,
+    "minimum_rows": 20000,
+    "public_active": true,
+    "transaction_payment_or_card_fraud": true
+  },
+  "selected": {
+    "dataset_id": 42175,
+    "default_target": "Class",
+    "download_url": "https://openml.org/data/v1/download/21756045/CreditCardFraudDetection.arff",
+    "eligible": true,
+    "license": "Public",
+    "name": "CreditCardFraudDetection",
+    "openml_md5": "f9af8fd7966f2d2b8a3e5e67158a7757",
+    "original_source": "Worldline and ULB Machine Learning Group research collaboration; European card transactions, September 2013",
+    "preprocessing": "preserve PCA feature semantics; chronological deterministic train/calibration/policy/evaluation split by Time; standardize on train only; never map to IEEE_EDGE semantics",
+    "published_minority_count": 492,
+    "reasons": [],
+    "rows": 284807,
+    "status": "active",
+    "validation_class": "EXTERNAL_PUBLIC_METHOD_VALIDATION",
+    "version": 1
+  },
+  "selection_inputs": "OpenML metadata and descriptions only; no feature/outcome download",
+  "status": "FROZEN_BEFORE_MODEL_RESULT_INSPECTION"
+}

@@ -10,6 +10,15 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
+from v6_reproducibility_repair_verify import (
+    CANONICAL_SCOPE,
+    CANONICAL_TAG,
+    digest_bytes,
+    is_transient_python_cache,
+    tag_blob,
+    validated_repair_exclusions,
+)
+
 PARENT = "400d1c42371083880ec6c3ba7400cae2ac4130e4"
 REPORTS = (
     "EXECUTIVE_SUMMARY.md",
@@ -174,7 +183,9 @@ def canonical_files(repo: Path, runtime: Path) -> list[Path]:
         path
         for root in roots
         for path in root.rglob("*")
-        if path.is_file() and path.name != "V6_EVIDENCE_MANIFEST.json"
+        if path.is_file()
+        and path.name != "V6_EVIDENCE_MANIFEST.json"
+        and not is_transient_python_cache(path)
     ]
     files += [
         repo / value
@@ -222,13 +233,24 @@ def main() -> None:
     else:
         manifest = json.loads(destination.read_text())
         require(manifest["status"] == "PASS", "manifest status")
+        exclusions = validated_repair_exclusions(repo, manifest, CANONICAL_SCOPE)
         for name, item in manifest["files"].items():
-            path = Path(name) if name.startswith("/") else repo / name
-            require(
-                path.is_file() and path.stat().st_size == item["size_bytes"],
-                f"manifest size: {name}",
-            )
-            require(sha256(path) == item["sha256"], f"manifest hash: {name}")
+            if name in exclusions:
+                continue
+            if name.startswith("/"):
+                path = Path(name)
+                require(
+                    path.is_file() and path.stat().st_size == item["size_bytes"],
+                    f"manifest size: {name}",
+                )
+                require(sha256(path) == item["sha256"], f"manifest hash: {name}")
+            else:
+                blob = tag_blob(repo, CANONICAL_TAG, name)
+                require(
+                    blob is not None and len(blob) == item["size_bytes"],
+                    f"tagged manifest size: {name}",
+                )
+                require(digest_bytes(blob) == item["sha256"], f"tagged manifest hash: {name}")
         print(json.dumps({"status": "PASS", "files": len(manifest["files"]), **checks}))
 
 

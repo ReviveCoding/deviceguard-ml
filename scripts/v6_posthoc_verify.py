@@ -9,6 +9,17 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
+from v6_reproducibility_repair_verify import (
+    CANONICAL_SCOPE,
+    CANONICAL_TAG,
+    DIAGNOSTICS_TAG,
+    POSTHOC_SCOPE,
+    digest_bytes,
+    is_transient_python_cache,
+    tag_blob,
+    validated_repair_exclusions,
+)
+
 COMMIT = "12a04143406f1bdfd6baa98882b9c6ef77c08d4d"
 TAG = "v6-wallet-edge-private-validated"
 TABLES = (
@@ -80,12 +91,24 @@ def semantic(repo: Path) -> dict[str, Any]:
         "canonical manifest hash",
     )
     canonical = json.loads(canonical_manifest_path.read_text())
+    exclusions = validated_repair_exclusions(repo, canonical, CANONICAL_SCOPE)
     for name, item in canonical["files"].items():
-        path = Path(name) if name.startswith("/") else repo / name
-        require(
-            path.is_file() and path.stat().st_size == item["size_bytes"], f"canonical size: {name}"
-        )
-        require(digest(path) == item["sha256"], f"canonical hash: {name}")
+        if name in exclusions:
+            continue
+        if name.startswith("/"):
+            path = Path(name)
+            require(
+                path.is_file() and path.stat().st_size == item["size_bytes"],
+                f"canonical size: {name}",
+            )
+            require(digest(path) == item["sha256"], f"canonical hash: {name}")
+        else:
+            blob = tag_blob(repo, CANONICAL_TAG, name)
+            require(
+                blob is not None and len(blob) == item["size_bytes"],
+                f"tagged canonical size: {name}",
+            )
+            require(digest_bytes(blob) == item["sha256"], f"tagged canonical hash: {name}")
     for name in TABLES:
         import pandas as pd
 
@@ -124,7 +147,9 @@ def files(repo: Path) -> list[Path]:
         path
         for root in roots
         for path in root.rglob("*")
-        if path.is_file() and path.name != "POSTHOC_EVIDENCE_MANIFEST.json"
+        if path.is_file()
+        and path.name != "POSTHOC_EVIDENCE_MANIFEST.json"
+        and not is_transient_python_cache(path)
     ]
     result += list(repo.glob("scripts/v6_posthoc_*.py")) + list(
         repo.glob("tests/test_v6_posthoc_*.py")
@@ -153,13 +178,16 @@ def main() -> None:
         print(json.dumps({"status": "PASS", "files": len(manifest["files"])}))
     else:
         manifest = json.loads(destination.read_text())
+        exclusions = validated_repair_exclusions(repo, manifest, POSTHOC_SCOPE)
         for name, item in manifest["files"].items():
-            path = repo / name
+            if name in exclusions:
+                continue
+            blob = tag_blob(repo, DIAGNOSTICS_TAG, name)
             require(
-                path.is_file() and path.stat().st_size == item["size_bytes"],
-                f"post-hoc size: {name}",
+                blob is not None and len(blob) == item["size_bytes"],
+                f"tagged post-hoc size: {name}",
             )
-            require(digest(path) == item["sha256"], f"post-hoc hash: {name}")
+            require(digest_bytes(blob) == item["sha256"], f"tagged post-hoc hash: {name}")
         print(json.dumps({**checks, "posthoc_files_verified": len(manifest["files"])}))
 
 

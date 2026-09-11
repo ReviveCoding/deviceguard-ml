@@ -1,0 +1,46 @@
+{
+  "audit": "V6_REPRODUCIBILITY_MANIFEST_DEFECT",
+  "canonical_manifest": {
+    "excluded_keys": [
+      "src/deviceguard/v6/__pycache__/__init__.cpython-310.pyc",
+      "src/deviceguard/v6/__pycache__/__init__.cpython-311.pyc",
+      "src/deviceguard/v6/__pycache__/core.cpython-310.pyc",
+      "src/deviceguard/v6/__pycache__/core.cpython-311.pyc"
+    ],
+    "external_runtime_entries_exactly_matching": 47,
+    "path": "evidence/v6/V6_EVIDENCE_MANIFEST.json",
+    "repository_entries": 89,
+    "repository_entries_absent_from_tag": 4,
+    "repository_entries_exactly_matching_tagged_blobs": 85,
+    "sha256": "1dd7f0df608dd0052e1066f4782b3e61eeda9d465de8333b362fa16e23a94b9e",
+    "tag": "v6-wallet-edge-private-validated",
+    "tag_commit": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d",
+    "total_entries": 136
+  },
+  "discovery_sequence": [
+    "The four canonical-manifest bytecode records caused the initial clean-checkout failure.",
+    "After applying the exact-four canonical repair, the second clean-checkout gate exposed two additional bytecode records in the post-hoc manifest."
+  ],
+  "posthoc_manifest": {
+    "excluded_keys": [
+      "src/deviceguard/v6_posthoc/__pycache__/__init__.cpython-310.pyc",
+      "src/deviceguard/v6_posthoc/__pycache__/core.cpython-310.pyc"
+    ],
+    "path": "evidence/v6_posthoc/POSTHOC_EVIDENCE_MANIFEST.json",
+    "repository_entries": 44,
+    "repository_entries_absent_from_tag": 2,
+    "repository_entries_exactly_matching_tagged_blobs": 42,
+    "sha256": "534359650f09d6fae8eaef01c9ca1d1596c4d6174063249af81dd6b748007bb4",
+    "tag": "v6-wallet-edge-private-diagnostics-validated",
+    "tag_commit": "0018ad2d329c9cb2d59b505af8128d5efda4834d"
+  },
+  "scientific_preservation": {
+    "artifacts_changed": false,
+    "freeze_files_changed": false,
+    "models_or_predictions_regenerated": false,
+    "reports_changed": false,
+    "status": "PASS_NO_SCIENTIFIC_DIFFERENCE_FROM_EXISTING_TAGS"
+  },
+  "status": "CONFIRMED_TWO_MANIFEST_REPRODUCIBILITY_DEFECTS",
+  "total_transient_exclusions": 6
+}

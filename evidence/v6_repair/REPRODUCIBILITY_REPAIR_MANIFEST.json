@@ -1,0 +1,41 @@
+{
+  "files": {
+    "evidence/v6_repair/CLAIM_BOUNDARY.json": {
+      "sha256": "772ffa854e587eca7f89b0d0b55dfdd7a6ad540608d22f51edb34da13f0337df",
+      "size_bytes": 450
+    },
+    "evidence/v6_repair/DEFECT_AUDIT.json": {
+      "sha256": "158de5a3bfc74996fbec5c5724986c9a37f8a7b99f4761c00885332ccfe2aa82",
+      "size_bytes": 2044
+    },
+    "evidence/v6_repair/TRANSIENT_MANIFEST_EXCLUSIONS.json": {
+      "sha256": "fda3a456d9522fa7530b24c713ebb6641f1bdff2f15ef01490bf6d5d107b3ca1",
+      "size_bytes": 4208
+    },
+    "scripts/v6_posthoc_verify.py": {
+      "sha256": "73731ca1dbd01d4f71f931a4258d0a35fde424de19b719ea28bc4c25003b8f35",
+      "size_bytes": 6999
+    },
+    "scripts/v6_reproducibility_repair_verify.py": {
+      "sha256": "6ec68e4c824bbdac817285f7e7064ade7aacfdc721964f2e1bef040a604744d3",
+      "size_bytes": 12085
+    },
+    "scripts/v6_verify.py": {
+      "sha256": "08726729a1009a9900eecf340472352e203f43c283a34030a7b950ea1ca8b020",
+      "size_bytes": 9470
+    },
+    "tests/test_v6_reproducibility_repair.py": {
+      "sha256": "4b290c6b5f12be90cb91ca4d4e70733b2119fbb291c999a52a9c09bbff5e82a6",
+      "size_bytes": 7435
+    }
+  },
+  "old_tags_preserved": {
+    "v6-wallet-edge-private-diagnostics-validated": "0018ad2d329c9cb2d59b505af8128d5efda4834d",
+    "v6-wallet-edge-private-validated": "12a04143406f1bdfd6baa98882b9c6ef77c08d4d"
+  },
+  "original_v6_manifest_sha256": "1dd7f0df608dd0052e1066f4782b3e61eeda9d465de8333b362fa16e23a94b9e",
+  "original_v6_posthoc_manifest_sha256": "534359650f09d6fae8eaef01c9ca1d1596c4d6174063249af81dd6b748007bb4",
+  "repair_tag": "v6-wallet-edge-private-diagnostics-reproducibility-repaired",
+  "scientific_change": false,
+  "status": "REPAIR_OVERLAY_FROZEN"
+}

@@ -1,0 +1,14 @@
+{
+  "calibration_change": false,
+  "core_ml_artifact_change": false,
+  "federated_result_change": false,
+  "metric_change": false,
+  "model_retraining": false,
+  "original_v6_tags_preserved": true,
+  "posthoc_result_change": false,
+  "prediction_regeneration": false,
+  "repair_effect": "REPRODUCIBILITY_METADATA_AND_VERIFIER_SEMANTICS_ONLY",
+  "scientific_claim_expansion": false,
+  "statistical_result_change": false,
+  "threshold_change": false
+}

@@ -1,0 +1,90 @@
+{
+  "canonical_manifest": {
+    "exclusions": [
+      {
+        "exclusion_scope": "REPRODUCIBILITY_VERIFICATION_ONLY",
+        "model_or_prediction_artifact": false,
+        "original_manifest_sha256": "19a9a43365daa9821d046ad0ce0c21f00bb29742bbafb8cb2ce04a5d15b30b91",
+        "original_manifest_size_bytes": 404,
+        "path": "src/deviceguard/v6/__pycache__/__init__.cpython-310.pyc",
+        "python_tag": "cpython-310",
+        "reason": "GENERATED_PYTHON_BYTECODE_CACHE_NOT_TAG_BACKED",
+        "scientific_evidence": false,
+        "source_py_path": "src/deviceguard/v6/__init__.py",
+        "tracked_in_relevant_historical_tag": false
+      },
+      {
+        "exclusion_scope": "REPRODUCIBILITY_VERIFICATION_ONLY",
+        "model_or_prediction_artifact": false,
+        "original_manifest_sha256": "8328d6f4d2cc99df8833635dca53cec9d176e612312b0d91484dcfc344aafbc6",
+        "original_manifest_size_bytes": 409,
+        "path": "src/deviceguard/v6/__pycache__/__init__.cpython-311.pyc",
+        "python_tag": "cpython-311",
+        "reason": "GENERATED_PYTHON_BYTECODE_CACHE_NOT_TAG_BACKED",
+        "scientific_evidence": false,
+        "source_py_path": "src/deviceguard/v6/__init__.py",
+        "tracked_in_relevant_historical_tag": false
+      },
+      {
+        "exclusion_scope": "REPRODUCIBILITY_VERIFICATION_ONLY",
+        "model_or_prediction_artifact": false,
+        "original_manifest_sha256": "3f51817733cb228d7982b9fbb5c24ed0f2ad469c7dd32e716f6ee38d2c30f03d",
+        "original_manifest_size_bytes": 12184,
+        "path": "src/deviceguard/v6/__pycache__/core.cpython-310.pyc",
+        "python_tag": "cpython-310",
+        "reason": "GENERATED_PYTHON_BYTECODE_CACHE_NOT_TAG_BACKED",
+        "scientific_evidence": false,
+        "source_py_path": "src/deviceguard/v6/core.py",
+        "tracked_in_relevant_historical_tag": false
+      },
+      {
+        "exclusion_scope": "REPRODUCIBILITY_VERIFICATION_ONLY",
+        "model_or_prediction_artifact": false,
+        "original_manifest_sha256": "99df93a41270f6f227508424424054c9130e4f38da0df1ad45bdabb99930979b",
+        "original_manifest_size_bytes": 25378,
+        "path": "src/deviceguard/v6/__pycache__/core.cpython-311.pyc",
+        "python_tag": "cpython-311",
+        "reason": "GENERATED_PYTHON_BYTECODE_CACHE_NOT_TAG_BACKED",
+        "scientific_evidence": false,
+        "source_py_path": "src/deviceguard/v6/core.py",
+        "tracked_in_relevant_historical_tag": false
+      }
+    ],
+    "frozen_exclusion_count": 4,
+    "path": "evidence/v6/V6_EVIDENCE_MANIFEST.json",
+    "sha256": "1dd7f0df608dd0052e1066f4782b3e61eeda9d465de8333b362fa16e23a94b9e"
+  },
+  "posthoc_manifest": {
+    "exclusions": [
+      {
+        "exclusion_scope": "REPRODUCIBILITY_VERIFICATION_ONLY",
+        "model_or_prediction_artifact": false,
+        "original_manifest_sha256": "69ef87133c403118893074f60e33da8b1b26697253cf890ef7b111d0a3cf383b",
+        "original_manifest_size_bytes": 355,
+        "path": "src/deviceguard/v6_posthoc/__pycache__/__init__.cpython-310.pyc",
+        "python_tag": "cpython-310",
+        "reason": "GENERATED_PYTHON_BYTECODE_CACHE_NOT_TAG_BACKED",
+        "scientific_evidence": false,
+        "source_py_path": "src/deviceguard/v6_posthoc/__init__.py",
+        "tracked_in_relevant_historical_tag": false
+      },
+      {
+        "exclusion_scope": "REPRODUCIBILITY_VERIFICATION_ONLY",
+        "model_or_prediction_artifact": false,
+        "original_manifest_sha256": "71e8cd2f15d63c5a6c3dc7e32e475ecae89739bd7206b5b3576bdad262645f9e",
+        "original_manifest_size_bytes": 926,
+        "path": "src/deviceguard/v6_posthoc/__pycache__/core.cpython-310.pyc",
+        "python_tag": "cpython-310",
+        "reason": "GENERATED_PYTHON_BYTECODE_CACHE_NOT_TAG_BACKED",
+        "scientific_evidence": false,
+        "source_py_path": "src/deviceguard/v6_posthoc/core.py",
+        "tracked_in_relevant_historical_tag": false
+      }
+    ],
+    "frozen_exclusion_count": 2,
+    "path": "evidence/v6_posthoc/POSTHOC_EVIDENCE_MANIFEST.json",
+    "sha256": "534359650f09d6fae8eaef01c9ca1d1596c4d6174063249af81dd6b748007bb4"
+  },
+  "repair_scope": "REPRODUCIBILITY_VERIFICATION_ONLY",
+  "total_frozen_exclusion_count": 6
+}

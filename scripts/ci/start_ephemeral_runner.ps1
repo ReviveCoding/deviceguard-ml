@@ -33,8 +33,15 @@ for ($attempt = 0; $attempt -lt 60 -and -not $online; $attempt++) {
     $online = [bool]($inventory.runners | Where-Object { $_.name -like "deviceguard-wsl-ephemeral-*" -and $_.status -eq "online" })
 }
 if (-not $online) { throw "Ephemeral runner did not come online" }
-& "$PSScriptRoot/dispatch_full_evidence.ps1" -Repository $Repository -Ref $Ref -Output "ci-results/full-evidence-dispatch.json"
-Wait-Process -Id $runner.Id -Timeout 300 -ErrorAction Stop
-$remaining = (gh api "repos/$Repository/actions/runners" | ConvertFrom-Json).runners | Where-Object { $_.name -like "deviceguard-wsl-ephemeral-*" }
-if ($remaining) { throw "Ephemeral runner remained registered after its single job" }
+$dispatchFailure = $null
+try {
+    & "$PSScriptRoot/dispatch_full_evidence.ps1" -Repository $Repository -Ref $Ref -Output "ci-results/full-evidence-dispatch.json"
+} catch {
+    $dispatchFailure = $_
+} finally {
+    Wait-Process -Id $runner.Id -Timeout 300 -ErrorAction Stop
+    $remaining = (gh api "repos/$Repository/actions/runners" | ConvertFrom-Json).runners | Where-Object { $_.name -like "deviceguard-wsl-ephemeral-*" }
+    if ($remaining) { throw "Ephemeral runner remained registered after its single job" }
+}
+if ($dispatchFailure) { throw $dispatchFailure }
 [ordered]@{ repository=$Repository; runner_version=$release.tag_name; checksum=$checksum; labels=@("deviceguard","rtx4090","wsl","evidence"); auto_deregistered=$true } | ConvertTo-Json | Set-Content -LiteralPath "ci-results/ephemeral-runner.json" -Encoding utf8

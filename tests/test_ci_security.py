@@ -62,3 +62,11 @@ def test_scientific_hashes_use_authoritative_git_blobs() -> None:
         )
         assert len(blob) == record["bytes"]
         assert hashlib.sha256(blob).hexdigest() == record["sha256"]
+
+
+def test_full_evidence_gate_isolates_checkout_and_historical_suite() -> None:
+    source = (ROOT / "scripts/ci/full_evidence_gate.py").read_text()
+    assert 'env["PYTHONPATH"] = str(cwd / "src")' in source
+    assert '"v7-wallet-operational-deepdive-repaired^{}"' in source
+    assert 'legacy_ref = "refs/heads/v2-advanced-external"' in source
+    assert 'run("full-pytest", [py, "-m", "pytest", "-q"], path)' in source

@@ -1,0 +1,16 @@
+{
+  "attempt": 1,
+  "disposition": "INVALID_PROTOCOL_EVIDENCE_NO_CLAIMS",
+  "discovered_after_readout": true,
+  "error_type": "INHERITED_MATRIX_ROLE_ALIGNMENT_DEFECT",
+  "freeze_a_sha256": "9661ad95aded135616c9f6e66fc797b30756a940c74d3e4c43edcadb1633fa20",
+  "freeze_b_sha256": "ede72f5f0081721f22c29c6fa2cd0ed09ebf06f48eb3411bc0b6560ed57e7979",
+  "invalid_result_sha256": "c7e2cf640a6f3fe1ab3efb2481a77b70760f47eb4dfb8c31c29155f6d8835e09",
+  "observed_defect": "The reused v4 wide matrix follows an unconstrained hash-join row order while the v4 FIT-only encoder mask was sourced from source-row order. V5 model/label/time rows remained internally aligned, but v5 FIT-only preprocessing could not be established from that encoder. The immutable v4 FULL model also cannot be rescored as an aligned v5 reference because its inherited training-role indexing is not the source-ordered v5 role definition.",
+  "outcome_used_for_successor_choices": false,
+  "prior_generations_modified": false,
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907",
+  "raw_predictions_preserved": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5_attempt1_alignment_defect",
+  "rescue_claim_prohibited": true,
+  "successor_protocol": "deviceguard-v5-edge-controlled-external-20260907-r2"
+}

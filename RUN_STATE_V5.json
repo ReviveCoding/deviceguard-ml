@@ -1,0 +1,30 @@
+{
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2",
+  "status": "PASS_COMPLETE",
+  "recovery_semantics": "CONTINUE_EXISTING_PROTOCOL_DO_NOT_RESTART",
+  "authoritative_recovery_audit": "artifacts/v5/POWER_LOSS_RECOVERY_AUDIT.json",
+  "attempt1_classification": "INVALID_PROTOCOL_EVIDENCE_NO_CLAIMS",
+  "stale_root_classification": "HISTORICAL_ONLY_NOT_CURRENT_V5_EVIDENCE",
+  "phases": {
+    "environment_requalification_driver_616_92": "PASS",
+    "reused_model_integrity": "PASS_NO_RETRAINING",
+    "successor_tabpfn_development": "PASS",
+    "successor_policy_qualification": "PASS",
+    "successor_candidate_selection": "PASS",
+    "successor_freeze_b": "PASS",
+    "one_shot_locked_readout": "PASS",
+    "paired_block_bootstrap": "PASS",
+    "terminal_slices": "PASS",
+    "distillation_comparison": "PASS_INCONCLUSIVE",
+    "reports_and_claims": "PASS",
+    "software_quality": "PASS_54_TESTS_FORMAT_LINT_MYPY_BUILD_WHEEL_IMPORT",
+    "commit_and_tag": "PASS_ON_FINALIZATION"
+  },
+  "freeze_b": "FREEZE_MANIFEST_V5_EDGE_FINAL.json",
+  "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+  "locked_result": "artifacts/v5/CONTROLLED_EDGE_RESULTS.json",
+  "scientific_decision": "INCONCLUSIVE_EDGE",
+  "distillation_decision": "INCONCLUSIVE_DISTILLATION",
+  "apple_runtime": "BLOCKED_EXTERNAL",
+  "push": "NOT_AUTHORIZED"
+}

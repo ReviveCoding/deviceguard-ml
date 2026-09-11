@@ -1,0 +1,21 @@
+{
+  "freeze_b_sha256": "ede72f5f0081721f22c29c6fa2cd0ed09ebf06f48eb3411bc0b6560ed57e7979",
+  "metrics_computed": false,
+  "model": "tabpfn3_edge",
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907",
+  "raw_prediction_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabpfn3_edge.npy",
+  "raw_prediction_sha256": "18389d71ab0b9b437e02bb41b5845741487bb8bc0cb510e6c38f67800d1bddad",
+  "resource": {
+    "fit_mode": "fit_with_cache",
+    "fit_seconds": 1111.1629840899986,
+    "inference_path": "official_tabpfn3_cuda_fit_with_cache",
+    "inference_precision": "auto_cuda_autocast",
+    "inference_rows": 59054,
+    "inference_rows_per_second": 176.86199073305855,
+    "inference_seconds": 333.8987634100049,
+    "n_estimators": 8,
+    "peak_vram_bytes": 10130576384,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "role": "LOCKED_FUTURE_V5"
+}

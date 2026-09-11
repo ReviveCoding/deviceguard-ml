@@ -1,0 +1,51 @@
+{
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2",
+  "status": "PASS_CLAIMS_BOUNDED",
+  "canonical_numeric_evidence": "artifacts/v5/CONTROLLED_EDGE_RESULTS.json",
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "supported_claims": [
+    {
+      "claim": "CatBoost ranked first among the seven controlled IEEE_EDGE models by locked average precision (0.191319).",
+      "evidence_pointer": "results.catboost_edge.metrics.average_precision"
+    },
+    {
+      "claim": "At the policy learned for 1% legitimate friction, CatBoost captured 0.135563 of fraud at 0.010380 observed locked legitimate friction.",
+      "evidence_pointer": "results.catboost_edge.matched_friction.0.01"
+    },
+    {
+      "claim": "CatBoost's AP advantage over runner-up TabPFN-3 was inconclusive: 0.010382, 95% paired interval [-0.003963, 0.025244].",
+      "evidence_pointer": "leader_vs_runner_up"
+    },
+    {
+      "claim": "TabPFN-3 ranked second by AP (0.180937) and did not show a statistically resolved AP difference versus XGBoost.",
+      "evidence_pointer": "tabpfn_foundation_baseline"
+    },
+    {
+      "claim": "The controlled distilled-minus-plain TabM-mini AP effect was inconclusive: 0.001089, 95% paired interval [-0.001217, 0.003420].",
+      "evidence_pointer": "distillation"
+    },
+    {
+      "claim": "All uncertainty intervals use 1,000 paired resamples of 24 contiguous TransactionDT blocks.",
+      "evidence_pointer": "paired_statistics"
+    }
+  ],
+  "boundary_claims": [
+    "LOCKED_FUTURE_V5 is locked against V5 development but historically exposed by V4; results are a prespecified temporal reanalysis, not a virgin holdout.",
+    "The immutable V4 IEEE_FULL result is a descriptive cross-protocol reference, not a controlled or causal feature-ablation comparison.",
+    "TabPFN-3 weights are non-commercial under the qualified weight-license boundary and are not a commercial deployment recommendation.",
+    "Apple runtime remains BLOCKED_EXTERNAL; no physical Apple-device latency or Core ML runtime claim is supported.",
+    "Attempt1 is INVALID_PROTOCOL_EVIDENCE_NO_CLAIMS and stale quarantined root artifacts are HISTORICAL_ONLY_NOT_CURRENT_V5_EVIDENCE."
+  ],
+  "prohibited_claims": [
+    "Apple proprietary data or internal architecture",
+    "production Apple Pay or Wallet impact",
+    "physical-device latency without measurement",
+    "Core ML execution from conversion alone",
+    "causal benefit from the EDGE feature restriction",
+    "superiority of CatBoost over TabPFN-3",
+    "positive benefit from distillation",
+    "commercial deployability of TabPFN-3",
+    "previously unseen virgin holdout evidence",
+    "formal user-level differential privacy"
+  ]
+}

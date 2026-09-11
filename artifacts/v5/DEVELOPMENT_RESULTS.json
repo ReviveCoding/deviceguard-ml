@@ -1,0 +1,512 @@
+{
+  "distillation": {
+    "only_intended_difference": "teacher_soft_target_loss",
+    "paired_models": {
+      "tabm_mini_edge_distilled": {
+        "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_mini_edge_distilled.pt",
+        "artifact_sha256": "074bd6854b009735c07bb5b05e87816cbd4d40641db8433694a6481bc394b81b",
+        "contract": "IEEE_EDGE",
+        "development_score_hashes": {
+          "CALIBRATION": "f45221976a3a5d705648711f35fb285b566c6e3543d5a4853ea088a9dc82fba1",
+          "CANDIDATE_SELECTION": "222e29b1874d309ff86d2770358bd6737078f360c8ec489968868a2905b8cc0c",
+          "POLICY": "539cb7b0d0506e7a6e63a0c3e592df96684a9b2fa177d69b4cc879584e327a7c"
+        },
+        "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+        "kind": "tabm-mini",
+        "status": "PASS",
+        "training": {
+          "batch_size": 4096,
+          "configuration": {
+            "d_block": 128,
+            "dropout": 0.1,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm-mini",
+            "n_blocks": 2,
+            "seed": 20260957
+          },
+          "distillation_weight": 0.4,
+          "epochs": 12,
+          "fit_seconds": 56.55098444200121,
+          "initial_state_sha256": "c6a5e25078d3a7c6e9b7e707ee6ef66cd012e1b9a02f382e54a6dfb71f2da931",
+          "optimizer": "AdamW(lr=0.002,weight_decay=0.0001)",
+          "peak_vram_bytes": 156307456,
+          "soft_target_loss": true,
+          "temperature": 2.0,
+          "training_steps": 876
+        }
+      },
+      "tabm_mini_edge_plain": {
+        "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_mini_edge_plain.pt",
+        "artifact_sha256": "e69c754e59a4219ef5336dfa8b73ae97e326610f2ee4424b631219a9cdb02912",
+        "contract": "IEEE_EDGE",
+        "development_score_hashes": {
+          "CALIBRATION": "9ba1f68cc702bc5eef061d08da791dcc81b8f0945b23ddf2da99c060f69e726a",
+          "CANDIDATE_SELECTION": "80765adc1b78a71742f6ab278ea4263be86fd71a25d7c385e068831bf2001445",
+          "POLICY": "f215ea71dac10016484c7ee234d733c53461d3063dcec338b37f7e28852c9e97"
+        },
+        "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+        "kind": "tabm-mini",
+        "status": "PASS",
+        "training": {
+          "batch_size": 4096,
+          "configuration": {
+            "d_block": 128,
+            "dropout": 0.1,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm-mini",
+            "n_blocks": 2,
+            "seed": 20260957
+          },
+          "distillation_weight": 0.4,
+          "epochs": 12,
+          "fit_seconds": 54.034097602001566,
+          "initial_state_sha256": "c6a5e25078d3a7c6e9b7e707ee6ef66cd012e1b9a02f382e54a6dfb71f2da931",
+          "optimizer": "AdamW(lr=0.002,weight_decay=0.0001)",
+          "peak_vram_bytes": 156257280,
+          "soft_target_loss": false,
+          "temperature": 2.0,
+          "training_steps": 876
+        }
+      }
+    },
+    "same_initial_state_sha256": "c6a5e25078d3a7c6e9b7e707ee6ef66cd012e1b9a02f382e54a6dfb71f2da931",
+    "teacher_fit_soft_target_sha256": "bd7f321f287e6e91e36cd4ccff4d786241a369ad24e67bfb0491a6b06f85313c",
+    "teacher_freeze_path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml/FREEZE_MANIFEST_V5_DISTILLATION_TEACHER.json",
+    "teacher_freeze_sha256": "e3bfe2be51f308456f699078dd8b07dce8125c03075f643cbcd7302207aad41e",
+    "teacher_model_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/v5_distillation_teacher_xgboost_full.ubj",
+    "teacher_model_sha256": "4b277f6ba8ab30981493614d48267824e394271af051d083c9b8080030dabbcb"
+  },
+  "models": {
+    "catboost_edge": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/catboost_edge.cbm",
+      "artifact_sha256": "4da34dcc0cdc7e12ec8e58f5f1bf76276879671bf39b3fed29bdc12df9e22f2b",
+      "contract": "IEEE_EDGE",
+      "development_score_hashes": {
+        "CALIBRATION": "12de91619130b51be3085e82a928f1a348cbdcc5279590a4a6468fab01d4a61d",
+        "CANDIDATE_SELECTION": "f75ef5e752914d481eba1468e945ecc7337e16f32177dbfbe96b2e8194e77488",
+        "POLICY": "03febbb189f18fbdae7957eb853c96244991b8791e81f3811dc35196991078a0"
+      },
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "catboost",
+      "status": "PASS",
+      "training": {
+        "selected": {
+          "best_iteration": 484,
+          "fit_seconds": 13.649027357001614,
+          "parameters": {
+            "depth": 8,
+            "l2_leaf_reg": 5.0,
+            "learning_rate": 0.08
+          },
+          "peak_vram_bytes": 14933819392,
+          "trial": 2,
+          "validation_average_precision": 0.21481348581075338
+        },
+        "trials": [
+          {
+            "best_iteration": 670,
+            "fit_seconds": 16.92338564000238,
+            "parameters": {
+              "depth": 6,
+              "l2_leaf_reg": 3.0,
+              "learning_rate": 0.1
+            },
+            "peak_vram_bytes": 14933819392,
+            "trial": 1,
+            "validation_average_precision": 0.21457255062712066
+          },
+          {
+            "best_iteration": 484,
+            "fit_seconds": 13.649027357001614,
+            "parameters": {
+              "depth": 8,
+              "l2_leaf_reg": 5.0,
+              "learning_rate": 0.08
+            },
+            "peak_vram_bytes": 14933819392,
+            "trial": 2,
+            "validation_average_precision": 0.21481348581075338
+          },
+          {
+            "best_iteration": 335,
+            "fit_seconds": 11.488723800997832,
+            "parameters": {
+              "depth": 10,
+              "l2_leaf_reg": 8.0,
+              "learning_rate": 0.06
+            },
+            "peak_vram_bytes": 14933819392,
+            "trial": 3,
+            "validation_average_precision": 0.21053026209221204
+          }
+        ]
+      }
+    },
+    "ft_transformer_edge": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/ft_transformer_edge.pt",
+      "artifact_sha256": "926c86907f908ea891326dedda62aede5fbf5b0090fc14efbc8d805feef41726",
+      "contract": "IEEE_EDGE",
+      "development_score_hashes": {
+        "CALIBRATION": "9e25ebbf420127285456891e5c6d7992eaec86152f76843e7e56a28038ad3863",
+        "CANDIDATE_SELECTION": "af6c2adc6b6456456aa0357312f9be570d5f74af331327f307fd42f186f77d9c",
+        "POLICY": "56cd267e93c89b8eea17a2e8c20043a4c1fae65c4a85e29a10da77d7b693f9e4"
+      },
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "ft-transformer",
+      "status": "PASS",
+      "training": {
+        "selected": {
+          "configuration": {
+            "d_block": 96,
+            "dropout": 0.05,
+            "ensemble_members": 1,
+            "feature_count": 14,
+            "kind": "ft-transformer",
+            "n_blocks": 3,
+            "seed": 20260909
+          },
+          "fit_seconds": 131.81517319400155,
+          "peak_vram_bytes": 806851072,
+          "validation_average_precision": 0.1617156953099847
+        },
+        "trials": [
+          {
+            "configuration": {
+              "d_block": 128,
+              "dropout": 0.1,
+              "ensemble_members": 1,
+              "feature_count": 14,
+              "kind": "ft-transformer",
+              "n_blocks": 2,
+              "seed": 20260907
+            },
+            "fit_seconds": 55.87125723800273,
+            "peak_vram_bytes": 705560064,
+            "validation_average_precision": 0.14765812722134875
+          },
+          {
+            "configuration": {
+              "d_block": 192,
+              "dropout": 0.15,
+              "ensemble_members": 1,
+              "feature_count": 14,
+              "kind": "ft-transformer",
+              "n_blocks": 3,
+              "seed": 20260908
+            },
+            "fit_seconds": 195.92827245700028,
+            "peak_vram_bytes": 1476214272,
+            "validation_average_precision": 0.1472454439298297
+          },
+          {
+            "configuration": {
+              "d_block": 96,
+              "dropout": 0.05,
+              "ensemble_members": 1,
+              "feature_count": 14,
+              "kind": "ft-transformer",
+              "n_blocks": 3,
+              "seed": 20260909
+            },
+            "fit_seconds": 131.81517319400155,
+            "peak_vram_bytes": 806851072,
+            "validation_average_precision": 0.1617156953099847
+          }
+        ]
+      }
+    },
+    "logistic_edge": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/logistic_edge.joblib",
+      "artifact_sha256": "0b01eff3b59dd788147368b8d90d5b134bbc87a843f2302ad292325ef5b562d9",
+      "contract": "IEEE_EDGE",
+      "development_score_hashes": {
+        "CALIBRATION": "1ff9a7c4b94ea3ef9382f9804cde40d48f65442e09852b8fd48b559d7c8eae90",
+        "CANDIDATE_SELECTION": "1cc8179079556fd8e0e2eeb1719f54d514eeefaf952b85979549a080fc069ada",
+        "POLICY": "35bf718c0f47fbf6c1154e41f4029ee8ec5ff3ac5074250648f78b14739f54d9"
+      },
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "logistic",
+      "status": "PASS",
+      "training": {
+        "selected": {
+          "class_weight": "balanced",
+          "fit_seconds": 31.377837699001248,
+          "solver": "lbfgs",
+          "validation_average_precision": 0.09745265163796277
+        },
+        "trials": 1
+      }
+    },
+    "tabm_edge": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_edge.pt",
+      "artifact_sha256": "8444b1ce6085ba1ce78de83688cab20f233ed40bd8bcaa8d7a533d08c7ee595b",
+      "contract": "IEEE_EDGE",
+      "development_score_hashes": {
+        "CALIBRATION": "cbb6dfd7874f33d211bb984c213cbc3f958e9eb120b1d65a2d8f7c65f387a017",
+        "CANDIDATE_SELECTION": "1e7380d3ad8d57ed00bd0c39e76cb81822dee0f4076f13a65aa067a44bf18ae3",
+        "POLICY": "df74954f49b2869cfaf04410f8a4291ea1592513164148d9082e3bd5f19cca4c"
+      },
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "tabm",
+      "status": "PASS",
+      "training": {
+        "selected": {
+          "configuration": {
+            "d_block": 128,
+            "dropout": 0.1,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm",
+            "n_blocks": 2,
+            "seed": 20260907
+          },
+          "fit_seconds": 35.30585750899627,
+          "peak_vram_bytes": 290577920,
+          "validation_average_precision": 0.1514570713818012
+        },
+        "trials": [
+          {
+            "configuration": {
+              "d_block": 128,
+              "dropout": 0.1,
+              "ensemble_members": 16,
+              "feature_count": 14,
+              "kind": "tabm",
+              "n_blocks": 2,
+              "seed": 20260907
+            },
+            "fit_seconds": 35.30585750899627,
+            "peak_vram_bytes": 290577920,
+            "validation_average_precision": 0.1514570713818012
+          },
+          {
+            "configuration": {
+              "d_block": 192,
+              "dropout": 0.15,
+              "ensemble_members": 16,
+              "feature_count": 14,
+              "kind": "tabm",
+              "n_blocks": 3,
+              "seed": 20260908
+            },
+            "fit_seconds": 28.994819793006172,
+            "peak_vram_bytes": 559436800,
+            "validation_average_precision": 0.1493713169607497
+          },
+          {
+            "configuration": {
+              "d_block": 96,
+              "dropout": 0.05,
+              "ensemble_members": 16,
+              "feature_count": 14,
+              "kind": "tabm",
+              "n_blocks": 3,
+              "seed": 20260909
+            },
+            "fit_seconds": 30.16131403800682,
+            "peak_vram_bytes": 311225856,
+            "validation_average_precision": 0.14874583376487938
+          }
+        ]
+      }
+    },
+    "tabm_mini_edge": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_mini_edge.pt",
+      "artifact_sha256": "f70ccb01f055b6e42d7d2e543fdaba68b7703b0d6bb89dded384ce8814ed715a",
+      "contract": "IEEE_EDGE",
+      "development_score_hashes": {
+        "CALIBRATION": "4de407f2969aacafa030e103b619055855871e982a938223128efd8a001403ce",
+        "CANDIDATE_SELECTION": "f8d5caefe3c6e51e69a68e509cdc04865a2f6c628a998e53f00aac118b3c546f",
+        "POLICY": "85e1f825355ceb53c21989ba13f42e5a21443b97e2370157ff613dcb752eadf0"
+      },
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "tabm-mini",
+      "status": "PASS",
+      "training": {
+        "selected": {
+          "configuration": {
+            "d_block": 192,
+            "dropout": 0.15,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm-mini",
+            "n_blocks": 3,
+            "seed": 20260908
+          },
+          "fit_seconds": 30.71496785600175,
+          "peak_vram_bytes": 322007040,
+          "validation_average_precision": 0.15387099385514935
+        },
+        "trials": [
+          {
+            "configuration": {
+              "d_block": 128,
+              "dropout": 0.1,
+              "ensemble_members": 16,
+              "feature_count": 14,
+              "kind": "tabm-mini",
+              "n_blocks": 2,
+              "seed": 20260907
+            },
+            "fit_seconds": 34.87767666699801,
+            "peak_vram_bytes": 220220416,
+            "validation_average_precision": 0.15283725666773829
+          },
+          {
+            "configuration": {
+              "d_block": 192,
+              "dropout": 0.15,
+              "ensemble_members": 16,
+              "feature_count": 14,
+              "kind": "tabm-mini",
+              "n_blocks": 3,
+              "seed": 20260908
+            },
+            "fit_seconds": 30.71496785600175,
+            "peak_vram_bytes": 322007040,
+            "validation_average_precision": 0.15387099385514935
+          },
+          {
+            "configuration": {
+              "d_block": 96,
+              "dropout": 0.05,
+              "ensemble_members": 16,
+              "feature_count": 14,
+              "kind": "tabm-mini",
+              "n_blocks": 3,
+              "seed": 20260909
+            },
+            "fit_seconds": 34.89282022899715,
+            "peak_vram_bytes": 170721280,
+            "validation_average_precision": 0.14608374879165203
+          }
+        ]
+      }
+    },
+    "xgboost_edge": {
+      "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/xgboost_edge.ubj",
+      "artifact_sha256": "d042dd04ded0a9bbff7ece8ab63c649b9b174b4632b4a4ecf14e84843bcd7bf8",
+      "contract": "IEEE_EDGE",
+      "development_score_hashes": {
+        "CALIBRATION": "2533169c7e03d7278a853c5d06479fb92dc88c506655633ad177e2a7d6bd1066",
+        "CANDIDATE_SELECTION": "64a8c09f91c8408fdef36bbcfc795a6b2ed039050bbd27821746a4c633667710",
+        "POLICY": "7ebfea7fd06bab31bf28a879a84ecec2d2ddab7e95bad07e5cee7c77d9f55196"
+      },
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "xgboost",
+      "status": "PASS",
+      "training": {
+        "selected": {
+          "best_iteration": 488,
+          "fit_seconds": 4.797086009006307,
+          "parameters": {
+            "colsample_bytree": 0.8,
+            "device": "cuda",
+            "eta": 0.06,
+            "eval_metric": "aucpr",
+            "max_bin": 256,
+            "max_depth": 10,
+            "min_child_weight": 8,
+            "objective": "binary:logistic",
+            "scale_pos_weight": 28.843339397614717,
+            "seed": 20260907,
+            "subsample": 0.9,
+            "tree_method": "hist"
+          },
+          "peak_vram_bytes": 90177536,
+          "trial": 3,
+          "validation_average_precision": 0.22486483528197782
+        },
+        "trials": [
+          {
+            "best_iteration": 99,
+            "fit_seconds": 1.143909190002887,
+            "parameters": {
+              "colsample_bytree": 0.9,
+              "device": "cuda",
+              "eta": 0.1,
+              "eval_metric": "aucpr",
+              "max_bin": 256,
+              "max_depth": 6,
+              "min_child_weight": 2,
+              "objective": "binary:logistic",
+              "scale_pos_weight": 28.843339397614717,
+              "seed": 20260907,
+              "subsample": 0.95,
+              "tree_method": "hist"
+            },
+            "peak_vram_bytes": 138412032,
+            "trial": 1,
+            "validation_average_precision": 0.18532427105786425
+          },
+          {
+            "best_iteration": 205,
+            "fit_seconds": 1.798337795997213,
+            "parameters": {
+              "colsample_bytree": 0.85,
+              "device": "cuda",
+              "eta": 0.08,
+              "eval_metric": "aucpr",
+              "max_bin": 256,
+              "max_depth": 8,
+              "min_child_weight": 4,
+              "objective": "binary:logistic",
+              "scale_pos_weight": 28.843339397614717,
+              "seed": 20260907,
+              "subsample": 0.9,
+              "tree_method": "hist"
+            },
+            "peak_vram_bytes": 83886080,
+            "trial": 2,
+            "validation_average_precision": 0.19937719988897326
+          },
+          {
+            "best_iteration": 488,
+            "fit_seconds": 4.797086009006307,
+            "parameters": {
+              "colsample_bytree": 0.8,
+              "device": "cuda",
+              "eta": 0.06,
+              "eval_metric": "aucpr",
+              "max_bin": 256,
+              "max_depth": 10,
+              "min_child_weight": 8,
+              "objective": "binary:logistic",
+              "scale_pos_weight": 28.843339397614717,
+              "seed": 20260907,
+              "subsample": 0.9,
+              "tree_method": "hist"
+            },
+            "peak_vram_bytes": 90177536,
+            "trial": 3,
+            "validation_average_precision": 0.22486483528197782
+          },
+          {
+            "best_iteration": 898,
+            "fit_seconds": 4.361511139002687,
+            "parameters": {
+              "colsample_bytree": 1.0,
+              "device": "cuda",
+              "eta": 0.05,
+              "eval_metric": "aucpr",
+              "max_bin": 256,
+              "max_depth": 7,
+              "min_child_weight": 6,
+              "objective": "binary:logistic",
+              "scale_pos_weight": 28.843339397614717,
+              "seed": 20260907,
+              "subsample": 0.85,
+              "tree_method": "hist"
+            },
+            "peak_vram_bytes": 92274688,
+            "trial": 4,
+            "validation_average_precision": 0.2130820140548712
+          }
+        ]
+      }
+    }
+  },
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2"
+}

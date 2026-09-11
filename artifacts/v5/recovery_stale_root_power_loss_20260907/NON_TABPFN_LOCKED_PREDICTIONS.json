@@ -1,0 +1,88 @@
+{
+  "freeze_b_sha256": "ede72f5f0081721f22c29c6fa2cd0ed09ebf06f48eb3411bc0b6560ed57e7979",
+  "predictions": {
+    "catboost_edge": {
+      "inference_path": "catboost_gpu_model",
+      "inference_rows_per_second": 1889433.4902856299,
+      "inference_seconds": 0.03125487099896418,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/catboost_edge.npy",
+      "rows": 59054,
+      "sha256": "63101487104325ae50b8187a22981e5eb1474fb704ad790c34fcb6df78c0b51b"
+    },
+    "ft_transformer_edge": {
+      "inference_path": "torch_cuda",
+      "inference_rows_per_second": 219230.96684442164,
+      "inference_seconds": 0.2693688799990923,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/ft_transformer_edge.npy",
+      "rows": 59054,
+      "sha256": "4bb521f85b994ad74bf149297ee25172eafa4e26c933ef0cf8f5b08cbabaec61"
+    },
+    "logistic_edge": {
+      "inference_path": "sklearn_cpu",
+      "inference_rows_per_second": 4877136.68729039,
+      "inference_seconds": 0.012108334005461074,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/logistic_edge.npy",
+      "rows": 59054,
+      "sha256": "c1ce52a273605a6523bfe02b1cb257a1c9983c29aa826336f9fd783e18dffca9"
+    },
+    "tabm_edge": {
+      "inference_path": "torch_cuda",
+      "inference_rows_per_second": 208484.52807312855,
+      "inference_seconds": 0.2832536329951836,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_edge.npy",
+      "rows": 59054,
+      "sha256": "fe4ef47172ef59388d526a5dfcc77b2be05291d8a3295689c29087c86e6370be"
+    },
+    "tabm_mini_edge": {
+      "inference_path": "torch_cuda",
+      "inference_rows_per_second": 1431458.6687853236,
+      "inference_seconds": 0.041254422001657076,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_mini_edge.npy",
+      "rows": 59054,
+      "sha256": "e5c1ba2deb083ae2a11700d9086c9442966f0f21dd33ebd6ae6900fcff231640"
+    },
+    "tabm_mini_edge_distilled": {
+      "inference_path": "torch_cuda",
+      "inference_rows_per_second": 3172636.5223716134,
+      "inference_seconds": 0.018613541004015133,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_mini_edge_distilled.npy",
+      "rows": 59054,
+      "sha256": "231aafe4316ecb4cddcd5566ff062b827ec0cda7f20294f57a8e9675aedf6b4c"
+    },
+    "tabm_mini_edge_plain": {
+      "inference_path": "torch_cuda",
+      "inference_rows_per_second": 2730039.2293612184,
+      "inference_seconds": 0.021631190997140948,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/tabm_mini_edge_plain.npy",
+      "rows": 59054,
+      "sha256": "1200e74a38f91c769a20af783e9e0f7975cc9c5e6333acd0dd3821e74ea41d5c"
+    },
+    "v4_xgboost_full_reference": {
+      "inference_path": "immutable_v4_xgboost_full_cuda_dmatrix_aligned_rescore",
+      "inference_rows_per_second": 98710.13365231347,
+      "inference_seconds": 0.5982567120008753,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/v4_xgboost_full_reference.npy",
+      "rows": 59054,
+      "sha256": "0956b24c6b24f0f6e7727b93f1d6afac46f6c09e8e1c14f38c54ae87c65b1e77"
+    },
+    "xgboost_edge": {
+      "inference_path": "xgboost_cuda_dmatrix",
+      "inference_rows_per_second": 232728.6101814013,
+      "inference_seconds": 0.25374619800277287,
+      "metrics_computed": false,
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_raw/xgboost_edge.npy",
+      "rows": 59054,
+      "sha256": "efc2d365188c0560938dca41b6a1eb256cf3055b6fbfd7357651ac033bfda5a4"
+    }
+  },
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907",
+  "role": "LOCKED_FUTURE_V5"
+}

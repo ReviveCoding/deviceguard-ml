@@ -1,0 +1,37 @@
+{
+  "artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabpfn3_edge_spec.json",
+  "artifact_sha256": "37ab0c5f360ecc1ef244e5a0faca166f92237a8d167118c1d2a3c6042c00c5a5",
+  "checkpoint_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+  "configuration": {
+    "fit_mode": "fit_with_cache",
+    "ignore_pretraining_limits": false,
+    "inference_precision": "auto",
+    "keep_cache_on_device": true,
+    "memory_saving_mode": "auto",
+    "n_estimators": 8,
+    "random_state": 20260907
+  },
+  "development_score_hashes": {
+    "CALIBRATION": "6db63a10c01100e20f6976999e95e1f67b32529e4dec0708b5c908d2e1007999",
+    "CANDIDATE_SELECTION": "216fdce00860886a634028020b1ce69e12ffc23d61206e0947b22becee4a93a6",
+    "POLICY": "11d42a1fb1c14dc4f5a5acf7198df3d8bc306843da94cb65a2397ff39d754f1e"
+  },
+  "feature_contract": "IEEE_EDGE",
+  "feature_count": 14,
+  "model": "tabpfn3_edge",
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907",
+  "resource": {
+    "fit_mode": "fit_with_cache",
+    "fit_seconds": 1067.4187249519964,
+    "inference_path": "official_tabpfn3_cuda_fit_with_cache",
+    "inference_precision": "auto_cuda_autocast",
+    "inference_rows": 177162,
+    "inference_rows_per_second": 179.56780706932872,
+    "inference_seconds": 986.602236177001,
+    "n_estimators": 8,
+    "peak_vram_bytes": 10300975104,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "training_index_sha256": "c9850f55105aceb3559d5750c82bd6e87846a05ec868f6f27205c45effed6fa4",
+  "training_rows": 295270
+}

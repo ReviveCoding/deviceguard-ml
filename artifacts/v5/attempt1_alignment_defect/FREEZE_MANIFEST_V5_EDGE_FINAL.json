@@ -1,0 +1,658 @@
+{
+  "bootstrap_specification": {
+    "block_count": 24,
+    "comparisons": "all controlled pairs; leader-versus-runner-up governs decision",
+    "controlled_anchor": "xgboost_edge",
+    "interval": 0.95,
+    "method": "paired contiguous TransactionDT block bootstrap",
+    "primary_metrics": [
+      "average_precision",
+      "fraud_capture_at_matched_1pct_legitimate_friction",
+      "recall_at_1pct_fpr"
+    ],
+    "replicates": 1000,
+    "superiority_rule": "95% paired interval excludes zero"
+  },
+  "candidate_selection_sha256": "b5b30ad3dbc0458a58e641652b3a9614014e0648860679bac2c4ecb459959924",
+  "distillation_configuration": {
+    "architecture": {
+      "d_block": 128,
+      "dropout": 0.1,
+      "ensemble_members": 16,
+      "feature_count": 14,
+      "kind": "tabm-mini",
+      "n_blocks": 2
+    },
+    "batch_size": 4096,
+    "control": "same architecture, initialization, shuffle seed, FIT role, and steps",
+    "distillation_weight": 0.4,
+    "epochs": 12,
+    "optimizer": "AdamW(lr=0.002,weight_decay=0.0001)",
+    "primary_outcome": "average_precision_distilled_minus_plain",
+    "seed": 20260957,
+    "soft_target": "v4 FULL teacher probability after frozen v4 beta calibration",
+    "student": "tabm_mini_edge",
+    "student_inference_contract": "IEEE_EDGE_ONLY",
+    "teacher": "immutable v4 B2_XGBOOST_CUDA_IEEE_FULL",
+    "teacher_model_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B2_XGBOOST_CUDA_IEEE_FULL.ubj",
+    "teacher_model_sha256": "1014dadd544396db87b1702b0cf5b16b3eab9b1533dd340bd41f643ea09a34e8",
+    "teacher_policy_path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v4/B2_XGBOOST_CUDA_IEEE_FULL.policy.joblib",
+    "teacher_policy_sha256": "94c301372ae733dc450270d523a9744089e9b77a83f34083b335fe9c20cbeec6",
+    "temperature": 2.0
+  },
+  "distillation_pair": [
+    "tabm_mini_edge_plain",
+    "tabm_mini_edge_distilled"
+  ],
+  "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+  "final_comparison_set": [
+    "logistic_edge",
+    "xgboost_edge",
+    "catboost_edge",
+    "tabm_edge",
+    "tabm_mini_edge",
+    "ft_transformer_edge",
+    "tabpfn3_edge"
+  ],
+  "freeze": "B_V5_FINALIST_LOCKED_READOUT_GATE",
+  "freeze_a_sha256": "9661ad95aded135616c9f6e66fc797b30756a940c74d3e4c43edcadb1633fa20",
+  "frozen_at": "2026-09-07T20:09:49.411130+00:00",
+  "full_reference": {
+    "aligned_v5_locked_rescore": true,
+    "comparison_semantics": "separate information-budget reference; not controlled ranking",
+    "model_and_policy_remain_immutable": true,
+    "retrain": false,
+    "source": "immutable v4 XGBoost IEEE_FULL result"
+  },
+  "locked_predictions_generated_before_freeze": false,
+  "locked_readout_authorized": true,
+  "model_artifacts": {
+    "catboost_edge": {
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "catboost",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/catboost_edge.cbm",
+      "sha256": "3a763c9c975623104342278d70a81cf9a2997baed7587d452143b746a31b7dec"
+    },
+    "ft_transformer_edge": {
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "ft-transformer",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/ft_transformer_edge.pt",
+      "sha256": "d81fc566be857b2eb3c5e29eec440018d331652fdc4eb0162e7c27d4f39cc250"
+    },
+    "logistic_edge": {
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "logistic",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/logistic_edge.joblib",
+      "sha256": "c05e5b3d0ab2538778f14fbc1dc5111a1cb94fa67b3ce08b90cb00fda709470e"
+    },
+    "tabm_edge": {
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "tabm",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_edge.pt",
+      "sha256": "5e20cbbf121107863667b5e8b9f3f9253116b96bbb5beb8f843b54db04e1b340"
+    },
+    "tabm_mini_edge": {
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "tabm-mini",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_mini_edge.pt",
+      "sha256": "5a42e2fac95972c321139b2e0e4a50fcec1504459112e89a3ef25113c5713700"
+    },
+    "tabm_mini_edge_distilled": {
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "tabm-mini",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_mini_edge_distilled.pt",
+      "sha256": "cfa1c07e83d330ae588f9a8380f9213b177f75ef706d5ed06c6ba6e9481d8352"
+    },
+    "tabm_mini_edge_plain": {
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "tabm-mini",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabm_mini_edge_plain.pt",
+      "sha256": "f1c5d2d70b4ad8666585176f150c73c114fb849154b0a255dd53b2eac36c84c8"
+    },
+    "tabpfn3_edge": {
+      "checkpoint_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "tabpfn3",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/tabpfn3_edge_spec.json",
+      "sha256": "37ab0c5f360ecc1ef244e5a0faca166f92237a8d167118c1d2a3c6042c00c5a5"
+    },
+    "xgboost_edge": {
+      "contract": "IEEE_EDGE",
+      "feature_hash": "f92c263a1501bbf3c0b7ff360a6aa318fb5106e2c1dbdea7c4d6ab41d3a942c9",
+      "kind": "xgboost",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/xgboost_edge.ubj",
+      "sha256": "56bf653984533872991741976830a997c2bca2bccb62a77fa0dbffe21b5e39c4"
+    }
+  },
+  "policy_bundles": {
+    "catboost_edge": {
+      "calibrator": "platt",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/catboost_edge.joblib",
+      "sha256": "e617e48e749a3a6c5da0678d6eb837f72b56c0ed16a9bf158c99096e15480ea6",
+      "thresholds": {
+        "0.001": 0.37056380317719395,
+        "0.0025": 0.3128737333992572,
+        "0.005": 0.28140727387089215,
+        "0.01": 0.24005428541862128,
+        "0.02": 0.18424669729431356
+      }
+    },
+    "ft_transformer_edge": {
+      "calibrator": "platt",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/ft_transformer_edge.joblib",
+      "sha256": "b0936af6aabd531919127b4f4e9809323c550b92a757a2260fab1519b6e11290",
+      "thresholds": {
+        "0.001": 0.39522827385522935,
+        "0.0025": 0.35525072257321644,
+        "0.005": 0.32894658259260423,
+        "0.01": 0.24358441588443983,
+        "0.02": 0.18936552890842198
+      }
+    },
+    "logistic_edge": {
+      "calibrator": "beta",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/logistic_edge.joblib",
+      "sha256": "e4138811aee7fb5c4561591d5b8cf7b2c054b2fb69c93d562df472e297c9b2c0",
+      "thresholds": {
+        "0.001": 0.14615611766955072,
+        "0.0025": 0.14615144870837216,
+        "0.005": 0.14613999482687634,
+        "0.01": 0.14610232490337827,
+        "0.02": 0.14591134812022644
+      }
+    },
+    "tabm_edge": {
+      "calibrator": "beta",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_edge.joblib",
+      "sha256": "c0b82df26f61858265a996dc8afcef1609e03347982fea379fe3e1f8c4ac44cb",
+      "thresholds": {
+        "0.001": 0.3549631837356986,
+        "0.0025": 0.3114406304953765,
+        "0.005": 0.2745172964258746,
+        "0.01": 0.24215395703897247,
+        "0.02": 0.20442405297221286
+      }
+    },
+    "tabm_mini_edge": {
+      "calibrator": "platt",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge.joblib",
+      "sha256": "bcf13147b4fdabba7e2295bee5249d6af75ca853994a614051f838fc772fd6f7",
+      "thresholds": {
+        "0.001": 0.3639868966799317,
+        "0.0025": 0.3165109017659829,
+        "0.005": 0.28136711943247733,
+        "0.01": 0.24594708236020188,
+        "0.02": 0.20819199342355543
+      }
+    },
+    "tabm_mini_edge_distilled": {
+      "calibrator": "platt",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge_distilled.joblib",
+      "sha256": "da22940d99b8799b22ead7f4cac546868197826d89658f37be824252e5317ef1",
+      "thresholds": {
+        "0.001": 0.35264178947775954,
+        "0.0025": 0.3097959462934802,
+        "0.005": 0.27827035096643155,
+        "0.01": 0.2438263528916217,
+        "0.02": 0.20124168938478015
+      }
+    },
+    "tabm_mini_edge_plain": {
+      "calibrator": "beta",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge_plain.joblib",
+      "sha256": "dd73291b2a8f50038d61e45ccff11f13447c9e5a528ebc5bc9a2af17503e51ba",
+      "thresholds": {
+        "0.001": 0.34965748007049635,
+        "0.0025": 0.3049488003704688,
+        "0.005": 0.27468306614748683,
+        "0.01": 0.2467611959218469,
+        "0.02": 0.20105632710446772
+      }
+    },
+    "tabpfn3_edge": {
+      "calibrator": "beta",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabpfn3_edge.joblib",
+      "sha256": "276f897ad59dafdc79169295c4886c560b61518947b4af0df150bdad57cb2903",
+      "thresholds": {
+        "0.001": 0.4554857743611651,
+        "0.0025": 0.3763757215856028,
+        "0.005": 0.32356772120156096,
+        "0.01": 0.2673464984185268,
+        "0.02": 0.20713157672564617
+      }
+    },
+    "xgboost_edge": {
+      "calibrator": "platt",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/xgboost_edge.joblib",
+      "sha256": "f5efeab96df0e83194d1b0fb595aac7d56263ac7f2faa9aa8935cb1d1b3edb02",
+      "thresholds": {
+        "0.001": 0.35738883130092847,
+        "0.0025": 0.3028897101493807,
+        "0.005": 0.2645442983444383,
+        "0.01": 0.22233287754406691,
+        "0.02": 0.17811764890507373
+      }
+    }
+  },
+  "policy_qualification_sha256": "ce3588483c650a9bd09fc72dd24d49b7d8e4991342f252abd722c0d0558a9f74",
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907",
+  "selected_model_configs": {
+    "catboost_edge": {
+      "selected": {
+        "best_iteration": 412,
+        "fit_seconds": 15.563184375001583,
+        "parameters": {
+          "depth": 10,
+          "l2_leaf_reg": 8.0,
+          "learning_rate": 0.06
+        },
+        "peak_vram_bytes": 14927527936,
+        "trial": 3,
+        "validation_average_precision": 0.22007862063194417
+      },
+      "trials": [
+        {
+          "best_iteration": 395,
+          "fit_seconds": 11.276042669000162,
+          "parameters": {
+            "depth": 6,
+            "l2_leaf_reg": 3.0,
+            "learning_rate": 0.1
+          },
+          "peak_vram_bytes": 14927527936,
+          "trial": 1,
+          "validation_average_precision": 0.19443599095673073
+        },
+        {
+          "best_iteration": 483,
+          "fit_seconds": 15.512653006000619,
+          "parameters": {
+            "depth": 8,
+            "l2_leaf_reg": 5.0,
+            "learning_rate": 0.08
+          },
+          "peak_vram_bytes": 14927527936,
+          "trial": 2,
+          "validation_average_precision": 0.20666839857096098
+        },
+        {
+          "best_iteration": 412,
+          "fit_seconds": 15.563184375001583,
+          "parameters": {
+            "depth": 10,
+            "l2_leaf_reg": 8.0,
+            "learning_rate": 0.06
+          },
+          "peak_vram_bytes": 14927527936,
+          "trial": 3,
+          "validation_average_precision": 0.22007862063194417
+        }
+      ]
+    },
+    "ft_transformer_edge": {
+      "selected": {
+        "configuration": {
+          "d_block": 96,
+          "dropout": 0.05,
+          "ensemble_members": 1,
+          "feature_count": 14,
+          "kind": "ft-transformer",
+          "n_blocks": 3,
+          "seed": 20260909
+        },
+        "fit_seconds": 80.85284553599922,
+        "peak_vram_bytes": 806851072,
+        "validation_average_precision": 0.16047214793877074
+      },
+      "trials": [
+        {
+          "configuration": {
+            "d_block": 128,
+            "dropout": 0.1,
+            "ensemble_members": 1,
+            "feature_count": 14,
+            "kind": "ft-transformer",
+            "n_blocks": 2,
+            "seed": 20260907
+          },
+          "fit_seconds": 33.34068692599976,
+          "peak_vram_bytes": 705560064,
+          "validation_average_precision": 0.15333628913455552
+        },
+        {
+          "configuration": {
+            "d_block": 192,
+            "dropout": 0.15,
+            "ensemble_members": 1,
+            "feature_count": 14,
+            "kind": "ft-transformer",
+            "n_blocks": 3,
+            "seed": 20260908
+          },
+          "fit_seconds": 109.24363109200203,
+          "peak_vram_bytes": 1476214272,
+          "validation_average_precision": 0.14741444177481566
+        },
+        {
+          "configuration": {
+            "d_block": 96,
+            "dropout": 0.05,
+            "ensemble_members": 1,
+            "feature_count": 14,
+            "kind": "ft-transformer",
+            "n_blocks": 3,
+            "seed": 20260909
+          },
+          "fit_seconds": 80.85284553599922,
+          "peak_vram_bytes": 806851072,
+          "validation_average_precision": 0.16047214793877074
+        }
+      ]
+    },
+    "logistic_edge": {
+      "selected": {
+        "class_weight": "balanced",
+        "fit_seconds": 29.407394608002505,
+        "solver": "lbfgs",
+        "validation_average_precision": 0.08544239227177762
+      },
+      "trials": 1
+    },
+    "tabm_edge": {
+      "selected": {
+        "configuration": {
+          "d_block": 128,
+          "dropout": 0.1,
+          "ensemble_members": 16,
+          "feature_count": 14,
+          "kind": "tabm",
+          "n_blocks": 2,
+          "seed": 20260907
+        },
+        "fit_seconds": 38.932202828997106,
+        "peak_vram_bytes": 290577920,
+        "validation_average_precision": 0.15612496242581655
+      },
+      "trials": [
+        {
+          "configuration": {
+            "d_block": 128,
+            "dropout": 0.1,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm",
+            "n_blocks": 2,
+            "seed": 20260907
+          },
+          "fit_seconds": 38.932202828997106,
+          "peak_vram_bytes": 290577920,
+          "validation_average_precision": 0.15612496242581655
+        },
+        {
+          "configuration": {
+            "d_block": 192,
+            "dropout": 0.15,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm",
+            "n_blocks": 3,
+            "seed": 20260908
+          },
+          "fit_seconds": 21.006827035998867,
+          "peak_vram_bytes": 559436800,
+          "validation_average_precision": 0.14807939605316037
+        },
+        {
+          "configuration": {
+            "d_block": 96,
+            "dropout": 0.05,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm",
+            "n_blocks": 3,
+            "seed": 20260909
+          },
+          "fit_seconds": 39.105960720997246,
+          "peak_vram_bytes": 311225856,
+          "validation_average_precision": 0.15542914097862476
+        }
+      ]
+    },
+    "tabm_mini_edge": {
+      "selected": {
+        "configuration": {
+          "d_block": 192,
+          "dropout": 0.15,
+          "ensemble_members": 16,
+          "feature_count": 14,
+          "kind": "tabm-mini",
+          "n_blocks": 3,
+          "seed": 20260908
+        },
+        "fit_seconds": 40.208334359995206,
+        "peak_vram_bytes": 322007040,
+        "validation_average_precision": 0.15847116506149034
+      },
+      "trials": [
+        {
+          "configuration": {
+            "d_block": 128,
+            "dropout": 0.1,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm-mini",
+            "n_blocks": 2,
+            "seed": 20260907
+          },
+          "fit_seconds": 40.02399526500085,
+          "peak_vram_bytes": 220220416,
+          "validation_average_precision": 0.1517352732135243
+        },
+        {
+          "configuration": {
+            "d_block": 192,
+            "dropout": 0.15,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm-mini",
+            "n_blocks": 3,
+            "seed": 20260908
+          },
+          "fit_seconds": 40.208334359995206,
+          "peak_vram_bytes": 322007040,
+          "validation_average_precision": 0.15847116506149034
+        },
+        {
+          "configuration": {
+            "d_block": 96,
+            "dropout": 0.05,
+            "ensemble_members": 16,
+            "feature_count": 14,
+            "kind": "tabm-mini",
+            "n_blocks": 3,
+            "seed": 20260909
+          },
+          "fit_seconds": 42.10663055500481,
+          "peak_vram_bytes": 170721280,
+          "validation_average_precision": 0.15404137215001495
+        }
+      ]
+    },
+    "tabm_mini_edge_distilled": {
+      "batch_size": 4096,
+      "configuration": {
+        "d_block": 128,
+        "dropout": 0.1,
+        "ensemble_members": 16,
+        "feature_count": 14,
+        "kind": "tabm-mini",
+        "n_blocks": 2,
+        "seed": 20260957
+      },
+      "distillation_weight": 0.4,
+      "epochs": 12,
+      "fit_seconds": 40.247331562997715,
+      "initial_state_sha256": "c6a5e25078d3a7c6e9b7e707ee6ef66cd012e1b9a02f382e54a6dfb71f2da931",
+      "optimizer": "AdamW(lr=0.002,weight_decay=0.0001)",
+      "peak_vram_bytes": 156307456,
+      "soft_target_loss": true,
+      "temperature": 2.0,
+      "training_steps": 876
+    },
+    "tabm_mini_edge_plain": {
+      "batch_size": 4096,
+      "configuration": {
+        "d_block": 128,
+        "dropout": 0.1,
+        "ensemble_members": 16,
+        "feature_count": 14,
+        "kind": "tabm-mini",
+        "n_blocks": 2,
+        "seed": 20260957
+      },
+      "distillation_weight": 0.4,
+      "epochs": 12,
+      "fit_seconds": 38.48265331299626,
+      "initial_state_sha256": "c6a5e25078d3a7c6e9b7e707ee6ef66cd012e1b9a02f382e54a6dfb71f2da931",
+      "optimizer": "AdamW(lr=0.002,weight_decay=0.0001)",
+      "peak_vram_bytes": 156257280,
+      "soft_target_loss": false,
+      "temperature": 2.0,
+      "training_steps": 876
+    },
+    "tabpfn3_edge": {
+      "fit_mode": "fit_with_cache",
+      "ignore_pretraining_limits": false,
+      "inference_precision": "auto",
+      "keep_cache_on_device": true,
+      "memory_saving_mode": "auto",
+      "n_estimators": 8,
+      "random_state": 20260907
+    },
+    "xgboost_edge": {
+      "selected": {
+        "best_iteration": 877,
+        "fit_seconds": 4.8615262739986065,
+        "parameters": {
+          "colsample_bytree": 0.85,
+          "device": "cuda",
+          "eta": 0.08,
+          "eval_metric": "aucpr",
+          "max_bin": 256,
+          "max_depth": 8,
+          "min_child_weight": 4,
+          "objective": "binary:logistic",
+          "scale_pos_weight": 28.843339397614717,
+          "seed": 20260907,
+          "subsample": 0.9,
+          "tree_method": "hist"
+        },
+        "peak_vram_bytes": 88080384,
+        "trial": 2,
+        "validation_average_precision": 0.2242314458528965
+      },
+      "trials": [
+        {
+          "best_iteration": 38,
+          "fit_seconds": 0.637145225002314,
+          "parameters": {
+            "colsample_bytree": 0.9,
+            "device": "cuda",
+            "eta": 0.1,
+            "eval_metric": "aucpr",
+            "max_bin": 256,
+            "max_depth": 6,
+            "min_child_weight": 2,
+            "objective": "binary:logistic",
+            "scale_pos_weight": 28.843339397614717,
+            "seed": 20260907,
+            "subsample": 0.95,
+            "tree_method": "hist"
+          },
+          "peak_vram_bytes": 138412032,
+          "trial": 1,
+          "validation_average_precision": 0.17990364499427441
+        },
+        {
+          "best_iteration": 877,
+          "fit_seconds": 4.8615262739986065,
+          "parameters": {
+            "colsample_bytree": 0.85,
+            "device": "cuda",
+            "eta": 0.08,
+            "eval_metric": "aucpr",
+            "max_bin": 256,
+            "max_depth": 8,
+            "min_child_weight": 4,
+            "objective": "binary:logistic",
+            "scale_pos_weight": 28.843339397614717,
+            "seed": 20260907,
+            "subsample": 0.9,
+            "tree_method": "hist"
+          },
+          "peak_vram_bytes": 88080384,
+          "trial": 2,
+          "validation_average_precision": 0.2242314458528965
+        },
+        {
+          "best_iteration": 502,
+          "fit_seconds": 4.827702114002022,
+          "parameters": {
+            "colsample_bytree": 0.8,
+            "device": "cuda",
+            "eta": 0.06,
+            "eval_metric": "aucpr",
+            "max_bin": 256,
+            "max_depth": 10,
+            "min_child_weight": 8,
+            "objective": "binary:logistic",
+            "scale_pos_weight": 28.843339397614717,
+            "seed": 20260907,
+            "subsample": 0.9,
+            "tree_method": "hist"
+          },
+          "peak_vram_bytes": 94371840,
+          "trial": 3,
+          "validation_average_precision": 0.2206664776803774
+        },
+        {
+          "best_iteration": 588,
+          "fit_seconds": 3.2540238090005005,
+          "parameters": {
+            "colsample_bytree": 1.0,
+            "device": "cuda",
+            "eta": 0.05,
+            "eval_metric": "aucpr",
+            "max_bin": 256,
+            "max_depth": 7,
+            "min_child_weight": 6,
+            "objective": "binary:logistic",
+            "scale_pos_weight": 28.843339397614717,
+            "seed": 20260907,
+            "subsample": 0.85,
+            "tree_method": "hist"
+          },
+          "peak_vram_bytes": 90177536,
+          "trial": 4,
+          "validation_average_precision": 0.20461989557711835
+        }
+      ]
+    }
+  },
+  "tabpfn": {
+    "checkpoint_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+    "environment_package_inventory_sha256": "88d8a9213139c58b82bdb82ebe247b83cbe9a5e975e22db61317477fc4b6d67e",
+    "ignore_pretraining_limits": false,
+    "non_commercial": true,
+    "qualification_sha256": "68887ebc2372f262a381534910329b93ea65c35598d650bee4828cce9b7b058e",
+    "weight_license_accepted": true
+  }
+}

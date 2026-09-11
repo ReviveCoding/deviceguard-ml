@@ -1,0 +1,50 @@
+{
+  "catboost_edge": {
+    "artifact_size_bytes": 6844560,
+    "fit_seconds": 15.563184375001583,
+    "peak_vram_bytes": 14927527936,
+    "peak_vram_method": "nvidia_smi_incremental_sampling"
+  },
+  "ft_transformer_edge": {
+    "artifact_size_bytes": 932168,
+    "fit_seconds": 80.85284553599922,
+    "peak_vram_bytes": 806851072,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "logistic_edge": {
+    "artifact_size_bytes": 975,
+    "fit_seconds": 29.407394608002505,
+    "peak_vram_bytes": null,
+    "peak_vram_method": "not_applicable_cpu"
+  },
+  "tabm_edge": {
+    "artifact_size_bytes": 128165,
+    "fit_seconds": 38.932202828997106,
+    "peak_vram_bytes": 290577920,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "tabm_mini_edge": {
+    "artifact_size_bytes": 326514,
+    "fit_seconds": 40.208334359995206,
+    "peak_vram_bytes": 322007040,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "tabm_mini_edge_distilled": {
+    "artifact_size_bytes": 87726,
+    "fit_seconds": 40.247331562997715,
+    "peak_vram_bytes": 156307456,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "tabm_mini_edge_plain": {
+    "artifact_size_bytes": 87610,
+    "fit_seconds": 38.48265331299626,
+    "peak_vram_bytes": 156257280,
+    "peak_vram_method": "torch_cuda_max_memory_allocated"
+  },
+  "xgboost_edge": {
+    "artifact_size_bytes": 7973621,
+    "fit_seconds": 4.8615262739986065,
+    "peak_vram_bytes": 88080384,
+    "peak_vram_method": "nvidia_smi_incremental_sampling"
+  }
+}

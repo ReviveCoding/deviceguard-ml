@@ -1,0 +1,1166 @@
+{
+  "catboost_edge": {
+    "calibrator": "platt",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.1928398209090047,
+        "brier": 0.11468968571576886,
+        "ece": 0.19119640564790677,
+        "method": "none",
+        "minimum_budget_utilization": 0.9523809523809523,
+        "model": "catboost_edge",
+        "score_unique_fraction": 0.8868882993734831,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.008119899273610325,
+        "brier": 0.0402220446257183,
+        "ece": 0.003476508558763583,
+        "method": "platt",
+        "minimum_budget_utilization": 0.9523809523809523,
+        "model": "catboost_edge",
+        "score_unique_fraction": 0.8868882993734831,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.007977857702737328,
+        "brier": 0.04037429475370895,
+        "ece": 0.00756685665948858,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.023809523809523808,
+        "model": "catboost_edge",
+        "score_unique_fraction": 0.003330134898684879,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.008252716003786333,
+        "brier": 0.04035168295850499,
+        "ece": 0.006842198884384159,
+        "method": "beta",
+        "minimum_budget_utilization": 0.9523809523809523,
+        "model": "catboost_edge",
+        "score_unique_fraction": 0.8868882993734831,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 1.0,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/catboost_edge.joblib",
+    "policy_artifact_sha256": "e617e48e749a3a6c5da0678d6eb837f72b56c0ed16a9bf158c99096e15480ea6",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.026200873362445413,
+        "legitimate_friction": 0.000982576807678136,
+        "review_count": 110,
+        "review_precision": 0.4909090909090909,
+        "review_rate": 0.0018627019338232804,
+        "threshold": 0.37056380317719395
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 142,
+        "budget_used_legitimate": 142,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.055312954876273655,
+        "legitimate_friction": 0.0024915340480409875,
+        "review_count": 256,
+        "review_precision": 0.4453125,
+        "review_rate": 0.004335015409625089,
+        "threshold": 0.3128737333992572
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 284,
+        "budget_used_legitimate": 284,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.09170305676855896,
+        "legitimate_friction": 0.004983068096081975,
+        "review_count": 473,
+        "review_precision": 0.39957716701902746,
+        "review_rate": 0.008009618315440106,
+        "threshold": 0.28140727387089215
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 569,
+        "budget_used_legitimate": 569,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.1693352741387676,
+        "legitimate_friction": 0.009983682206586774,
+        "review_count": 918,
+        "review_precision": 0.3801742919389978,
+        "review_rate": 0.015545094320452467,
+        "threshold": 0.24005428541862128
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1139,
+        "budget_used_legitimate": 1139,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.2639495390587094,
+        "legitimate_friction": 0.019984910427596373,
+        "review_count": 1683,
+        "review_precision": 0.32323232323232326,
+        "review_rate": 0.02849933958749619,
+        "threshold": 0.18424669729431356
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.37056380317719395,
+      "0.0025": 0.3128737333992572,
+      "0.005": 0.28140727387089215,
+      "0.01": 0.24005428541862128,
+      "0.02": 0.18424669729431356
+    }
+  },
+  "ft_transformer_edge": {
+    "calibrator": "platt",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.3756390237276505,
+        "brier": 0.20472629678301307,
+        "ece": 0.37563902372765057,
+        "method": "none",
+        "minimum_budget_utilization": 0.9375,
+        "model": "ft_transformer_edge",
+        "score_unique_fraction": 0.9087317265902806,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.00573447195630257,
+        "brier": 0.04087164701644538,
+        "ece": 0.007316980193336839,
+        "method": "platt",
+        "minimum_budget_utilization": 0.9375,
+        "model": "ft_transformer_edge",
+        "score_unique_fraction": 0.9087317265902806,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0064098035008611125,
+        "brier": 0.040293282628942516,
+        "ece": 0.005830566195586519,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.35714285714285715,
+        "model": "ft_transformer_edge",
+        "score_unique_fraction": 0.002483490432917537,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.005957643693050771,
+        "brier": 0.04094899405649142,
+        "ece": 0.007473986004048789,
+        "method": "beta",
+        "minimum_budget_utilization": 0.9375,
+        "model": "ft_transformer_edge",
+        "score_unique_fraction": 0.9087317265902806,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.36570911549118446,
+        "brier": 0.20455199936504603,
+        "ece": 0.36570911549118457,
+        "method": "temperature",
+        "minimum_budget_utilization": 0.9375,
+        "model": "ft_transformer_edge",
+        "score_unique_fraction": 0.9087317265902806,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 0.9642857142857143,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/ft_transformer_edge.joblib",
+    "policy_artifact_sha256": "b0936af6aabd531919127b4f4e9809323c550b92a757a2260fab1519b6e11290",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 54,
+        "budget_utilization": 0.9642857142857143,
+        "fraud_capture": 0.01455604075691412,
+        "legitimate_friction": 0.0009474847788324882,
+        "review_count": 84,
+        "review_precision": 0.35714285714285715,
+        "review_rate": 0.0014224269312832322,
+        "threshold": 0.39522827385522935
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 142,
+        "budget_used_legitimate": 142,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.033964095099466275,
+        "legitimate_friction": 0.0024915340480409875,
+        "review_count": 212,
+        "review_precision": 0.330188679245283,
+        "review_rate": 0.0035899346360957767,
+        "threshold": 0.35525072257321644
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 284,
+        "budget_used_legitimate": 282,
+        "budget_utilization": 0.9929577464788732,
+        "fraud_capture": 0.05967976710334789,
+        "legitimate_friction": 0.004947976067236327,
+        "review_count": 405,
+        "review_precision": 0.3037037037037037,
+        "review_rate": 0.0068581298472584415,
+        "threshold": 0.32894658259260423
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 569,
+        "budget_used_legitimate": 569,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.13731198447355653,
+        "legitimate_friction": 0.009983682206586774,
+        "review_count": 852,
+        "review_precision": 0.33215962441314556,
+        "review_rate": 0.014427473160158499,
+        "threshold": 0.24358441588443983
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1139,
+        "budget_used_legitimate": 1139,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.22416302765647744,
+        "legitimate_friction": 0.019984910427596373,
+        "review_count": 1601,
+        "review_precision": 0.28856964397251716,
+        "review_rate": 0.027110779964100655,
+        "threshold": 0.18936552890842198
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.39522827385522935,
+      "0.0025": 0.35525072257321644,
+      "0.005": 0.32894658259260423,
+      "0.01": 0.24358441588443983,
+      "0.02": 0.18936552890842198
+    }
+  },
+  "logistic_edge": {
+    "calibrator": "beta",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.41133069583967374,
+        "brier": 0.2235151429699276,
+        "ece": 0.4113306958396737,
+        "method": "none",
+        "minimum_budget_utilization": 1.0,
+        "model": "logistic_edge",
+        "score_unique_fraction": 0.9063046791217475,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.014830121665380176,
+        "brier": 0.043364965288118666,
+        "ece": 0.006787754082097794,
+        "method": "platt",
+        "minimum_budget_utilization": 1.0,
+        "model": "logistic_edge",
+        "score_unique_fraction": 0.9063046791217475,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.005578732080341495,
+        "brier": 0.042320164171851464,
+        "ece": 0.002067477271472361,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.0,
+        "model": "logistic_edge",
+        "score_unique_fraction": 0.0018626178246881526,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.007844372483136266,
+        "brier": 0.042360213531443945,
+        "ece": 0.0022808771954407137,
+        "method": "beta",
+        "minimum_budget_utilization": 1.0,
+        "model": "logistic_edge",
+        "score_unique_fraction": 0.9063046791217475,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 1.0,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/logistic_edge.joblib",
+    "policy_artifact_sha256": "e4138811aee7fb5c4561591d5b8cf7b2c054b2fb69c93d562df472e297c9b2c0",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.0038816108685104317,
+        "legitimate_friction": 0.000982576807678136,
+        "review_count": 64,
+        "review_precision": 0.125,
+        "review_rate": 0.0010837538524062723,
+        "threshold": 0.14615611766955072
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 142,
+        "budget_used_legitimate": 142,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.010674429888403688,
+        "legitimate_friction": 0.0024915340480409875,
+        "review_count": 164,
+        "review_precision": 0.13414634146341464,
+        "review_rate": 0.0027771192467910726,
+        "threshold": 0.14615144870837216
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 284,
+        "budget_used_legitimate": 284,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.021834061135371178,
+        "legitimate_friction": 0.004983068096081975,
+        "review_count": 329,
+        "review_precision": 0.13677811550151975,
+        "review_rate": 0.005571172147525993,
+        "threshold": 0.14613999482687634
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 569,
+        "budget_used_legitimate": 569,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.041727316836487144,
+        "legitimate_friction": 0.009983682206586774,
+        "review_count": 655,
+        "review_precision": 0.13129770992366413,
+        "review_rate": 0.011091543333220443,
+        "threshold": 0.14610232490337827
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1139,
+        "budget_used_legitimate": 1139,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.0975254730713246,
+        "legitimate_friction": 0.019984910427596373,
+        "review_count": 1340,
+        "review_precision": 0.15,
+        "review_rate": 0.022691096284756324,
+        "threshold": 0.14591134812022644
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.14615611766955072,
+      "0.0025": 0.14615144870837216,
+      "0.005": 0.14613999482687634,
+      "0.01": 0.14610232490337827,
+      "0.02": 0.14591134812022644
+    }
+  },
+  "tabm_edge": {
+    "calibrator": "beta",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.3411393054373208,
+        "brier": 0.18524209246816864,
+        "ece": 0.34113930543732085,
+        "method": "none",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_edge",
+        "score_unique_fraction": 0.9100299147711238,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0075184063275916995,
+        "brier": 0.041545956586809374,
+        "ece": 0.007987808833794827,
+        "method": "platt",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_edge",
+        "score_unique_fraction": 0.9100299147711238,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.008186500370562172,
+        "brier": 0.04125572916549735,
+        "ece": 0.0034299108943802933,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.06547619047619048,
+        "model": "tabm_edge",
+        "score_unique_fraction": 0.0022012756109950895,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.007407004901104742,
+        "brier": 0.041534685137694594,
+        "ece": 0.00821896490149833,
+        "method": "beta",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_edge",
+        "score_unique_fraction": 0.9100299147711238,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.320955112748788,
+        "brier": 0.18392555455510037,
+        "ece": 0.3209551127487881,
+        "method": "temperature",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_edge",
+        "score_unique_fraction": 0.9100299147711238,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 0.9973661106233538,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_edge.joblib",
+    "policy_artifact_sha256": "c0b82df26f61858265a996dc8afcef1609e03347982fea379fe3e1f8c4ac44cb",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.017467248908296942,
+        "legitimate_friction": 0.000982576807678136,
+        "review_count": 92,
+        "review_precision": 0.391304347826087,
+        "review_rate": 0.0015578961628340163,
+        "threshold": 0.3549631837356986
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 142,
+        "budget_used_legitimate": 142,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.03444929645803008,
+        "legitimate_friction": 0.0024915340480409875,
+        "review_count": 213,
+        "review_precision": 0.3333333333333333,
+        "review_rate": 0.0036068682900396247,
+        "threshold": 0.3114406304953765
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 284,
+        "budget_used_legitimate": 284,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.06792819019893255,
+        "legitimate_friction": 0.004983068096081975,
+        "review_count": 424,
+        "review_precision": 0.330188679245283,
+        "review_rate": 0.007179869272191553,
+        "threshold": 0.2745172964258746
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 569,
+        "budget_used_legitimate": 569,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.11741872877244056,
+        "legitimate_friction": 0.009983682206586774,
+        "review_count": 811,
+        "review_precision": 0.29839704069050554,
+        "review_rate": 0.01373319334846073,
+        "threshold": 0.24215395703897247
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1139,
+        "budget_used_legitimate": 1136,
+        "budget_utilization": 0.9973661106233538,
+        "fraud_capture": 0.19408054342552158,
+        "legitimate_friction": 0.0199322723843279,
+        "review_count": 1536,
+        "review_precision": 0.2604166666666667,
+        "review_rate": 0.026010092457750534,
+        "threshold": 0.20442405297221286
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.3549631837356986,
+      "0.0025": 0.3114406304953765,
+      "0.005": 0.2745172964258746,
+      "0.01": 0.24215395703897247,
+      "0.02": 0.20442405297221286
+    }
+  },
+  "tabm_mini_edge": {
+    "calibrator": "platt",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.32521379616229473,
+        "brier": 0.17737922561806055,
+        "ece": 0.3252137961622948,
+        "method": "none",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_mini_edge",
+        "score_unique_fraction": 0.9101428006998927,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0061849837489361716,
+        "brier": 0.0414650412331679,
+        "ece": 0.005020589403400042,
+        "method": "platt",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_mini_edge",
+        "score_unique_fraction": 0.9101428006998927,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.006094652624792832,
+        "brier": 0.04155717209472875,
+        "ece": 0.004512638038907936,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.05952380952380952,
+        "model": "tabm_mini_edge",
+        "score_unique_fraction": 0.002539933397302026,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.006592716511262825,
+        "brier": 0.04152380777571129,
+        "ece": 0.005777885474448434,
+        "method": "beta",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_mini_edge",
+        "score_unique_fraction": 0.9101428006998927,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.3042842065004816,
+        "brier": 0.1765322999462351,
+        "ece": 0.3042842065004816,
+        "method": "temperature",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_mini_edge",
+        "score_unique_fraction": 0.9101428006998927,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 0.9929577464788732,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge.joblib",
+    "policy_artifact_sha256": "bcf13147b4fdabba7e2295bee5249d6af75ca853994a614051f838fc772fd6f7",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.017952450266860747,
+        "legitimate_friction": 0.000982576807678136,
+        "review_count": 93,
+        "review_precision": 0.3978494623655914,
+        "review_rate": 0.0015748298167778643,
+        "threshold": 0.3639868966799317
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 142,
+        "budget_used_legitimate": 141,
+        "budget_utilization": 0.9929577464788732,
+        "fraud_capture": 0.031052886948083454,
+        "legitimate_friction": 0.0024739880336181637,
+        "review_count": 205,
+        "review_precision": 0.3121951219512195,
+        "review_rate": 0.0034713990584888405,
+        "threshold": 0.3165109017659829
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 284,
+        "budget_used_legitimate": 283,
+        "budget_utilization": 0.9964788732394366,
+        "fraud_capture": 0.055312954876273655,
+        "legitimate_friction": 0.004965522081659151,
+        "review_count": 397,
+        "review_precision": 0.2871536523929471,
+        "review_rate": 0.006722660615707658,
+        "threshold": 0.28136711943247733
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 569,
+        "budget_used_legitimate": 569,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.10771470160116449,
+        "legitimate_friction": 0.009983682206586774,
+        "review_count": 791,
+        "review_precision": 0.2806573957016435,
+        "review_rate": 0.01339452026958377,
+        "threshold": 0.24594708236020188
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1139,
+        "budget_used_legitimate": 1139,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.1945657447840854,
+        "legitimate_friction": 0.019984910427596373,
+        "review_count": 1540,
+        "review_precision": 0.2603896103896104,
+        "review_rate": 0.026077827073525926,
+        "threshold": 0.20819199342355543
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.3639868966799317,
+      "0.0025": 0.3165109017659829,
+      "0.005": 0.28136711943247733,
+      "0.01": 0.24594708236020188,
+      "0.02": 0.20819199342355543
+    }
+  },
+  "tabm_mini_edge_distilled": {
+    "calibrator": "platt",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.20403635154748495,
+        "brier": 0.10478560927860306,
+        "ece": 0.20403635154748495,
+        "method": "none",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_mini_edge_distilled",
+        "score_unique_fraction": 0.9109330022012756,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0065476701212420175,
+        "brier": 0.04143153048149296,
+        "ece": 0.004868265326587369,
+        "method": "platt",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_mini_edge_distilled",
+        "score_unique_fraction": 0.9109330022012756,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.006918774866260791,
+        "brier": 0.0413701885339659,
+        "ece": 0.005191222721421521,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.03571428571428571,
+        "model": "tabm_mini_edge_distilled",
+        "score_unique_fraction": 0.002539933397302026,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.006647458213156753,
+        "brier": 0.04143925561092107,
+        "ece": 0.005003295135630626,
+        "method": "beta",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_mini_edge_distilled",
+        "score_unique_fraction": 0.9109330022012756,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.13946804703648202,
+        "brier": 0.1005317479456756,
+        "ece": 0.13898483910552797,
+        "method": "temperature",
+        "minimum_budget_utilization": 1.0,
+        "model": "tabm_mini_edge_distilled",
+        "score_unique_fraction": 0.9109330022012756,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 1.0,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge_distilled.joblib",
+    "policy_artifact_sha256": "da22940d99b8799b22ead7f4cac546868197826d89658f37be824252e5317ef1",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.015526443474041727,
+        "legitimate_friction": 0.000982576807678136,
+        "review_count": 88,
+        "review_precision": 0.36363636363636365,
+        "review_rate": 0.0014901615470586244,
+        "threshold": 0.35264178947775954
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 142,
+        "budget_used_legitimate": 142,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.03056768558951965,
+        "legitimate_friction": 0.0024915340480409875,
+        "review_count": 205,
+        "review_precision": 0.3073170731707317,
+        "review_rate": 0.0034713990584888405,
+        "threshold": 0.3097959462934802
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 284,
+        "budget_used_legitimate": 284,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.06356137797185832,
+        "legitimate_friction": 0.004983068096081975,
+        "review_count": 415,
+        "review_precision": 0.3156626506024096,
+        "review_rate": 0.0070274663866969215,
+        "threshold": 0.27827035096643155
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 569,
+        "budget_used_legitimate": 569,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.10868510431829209,
+        "legitimate_friction": 0.009983682206586774,
+        "review_count": 793,
+        "review_precision": 0.28247162673392184,
+        "review_rate": 0.013428387577471466,
+        "threshold": 0.2438263528916217
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1139,
+        "budget_used_legitimate": 1139,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.20475497331392528,
+        "legitimate_friction": 0.019984910427596373,
+        "review_count": 1561,
+        "review_precision": 0.2703395259449071,
+        "review_rate": 0.026433433806346735,
+        "threshold": 0.20124168938478015
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.35264178947775954,
+      "0.0025": 0.3097959462934802,
+      "0.005": 0.27827035096643155,
+      "0.01": 0.2438263528916217,
+      "0.02": 0.20124168938478015
+    }
+  },
+  "tabm_mini_edge_plain": {
+    "calibrator": "beta",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.3552515622939716,
+        "brier": 0.1881387631803855,
+        "ece": 0.35525156229397153,
+        "method": "none",
+        "minimum_budget_utilization": 0.9880952380952381,
+        "model": "tabm_mini_edge_plain",
+        "score_unique_fraction": 0.9091268273409719,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0067832033883374375,
+        "brier": 0.041596738295531885,
+        "ece": 0.005940061414777586,
+        "method": "platt",
+        "minimum_budget_utilization": 0.9880952380952381,
+        "model": "tabm_mini_edge_plain",
+        "score_unique_fraction": 0.9091268273409719,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.005050980788357355,
+        "brier": 0.04142411343897429,
+        "ece": 0.005608491574713252,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.047619047619047616,
+        "model": "tabm_mini_edge_plain",
+        "score_unique_fraction": 0.0020883896822261106,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.006148898123336256,
+        "brier": 0.04153206275000596,
+        "ece": 0.006040518395981227,
+        "method": "beta",
+        "minimum_budget_utilization": 0.9880952380952381,
+        "model": "tabm_mini_edge_plain",
+        "score_unique_fraction": 0.9091268273409719,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.32324030707953716,
+        "brier": 0.18442899796561163,
+        "ece": 0.3232403070795372,
+        "method": "temperature",
+        "minimum_budget_utilization": 0.9880952380952381,
+        "model": "tabm_mini_edge_plain",
+        "score_unique_fraction": 0.9091268273409719,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 1.0,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge_plain.joblib",
+    "policy_artifact_sha256": "dd73291b2a8f50038d61e45ccff11f13447c9e5a528ebc5bc9a2af17503e51ba",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 56,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.017467248908296942,
+        "legitimate_friction": 0.000982576807678136,
+        "review_count": 92,
+        "review_precision": 0.391304347826087,
+        "review_rate": 0.0015578961628340163,
+        "threshold": 0.34965748007049635
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 142,
+        "budget_used_legitimate": 142,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.03153808830664726,
+        "legitimate_friction": 0.0024915340480409875,
+        "review_count": 207,
+        "review_precision": 0.3140096618357488,
+        "review_rate": 0.0035052663663765367,
+        "threshold": 0.3049488003704688
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 284,
+        "budget_used_legitimate": 284,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.06307617661329452,
+        "legitimate_friction": 0.004983068096081975,
+        "review_count": 414,
+        "review_precision": 0.3140096618357488,
+        "review_rate": 0.007010532732753073,
+        "threshold": 0.27468306614748683
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 569,
+        "budget_used_legitimate": 569,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.09898107714701601,
+        "legitimate_friction": 0.009983682206586774,
+        "review_count": 773,
+        "review_precision": 0.26390685640362227,
+        "review_rate": 0.013089714498594507,
+        "threshold": 0.2467611959218469
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1139,
+        "budget_used_legitimate": 1139,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.19844735565259583,
+        "legitimate_friction": 0.019984910427596373,
+        "review_count": 1548,
+        "review_precision": 0.26421188630490955,
+        "review_rate": 0.02621329630507671,
+        "threshold": 0.20105632710446772
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.34965748007049635,
+      "0.0025": 0.3049488003704688,
+      "0.005": 0.27468306614748683,
+      "0.01": 0.2467611959218469,
+      "0.02": 0.20105632710446772
+    }
+  },
+  "tabpfn3_edge": {
+    "calibrator": "beta",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.018950380826404316,
+        "brier": 0.041332624813544494,
+        "ece": 0.023242282927154207,
+        "method": "none",
+        "minimum_budget_utilization": 0.9761904761904762,
+        "model": "tabm_foundation_tabpfn3_edge",
+        "score_unique_fraction": 0.906022464299825,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.007304977427052066,
+        "brier": 0.040438138191325315,
+        "ece": 0.007897116755692296,
+        "method": "platt",
+        "minimum_budget_utilization": 0.9761904761904762,
+        "model": "tabm_foundation_tabpfn3_edge",
+        "score_unique_fraction": 0.906022464299825,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.006634983039260429,
+        "brier": 0.040458057082183,
+        "ece": 0.009924408828076383,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.11904761904761904,
+        "model": "tabm_foundation_tabpfn3_edge",
+        "score_unique_fraction": 0.0027092622904554948,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.007477479217399198,
+        "brier": 0.04038132509461862,
+        "ece": 0.008131459430276098,
+        "method": "beta",
+        "minimum_budget_utilization": 0.9761904761904762,
+        "model": "tabm_foundation_tabpfn3_edge",
+        "score_unique_fraction": 0.906022464299825,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.011003469044152552,
+        "brier": 0.04075823580917255,
+        "ece": 0.009544145829524548,
+        "method": "temperature",
+        "minimum_budget_utilization": 0.9761904761904762,
+        "model": "tabm_foundation_tabpfn3_edge",
+        "score_unique_fraction": 0.906022464299825,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 0.9821428571428571,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabpfn3_edge.joblib",
+    "policy_artifact_sha256": "276f897ad59dafdc79169295c4886c560b61518947b4af0df150bdad57cb2903",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 55,
+        "budget_utilization": 0.9821428571428571,
+        "fraud_capture": 0.034934497816593885,
+        "legitimate_friction": 0.0009650307932553121,
+        "review_count": 127,
+        "review_precision": 0.5669291338582677,
+        "review_rate": 0.0021505740508686966,
+        "threshold": 0.4554857743611651
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 142,
+        "budget_used_legitimate": 142,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.07180980106744299,
+        "legitimate_friction": 0.0024915340480409875,
+        "review_count": 290,
+        "review_precision": 0.5103448275862069,
+        "review_rate": 0.004910759643715921,
+        "threshold": 0.3763757215856028
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 284,
+        "budget_used_legitimate": 284,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.11256671518680253,
+        "legitimate_friction": 0.004983068096081975,
+        "review_count": 516,
+        "review_precision": 0.4496124031007752,
+        "review_rate": 0.00873776543502557,
+        "threshold": 0.32356772120156096
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 569,
+        "budget_used_legitimate": 569,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.16690926734594858,
+        "legitimate_friction": 0.009983682206586774,
+        "review_count": 913,
+        "review_precision": 0.37677984665936476,
+        "review_rate": 0.015460426050733228,
+        "threshold": 0.2673464984185268
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1139,
+        "budget_used_legitimate": 1139,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.27510917030567683,
+        "legitimate_friction": 0.019984910427596373,
+        "review_count": 1706,
+        "review_precision": 0.3323563892145369,
+        "review_rate": 0.028888813628204692,
+        "threshold": 0.20713157672564617
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.4554857743611651,
+      "0.0025": 0.3763757215856028,
+      "0.005": 0.32356772120156096,
+      "0.01": 0.2673464984185268,
+      "0.02": 0.20713157672564617
+    }
+  },
+  "xgboost_edge": {
+    "calibrator": "platt",
+    "calibrator_candidates": [
+      {
+        "adaptive_ece": 0.10312583455664413,
+        "brier": 0.08112453398975214,
+        "ece": 0.09850018185864437,
+        "method": "none",
+        "minimum_budget_utilization": 0.9375,
+        "model": "xgboost_edge",
+        "score_unique_fraction": 0.8889202460913247,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.0063283046379088125,
+        "brier": 0.04110291495293155,
+        "ece": 0.004705134768067492,
+        "method": "platt",
+        "minimum_budget_utilization": 0.9375,
+        "model": "xgboost_edge",
+        "score_unique_fraction": 0.8889202460913247,
+        "selected": true,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.008070888048803536,
+        "brier": 0.04142967368270108,
+        "ece": 0.007078133962821285,
+        "method": "isotonic",
+        "minimum_budget_utilization": 0.023809523809523808,
+        "model": "xgboost_edge",
+        "score_unique_fraction": 0.002765705254839984,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      },
+      {
+        "adaptive_ece": 0.006225432266569313,
+        "brier": 0.04126986395698029,
+        "ece": 0.006373549520663344,
+        "method": "beta",
+        "minimum_budget_utilization": 0.9375,
+        "model": "xgboost_edge",
+        "score_unique_fraction": 0.8889202460913247,
+        "selected": false,
+        "selection_split": "CHRONOLOGICAL_LAST_30_PERCENT"
+      }
+    ],
+    "minimum_budget_utilization": 0.9821428571428571,
+    "policy_artifact": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/xgboost_edge.joblib",
+    "policy_artifact_sha256": "f5efeab96df0e83194d1b0fb595aac7d56263ac7f2faa9aa8935cb1d1b3edb02",
+    "policy_frontier": [
+      {
+        "budget": 0.001,
+        "budget_allowed_legitimate": 56,
+        "budget_used_legitimate": 55,
+        "budget_utilization": 0.9821428571428571,
+        "fraud_capture": 0.032508491023774864,
+        "legitimate_friction": 0.0009650307932553121,
+        "review_count": 122,
+        "review_precision": 0.5491803278688525,
+        "review_rate": 0.0020659057811494566,
+        "threshold": 0.35738883130092847
+      },
+      {
+        "budget": 0.0025,
+        "budget_allowed_legitimate": 142,
+        "budget_used_legitimate": 141,
+        "budget_utilization": 0.9929577464788732,
+        "fraud_capture": 0.06938379427462397,
+        "legitimate_friction": 0.0024739880336181637,
+        "review_count": 284,
+        "review_precision": 0.5035211267605634,
+        "review_rate": 0.004809157720052833,
+        "threshold": 0.3028897101493807
+      },
+      {
+        "budget": 0.005,
+        "budget_allowed_legitimate": 284,
+        "budget_used_legitimate": 284,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.10674429888403687,
+        "legitimate_friction": 0.004983068096081975,
+        "review_count": 504,
+        "review_precision": 0.4365079365079365,
+        "review_rate": 0.008534561587699394,
+        "threshold": 0.2645442983444383
+      },
+      {
+        "budget": 0.01,
+        "budget_allowed_legitimate": 569,
+        "budget_used_legitimate": 569,
+        "budget_utilization": 1.0,
+        "fraud_capture": 0.1576904415332363,
+        "legitimate_friction": 0.009983682206586774,
+        "review_count": 894,
+        "review_precision": 0.3635346756152125,
+        "review_rate": 0.015138686625800115,
+        "threshold": 0.22233287754406691
+      },
+      {
+        "budget": 0.02,
+        "budget_allowed_legitimate": 1139,
+        "budget_used_legitimate": 1137,
+        "budget_utilization": 0.9982440737489026,
+        "fraud_capture": 0.2455118874332848,
+        "legitimate_friction": 0.019949818398750725,
+        "review_count": 1643,
+        "review_precision": 0.30797321972002434,
+        "review_rate": 0.02782199342974227,
+        "threshold": 0.17811764890507373
+      }
+    ],
+    "qualified": true,
+    "thresholds": {
+      "0.001": 0.35738883130092847,
+      "0.0025": 0.3028897101493807,
+      "0.005": 0.2645442983444383,
+      "0.01": 0.22233287754406691,
+      "0.02": 0.17811764890507373
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "purpose": "Prevent invalid direct comparisons across datasets, feature contracts, evidence classes, and protocol generations.",
+  "rules": [
+    "Do not compare raw AP magnitudes across datasets as a performance-improvement claim.",
+    "Do not compare FULL and EDGE contracts as a causal feature-ablation result unless explicitly designed as such.",
+    "Post-hoc analyses cannot establish new canonical superiority.",
+    "Operational what-if scenarios are not production recommendations.",
+    "External public method validation is not direct transfer of the IEEE-CIS model."
+  ],
+  "evidence_blocks": [
+    {
+      "id": "V1_V2_SIMULATED",
+      "dataset": "DeviceGuard simulated/open-core streams",
+      "feature_contract": "custom FULL/EDGE/MIN by generation",
+      "evidence_class": "SIMULATED_CANONICAL",
+      "primary_purpose": "architecture exploration, stress testing, delay, novelty, ablations, early deployment/privacy studies",
+      "direct_comparability": ["within the same frozen V1/V2 protocol and matched contract"],
+      "not_directly_comparable_to": ["V4/V5 IEEE-CIS AP magnitudes", "OpenML 42175 AP magnitudes"]
+    },
+    {
+      "id": "V4_IEEE_CIS",
+      "dataset": "IEEE-CIS Fraud Detection",
+      "feature_contract": "IEEE_FULL / IEEE_EDGE / IEEE_MIN",
+      "evidence_class": "PUBLIC_EXTERNAL_CANONICAL",
+      "primary_purpose": "external model capability across feature tiers",
+      "direct_comparability": ["models within the same V4 feature contract and frozen protocol"],
+      "not_directly_comparable_to": ["V5 EDGE ranking as if same experiment", "OpenML AP magnitude"]
+    },
+    {
+      "id": "V5_CONTROLLED_EDGE",
+      "dataset": "IEEE-CIS Fraud Detection",
+      "feature_contract": "fixed 14-feature IEEE_EDGE",
+      "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+      "primary_purpose": "controlled model-family comparison under the same edge feature contract",
+      "direct_comparability": ["all V5 canonical EDGE models", "paired V5 uncertainty contrasts"],
+      "not_directly_comparable_to": ["V4 FULL XGBoost as a direct winner/loser comparison", "OpenML AP magnitude"]
+    },
+    {
+      "id": "V5_POSTHOC",
+      "dataset": "IEEE-CIS locked predictions reused read-only",
+      "feature_contract": "inherits V5",
+      "evidence_class": "DESCRIPTIVE_POSTHOC",
+      "primary_purpose": "slicing, failure analysis, drift, attribution, monitoring hypotheses",
+      "direct_comparability": ["matched post-hoc summaries using the same definitions"],
+      "not_directly_comparable_to": ["canonical superiority claims", "prospective evidence"]
+    },
+    {
+      "id": "V6_V7_IEEE_CIS",
+      "dataset": "IEEE-CIS Fraud Detection",
+      "feature_contract": "fixed edge/deployment contracts",
+      "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+      "primary_purpose": "calibration, novelty, portability, privacy and deployment extensions",
+      "direct_comparability": ["prespecified matched V6/V7 configurations and frozen operating policies"],
+      "not_directly_comparable_to": ["V4 FULL as identical task", "OpenML raw AP magnitude"]
+    },
+    {
+      "id": "V7_OPS",
+      "dataset": "sealed V5/V6/V7 predictions and labels",
+      "feature_contract": "matched where semantics permit",
+      "evidence_class": "DESCRIPTIVE_POSTHOC / OPERATIONAL_WHAT_IF",
+      "primary_purpose": "review capacity, threshold stability, FP/FN forensics, monitoring, cost and label-delay scenarios",
+      "direct_comparability": ["matched budgets and matched slice definitions"],
+      "not_directly_comparable_to": ["new canonical model selection", "causal improvement"]
+    },
+    {
+      "id": "OPENML_42175",
+      "dataset": "OpenML 42175 v1 CreditCardFraudDetection",
+      "feature_contract": "anonymized PCA features plus Time/Amount semantics from source dataset",
+      "evidence_class": "EXTERNAL_PUBLIC_METHOD_VALIDATION",
+      "primary_purpose": "test whether the evaluation methodology generalizes to a separate fraud dataset",
+      "direct_comparability": ["Logistic vs compact neural vs XGBoost within OpenML 42175"],
+      "not_directly_comparable_to": ["IEEE-CIS raw AP magnitude", "direct feature/model transfer"]
+    },
+    {
+      "id": "SYSTEMS_RUNTIME_CI",
+      "dataset": "synthetic parity fixtures and sealed runtime evidence",
+      "feature_contract": "deployment/runtime contracts",
+      "evidence_class": "SYSTEMS_RUNTIME",
+      "primary_purpose": "Core ML runtime parity, reproducibility and release verification",
+      "direct_comparability": ["source-vs-CoreML synthetic parity under the frozen CI fixture"],
+      "not_directly_comparable_to": ["physical iPhone latency", "Neural Engine performance", "production impact"]
+    }
+  ]
+}

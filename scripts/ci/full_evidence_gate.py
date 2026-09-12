@@ -72,7 +72,6 @@ def main() -> None:
         ("v6-posthoc", [py, "scripts/v6_posthoc_verify.py", "--verify"]),
         ("v6-reproducibility-repair", [py, "scripts/v6_reproducibility_repair_verify.py"]),
         ("v7-canonical", [py, "scripts/v7_verify.py", "--verify"]),
-        ("v7-ops-preservation", [py, "scripts/v7_ops_verify.py"]),
     ]
     for label, command in commands:
         checks.append(run(label, command))
@@ -109,6 +108,7 @@ def main() -> None:
             )
             try:
                 checks.append(run("full-pytest", [py, "-m", "pytest", "-q"], path))
+                checks.append(run("v7-ops-preservation", [py, "scripts/v7_ops_verify.py"], path))
             finally:
                 subprocess.run(
                     ["git", "worktree", "remove", "--force", str(path)],

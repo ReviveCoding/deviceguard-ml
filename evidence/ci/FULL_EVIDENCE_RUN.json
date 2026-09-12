@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "repository": "ReviveCoding/deviceguard-ml",
+  "run_id": 34660479626,
+  "job_id": 103461755824,
+  "commit": "99d8f2ebe34b9e8b76587c370aba4dbd13745ebe",
+  "conclusion": "success",
+  "runner_labels": [
+    "self-hosted",
+    "Linux",
+    "X64",
+    "deviceguard",
+    "rtx4090",
+    "wsl",
+    "evidence"
+  ],
+  "runner_version": "v2.337.0",
+  "runner_auto_deregistered": true,
+  "scientific_test_count": 115,
+  "ci_contract_test_count": 10,
+  "runtime_record_count": 48,
+  "runtime_bytes_unchanged": true,
+  "verifiers": {
+    "v5_canonical": "PASS",
+    "v5_posthoc": "PASS",
+    "v6_canonical": "PASS",
+    "v6_posthoc": "PASS",
+    "v6_reproducibility_repair": "PASS_REPRODUCIBILITY_REPAIR_NO_SCIENTIFIC_CHANGE",
+    "v7_canonical": "PASS_V7_CANONICAL_VERIFICATION",
+    "v7_posthoc": "PASS_V7_POSTHOC_VERIFICATION",
+    "v7_ops_preservation": "PASS_V7_OPERATIONAL_DEEPDIVE_VERIFICATION"
+  },
+  "url": "https://github.com/ReviveCoding/deviceguard-ml/actions/runs/34660479626"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "report_cutoff": {
+    "tag": "v7-wallet-ci-validated",
+    "annotated_tag_object": "13dcb3c2aec6d4d8d396650982d0165e78af3d34",
+    "commit": "c0e81923ee5a86fa6313eb4a60ccd0c00cb847c2",
+    "repository": "ReviveCoding/deviceguard-ml",
+    "repository_visibility": "private"
+  },
+  "scientific_state": {
+    "program_level": "COMPLETE_FOR_CURRENT_EVIDENCE",
+    "v5_edge_decision": "INCONCLUSIVE_EDGE",
+    "v5_distillation_decision": "INCONCLUSIVE_DISTILLATION",
+    "v7_evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+    "v7_locked_readout_count": 1,
+    "new_training_for_report": false,
+    "new_model_selection_for_report": false
+  },
+  "runtime_and_ci": {
+    "ubuntu_core_run": 34660974964,
+    "windows_portability_run": 34660974958,
+    "macos_coreml_run": 34660974966,
+    "full_evidence_run": 34661254162,
+    "macos_coreml_runtime": "PASS_GITHUB_HOSTED_APPLE_SILICON",
+    "coreml_fixture_rows": 32,
+    "coreml_max_absolute_error": 6.654285478191468e-08,
+    "full_scientific_tests": 115,
+    "ci_contract_tests": 10,
+    "sealed_runtime_records_verified": 48,
+    "sealed_runtime_bytes_unchanged": true
+  },
+  "still_unvalidated": [
+    "PHYSICAL_IPHONE_RUNTIME",
+    "NEURAL_ENGINE_PLACEMENT_OR_BENCHMARK",
+    "IPHONE_LATENCY",
+    "IPHONE_MEMORY",
+    "THERMAL_POWER",
+    "APPLE_PAY_OR_WALLET_PRODUCTION_IMPACT",
+    "REAL_USER_DIFFERENTIAL_PRIVACY",
+    "PROSPECTIVE_UNTOUCHED_HOLDOUT"
+  ],
+  "report_rule": "All final-report quantitative claims must resolve to canonical JSON/Parquet/evidence artifacts at or before this cutoff. Historical narrative files may be cited as lineage records but are not authoritative when they conflict with later validated state."
+}

@@ -39,7 +39,9 @@ try {
 } catch {
     $dispatchFailure = $_
 } finally {
-    Wait-Process -Id $runner.Id -Timeout 300 -ErrorAction Stop
+    if (Get-Process -Id $runner.Id -ErrorAction SilentlyContinue) {
+        Wait-Process -Id $runner.Id -Timeout 300 -ErrorAction Stop
+    }
     $remaining = (gh api "repos/$Repository/actions/runners" | ConvertFrom-Json).runners | Where-Object { $_.name -like "deviceguard-wsl-ephemeral-*" }
     if ($remaining) { throw "Ephemeral runner remained registered after its single job" }
 }

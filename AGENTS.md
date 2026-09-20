@@ -67,6 +67,37 @@ CPU worker budget from bootstrap:
 
 24
 
+## GPU stability gates
+
+The scientific model-selection protocol is unchanged by these execution gates.
+Never run multiple heavy GPU frameworks concurrently:
+`MAX_HEAVY_GPU_JOBS = 1`.
+
+Use a separate, short-lived heavy GPU process for XGBoost, CatBoost, PyTorch
+neural models, and TabPFN whenever feasible. Let each process exit and verify
+GPU idle before starting the next framework. Do not run synthetic mixed-framework
+GPU stress tests.
+
+Before each new heavy GPU process, run `nvidia-smi`. Require exactly one physical
+GPU, no unexpected compute process, and sufficient free VRAM. After it exits,
+run `nvidia-smi` again. Require that the intended process is gone, VRAM has
+returned to idle, and no unexpected `python` or `python3.11` process remains.
+For an unexpected process, identify its PID, executable, command line, working
+directory, and parent. Resolve it before starting another heavy GPU job.
+
+When practical from WSL, query Windows System events after each major GPU
+phase against the clean baseline established after the NVIDIA driver update.
+If a new `nvlddmkm` Event ID 13 Graphics FECS Exception appears, stop all
+further heavy GPU work even if the process exited successfully. Record the
+protocol phase, model/job, PID, command, start/end times, CUDA/framework
+versions, and latest scientific artifacts; mark the phase
+`BLOCKED_GPU_STABILITY`.
+
+Use only the WSL runtime environment `envs/tabpfn-v4` for TabPFN. Recheck
+official token validity, weight-license acceptance, checkpoint existence/hash,
+and current authorization without exposing credentials. Ensure its
+`python3.11` GPU process exits before any other heavy GPU job begins.
+
 ## Scientific integrity
 
 Do not fabricate or imply:

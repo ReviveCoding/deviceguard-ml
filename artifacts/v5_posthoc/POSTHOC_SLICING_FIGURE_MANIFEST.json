@@ -1,0 +1,23 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC",
+  "figures": {
+    "reports/v5_posthoc/figures/count_vs_amount_capture.pdf": {
+      "sha256": "87ae0dbc5f01d7c44984e3bb23f82aa58cd93d0fac3ab831ab01390ac8cf65df",
+      "size_bytes": 16344
+    },
+    "reports/v5_posthoc/figures/count_vs_amount_capture.png": {
+      "sha256": "ea3b13ad7a4160eb6a362d41e425afa57f3c756af1ec456a5090ac00d1017413",
+      "size_bytes": 52540
+    },
+    "reports/v5_posthoc/figures/fn_fp_productcd_pareto.pdf": {
+      "sha256": "82de3454f9f5ccb7276f0c745646d211ff3e1f6b070deee7d80e9277974fa92f",
+      "size_bytes": 19588
+    },
+    "reports/v5_posthoc/figures/fn_fp_productcd_pareto.png": {
+      "sha256": "b43b93a3583c22a6efde9d0950eaa9d1f3fc476ed3df1cb84505707555c2e033",
+      "size_bytes": 78863
+    }
+  },
+  "source": "artifacts/v5_posthoc/AGGREGATE_FAILURE_AUDIT.json",
+  "source_sha256": "a0e14eaa1d0b8d6f10433f98cb580f08a5a9d32ae293c95b90e3ac9b8e1fb12c"
+}

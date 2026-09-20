@@ -1,0 +1,764 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC",
+  "controlled_edge_decision": "INCONCLUSIVE_EDGE",
+  "distillation": {
+    "decision": "INCONCLUSIVE_DISTILLATION",
+    "statistics": {
+      "average_precision_difference": {
+        "ci_high": 0.0034197317366937456,
+        "ci_low": -0.0012172492246477864,
+        "estimate": 0.0010894158938965226
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.0014358577266945663,
+        "ci_low": -0.006012956578582937,
+        "estimate": -0.002259376412110256
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.0042727383967162205,
+        "ci_low": -0.008044035804034802,
+        "estimate": -0.003163126976954353
+      },
+      "replicates": 1000
+    }
+  },
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "freeze_b_sha256": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+  "full_vs_edge_information_gap": {
+    "aligned_v5_locked_cohort": false,
+    "contract": "IEEE_FULL",
+    "descriptive_average_precision_gap_full_v4_minus_best_edge_v5": 0.38847622401809656,
+    "gap_interpretation": "descriptive information-budget and protocol gap; cohorts differ and no paired causal feature-ablation claim is made",
+    "matched_friction": {
+      "0.001": {
+        "fraud_capture": 0.32583682008368203,
+        "legitimate_friction": 0.0020493003103226183,
+        "review_count": 728,
+        "review_precision": 0.8557692307692307,
+        "review_rate": 0.013697341436339348,
+        "threshold": 0.6996437111828399
+      },
+      "0.0025": {
+        "fraud_capture": 0.4225941422594142,
+        "legitimate_friction": 0.003844877725081484,
+        "review_count": 1005,
+        "review_precision": 0.8039800995024876,
+        "review_rate": 0.018909104592748686,
+        "threshold": 0.44118099154790846
+      },
+      "0.005": {
+        "fraud_capture": 0.473326359832636,
+        "legitimate_friction": 0.006089349493530066,
+        "review_count": 1217,
+        "review_precision": 0.743631881676253,
+        "review_rate": 0.022897890835199157,
+        "threshold": 0.30928663191908545
+      },
+      "0.01": {
+        "fraud_capture": 0.5282426778242678,
+        "legitimate_friction": 0.011280910279680699,
+        "review_count": 1588,
+        "review_precision": 0.6360201511335013,
+        "review_rate": 0.029878266759487477,
+        "threshold": 0.20507090296943814
+      },
+      "0.02": {
+        "fraud_capture": 0.5836820083682008,
+        "legitimate_friction": 0.02035638308253801,
+        "review_count": 2159,
+        "review_precision": 0.5169059749884206,
+        "review_rate": 0.04062164857288002,
+        "threshold": 0.14133223748898496
+      }
+    },
+    "metrics": {
+      "adaptive_ece": 0.002258387723928576,
+      "average_precision": 0.579795263988482,
+      "brier": 0.0212530445086575,
+      "ece": 0.0036171542358123306,
+      "prevalence": 0.03597433629983631,
+      "recall_at_fpr_1pct": 0.5151673640167364,
+      "roc_auc": 0.9089949125170478,
+      "rows": 53149
+    },
+    "model": "immutable_v4_xgboost_full_reference",
+    "model_retrained": false,
+    "not_part_of_controlled_edge_ranking": true,
+    "prediction_sha256": "6aa24ed1aac65f009152277daebae93afbd4c8ca161ffc2e56999817e0a6ded0",
+    "source_protocol": "deviceguard-v4-authorized-external-20260907-r2",
+    "source_role": "LOCKED_FUTURE"
+  },
+  "leader_vs_runner_up": {
+    "average_precision_difference": {
+      "ci_high": 0.025244170278718146,
+      "ci_low": -0.003962872160250067,
+      "estimate": 0.010381798900484657
+    },
+    "leader": "catboost_edge",
+    "runner_up": "tabpfn3_edge"
+  },
+  "locked_role": "LOCKED_FUTURE_V5",
+  "locked_rows": 59054,
+  "models": [
+    {
+      "artifact_kind": "logistic",
+      "artifact_size_bytes": 975,
+      "calibrator": "beta",
+      "comparison_role": "CONTROLLED_EDGE_FINALIST",
+      "feature_contract": "IEEE_EDGE",
+      "feature_count": 14,
+      "fit_seconds": 31.377837699001248,
+      "frozen_policy_by_legitimate_friction_budget": {
+        "0.001": {
+          "fraud_capture": 0.0018075011296882061,
+          "legitimate_friction": 0.0010731690153234462,
+          "review_count": 65,
+          "review_precision": 0.06153846153846154,
+          "review_rate": 0.0011006875063501202,
+          "threshold": 0.15895587417187923
+        },
+        "0.0025": {
+          "fraud_capture": 0.0063262539539087215,
+          "legitimate_friction": 0.0020583733572597245,
+          "review_count": 131,
+          "review_precision": 0.10687022900763359,
+          "review_rate": 0.0022183086666440885,
+          "threshold": 0.15788673940139206
+        },
+        "0.005": {
+          "fraud_capture": 0.022141888838680523,
+          "legitimate_friction": 0.004538977146777854,
+          "review_count": 307,
+          "review_precision": 0.15960912052117263,
+          "review_rate": 0.005198631760761337,
+          "threshold": 0.1562261067438955
+        },
+        "0.01": {
+          "fraud_capture": 0.05061003163126977,
+          "legitimate_friction": 0.009077954293555708,
+          "review_count": 628,
+          "review_precision": 0.17834394904458598,
+          "review_rate": 0.010634334676736546,
+          "threshold": 0.1533522323057008
+        },
+        "0.02": {
+          "fraud_capture": 0.11793944871215545,
+          "legitimate_friction": 0.01778645695888531,
+          "review_count": 1272,
+          "review_precision": 0.20518867924528303,
+          "review_rate": 0.02153960781657466,
+          "threshold": 0.14937876493821137
+        }
+      },
+      "locked_raw_inference_rows": 59054,
+      "locked_raw_inference_seconds": 0.014714526999796362,
+      "metrics": {
+        "adaptive_ece": 0.008206747149567732,
+        "average_precision": 0.1204868134709042,
+        "brier": 0.03450672962349727,
+        "ece": 0.005711744930974728,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.061455038409399004,
+        "roc_auc": 0.7396777311439137,
+        "rows": 59054
+      },
+      "model": "logistic_edge",
+      "peak_vram_bytes": null,
+      "peak_vram_method": "not_applicable_cpu",
+      "tabpfn_checkpoint_size_bytes": null
+    },
+    {
+      "artifact_kind": "xgboost",
+      "artifact_size_bytes": 9113358,
+      "calibrator": "platt",
+      "comparison_role": "CONTROLLED_EDGE_FINALIST",
+      "feature_contract": "IEEE_EDGE",
+      "feature_count": 14,
+      "fit_seconds": 4.797086009006307,
+      "frozen_policy_by_legitimate_friction_budget": {
+        "0.001": {
+          "fraud_capture": 0.019882512426570267,
+          "legitimate_friction": 0.0008620537991942435,
+          "review_count": 93,
+          "review_precision": 0.4731182795698925,
+          "review_rate": 0.0015748298167778643,
+          "threshold": 0.3757559210746446
+        },
+        "0.0025": {
+          "fraud_capture": 0.04970628106642567,
+          "legitimate_friction": 0.0026741260709698986,
+          "review_count": 262,
+          "review_precision": 0.4198473282442748,
+          "review_rate": 0.004436617333288177,
+          "threshold": 0.31618379945795083
+        },
+        "0.005": {
+          "fraud_capture": 0.07907817442385902,
+          "legitimate_friction": 0.004996393448391126,
+          "review_count": 459,
+          "review_precision": 0.3812636165577342,
+          "review_rate": 0.007772547160226234,
+          "threshold": 0.27880515819484464
+        },
+        "0.01": {
+          "fraud_capture": 0.12381382738364212,
+          "legitimate_friction": 0.010203902112911455,
+          "review_count": 854,
+          "review_precision": 0.32084309133489464,
+          "review_rate": 0.014461340468046195,
+          "threshold": 0.2344373795606571
+        },
+        "0.02": {
+          "fraud_capture": 0.20289200180750114,
+          "legitimate_friction": 0.0194577857532415,
+          "review_count": 1555,
+          "review_precision": 0.2887459807073955,
+          "review_rate": 0.026331831882683645,
+          "threshold": 0.18415031891393138
+        }
+      },
+      "locked_raw_inference_rows": 59054,
+      "locked_raw_inference_seconds": 0.10784348000015598,
+      "metrics": {
+        "adaptive_ece": 0.006657306787656039,
+        "average_precision": 0.17242092141593113,
+        "brier": 0.033505042603606934,
+        "ece": 0.002763356015520184,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.1211025756891098,
+        "roc_auc": 0.7505816142321293,
+        "rows": 59054
+      },
+      "model": "xgboost_edge",
+      "peak_vram_bytes": 90177536,
+      "peak_vram_method": "nvidia_smi_incremental_sampling",
+      "tabpfn_checkpoint_size_bytes": null
+    },
+    {
+      "artifact_kind": "catboost",
+      "artifact_size_bytes": 2067880,
+      "calibrator": "platt",
+      "comparison_role": "CONTROLLED_EDGE_FINALIST",
+      "feature_contract": "IEEE_EDGE",
+      "feature_count": 14,
+      "fit_seconds": 13.649027357001614,
+      "frozen_policy_by_legitimate_friction_budget": {
+        "0.001": {
+          "fraud_capture": 0.02349751468594668,
+          "legitimate_friction": 0.0010203902112911455,
+          "review_count": 110,
+          "review_precision": 0.4727272727272727,
+          "review_rate": 0.0018627019338232804,
+          "threshold": 0.37330126031737787
+        },
+        "0.0025": {
+          "fraud_capture": 0.043831902394939,
+          "legitimate_friction": 0.0023750461814535284,
+          "review_count": 232,
+          "review_precision": 0.41810344827586204,
+          "review_rate": 0.003928607714972737,
+          "threshold": 0.3252218925758791
+        },
+        "0.005": {
+          "fraud_capture": 0.08450067781292363,
+          "legitimate_friction": 0.005189915729842895,
+          "review_count": 482,
+          "review_precision": 0.3879668049792531,
+          "review_rate": 0.008162021200934738,
+          "threshold": 0.28436667221188733
+        },
+        "0.01": {
+          "fraud_capture": 0.13556258472661545,
+          "legitimate_friction": 0.01037983145968579,
+          "review_count": 890,
+          "review_precision": 0.33707865168539325,
+          "review_rate": 0.015070952010024723,
+          "threshold": 0.24142132557098628
+        },
+        "0.02": {
+          "fraud_capture": 0.2141888838680524,
+          "legitimate_friction": 0.01926426347178973,
+          "review_count": 1569,
+          "review_precision": 0.30210325047801145,
+          "review_rate": 0.026568903037897516,
+          "threshold": 0.1868145281835654
+        }
+      },
+      "locked_raw_inference_rows": 59054,
+      "locked_raw_inference_seconds": 0.01439023900002212,
+      "metrics": {
+        "adaptive_ece": 0.009919027319622395,
+        "average_precision": 0.19131903997038543,
+        "brier": 0.03308401110863393,
+        "ece": 0.0036466845463583777,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.13014008133755084,
+        "roc_auc": 0.7575350765793099,
+        "rows": 59054
+      },
+      "model": "catboost_edge",
+      "peak_vram_bytes": 14933819392,
+      "peak_vram_method": "nvidia_smi_incremental_sampling",
+      "tabpfn_checkpoint_size_bytes": null
+    },
+    {
+      "artifact_kind": "tabm",
+      "artifact_size_bytes": 128165,
+      "calibrator": "beta",
+      "comparison_role": "CONTROLLED_EDGE_FINALIST",
+      "feature_contract": "IEEE_EDGE",
+      "feature_count": 14,
+      "fit_seconds": 35.30585750899627,
+      "frozen_policy_by_legitimate_friction_budget": {
+        "0.001": {
+          "fraud_capture": 0.019430637144148215,
+          "legitimate_friction": 0.0011083548846783132,
+          "review_count": 106,
+          "review_precision": 0.4056603773584906,
+          "review_rate": 0.0017949673180478883,
+          "threshold": 0.33994317779282207
+        },
+        "0.0025": {
+          "fraud_capture": 0.03298689561680976,
+          "legitimate_friction": 0.001970408683872557,
+          "review_count": 185,
+          "review_precision": 0.3945945945945946,
+          "review_rate": 0.0031327259796118806,
+          "threshold": 0.3038798828638292
+        },
+        "0.005": {
+          "fraud_capture": 0.0605512878445549,
+          "legitimate_friction": 0.003888038563712813,
+          "review_count": 355,
+          "review_precision": 0.37746478873239436,
+          "review_rate": 0.006011447150066042,
+          "threshold": 0.2727779864172575
+        },
+        "0.01": {
+          "fraud_capture": 0.10257568910980569,
+          "legitimate_friction": 0.008268679298393766,
+          "review_count": 697,
+          "review_precision": 0.32568149210903874,
+          "review_rate": 0.01180275679886206,
+          "threshold": 0.2455642412033841
+        },
+        "0.02": {
+          "fraud_capture": 0.18978761861726162,
+          "legitimate_friction": 0.016801252616949033,
+          "review_count": 1375,
+          "review_precision": 0.3054545454545455,
+          "review_rate": 0.023283774172791004,
+          "threshold": 0.201907860403053
+        }
+      },
+      "locked_raw_inference_rows": 59054,
+      "locked_raw_inference_seconds": 0.23050839300003645,
+      "metrics": {
+        "adaptive_ece": 0.007693934618407372,
+        "average_precision": 0.17359130563901334,
+        "brier": 0.03341451065652655,
+        "ece": 0.0049740378277445384,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.11613194758246724,
+        "roc_auc": 0.764366863073935,
+        "rows": 59054
+      },
+      "model": "tabm_edge",
+      "peak_vram_bytes": 290577920,
+      "peak_vram_method": "torch_cuda_max_memory_allocated",
+      "tabpfn_checkpoint_size_bytes": null
+    },
+    {
+      "artifact_kind": "tabm-mini",
+      "artifact_size_bytes": 326578,
+      "calibrator": "beta",
+      "comparison_role": "CONTROLLED_EDGE_FINALIST",
+      "feature_contract": "IEEE_EDGE",
+      "feature_count": 14,
+      "fit_seconds": 30.71496785600175,
+      "frozen_policy_by_legitimate_friction_budget": {
+        "0.001": {
+          "fraud_capture": 0.019882512426570267,
+          "legitimate_friction": 0.0011787266233880473,
+          "review_count": 111,
+          "review_precision": 0.3963963963963964,
+          "review_rate": 0.0018796355877671283,
+          "threshold": 0.34685974377981504
+        },
+        "0.0025": {
+          "fraud_capture": 0.033438770899231814,
+          "legitimate_friction": 0.0019880016185499904,
+          "review_count": 187,
+          "review_precision": 0.39572192513368987,
+          "review_rate": 0.0031665932874995768,
+          "threshold": 0.31037290796968847
+        },
+        "0.005": {
+          "fraud_capture": 0.06687754179846363,
+          "legitimate_friction": 0.00422230432258405,
+          "review_count": 388,
+          "review_precision": 0.38144329896907214,
+          "review_rate": 0.006570257730213025,
+          "threshold": 0.2742735237945279
+        },
+        "0.01": {
+          "fraud_capture": 0.10799819249887031,
+          "legitimate_friction": 0.008814060273394205,
+          "review_count": 740,
+          "review_precision": 0.32297297297297295,
+          "review_rate": 0.012530903918447522,
+          "threshold": 0.24118536624075448
+        },
+        "0.02": {
+          "fraud_capture": 0.1807501129688206,
+          "legitimate_friction": 0.017504970004046376,
+          "review_count": 1395,
+          "review_precision": 0.2867383512544803,
+          "review_rate": 0.023622447251667966,
+          "threshold": 0.2068703330628286
+        }
+      },
+      "locked_raw_inference_rows": 59054,
+      "locked_raw_inference_seconds": 0.03502795300028083,
+      "metrics": {
+        "adaptive_ece": 0.0074195835946274605,
+        "average_precision": 0.17559088113811222,
+        "brier": 0.03334741806087976,
+        "ece": 0.004674584022981016,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.11974694984184366,
+        "roc_auc": 0.7608330919969055,
+        "rows": 59054
+      },
+      "model": "tabm_mini_edge",
+      "peak_vram_bytes": 322007040,
+      "peak_vram_method": "torch_cuda_max_memory_allocated",
+      "tabpfn_checkpoint_size_bytes": null
+    },
+    {
+      "artifact_kind": "ft-transformer",
+      "artifact_size_bytes": 932168,
+      "calibrator": "beta",
+      "comparison_role": "CONTROLLED_EDGE_FINALIST",
+      "feature_contract": "IEEE_EDGE",
+      "feature_count": 14,
+      "fit_seconds": 131.81517319400155,
+      "frozen_policy_by_legitimate_friction_budget": {
+        "0.001": {
+          "fraud_capture": 0.009489380930863081,
+          "legitimate_friction": 0.0010555760806460126,
+          "review_count": 81,
+          "review_precision": 0.25925925925925924,
+          "review_rate": 0.0013716259694516882,
+          "threshold": 0.3659906690134014
+        },
+        "0.0025": {
+          "fraud_capture": 0.03434252146407592,
+          "legitimate_friction": 0.002550975528227864,
+          "review_count": 221,
+          "review_precision": 0.3438914027149321,
+          "review_rate": 0.003742337521590409,
+          "threshold": 0.34109147500445636
+        },
+        "0.005": {
+          "fraud_capture": 0.061455038409399004,
+          "legitimate_friction": 0.004890835840326525,
+          "review_count": 414,
+          "review_precision": 0.3285024154589372,
+          "review_rate": 0.007010532732753073,
+          "threshold": 0.31390163037748114
+        },
+        "0.01": {
+          "fraud_capture": 0.12833258020786262,
+          "legitimate_friction": 0.01018630917823402,
+          "review_count": 863,
+          "review_precision": 0.3290845886442642,
+          "review_rate": 0.014613743353540827,
+          "threshold": 0.27637625523773585
+        },
+        "0.02": {
+          "fraud_capture": 0.20289200180750114,
+          "legitimate_friction": 0.019950387924209636,
+          "review_count": 1583,
+          "review_precision": 0.28363866077068856,
+          "review_rate": 0.02680597419311139,
+          "threshold": 0.2158636346548753
+        }
+      },
+      "locked_raw_inference_rows": 59054,
+      "locked_raw_inference_seconds": 0.25524027900019064,
+      "metrics": {
+        "adaptive_ece": 0.005096089298714002,
+        "average_precision": 0.16855960445125392,
+        "brier": 0.033463186326952124,
+        "ece": 0.0037055001161663964,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.11974694984184366,
+        "roc_auc": 0.7570255611826182,
+        "rows": 59054
+      },
+      "model": "ft_transformer_edge",
+      "peak_vram_bytes": 806851072,
+      "peak_vram_method": "torch_cuda_max_memory_allocated",
+      "tabpfn_checkpoint_size_bytes": null
+    },
+    {
+      "artifact_kind": "tabpfn3",
+      "artifact_size_bytes": 1372,
+      "calibrator": "beta",
+      "comparison_role": "CONTROLLED_EDGE_FINALIST",
+      "feature_contract": "IEEE_EDGE",
+      "feature_count": 14,
+      "fit_seconds": 1302.36908824,
+      "frozen_policy_by_legitimate_friction_budget": {
+        "0.001": {
+          "fraud_capture": 0.024853140533212834,
+          "legitimate_friction": 0.0009500184725814114,
+          "review_count": 109,
+          "review_precision": 0.5045871559633027,
+          "review_rate": 0.0018457682798794324,
+          "threshold": 0.46260978309742345
+        },
+        "0.0025": {
+          "fraud_capture": 0.04518752824220515,
+          "legitimate_friction": 0.002550975528227864,
+          "review_count": 245,
+          "review_precision": 0.40816326530612246,
+          "review_rate": 0.004148745216242761,
+          "threshold": 0.3790102519096593
+        },
+        "0.005": {
+          "fraud_capture": 0.0745594215996385,
+          "legitimate_friction": 0.004679720624197322,
+          "review_count": 431,
+          "review_precision": 0.382830626450116,
+          "review_rate": 0.00729840484979849,
+          "threshold": 0.3278659398202598
+        },
+        "0.01": {
+          "fraud_capture": 0.11884319927699954,
+          "legitimate_friction": 0.009289069509684911,
+          "review_count": 791,
+          "review_precision": 0.3324905183312263,
+          "review_rate": 0.01339452026958377,
+          "threshold": 0.2686735944880037
+        },
+        "0.02": {
+          "fraud_capture": 0.19521012200632626,
+          "legitimate_friction": 0.020618919441952113,
+          "review_count": 1604,
+          "review_precision": 0.26932668329177056,
+          "review_rate": 0.027161580925932197,
+          "threshold": 0.20766338967336223
+        }
+      },
+      "locked_raw_inference_rows": 59054,
+      "locked_raw_inference_seconds": 232.53076258200008,
+      "metrics": {
+        "adaptive_ece": 0.004239179738666938,
+        "average_precision": 0.18093724106990078,
+        "brier": 0.03332925193698107,
+        "ece": 0.0024359573652356827,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.12562132851333033,
+        "roc_auc": 0.7778402407781919,
+        "rows": 59054
+      },
+      "model": "tabpfn3_edge",
+      "peak_vram_bytes": 10403276800,
+      "peak_vram_method": "torch_cuda_max_memory_allocated",
+      "tabpfn_checkpoint_size_bytes": 212804803
+    },
+    {
+      "artifact_kind": "tabm-mini",
+      "artifact_size_bytes": 87610,
+      "calibrator": "beta",
+      "comparison_role": "DISTILLATION_DIAGNOSTIC",
+      "feature_contract": "IEEE_EDGE",
+      "feature_count": 14,
+      "fit_seconds": 54.034097602001566,
+      "frozen_policy_by_legitimate_friction_budget": {
+        "0.001": {
+          "fraud_capture": 0.013556258472661545,
+          "legitimate_friction": 0.0008268679298393765,
+          "review_count": 77,
+          "review_precision": 0.38961038961038963,
+          "review_rate": 0.0013038913536762963,
+          "threshold": 0.3493731144880677
+        },
+        "0.0025": {
+          "fraud_capture": 0.03615002259376412,
+          "legitimate_friction": 0.002005594553227424,
+          "review_count": 194,
+          "review_precision": 0.41237113402061853,
+          "review_rate": 0.0032851288651065125,
+          "threshold": 0.30905450360738573
+        },
+        "0.005": {
+          "fraud_capture": 0.06326253953908721,
+          "legitimate_friction": 0.004732499428229623,
+          "review_count": 409,
+          "review_precision": 0.3422982885085575,
+          "review_rate": 0.006925864463033834,
+          "threshold": 0.27656615970126863
+        },
+        "0.01": {
+          "fraud_capture": 0.10393131495707185,
+          "legitimate_friction": 0.008866839077426506,
+          "review_count": 734,
+          "review_precision": 0.3133514986376022,
+          "review_rate": 0.012429301994784434,
+          "threshold": 0.24603668553425453
+        },
+        "0.02": {
+          "fraud_capture": 0.17397198373248984,
+          "legitimate_friction": 0.017452191200014074,
+          "review_count": 1377,
+          "review_precision": 0.27959331880900506,
+          "review_rate": 0.023317641480678702,
+          "threshold": 0.20400872916935175
+        }
+      },
+      "locked_raw_inference_rows": 59054,
+      "locked_raw_inference_seconds": 0.017364972999985184,
+      "metrics": {
+        "adaptive_ece": 0.006297837734794474,
+        "average_precision": 0.17072686880041604,
+        "brier": 0.033502750117560105,
+        "ece": 0.0043824169385334195,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.11703569814731134,
+        "roc_auc": 0.7633917867929021,
+        "rows": 59054
+      },
+      "model": "tabm_mini_edge_plain",
+      "peak_vram_bytes": 156257280,
+      "peak_vram_method": "torch_cuda_max_memory_allocated",
+      "tabpfn_checkpoint_size_bytes": null
+    },
+    {
+      "artifact_kind": "tabm-mini",
+      "artifact_size_bytes": 87726,
+      "calibrator": "platt",
+      "comparison_role": "DISTILLATION_DIAGNOSTIC",
+      "feature_contract": "IEEE_EDGE",
+      "feature_count": 14,
+      "fit_seconds": 56.55098444200121,
+      "frozen_policy_by_legitimate_friction_budget": {
+        "0.001": {
+          "fraud_capture": 0.0149118843199277,
+          "legitimate_friction": 0.0007037173870973417,
+          "review_count": 73,
+          "review_precision": 0.4520547945205479,
+          "review_rate": 0.0012361567379009042,
+          "threshold": 0.3554651261856766
+        },
+        "0.0025": {
+          "fraud_capture": 0.037957523723452326,
+          "legitimate_friction": 0.0019176298798402561,
+          "review_count": 193,
+          "review_precision": 0.43523316062176165,
+          "review_rate": 0.003268195211162665,
+          "threshold": 0.3089458203762011
+        },
+        "0.005": {
+          "fraud_capture": 0.061455038409399004,
+          "legitimate_friction": 0.004556570081455287,
+          "review_count": 395,
+          "review_precision": 0.34430379746835443,
+          "review_rate": 0.0066887933078199615,
+          "threshold": 0.27917255919722855
+        },
+        "0.01": {
+          "fraud_capture": 0.1016719385449616,
+          "legitimate_friction": 0.008462201579845533,
+          "review_count": 706,
+          "review_precision": 0.31869688385269124,
+          "review_rate": 0.011955159684356691,
+          "threshold": 0.24852589659955074
+        },
+        "0.02": {
+          "fraud_capture": 0.18255761409850882,
+          "legitimate_friction": 0.01727626185323974,
+          "review_count": 1386,
+          "review_precision": 0.29148629148629146,
+          "review_rate": 0.023470044366173334,
+          "threshold": 0.20491532894921863
+        }
+      },
+      "locked_raw_inference_rows": 59054,
+      "locked_raw_inference_seconds": 0.01526838299969313,
+      "metrics": {
+        "adaptive_ece": 0.005916251462680832,
+        "average_precision": 0.17181628469431257,
+        "brier": 0.03346587762875183,
+        "ece": 0.003618246552411783,
+        "prevalence": 0.03747417617773563,
+        "recall_at_fpr_1pct": 0.11387257117035698,
+        "roc_auc": 0.7655057452379452,
+        "rows": 59054
+      },
+      "model": "tabm_mini_edge_distilled",
+      "peak_vram_bytes": 156307456,
+      "peak_vram_method": "torch_cuda_max_memory_allocated",
+      "tabpfn_checkpoint_size_bytes": null
+    }
+  ],
+  "point_estimate_leader": "catboost_edge",
+  "protocol_id": "deviceguard-v5-edge-controlled-external-20260907-r2",
+  "sealed_commit": "be7e28c1cf69058e4235e655ec1d74206e9401cb",
+  "sealed_tag": "v5-edge-controlled-external-validated",
+  "source_sha256": {
+    "FREEZE_MANIFEST_V5_DISTILLATION_TEACHER.json": "e3bfe2be51f308456f699078dd8b07dce8125c03075f643cbcd7302207aad41e",
+    "FREEZE_MANIFEST_V5_EDGE_FINAL.json": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+    "FREEZE_MANIFEST_V5_EDGE_PROTOCOL.json": "f8b40206b06f74f546ee4da85017c7cd10838d9a4d65fe15430a8f68a9d6788d",
+    "RUN_STATE_V5.json": "3d993c0f86ee41b9c42fdac981d827b46530e5408ae1e33873f03c1221b03cca",
+    "artifacts/v5/CANDIDATE_SELECTION_RESULTS.json": "ea0b6802efb39750ba601a00ab23ea2adf539836aa77601e1bf78e3298bc5f6b",
+    "artifacts/v5/CONTROLLED_EDGE_RESULTS.json": "e56c5e24eef596065d43ea313a7401de0df958ed8cbabe14430ca00ffcb3f801",
+    "artifacts/v5/DEVELOPMENT_RESULTS.json": "cc88bba2a70ddb440e397fef8c67dd77686314101678a62698bd1f361e6d48fa",
+    "artifacts/v5/FINAL_EVIDENCE_MANIFEST.json": "e8fe955950582ee5cbbb1f50f74a12bf6a74d4fce591f3d305ddd5a19c38d02a",
+    "artifacts/v5/MODEL_RESOURCES_DEVELOPMENT.json": "9eb2369aebfaf48ed89bdf17b68f176c3a858969df802edeb30bfef996595066",
+    "artifacts/v5/NON_TABPFN_LOCKED_PREDICTIONS.json": "d00943f18481abdb75fbadf28238c41bdbced68ef8392774e3329ff212929aed",
+    "artifacts/v5/POLICY_QUALIFICATION.json": "fe79285578cd20d9c2a5444efc45abc802f0f96406445f8b92925249ab639c4e",
+    "artifacts/v5/POWER_LOSS_RECOVERY_AUDIT.json": "5a7086262333b6c24409b506e9d8bb64ecb3fe6ff08d12af64163b06a8f85cc3",
+    "artifacts/v5/TABPFN3_DEVELOPMENT.json": "f5034a61c0cf2d707fb317a5b87c5672379652672ce1dc1f01777b9f94be5a44",
+    "artifacts/v5/TABPFN3_LOCKED_PREDICTION.json": "f04b1319c8a2a6eddda35c6acd0df1c93c2f308b61620786175dbdc7b20b66da",
+    "artifacts/v5/TABPFN3_QUALIFICATION.json": "6d63f02342e368807f9735ed40395a74fbb8bb2cf28e9c535009813aa3ff3ff5"
+  },
+  "tabpfn_foundation_baseline": {
+    "comparison_vs_xgboost_edge": {
+      "average_precision_difference": {
+        "ci_high": 0.022663746374065895,
+        "ci_low": -0.0076268847311737244,
+        "estimate": 0.00851631965396965
+      },
+      "block_count": 24,
+      "capture_at_1pct_difference": {
+        "ci_high": 0.012182881993093688,
+        "ci_low": -0.022581739891986558,
+        "estimate": -0.0049706281066425745
+      },
+      "method": "paired contiguous TransactionDT block bootstrap",
+      "recall_at_1pct_fpr_difference": {
+        "ci_high": 0.023572236812695588,
+        "ci_low": -0.01629955571340032,
+        "estimate": 0.004518752824220526
+      },
+      "replicates": 1000
+    },
+    "metrics": {
+      "adaptive_ece": 0.004239179738666938,
+      "average_precision": 0.18093724106990078,
+      "brier": 0.03332925193698107,
+      "ece": 0.0024359573652356827,
+      "prevalence": 0.03747417617773563,
+      "recall_at_fpr_1pct": 0.12562132851333033,
+      "roc_auc": 0.7778402407781919,
+      "rows": 59054
+    },
+    "non_commercial": true,
+    "rank": 2
+  }
+}

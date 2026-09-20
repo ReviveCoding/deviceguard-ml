@@ -1,0 +1,219 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC",
+  "blocked_row_level_analysis": "BLOCKED_MISSING_ROW_LEVEL_EVIDENCE",
+  "git_lfs_configured_for_this_repo": false,
+  "input_details": {
+    "coded_fp_fn_case_tables": {
+      "path": "artifacts/v5_posthoc/{false_positive_cases,false_negative_cases}.parquet",
+      "role": "selected error rows only; cannot reconstruct TP/TN or full predictions",
+      "status": "AVAILABLE_EXISTING_POSTHOC"
+    },
+    "edge": {
+      "expected_sha256": "d9f0466444079872cca5cab156c644023d3f729fc314f55c3615d465f2e8ec79",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/ieee_edge_float32.npy",
+      "role": "IEEE_EDGE features",
+      "status": "MISSING_RUNTIME"
+    },
+    "fit_only_ood_slice_definitions": {
+      "path": null,
+      "role": "requested successor diagnostic",
+      "status": "UNAVAILABLE"
+    },
+    "full": {
+      "expected_sha256": "11d400a08efb3ac7f1af6b626ea917cd04654bf94e90629762b71b4238971d97",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/ieee_full_float32.npy",
+      "role": "IEEE_FULL reference features",
+      "status": "MISSING_RUNTIME"
+    },
+    "global_frozen_thresholds": {
+      "expected_sha256": "fe79285578cd20d9c2a5444efc45abc802f0f96406445f8b92925249ab639c4e",
+      "path": "artifacts/v5/POLICY_QUALIFICATION.json",
+      "role": "all five frozen legitimate-friction budgets",
+      "status": "AVAILABLE_REPO_TRACKED"
+    },
+    "labels": {
+      "expected_sha256": "a9f60eb78d0ac386e5cb2ac4daaaabfaab40e64dac67aeb4ebaeca1bb11a78b5",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/labels.npy",
+      "role": "all temporal roles",
+      "status": "MISSING_RUNTIME"
+    },
+    "locked_calibrated_prediction_catboost_edge": {
+      "expected_sha256": "b4d6f7961bc8214d03be06771e096528276ebf474cab618caaccf079a05980b4",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/catboost_edge.npz",
+      "role": "LOCKED_FUTURE_V5 aligned scores and row index",
+      "status": "MISSING_RUNTIME"
+    },
+    "locked_calibrated_prediction_ft_transformer_edge": {
+      "expected_sha256": "977dc175854ff517229611b6ae8d4d8ff546f5f909a7ec06c36ab1dc75c11c63",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/ft_transformer_edge.npz",
+      "role": "LOCKED_FUTURE_V5 aligned scores and row index",
+      "status": "MISSING_RUNTIME"
+    },
+    "locked_calibrated_prediction_logistic_edge": {
+      "expected_sha256": "05b68ed08a586ab5f4589b387a443f3cb1b6bf9a73cbdebc6c341f554fc2dc06",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/logistic_edge.npz",
+      "role": "LOCKED_FUTURE_V5 aligned scores and row index",
+      "status": "MISSING_RUNTIME"
+    },
+    "locked_calibrated_prediction_tabm_edge": {
+      "expected_sha256": "c9262f6fb9db8736d6d28c359ca959e69ad83154e235f832b566158fefbda316",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_edge.npz",
+      "role": "LOCKED_FUTURE_V5 aligned scores and row index",
+      "status": "MISSING_RUNTIME"
+    },
+    "locked_calibrated_prediction_tabm_mini_edge": {
+      "expected_sha256": "802a9d464d81f5145c7eb7225dedd9cbcb604ce8081b20040bac678cf3cd06f8",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_mini_edge.npz",
+      "role": "LOCKED_FUTURE_V5 aligned scores and row index",
+      "status": "MISSING_RUNTIME"
+    },
+    "locked_calibrated_prediction_tabm_mini_edge_distilled": {
+      "expected_sha256": "a6a4c2dfa087e165845e891f027fe9cc49173e5f34a42fbcd125da327bb25dc8",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_mini_edge_distilled.npz",
+      "role": "LOCKED_FUTURE_V5 aligned scores and row index",
+      "status": "MISSING_RUNTIME"
+    },
+    "locked_calibrated_prediction_tabm_mini_edge_plain": {
+      "expected_sha256": "5d406a5552f3fc0049ffa026e66c196eb9dd7c2fcd3aa10799bfb6304143511e",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabm_mini_edge_plain.npz",
+      "role": "LOCKED_FUTURE_V5 aligned scores and row index",
+      "status": "MISSING_RUNTIME"
+    },
+    "locked_calibrated_prediction_tabpfn3_edge": {
+      "expected_sha256": "fe0aa492e876adde1ba1ec1a3d890e1924fca23df2692883f2748217860fe0af",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/tabpfn3_edge.npz",
+      "role": "LOCKED_FUTURE_V5 aligned scores and row index",
+      "status": "MISSING_RUNTIME"
+    },
+    "locked_calibrated_prediction_xgboost_edge": {
+      "expected_sha256": "a9bc890d1abfe6a08057134e67407cf053107abdcfa33aaedbb3dbbd99c7cac0",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/runs/v5/locked_predictions/xgboost_edge.npz",
+      "role": "LOCKED_FUTURE_V5 aligned scores and row index",
+      "status": "MISSING_RUNTIME"
+    },
+    "policy_bundle_catboost_edge": {
+      "expected_sha256": "46ad3c48ba16e5b48fc053f7d36ccd7a5e2bc669f5b7f46cb5714e203d340e85",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/catboost_edge.joblib",
+      "role": "model-specific frozen calibrator and thresholds",
+      "status": "MISSING_RUNTIME"
+    },
+    "policy_bundle_ft_transformer_edge": {
+      "expected_sha256": "1bbbb736770547bd6859897b3a0860693d7b1aabfedd6e2bda414e0e41d6e1aa",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/ft_transformer_edge.joblib",
+      "role": "model-specific frozen calibrator and thresholds",
+      "status": "MISSING_RUNTIME"
+    },
+    "policy_bundle_logistic_edge": {
+      "expected_sha256": "8ee0a27f6d41f15673c9175bb39f513d3c406d900409194d9fe9bda724b550e8",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/logistic_edge.joblib",
+      "role": "model-specific frozen calibrator and thresholds",
+      "status": "MISSING_RUNTIME"
+    },
+    "policy_bundle_tabm_edge": {
+      "expected_sha256": "f206e20af37802e152b1abce968be47617e852506a5a290f7117eabb2e5ec911",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_edge.joblib",
+      "role": "model-specific frozen calibrator and thresholds",
+      "status": "MISSING_RUNTIME"
+    },
+    "policy_bundle_tabm_mini_edge": {
+      "expected_sha256": "2f87414ce1356da20771fc5c5682e18c66f7853c32cae59a7f1fd3bfa6cec268",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge.joblib",
+      "role": "model-specific frozen calibrator and thresholds",
+      "status": "MISSING_RUNTIME"
+    },
+    "policy_bundle_tabm_mini_edge_distilled": {
+      "expected_sha256": "cb8f520c9aac8f2623ab6aa6a2464b423bc5475dcf73ba5a64d32b7d3d06a311",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge_distilled.joblib",
+      "role": "model-specific frozen calibrator and thresholds",
+      "status": "MISSING_RUNTIME"
+    },
+    "policy_bundle_tabm_mini_edge_plain": {
+      "expected_sha256": "eb70ec36f7f5bd185340c8571539d3dde82673d478cd03024017351fd6be6d45",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabm_mini_edge_plain.joblib",
+      "role": "model-specific frozen calibrator and thresholds",
+      "status": "MISSING_RUNTIME"
+    },
+    "policy_bundle_tabpfn3_edge": {
+      "expected_sha256": "24b8f37bfe8d1632b35fb493309458fc8766e8dc831cd265fb83f62306270eca",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/tabpfn3_edge.joblib",
+      "role": "model-specific frozen calibrator and thresholds",
+      "status": "MISSING_RUNTIME"
+    },
+    "policy_bundle_xgboost_edge": {
+      "expected_sha256": "f500eae25ac4b2736bd26cc5b914672c4b8e8c58828d8a48e8407cc95b5b0d65",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v5/policies/xgboost_edge.joblib",
+      "role": "model-specific frozen calibrator and thresholds",
+      "status": "MISSING_RUNTIME"
+    },
+    "role_indices": {
+      "expected_sha256": "31ed19dc63a5941bf7d70172bddf9aabb97e025cf7796ec11f175b5084fa8e90",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/validated/v5/role_indices.npz",
+      "role": "FIT and LOCKED_FUTURE_V5",
+      "status": "MISSING_RUNTIME"
+    },
+    "tabpfn_checkpoint": {
+      "expected_sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/tabpfn-v5/tabpfn-v3-classifier-v3_default.ckpt",
+      "role": "licensed TabPFN-3 weights",
+      "status": "MISSING_RUNTIME"
+    },
+    "transaction_dt": {
+      "expected_sha256": "618689017f59c72e2464e65b0de68e72bf5678b074a1ea32c8c911a545993aa3",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_dt.npy",
+      "role": "chronology",
+      "status": "MISSING_RUNTIME"
+    },
+    "transaction_id": {
+      "expected_sha256": "49eeb079af6f0448f760efa401c8fd80b97157d53efb2e9c8dce06baedcd944c",
+      "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/data/curated/v5/transaction_id.npy",
+      "role": "transaction linkage",
+      "status": "MISSING_RUNTIME"
+    }
+  },
+  "inputs": {
+    "canonical_aggregate_results": "AVAILABLE_HASH_VERIFIED",
+    "frozen_thresholds_in_policy_json": "AVAILABLE_HASH_VERIFIED",
+    "ieee_edge_source_features_and_fit_reference": "MISSING_RUNTIME",
+    "locked_aligned_prediction_arrays": "MISSING_RUNTIME",
+    "locked_row_index_transaction_id_labels_transaction_dt": "MISSING_RUNTIME",
+    "tabpfn_checkpoint_and_policy_bundles": "MISSING_RUNTIME",
+    "validated_posthoc_aggregate_parquet": "AVAILABLE_EXISTING_POSTHOC",
+    "validated_posthoc_coded_fp_fn_cases": "AVAILABLE_EXISTING_POSTHOC"
+  },
+  "operational_tag": "v5-operational-diagnostics-validated",
+  "runtime_hash_mismatch": [],
+  "runtime_manifest_files": 65,
+  "runtime_missing": 65,
+  "runtime_present": 0,
+  "runtime_root": "/home/bjw-0/.local/share/deviceguard-ml-runtime",
+  "sealed_tag": "v5-edge-controlled-external-validated",
+  "source_sha256": {
+    "FREEZE_MANIFEST_V5_DISTILLATION_TEACHER.json": "e3bfe2be51f308456f699078dd8b07dce8125c03075f643cbcd7302207aad41e",
+    "FREEZE_MANIFEST_V5_EDGE_FINAL.json": "fe42fb94fad93c93fe8c24e41ce829d30a7ec605469f9b358c833e3ccf697a94",
+    "FREEZE_MANIFEST_V5_EDGE_PROTOCOL.json": "f8b40206b06f74f546ee4da85017c7cd10838d9a4d65fe15430a8f68a9d6788d",
+    "RUN_STATE_V5.json": "3d993c0f86ee41b9c42fdac981d827b46530e5408ae1e33873f03c1221b03cca",
+    "artifacts/v5/CANDIDATE_SELECTION_RESULTS.json": "ea0b6802efb39750ba601a00ab23ea2adf539836aa77601e1bf78e3298bc5f6b",
+    "artifacts/v5/CONTROLLED_EDGE_RESULTS.json": "e56c5e24eef596065d43ea313a7401de0df958ed8cbabe14430ca00ffcb3f801",
+    "artifacts/v5/DEVELOPMENT_RESULTS.json": "cc88bba2a70ddb440e397fef8c67dd77686314101678a62698bd1f361e6d48fa",
+    "artifacts/v5/FINAL_EVIDENCE_MANIFEST.json": "e8fe955950582ee5cbbb1f50f74a12bf6a74d4fce591f3d305ddd5a19c38d02a",
+    "artifacts/v5/MODEL_RESOURCES_DEVELOPMENT.json": "9eb2369aebfaf48ed89bdf17b68f176c3a858969df802edeb30bfef996595066",
+    "artifacts/v5/NON_TABPFN_LOCKED_PREDICTIONS.json": "d00943f18481abdb75fbadf28238c41bdbced68ef8392774e3329ff212929aed",
+    "artifacts/v5/POLICY_QUALIFICATION.json": "fe79285578cd20d9c2a5444efc45abc802f0f96406445f8b92925249ab639c4e",
+    "artifacts/v5/POWER_LOSS_RECOVERY_AUDIT.json": "5a7086262333b6c24409b506e9d8bb64ecb3fe6ff08d12af64163b06a8f85cc3",
+    "artifacts/v5/TABPFN3_DEVELOPMENT.json": "f5034a61c0cf2d707fb317a5b87c5672379652672ce1dc1f01777b9f94be5a44",
+    "artifacts/v5/TABPFN3_LOCKED_PREDICTION.json": "f04b1319c8a2a6eddda35c6acd0df1c93c2f308b61620786175dbdc7b20b66da",
+    "artifacts/v5/TABPFN3_QUALIFICATION.json": "6d63f02342e368807f9735ed40395a74fbb8bb2cf28e9c535009813aa3ff3ff5",
+    "artifacts/v5_posthoc/POSTHOC_EVIDENCE_MANIFEST.json": "85b15253ceb7c64e4180e34655415fb3525726cedfea49ae8b3e91781b854873",
+    "artifacts/v5_posthoc/calibration_metrics.parquet": "c4f732680e341f5fecf339c4f0ab9e708ee33b48713482ae014f95f66030a2ea",
+    "artifacts/v5_posthoc/disagreement_metrics.parquet": "51d750727117ff82857f2bec81f0d49577d972aefdeb5372c8199296383bf63b",
+    "artifacts/v5_posthoc/false_negative_cases.parquet": "eaac93afa4ab8a716b5f6976ec8b0fd9d064d79aa91d6cbaa3a616cb76516b7b",
+    "artifacts/v5_posthoc/false_positive_cases.parquet": "071153cb815eee0cc1886773d5badb775968f5523b5abf7fd99a3191e1fb9d16",
+    "artifacts/v5_posthoc/feature_drift.parquet": "f5cbee538da2b3cb4ef1c0681cf78993b792832734aaf1067bff7e10a6bd8efa",
+    "artifacts/v5_posthoc/intersection_slice_metrics.parquet": "e3079eddf47f0d4d35d792ce72f3b106954df74a15b1e3a08ea94f07228a327b",
+    "artifacts/v5_posthoc/operational_frontier.parquet": "020be463c768a9268c2b0b5a3036d5da0b8a5dd5147c2f8bd560ad47a299bac1",
+    "artifacts/v5_posthoc/score_drift.parquet": "2c173413361ecd90c6dad46711fe901cd4d3bfa218747282d81e606876d7ac38",
+    "artifacts/v5_posthoc/slice_metrics.parquet": "18385a7bd3da2777a6bc6e3ae4fdc7a4f592de2910d12e7b1384ebbecf2e4960",
+    "artifacts/v5_posthoc/temporal_slice_metrics.parquet": "13eee92b1a7bb6aa0d4a0177b753710c2d795f7119a6a12192fada031c41586e"
+  },
+  "tracked_npy_npz": []
+}

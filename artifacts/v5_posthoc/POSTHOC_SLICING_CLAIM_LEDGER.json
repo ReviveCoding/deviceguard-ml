@@ -1,0 +1,69 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC",
+  "claims": [
+    {
+      "claim": "CatBoost is the AP point-estimate leader; controlled result inconclusive.",
+      "class": "SEALED_CANONICAL",
+      "id": "S-01",
+      "source": "artifacts/v5/CONTROLLED_EDGE_RESULTS.json"
+    },
+    {
+      "claim": "Plain versus distilled TabM-mini is inconclusive.",
+      "class": "SEALED_CANONICAL",
+      "id": "S-02",
+      "source": "artifacts/v5/CONTROLLED_EDGE_RESULTS.json"
+    },
+    {
+      "claim": "CatBoost eight-window AP has a prior-peak to later-trough drop.",
+      "class": "DESCRIPTIVE_POSTHOC",
+      "id": "S-03",
+      "source": "artifacts/v5_posthoc/AGGREGATE_FAILURE_AUDIT.json"
+    },
+    {
+      "claim": "ProductCD C contributes 509 of 590 false positives.",
+      "class": "DESCRIPTIVE_POSTHOC",
+      "id": "S-04",
+      "source": "artifacts/v5_posthoc/AGGREGATE_FAILURE_AUDIT.json"
+    },
+    {
+      "claim": "ProductCD W contributes 897 of 1913 false negatives.",
+      "class": "DESCRIPTIVE_POSTHOC",
+      "id": "S-05",
+      "source": "artifacts/v5_posthoc/AGGREGATE_FAILURE_AUDIT.json"
+    },
+    {
+      "claim": "POLICY-reference dist1 distribution drift is observed; FIT-reference OOD is unavailable.",
+      "class": "DESCRIPTIVE_POSTHOC",
+      "id": "S-06",
+      "source": "artifacts/v5_posthoc/feature_drift.parquet"
+    },
+    {
+      "claim": "TransactionAmt-weighted capture differs from transaction-count capture.",
+      "class": "DESCRIPTIVE_POSTHOC",
+      "id": "S-07",
+      "source": "artifacts/v5_posthoc/AGGREGATE_FAILURE_AUDIT.json"
+    },
+    {
+      "claim": "CatBoost-only and TabPFN-only frozen-decision cohorts differ.",
+      "class": "EXPLORATORY_POSTHOC",
+      "id": "S-08",
+      "source": "artifacts/v5_posthoc/disagreement_metrics.parquet"
+    },
+    {
+      "claim": "Test any complementary ensemble only under a successor protocol.",
+      "class": "FUTURE_HYPOTHESIS",
+      "id": "S-09",
+      "source": "reports/v5_posthoc/PORTFOLIO_INTERPRETATION.md"
+    }
+  ],
+  "prohibited": [
+    "change sealed V5 decisions or frozen thresholds",
+    "claim model superiority",
+    "claim Apple production impact",
+    "treat TransactionAmt as financial loss",
+    "claim causal FULL-versus-EDGE ablation",
+    "claim demographic fairness without demographics"
+  ],
+  "sealed_decision": "INCONCLUSIVE_EDGE",
+  "sealed_distillation_decision": "INCONCLUSIVE_DISTILLATION"
+}

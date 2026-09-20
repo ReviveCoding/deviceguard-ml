@@ -1,0 +1,45 @@
+{
+  "analysis_class": "POSTHOC_DIAGNOSTIC",
+  "checks": {
+    "final_status_catboost_ap": true,
+    "final_status_freeze_hash": true,
+    "final_status_interval": true,
+    "handoff_freeze_hash": true,
+    "portfolio_disagreement_counts": true,
+    "readme_no_v5_headline_claim": true,
+    "resume_bullets_decisions": true,
+    "technical_catboost_temporal_ap_range": true,
+    "technical_distillation_numbers": true,
+    "technical_distillation_student_aps": true,
+    "technical_environment_versions": true,
+    "technical_feature_count": true,
+    "technical_full_edge_gap": true,
+    "technical_full_reference_ap": true,
+    "technical_resources": true,
+    "technical_role_counts": true,
+    "technical_table_catboost_edge": true,
+    "technical_table_ft_transformer_edge": true,
+    "technical_table_logistic_edge": true,
+    "technical_table_tabm_edge": true,
+    "technical_table_tabm_mini_edge": true,
+    "technical_table_tabpfn3_edge": true,
+    "technical_table_xgboost_edge": true,
+    "technical_tabpfn_vs_xgboost_average_precision_difference": true,
+    "technical_tabpfn_vs_xgboost_capture_at_1pct_difference": true,
+    "technical_uncertainty_spec": true
+  },
+  "ece_estimator_note": "The sealed ECE and existing operational 10-bin equal-width ECE differ; do not substitute one for the other.",
+  "editorial_defects_preserved_in_sealed_files": [
+    {
+      "file": "FINAL_STATUS_V5.md",
+      "issue": "The appended old paragraph still says PENDING_FINAL_QUALITY_GATES and commit/tag pending, contradicting RUN_STATE_V5 PASS_COMPLETE and the immutable tag."
+    }
+  ],
+  "readme_v5_headline_number_claims": [],
+  "source_scope": [
+    "FINAL_STATUS_V5.md",
+    "reports/v5/*.md",
+    "README.md",
+    "reports/v5_posthoc/EXECUTIVE_SUMMARY.md"
+  ]
+}

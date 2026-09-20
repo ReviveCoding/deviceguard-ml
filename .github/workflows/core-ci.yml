@@ -17,10 +17,18 @@ jobs:
       - run: python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.14.0
       - run: python -m pip install --no-deps opacus==1.6.0
       - run: python -m pip install --no-deps --editable .
+      - run: python -m pip install duckdb==1.5.5 matplotlib==3.11.2
       - run: ruff format --check src tests scripts/ci
       - run: ruff check src tests scripts/ci
       - run: mypy src/deviceguard
       - run: python scripts/ci/hosted_gate.py --platform ubuntu --output ci-results/ubuntu-core.json
+      - name: Verify aggregate V5 posthoc evidence
+        env: {MPLCONFIGDIR: "${{ runner.temp }}/mplconfig"}
+        run: |
+          python scripts/v5_posthoc_slicing_audit.py --verify
+          python scripts/v5_posthoc_slicing_reports.py --verify
+          python scripts/v5_posthoc_slicing_figures.py --verify
+          python scripts/v5_posthoc_slicing_finalize.py --verify
       - run: python -m build --no-isolation
       - name: Fresh wheel install and import
         run: |

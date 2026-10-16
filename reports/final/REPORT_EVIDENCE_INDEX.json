@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "cutoff_commit": "c0e81923ee5a86fa6313eb4a60ccd0c00cb847c2",
+  "policy": "Canonical machine-readable artifacts are authoritative for quantitative claims. Narrative reports are supporting summaries and lineage records.",
+  "sections": {
+    "predictive_modeling": [
+      "FINAL_STATUS.md",
+      "FINAL_STATUS_V2.md",
+      "reports/v4/IEEE_CIS_RESULTS.md",
+      "reports/v4/FINAL_PORTFOLIO_DECISION.md",
+      "reports/v5/FINAL_TECHNICAL_REPORT.md",
+      "artifacts/v5/CONTROLLED_EDGE_RESULTS.json"
+    ],
+    "calibration_decisioning": [
+      "artifacts/v7/CANONICAL_RESULTS.json",
+      "reports/v7/CALIBRATION_REPORT.md",
+      "reports/v7_ops/FINAL_OPERATIONAL_DEEPDIVE.md"
+    ],
+    "novelty_failure_recovery": [
+      "reports/v6/EXECUTIVE_SUMMARY.md",
+      "reports/v6/NOVELTY_DETECTION_REPORT.md",
+      "reports/v6/FN_RECOVERY_REPORT.md",
+      "reports/v7_ops/FINAL_OPERATIONAL_DEEPDIVE.md"
+    ],
+    "operational_diagnostics": [
+      "reports/v5_posthoc/EXECUTIVE_SUMMARY.md",
+      "reports/v5_posthoc/FAILURE_ANALYSIS.md",
+      "reports/v5_posthoc/DRIFT_MONITORING_REPORT.md",
+      "reports/v5_posthoc/MIX_SHIFT_DECOMPOSITION.md",
+      "reports/v5_posthoc/ATTRIBUTION_ANALYSIS.md",
+      "reports/v5_posthoc/MONITORING_SPECIFICATION.md",
+      "reports/v7_ops/FINAL_OPERATIONAL_DEEPDIVE.md"
+    ],
+    "deployment_coreml": [
+      "reports/v6/COREML_CONVERSION_REPORT.md",
+      "reports/v6/COMPRESSION_FRONTIER.md",
+      "reports/v7/COREML_XGBOOST_REPORT.md",
+      "reports/v7/DEPLOYMENT_FRONTIER.md",
+      "apple_handoff/v7/COREML_ARTIFACT_MANIFEST.json",
+      "docs/CI.md",
+      "ci/coreml/MODEL_BINDING.json"
+    ],
+    "federated_privacy": [
+      "reports/v6/FEDERATED_LEARNING_REPORT.md",
+      "reports/v6/PRIVACY_UTILITY_REPORT.md",
+      "reports/v7/EXECUTIVE_SUMMARY.md",
+      "reports/v7/PRIVACY_UTILITY_FRONTIER.md",
+      "reports/v7/DP_SECAGG_JOINT_REPORT.md",
+      "reports/v7/FEDERATED_SYSTEMS_REPORT.md",
+      "sealed V7 RDP event ledgers"
+    ],
+    "external_validation": [
+      "reports/v7/EXTERNAL_VALIDATION_REPORT.md",
+      "external_validation/v7 provenance and result artifacts"
+    ],
+    "reproducibility_ci": [
+      "reports/ci/PUBLISH_SAFETY_AUDIT.md",
+      "evidence/ci/PUBLISH_SAFETY_AUDIT.json",
+      "reports/ci/FULL_EVIDENCE_RUN.md",
+      "evidence/ci/FULL_EVIDENCE_RUN.json",
+      "reports/ci/BRANCH_PROTECTION.md",
+      "docs/CI.md",
+      "v7-wallet-ci-validated annotated tag"
+    ],
+    "limitations_claim_boundaries": [
+      "reports/v7/LIMITATIONS.md",
+      "reports/v7_ops/FINAL_OPERATIONAL_DEEPDIVE.md",
+      "evidence/v7/CLAIM_LEDGER_V7.json",
+      "evidence/v7_ops claim-boundary artifacts",
+      "reports/final/REPORT_CLAIM_LEDGER.json"
+    ]
+  },
+  "authoritative_machine_readable": [
+    "artifacts/v5/CONTROLLED_EDGE_RESULTS.json",
+    "artifacts/v7/CANONICAL_RESULTS.json",
+    "evidence/v7/V7_EVIDENCE_MANIFEST.json",
+    "evidence/v7_ops/EVIDENCE_MANIFEST.json",
+    "evidence/ci/FULL_EVIDENCE_RUN.json"
+  ],
+  "historical_narratives_requiring_context": [
+    {
+      "path": "README.md",
+      "reason": "Contains historical portfolio-state language that predates later V4-V7 scientific and CI closure; use for architecture/history, not final status authority."
+    },
+    {
+      "path": "reports/v7/COREML_XGBOOST_REPORT.md",
+      "reason": "Correct at V7 canonical time: numerical Core ML runtime was blocked. Later CI closed macOS Apple-Silicon runtime parity; final report must use the later CI state."
+    },
+    {
+      "path": "reports/v7/FORMAL_DP_REPORT.md",
+      "reason": "Contains an unresolved narrative placeholder `{epsilon_text}`; final report must source epsilon values from canonical V7 evidence/summary and sealed accountant ledgers instead."
+    }
+  ]
+}

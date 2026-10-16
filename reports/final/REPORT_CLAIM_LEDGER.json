@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "cutoff_tag": "v7-wallet-ci-validated",
+  "cutoff_commit": "c0e81923ee5a86fa6313eb4a60ccd0c00cb847c2",
+  "allowed_claim_classes": [
+    "CANONICAL",
+    "DESCRIPTIVE_POSTHOC",
+    "EXPLORATORY_POSTHOC",
+    "OPERATIONAL_WHAT_IF",
+    "EXTERNAL_PUBLIC_METHOD_VALIDATION",
+    "SYSTEMS_RUNTIME",
+    "FORMAL_DP_SYNTHETIC_PARTITION_UNIT",
+    "FUTURE_HYPOTHESIS"
+  ],
+  "prohibited_claims": [
+    "Apple Pay production impact",
+    "Apple Wallet production impact",
+    "Apple proprietary data or internal system behavior",
+    "physical iPhone runtime validation",
+    "Neural Engine placement or benchmark",
+    "physical-device latency, memory, thermal or power claims",
+    "real-dollar loss interpretation for TransactionAmt",
+    "real-user or customer-level differential privacy",
+    "demographic fairness established",
+    "causal interpretation of SHAP/pred_contribs",
+    "post-hoc slicing as confirmatory superiority",
+    "anomaly score as proof of a new fraud class",
+    "untouched prospective holdout for historically exposed IEEE-CIS roles",
+    "SecAgg as a source of epsilon",
+    "public-dataset raw AP magnitude comparisons as cross-dataset superiority"
+  ],
+  "headline_claims": [
+    {
+      "id": "C1_V5_EDGE",
+      "class": "CANONICAL",
+      "claim": "Under the fixed 14-feature V5 EDGE protocol, CatBoost had the highest point AP (0.191319), but its paired AP difference versus TabPFN-3 had a 95% interval crossing zero, so the decision is INCONCLUSIVE_EDGE rather than a superiority claim.",
+      "authoritative_sources": ["reports/v5/FINAL_TECHNICAL_REPORT.md", "artifacts/v5/CONTROLLED_EDGE_RESULTS.json"]
+    },
+    {
+      "id": "C2_DISTILLATION",
+      "class": "CANONICAL",
+      "claim": "Distillation evidence was regime-dependent: a positive simulated V2 supplement did not generalize to a statistically resolved advantage in the controlled V5 public-data comparison, which remained INCONCLUSIVE_DISTILLATION.",
+      "authoritative_sources": ["FINAL_STATUS_V2.md", "reports/v5/FINAL_TECHNICAL_REPORT.md"]
+    },
+    {
+      "id": "C3_CALIBRATION",
+      "class": "CANONICAL",
+      "claim": "V7 isotonic calibration reduced Brier from 0.075590 to 0.033624 and ECE from 0.142876 to 0.002476, while AP changed from 0.166082 to 0.152015; calibration improvement must not be described as discrimination improvement.",
+      "authoritative_sources": ["artifacts/v7/CANONICAL_RESULTS.json", "reports/v7/CALIBRATION_REPORT.md"]
+    },
+    {
+      "id": "C4_REVIEW_CAPACITY",
+      "class": "DESCRIPTIVE_POSTHOC",
+      "claim": "At a matched 1% row-review budget in the V7 operational deep-dive, V5 CatBoost, V6 compact raw, V7 calibrated compact, and V7 portable XGBoost captured 213, 185, 181, and 221 labeled frauds respectively; this is a capacity comparison, not a new canonical winner selection.",
+      "authoritative_sources": ["reports/v7_ops/FINAL_OPERATIONAL_DEEPDIVE.md"]
+    },
+    {
+      "id": "C5_THRESHOLD_STABILITY",
+      "class": "DESCRIPTIVE_POSTHOC",
+      "claim": "Frozen policy thresholds were not operationally stationary across temporal windows; capture and legitimate friction moved materially when the same thresholds were applied unchanged.",
+      "authoritative_sources": ["reports/v7_ops/FINAL_OPERATIONAL_DEEPDIVE.md"]
+    },
+    {
+      "id": "C6_NOVELTY",
+      "class": "OPERATIONAL_WHAT_IF",
+      "claim": "At the frozen V6 novelty-only review budget of 0.005, Isolation Forest recovered 21 labeled frauds from 2,028 supervised false negatives with 274 additional legitimate reviews, supporting novelty as a complementary channel rather than a replacement for supervised scoring.",
+      "authoritative_sources": ["reports/v6/EXECUTIVE_SUMMARY.md", "reports/v6/FN_RECOVERY_REPORT.md"]
+    },
+    {
+      "id": "C7_PORTABLE_XGB",
+      "class": "CANONICAL",
+      "claim": "The separately trained V7 CoreML-compatible XGBoost candidate achieved AP 0.180702, Brier 0.033123, and ECE 0.001462 under its frozen protocol; it is not the immutable V6 XGBoost model.",
+      "authoritative_sources": ["artifacts/v7/CANONICAL_RESULTS.json", "reports/v7/COREML_XGBOOST_REPORT.md"]
+    },
+    {
+      "id": "C8_COREML_RUNTIME",
+      "class": "SYSTEMS_RUNTIME",
+      "claim": "GitHub-hosted macOS Apple Silicon executed the tracked V7 Core ML model with MLModel.predict over 32 deterministic synthetic cases; maximum absolute parity error was 6.654285478191468e-08.",
+      "authoritative_sources": ["docs/CI.md", "evidence/ci/FULL_EVIDENCE_RUN.json", "GitHub Actions run 34660974966"]
+    },
+    {
+      "id": "C9_DP",
+      "class": "FORMAL_DP_SYNTHETIC_PARTITION_UNIT",
+      "claim": "Formal RDP accounting is valid only for the frozen synthetic-partition mechanism and assumptions. At delta 1e-5 the recorded epsilon values are 12.301691, 5.377728, 2.451506, and 1.143151 for noise multipliers 1, 2, 4, and 8 respectively.",
+      "authoritative_sources": ["reports/v7/EXECUTIVE_SUMMARY.md", "sealed RDP event ledgers"]
+    },
+    {
+      "id": "C10_SECAGG",
+      "class": "SYSTEMS_RUNTIME",
+      "claim": "Actual Flower SecAgg+ simulation completed, and secure aggregation did not change the DP epsilon because it does not modify the Gaussian DP event ledger; SecAgg itself supplies no epsilon.",
+      "authoritative_sources": ["reports/v7/DP_SECAGG_JOINT_REPORT.md", "reports/v7/SECAGGPLUS_REPORT.md"]
+    },
+    {
+      "id": "C11_EXTERNAL",
+      "class": "EXTERNAL_PUBLIC_METHOD_VALIDATION",
+      "claim": "On OpenML 42175 v1 with chronological validation, within-dataset AP ordering was Logistic 0.712632, compact neural 0.705404, XGBoost 0.694577; this supports non-universal model ordering, not direct AP comparison with IEEE-CIS.",
+      "authoritative_sources": ["reports/v7/EXTERNAL_VALIDATION_REPORT.md"]
+    },
+    {
+      "id": "C12_CI",
+      "class": "SYSTEMS_RUNTIME",
+      "claim": "Final release engineering passed Ubuntu, Windows, macOS Core ML, and manual ephemeral Full Evidence gates; the full evidence run recorded 115 scientific tests, 10 CI-contract tests, all V5/V6/V7 verifiers, and 48 sealed runtime records unchanged.",
+      "authoritative_sources": ["reports/ci/FULL_EVIDENCE_RUN.md", "evidence/ci/FULL_EVIDENCE_RUN.json", "v7-wallet-ci-validated tag"]
+    }
+  ]
+}

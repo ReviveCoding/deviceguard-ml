@@ -124,7 +124,7 @@ def _retraining_study(development: pd.DataFrame, locked: pd.DataFrame) -> pd.Dat
     week = ((locked["t_event"] - start).dt.days // 7).to_numpy()
     policies = ("scheduled", "drift_triggered", "delayed_performance", "hybrid")
     models = {policy: copy.deepcopy(initial_model) for policy in policies}
-    previous_ap = {policy: 1.0 for policy in policies}
+    previous_ap = dict.fromkeys(policies, 1.0)
     rows: list[dict[str, Any]] = []
     reference_amount = development.loc[base_train, "log_amount"].to_numpy()
     for window in sorted(np.unique(week)):

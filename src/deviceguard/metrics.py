@@ -100,10 +100,11 @@ def time_block_bootstrap_difference(
     """Bootstrap whole days and preserve within-day dependence."""
     rng = np.random.default_rng(seed)
     days = np.unique(frame_days)
+    day_positions = [np.flatnonzero(frame_days == day) for day in days]
     differences: list[float] = []
     for _ in range(replicates):
         sampled = rng.choice(days, size=len(days), replace=True)
-        indices = np.concatenate([np.flatnonzero(frame_days == day) for day in sampled])
+        indices = np.concatenate([day_positions[index] for index in np.searchsorted(days, sampled)])
         if len(np.unique(y[indices])) < 2:
             continue
         candidate_metrics = classification_metrics(y[indices], candidate[indices]).to_dict()

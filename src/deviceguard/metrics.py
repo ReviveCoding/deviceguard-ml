@@ -104,7 +104,8 @@ def time_block_bootstrap_difference(
     differences: list[float] = []
     for _ in range(replicates):
         sampled = rng.choice(days, size=len(days), replace=True)
-        indices = np.concatenate([day_positions[index] for index in np.searchsorted(days, sampled)])
+        sampled_day_positions = np.asarray(np.searchsorted(days, sampled))
+        indices = np.concatenate([day_positions[index] for index in sampled_day_positions])
         if len(np.unique(y[indices])) < 2:
             continue
         candidate_metrics = classification_metrics(y[indices], candidate[indices]).to_dict()

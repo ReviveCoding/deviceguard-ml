@@ -1,0 +1,170 @@
+{
+  "windows": {
+    "older_cal": {
+      "shared": [
+        392,
+        0,
+        0,
+        0
+      ],
+      "expert": [
+        386,
+        282,
+        65,
+        71
+      ],
+      "forest": [
+        171,
+        956,
+        126,
+        347
+      ],
+      "shared_percentile": [
+        392,
+        1,
+        1,
+        1
+      ],
+      "shared_expert_cdf50": [
+        390,
+        138,
+        27,
+        29
+      ],
+      "shared_forest_cdf50": [
+        244,
+        769,
+        132,
+        280
+      ]
+    },
+    "older_policy": {
+      "shared": [
+        530,
+        0,
+        0,
+        0
+      ],
+      "expert": [
+        509,
+        311,
+        51,
+        72
+      ],
+      "forest": [
+        149,
+        1291,
+        66,
+        447
+      ],
+      "shared_percentile": [
+        530,
+        0,
+        0,
+        0
+      ],
+      "shared_expert_cdf50": [
+        527,
+        160,
+        29,
+        32
+      ],
+      "shared_forest_cdf50": [
+        274,
+        928,
+        73,
+        329
+      ]
+    },
+    "dev": {
+      "shared": [
+        441,
+        0,
+        0,
+        0
+      ],
+      "expert": [
+        433,
+        283,
+        45,
+        53
+      ],
+      "forest": [
+        155,
+        1234,
+        79,
+        365
+      ],
+      "shared_percentile": [
+        441,
+        0,
+        0,
+        0
+      ],
+      "shared_expert_cdf50": [
+        439,
+        152,
+        26,
+        28
+      ],
+      "shared_forest_cdf50": [
+        292,
+        859,
+        91,
+        240
+      ]
+    },
+    "final": {
+      "shared": [
+        521,
+        0,
+        0,
+        0
+      ],
+      "expert": [
+        513,
+        317,
+        83,
+        91
+      ],
+      "forest": [
+        266,
+        1287,
+        156,
+        411
+      ],
+      "shared_percentile": [
+        521,
+        0,
+        0,
+        0
+      ],
+      "shared_expert_cdf50": [
+        514,
+        169,
+        45,
+        52
+      ],
+      "shared_forest_cdf50": [
+        386,
+        914,
+        150,
+        285
+      ]
+    }
+  },
+  "paired_tp_per1000": {
+    "forest": [
+      -6.08,
+      -4.622
+    ],
+    "shared_expert_cdf50": [
+      -0.325,
+      0.182
+    ],
+    "shared_forest_cdf50": [
+      -3.805,
+      -2.604
+    ]
+  }
+}

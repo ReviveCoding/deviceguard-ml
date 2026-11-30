@@ -1,13 +1,8 @@
-# DeviceGuard-ML Master Execution Specification v2.1
+# DeviceGuard-ML research protocol v2.1
 
-This file persists the governing execution specification supplied on
-2026-09-07. The full project title is **Privacy-Preserving On-Device
-Transaction Fraud Intelligence under Temporal Drift, Adaptive Fraud, Delayed
-Labels, and Resource Constraints**. It is an independent public-data and
-synthetic-data study for a portfolio aligned with Apple Wallet Intelligence ML
-role 200672668-2459. It does not imply Apple employment, proprietary data,
-internal architecture, deployed impact, production SLOs, or unmeasured device
-performance.
+September 7, 2026
+
+This study evaluates transaction fraud detection under temporal drift, delayed labels and edge resource constraints using public benchmarks and simulated data.
 
 ## Research decision
 
@@ -126,10 +121,4 @@ executes once. E30-EXTERNAL has a separately frozen protocol if authorized.
 Release gates G0-G15 remain independent and unweighted. Unavailable hardware
 or credentials remain blocked, never PASS.
 
-Closure requires canonical evidence validation, no silent P0 skips, software
-qualification, complete reports and technical report, a scientifically
-supported final decision, exact reproduction/resume/handoff commands, ATS-safe
-measured resume bullets, and explicit prohibited claims. The detailed required
-reports, figures, report chapter structure, failure taxonomy F01-F18,
-experiment budgets, E00 measurements, and E00-E30/E30-CORE/E30-EXTERNAL matrix
-are mandatory acceptance criteria from the supplied v2.1 prompt.
+Closure records the decision, unresolved gates and reproduction commands alongside the verified evidence. The experiment sequence, budgets and stage outcomes are documented in [the study plan](../PLAN.md).

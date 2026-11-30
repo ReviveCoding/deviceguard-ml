@@ -35,10 +35,6 @@ V2_FREEZES = {
         "44691e428e90ae105b16f1e4f9dce6465f9c396c995c89c10fa09a6afa14f78e"
     ),
 }
-INVALID_GIT_IDENTITIES = {
-    ("Codex", "codex@localhost"),
-    ("", ""),
-}
 
 
 def _git(repo: Path, *args: str) -> str:
@@ -186,8 +182,8 @@ def audit_authorization(repo: Path, runtime_root: Path) -> AuthorizationState:
     git_name = _git_optional(repo, "config", "--get", "user.name")
     git_email = _git_optional(repo, "config", "--get", "user.email")
     remote_lines = _git_optional(repo, "remote", "-v").splitlines()
-    identity_valid = (git_name, git_email) not in INVALID_GIT_IDENTITIES and bool(
-        git_name and git_email
+    identity_valid = bool(git_name and git_email and "@" in git_email) and (
+        git_email.rsplit("@", 1)[1].casefold() != "localhost"
     )
     git_state = {
         "identity_status": "PASS" if identity_valid else "BLOCKED_USER_ACTION",
@@ -195,7 +191,7 @@ def audit_authorization(repo: Path, runtime_root: Path) -> AuthorizationState:
         "configured_email": git_email,
         "identity_reason": None
         if identity_valid
-        else "only placeholder Codex <codex@localhost> identity is configured",
+        else "a named Git identity with a non-local email address is required",
         "origin_present": any(line.startswith("origin\t") for line in remote_lines),
         "remote_count": len({_line.split()[0] for _line in remote_lines if _line.split()}),
         "github_push": "ELIGIBLE_FOR_AUTH_CHECK"

@@ -1,0 +1,31 @@
+{
+  "name": "G6 DeviceGuard E5",
+  "source": "IEEE-CIS ordered, labelled training stream and the archived independent Fraud E-commerce dataset",
+  "evaluation_order": ["reference parity and common-history replay", "matched training size and time", "one relational feature", "additional historical and external windows"],
+  "primary_loss": "FP + 5 FN; a decision loss in assumed units",
+  "online_review_cap": "rounded 3.4% of trailing seven complete days mean volume; all policy arms follow E4",
+  "adaptive": {
+    "lags_days": [7, 30], "history_days": 28, "minimum_shared_days": 7,
+    "Q": "Use C by default. Under 1.7% above probability 1/6 over the preceding seven complete days, use D if a 90% one-sided Wilson lower bound on prior mature top 3.4% precision exceeds 1/6. D uses the same intraday pacing without the probability floor.",
+    "simple": "Choose A, B or C by minimum mature realized decision loss over the same trailing dates; ties A then B then C. Also compare simple A,B,C,D with equal action menu. Early fallback A.",
+    "primary": "Q and both simple rules consume the same source of complete shadow-action days. Both use A if under seven mature days. Show unavailable, 7-27 days and 28-day support. Reconstruct legacy unequal-warmup comparisons as a diagnostic.",
+    "uncertainty": "Within-model paired circular blocks of 3 calendar days, 4000 replicates, aggregate over rows. Also 1 and 7 days. Frozen adjacent slices share their model and day."
+  },
+  "size_time": {
+    "evaluation_tenths": [3, 4, 5], "training_pool_rows": 88581, "samples": [40000, 80000], "seeds": [307, 617, 911],
+    "sampling": "Within the same dated pool, stratify by calendar day, with the 40k draws nested in the 80k draws. No labels enter sampling. Same preprocessing fitted on the common pool, chronological Platt calibration segment, booster parameters and evaluation timestamps in each pair.",
+    "frozen": "For each seed and size, keep the earliest model, encoder and calibrator fixed and score all three windows.",
+    "controls": "For earliest frozen 80k seed 307, subtract log(2) in log odds with labels unchanged; separately permute labels within evaluation days with scores fixed (diagnostic only).",
+    "metrics": ["AUC", "average precision", "Brier", "tail fraction p>1/6", "top-3.4% precision and TP", "chronological A and C reviews/TP/loss"]
+  },
+  "feature": {
+    "only_new_feature": "log(1 + distinct complete (card1,card2) pairs observed at addr1 during [t-7d,t)); unknown address = -1, unknown historical card ignored. All events at t are read before any insertion; events from shared observed stream, no labels.",
+    "population": "Transactions passed by stored adjusted device E3 base; train and calibrate a passed-only booster with 14 and the same booster with 15 features and identical timestamps. Compare saved E3 incumbent. Original policy, development, final windows.",
+    "matched_queue": "Within each slice take 1% of all arrivals rounded down as in E3; allocate across calendar days by differences of cumulative floors. Both arms use exactly the same integer K on each day, among passed transactions. Ties broken by increasing transaction ID. Also reproduce original pooled 590-seat ranking.",
+    "overlap": "Count newly reviewed and displaced fraud, including those also passed by frozen V7 and separately missed by all E4 A/B/C; report paired day-block intervals.",
+    "online": "Among passed transactions, select using a trailing three-day score cutoff and a hard cap of 1% of trailing seven-day mean total arrivals. Complementary shadow review queue, not additive under the existing 3.4% cap.",
+    "routing_gate": "Only if both pooled and final exact-daily-K net recovered fraud are positive, replay the new feature using the archived request budget and both deadline regimes. No deployment claim."
+  },
+  "additional_period": "IEEE 20%-30%, earlier historical backtest excluded from E4's seven evaluated windows, previously available for model development. Fit first 5%, calibrate next 5%, warm up next 10%. Separate independent-mechanism check on previously used external E-commerce final 20% with source-specific model.",
+  "prospective_limits": "Official subsequent IEEE transactions have no fraud labels. User confirmed no later labels/operational records. Hypothetical delay, decision loss and simulated deadlines do not establish actual case completion or money recovered."
+}

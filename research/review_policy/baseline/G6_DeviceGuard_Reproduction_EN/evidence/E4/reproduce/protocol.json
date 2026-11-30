@@ -1,0 +1,22 @@
+{
+  "study": "G6 E4 frozen review and routing evaluation",
+  "version": 1,
+  "primary": [
+    "A: previous 3 complete days target score cutoff, hard daily cap",
+    "B: A with calibrated probability floor 1/6",
+    "C: hourly cutoff from prior 3 days remaining-hour score opportunities, same hard cap and floor 1/6"
+  ],
+  "capacity": "round half up(0.034 * previous 7 complete days' mean transaction volume). No actions until seven prior days available. All arms consume identical chronological arrival stream. Primary loss = FP+5FN. Report FP+{2,5,10,20}FN and review workload sensitivities.",
+  "comparisons": [
+    "B-A primary",
+    "C-B incremental",
+    "C-A descriptive"
+  ],
+  "statistics": "Daily paired circular block bootstrap 2000 draws, seed 2606; 3 days primary, 1 and 7 sensitivity. Report nominal exploratory intervals, counts, review cap violations, displaced/added fraud, probability calibration and amount as recorded.",
+  "native": "Original model held fixed. Evaluate predevelopment chronological intervals CALIBRATION and POLICY as historical checks, mark model and routing reuse; exclude partial-day/label-fit overlap for first new eligible range. Reproduce development and original FINAL exactly. Additional three expanding chronological backtests at 30-40%,40-50%,50-60% use only past fit, calibration, and warmup and inspect preprocessing for leakage.",
+  "transfer": "Fraud E-commerce dataset from Amazon FDB/Kaggle. Sort by purchase_time and stable source row index. First 60% train source-specific current-transaction HGB, next 10% sigmoid calibration, next 10% unlabelled warmup, final 20% chronological test, move split boundaries to start of calendar day. Features available at purchase only, source-specific score; same three frozen policies. No threshold refit on test. This tests transfer of policies, not original IEEE weights.",
+  "marginal": "On each comparison record probability and observed fraud for newly reviewed and displaced, exhausted vs not, rates around 1/6, Wilson intervals. Delayed-feedback score correction fitted on previously completed validation/current data only when scenario explicitly labelled, intervals separate.",
+  "history": "Original adjusted-edge allowed transactions top 590 on each original-size window; compare current14 vs full history24 and 25% within-known rank mix within narrow 10% band and wide 50% band, fix baseline quotas and missing identities.",
+  "routing": "Train incremental value on earlier CALIBRATION labels using only local risk bins with shrinkage 100 toward 0; block-of-five protocol fixes identical call slots by count, original selector vs local-value selector; local current14 anchor, current14 and history24 server variants, acceptance gate, fallback on missing response. Strict same realized review count per day; operational no-forced zero-gain calls additionally. Use original measured timing p50 and stress p95. Native subsequent POLICY, DEV, FINAL; external has no matching server.",
+  "evidence_scope": "Same-population later ground truth requested; inspect authorized native sources and official files. Historical temporal replication and external transfer are distinct evidence types. No operating changes."
+}

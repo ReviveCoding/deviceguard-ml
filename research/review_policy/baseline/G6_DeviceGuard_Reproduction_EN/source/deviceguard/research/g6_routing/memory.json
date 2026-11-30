@@ -1,0 +1,8 @@
+{
+  "before_kib": 39428,
+  "after_load_and_inference_kib": 41752,
+  "increment_kib": 2324,
+  "arrays_bytes": 1656920,
+  "export_layout_bytes": 1658154,
+  "scope": "fresh WSL CPU process, NumPy already imported, single serving layout"
+}

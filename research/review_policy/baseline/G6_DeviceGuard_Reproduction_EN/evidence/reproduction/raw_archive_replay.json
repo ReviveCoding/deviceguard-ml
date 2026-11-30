@@ -1,0 +1,115 @@
+{
+  "aggregate_files_byte_identical": {
+    "E4/calibration_sensitivity.json": true,
+    "E4/diagnostics.json": true,
+    "E4/external.json": true,
+    "E4/native.json": true,
+    "E4/routing.json": true,
+    "E5/boundary_caps.json": true,
+    "E5/followup.json": true,
+    "E5/official.json": true,
+    "E5/policy_daily.json": true,
+    "E5/provenance.json": true,
+    "E5/relations.json": true,
+    "E5/size_time.json": true
+  },
+  "bundled_source_tree_sha256": "56136aa8ca421f4df41a26b5241d63e9b49d35f8c1d832bf49f880b09b8e5e31",
+  "clock_inputs": "Original server and selector timings for controlled replay. E3 resident local inference re-timed.",
+  "compiler": "cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "date": "2026-11-26",
+  "e4_e5_reproduction_tree_sha256": "dde2af85f272aa9992114727c51b848cf684d98aea53a016c422ee99930397d1",
+  "ecommerce_zip_sha256": "eb00e6c41cd830dbeff3acd77056aa1beb0861fc3f47109c49ccc5704ff749e2",
+  "experiment": "G6 DeviceGuard",
+  "historical_model_exports_supplied": true,
+  "ieee_zip_sha256": "4cc646da09d0a9b265983ffed775b1f9ee15af5266586df610e04d6adae0b829",
+  "implementation_sha256": {
+    "clock_replay.py": "e4b19831df42a28721a6f48f96a04fc71102f5d3883bf0d1f11608c6711ffbf6",
+    "rebuild_tables.py": "4bba4f61aab5496c7903f06e4ecee1f6ac3d1c63ad8e808ef23d1d6a91f8f6d8",
+    "reproduce.py": "176907f7cb94c280f8438c3dc1e6f524f566d6f20f4d2f3594c786caa8e69dd9"
+  },
+  "independent_environment_test": {
+    "legacy_distributions": 3,
+    "main_distributions": 23,
+    "setup": "Two newly created Python 3.11.16 venvs. Packages installed offline from the wheel cache. The default --legacy-python route and a workspace name with spaces were exercised.",
+    "stages": {
+      "e1": {
+        "elapsed_seconds": 47.55,
+        "environment_original_and_run": {
+          "compiler": [
+            "cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+            "cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+          ],
+          "python": [
+            "3.11.16",
+            "3.11.16"
+          ]
+        },
+        "final_ledger_sha256": "70764d87f9dfe092b2660cc57432a38491b218f329afa907fa38ec5b3b776af5",
+        "policies": 10
+      },
+      "e2": {
+        "compared_ledger_arrays": 83,
+        "elapsed_seconds": 84.85,
+        "historical_v5_sha_matched": false,
+        "rebuilt_matrix_sha256": "111196fe7ec7ce573b85f74e319a5190bb64d7672ad2bbd296130b7c8e3269a4"
+      }
+    },
+    "through": "E2"
+  },
+  "input_archives_only": true,
+  "model_environment": "pinned main environment and isolated NumPy 2.2.6 for the V5 encoder",
+  "python": "3.11.16",
+  "regenerated_table_counts": {
+    "E4": 9,
+    "E5": 11,
+    "E5_matched_date_comparisons": 4
+  },
+  "stages": {
+    "e1": {
+      "elapsed_seconds": 26.92,
+      "environment_original_and_run": {
+        "compiler": [
+          "cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+          "cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+        ],
+        "python": [
+          "3.11.16",
+          "3.11.16"
+        ]
+      },
+      "final_ledger_sha256": "70764d87f9dfe092b2660cc57432a38491b218f329afa907fa38ec5b3b776af5",
+      "policies": 10
+    },
+    "e2": {
+      "compared_ledger_arrays": 83,
+      "elapsed_seconds": 53.75,
+      "historical_v5_sha_matched": false,
+      "rebuilt_matrix_sha256": "111196fe7ec7ce573b85f74e319a5190bb64d7672ad2bbd296130b7c8e3269a4"
+    },
+    "e3": {
+      "elapsed_seconds": 124.64,
+      "history_sha256": "8a9f23b18f6d964365b41dfd44517d07992c322dcdf652604ca238b1e0f785b8",
+      "local_cpu_times": "measured again on this host",
+      "policy_rows": 48,
+      "scores_sha256": "886d6e9f22018a4107eebda820c4a13026d4521cacceb7eaf1558cdb2e858e39"
+    },
+    "e4": {
+      "aggregate_files_compared": [
+        "calibration_sensitivity.json",
+        "diagnostics.json",
+        "external.json",
+        "native.json",
+        "routing.json"
+      ],
+      "elapsed_seconds": 93.06
+    },
+    "e5": {
+      "e4_reference_verified": true,
+      "elapsed_seconds": 264.77,
+      "new_aggregate_files": 7,
+      "tables_compared": 11
+    }
+  },
+  "system": "Linux x86-64, WSL2, glibc 2.35",
+  "work_bytes_du_s_b": 2634913185
+}

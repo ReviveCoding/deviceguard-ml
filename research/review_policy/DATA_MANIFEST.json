@@ -1,0 +1,115 @@
+{
+  "project_id": "G6",
+  "project_name": "DeviceGuard-Review",
+  "datasets": [
+    {
+      "id": "ieee-cis",
+      "expected_path": "data/raw/ieee-fraud-detection.zip",
+      "expected_sha256": "4cc646da09d0a9b265983ffed775b1f9ee15af5266586df610e04d6adae0b829",
+      "hash_scope": "historical expected digest; not rehashed",
+      "references": [
+        "scripts/control.py",
+        "baseline/G6_DeviceGuard_Reproduction_EN/source/deviceguard/artifacts/v4/IEEE_CIS_SOURCE_MANIFEST.json"
+      ],
+      "availability": "unknown; not inspected in this pass",
+      "access": "unknown",
+      "license": "unknown",
+      "redistribution": "unknown",
+      "independently_verified_sha256": null
+    },
+    {
+      "id": "ecommerce",
+      "expected_path": "data/raw/fraud-ecommerce.zip",
+      "expected_sha256": "eb00e6c41cd830dbeff3acd77056aa1beb0861fc3f47109c49ccc5704ff749e2",
+      "hash_scope": "historical expected digest; not rehashed",
+      "references": [
+        "scripts/control.py",
+        "baseline/G6_DeviceGuard_Reproduction_EN/SHA256SUMS"
+      ],
+      "availability": "unknown; not inspected in this pass",
+      "access": "unknown",
+      "license": "unknown",
+      "redistribution": "unknown",
+      "independently_verified_sha256": null
+    }
+  ],
+  "models": [
+    {
+      "id": "e3-frozen-runtime",
+      "expected_paths": [
+        "${G6_RUN_ROOT}/data/e3_history/single_current14_e3.npz",
+        "${G6_RUN_ROOT}/data/e3_history/e3_histogram.so",
+        "${G6_RUN_ROOT}/data/e3_history/scores.npz",
+        "${G6_RUN_ROOT}/data/e3_history/history.npy"
+      ],
+      "references": [
+        "baseline/G6_DeviceGuard_Reproduction_EN/source/deviceguard/research/g6_routing/e3_history/evidence.json",
+        "baseline/G6_DeviceGuard_Reproduction_EN/evidence/E4/reproduce/evaluate_policies.py"
+      ],
+      "hash_scope": "expected artifact hashes in referenced evidence and runtime baseline receipt",
+      "availability": "unknown; not inspected in this pass",
+      "access": "unknown",
+      "license": "unknown",
+      "redistribution": "unknown",
+      "independently_verified_sha256": null
+    }
+  ],
+  "sealed_evaluation": [],
+  "restricted_assets": [
+    {
+      "id": "english-release",
+      "expected_path": "baseline/G6_DeviceGuard_Reproduction_EN.zip",
+      "expected_sha256": "4c1377dea57c9dd6d56734a2bcff3a27304f85953ec9b9bb4206c5bd65ca98ba",
+      "references": [
+        "analysis/g6_paths.py",
+        "baseline/G6_DeviceGuard_Reproduction_EN/SHA256SUMS"
+      ],
+      "hash_scope": "historical expected digest; not rehashed",
+      "availability": "unknown; not inspected in this pass",
+      "access": "unknown",
+      "license": "unknown",
+      "redistribution": "unknown",
+      "independently_verified_sha256": null
+    }
+  ],
+  "status": "REQUIREMENTS_INVENTORIED_ASSETS_UNVERIFIED",
+  "runtime_requirements": [
+    {
+      "id": "execution-cache",
+      "expected_path": "~/g6/reference/G6_DeviceGuard_Reproduction_EN",
+      "references": [
+        "analysis/g6_paths.py",
+        "baseline/G6_DeviceGuard_Reproduction_EN/SHA256SUMS"
+      ],
+      "availability": "unknown; not inspected"
+    },
+    {
+      "id": "baseline-receipt",
+      "expected_path": "${G6_RUN_ROOT}/g6-reproduction.json",
+      "references": [
+        "scripts/control.py",
+        "baseline/G6_DeviceGuard_Reproduction_EN/reproduce.py"
+      ],
+      "availability": "unknown; not inspected"
+    },
+    {
+      "id": "python-environments",
+      "expected_paths": [
+        "~/g6/envs/main/bin/python",
+        "~/g6/envs/v5/bin/python"
+      ],
+      "references": [
+        "baseline/G6_DeviceGuard_Reproduction_EN/environment/requirements.txt",
+        "baseline/G6_DeviceGuard_Reproduction_EN/environment/legacy-requirements.txt",
+        "scripts/start.sh"
+      ],
+      "availability": "main interpreter used for lightweight checks; legacy environment not validated"
+    }
+  ],
+  "evaluation_limitations": [
+    "Historical final periods were examined by earlier work; E6 is historical evidence, not fresh confirmation.",
+    "Later official IEEE transactions have no linked fraud outcomes; no follow-up investigation or recovery records are available.",
+    "The empty sealed_evaluation list does not establish a fresh sealed cohort."
+  ],
+  "availability_scope": "Availability of private assets in a fresh checkout. Historical input identities are documented in the evidence record."
+}

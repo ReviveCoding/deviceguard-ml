@@ -1,0 +1,7 @@
+/data/raw/
+/results/
+/archive/
+/baseline/*.zip
+*.npz
+*.joblib
+*.log

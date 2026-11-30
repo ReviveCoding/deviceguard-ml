@@ -1,0 +1,524 @@
+{
+  "aggregate_and_negative_controls": {
+    "E3_rowwise_ranking_recount": {
+      "adjusted_logistic": [
+        1999,
+        467
+      ],
+      "expert_current14_allowed_590": [
+        590,
+        187
+      ],
+      "expert_history24_allowed_590": [
+        590,
+        167
+      ],
+      "expert_matched_1999": [
+        1999,
+        576
+      ],
+      "expert_matched_3018": [
+        3018,
+        762
+      ],
+      "final_rows": 59054,
+      "fraud": 2213,
+      "original_logistic": [
+        3018,
+        593
+      ],
+      "shared_current14_allowed_590": [
+        590,
+        175
+      ],
+      "shared_matched_1999": [
+        1999,
+        587
+      ],
+      "shared_matched_3018": [
+        3018,
+        776
+      ],
+      "shared_vs_adjusted_1999_added": [
+        960,
+        236
+      ],
+      "shared_vs_adjusted_1999_displaced": [
+        960,
+        116
+      ]
+    },
+    "E4_tables_matching_bytes_when_rebuilt_from_reference": {
+      "calibration.csv": true,
+      "cost_and_labor.csv": true,
+      "daily_results.csv": true,
+      "delayed_adjustment.csv": true,
+      "future_workload.csv": true,
+      "history.csv": true,
+      "paired_intervals.csv": true,
+      "policy_results.csv": true,
+      "routing.csv": true
+    },
+    "changed_published_contrast_rejected": true,
+    "duplicate_followup_day_rejected": true,
+    "duplicate_primary_day_rejected": true,
+    "manual_E1_policies_checked": 10,
+    "manual_E4_full_window_policy_results_checked": 24,
+    "manual_E5_full_policy_pairs_checked": 6,
+    "mismatched_cohort_rejected": true,
+    "nine_E4_reference_tables_match_as_csv_cells": true,
+    "optimized_python_rejected": true
+  },
+  "changed_implementation_sha256": {
+    "audit_claims.py": "792419186407261a40275c2f131ccf5ecae3062e120c9506d531cd89442187c0",
+    "rebuild_tables.py": "b6dcab52b22f6f4ab143be393d4dd2c5e106e635b506e90f851884b4fb471b63",
+    "reproduce.py": "f9cf19d4e285acd740c0463694be63a0841c3a3399c0157135abb17372b9c9a6"
+  },
+  "date": "2026-11-26",
+  "edition": "G6 DeviceGuard audited Korean reproduction package",
+  "independent_numeric_checks": {
+    "E1": {
+      "accounting_verified_policies": 10,
+      "fraud": 2213,
+      "rows": 59054
+    },
+    "E2": {
+      "matching_feature_values": 8267560,
+      "optional_minus_forced_calls_fp_fn_loss": [
+        -6970,
+        -9,
+        2,
+        1
+      ]
+    },
+    "E3": {
+      "matched_queue_1999_expert_shared_tp": [
+        576,
+        587
+      ],
+      "matched_queue_3018_expert_shared_tp": [
+        762,
+        776
+      ],
+      "raw_final_ranks": {
+        "adjusted_logistic": [
+          1999,
+          467
+        ],
+        "expert_current14_allowed_590": [
+          590,
+          187
+        ],
+        "expert_history24_allowed_590": [
+          590,
+          167
+        ],
+        "expert_matched_1999": [
+          1999,
+          576
+        ],
+        "expert_matched_3018": [
+          3018,
+          762
+        ],
+        "final_rows": 59054,
+        "fraud": 2213,
+        "original_logistic": [
+          3018,
+          593
+        ],
+        "shared_current14_allowed_590": [
+          590,
+          175
+        ],
+        "shared_matched_1999": [
+          1999,
+          587
+        ],
+        "shared_matched_3018": [
+          3018,
+          776
+        ],
+        "shared_vs_adjusted_1999_added": [
+          960,
+          236
+        ],
+        "shared_vs_adjusted_1999_displaced": [
+          960,
+          116
+        ]
+      }
+    },
+    "E4": {
+      "labelled_window_policy_pairs": 24,
+      "official_followup_label_available": false,
+      "official_followup_scored": 485866
+    },
+    "E5": {
+      "distinct_IEEE_rows_original_plus_refit2_plus_continuous": [
+        390753,
+        449807,
+        472432
+      ],
+      "maturity_cohorts": {
+        "30_all_mature": {
+          "Q": [
+            6299,
+            1777,
+            34142
+          ],
+          "fraud": 7701,
+          "n": 214413,
+          "simple": [
+            6305,
+            1773,
+            34172
+          ]
+        },
+        "30_before_all_mature": {
+          "Q": [
+            5300,
+            1566,
+            31229
+          ],
+          "fraud": 7065,
+          "n": 176340,
+          "simple": [
+            5300,
+            1566,
+            31229
+          ]
+        },
+        "7_all_mature": {
+          "Q": [
+            11562,
+            3391,
+            65046
+          ],
+          "fraud": 14766,
+          "n": 390753,
+          "simple": [
+            11452,
+            3342,
+            65230
+          ]
+        },
+        "7_before_all_mature": {
+          "Q": [
+            0,
+            0,
+            0
+          ],
+          "fraud": 0,
+          "n": 0,
+          "simple": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "policy_contrasts": {
+        "all_fixed_30": {
+          "Q": [
+            13177,
+            3183,
+            72264
+          ],
+          "loss_difference": 294,
+          "simple": [
+            12733,
+            3158,
+            71970
+          ]
+        },
+        "all_fixed_7": {
+          "Q": [
+            13364,
+            3238,
+            72121
+          ],
+          "loss_difference": 151,
+          "simple": [
+            12733,
+            3158,
+            71970
+          ]
+        },
+        "matched_fixed_30": {
+          "Q": [
+            12376,
+            2999,
+            68212
+          ],
+          "loss_difference": 288,
+          "simple": [
+            12064,
+            2995,
+            67924
+          ]
+        },
+        "matched_fixed_7": {
+          "Q": [
+            12563,
+            3054,
+            68069
+          ],
+          "loss_difference": 145,
+          "simple": [
+            12064,
+            2995,
+            67924
+          ]
+        },
+        "original_30": {
+          "Q": [
+            11599,
+            3343,
+            65371
+          ],
+          "loss_difference": -30,
+          "simple": [
+            11605,
+            3339,
+            65401
+          ]
+        },
+        "original_7": {
+          "Q": [
+            11562,
+            3391,
+            65046
+          ],
+          "loss_difference": -184,
+          "simple": [
+            11452,
+            3342,
+            65230
+          ]
+        }
+      },
+      "policy_delay_maturity_check": {
+        "dev": {
+          "calibration_stop_exclusive": 354324,
+          "evaluation_day_range": [
+            141,
+            161
+          ],
+          "last_calibration_day": 101,
+          "rows": 59054,
+          "rows_before_all_calibration_labels_mature": {
+            "30": 0,
+            "7": 0
+          }
+        },
+        "final": {
+          "calibration_stop_exclusive": 354324,
+          "evaluation_day_range": [
+            161,
+            182
+          ],
+          "last_calibration_day": 101,
+          "rows": 59054,
+          "rows_before_all_calibration_labels_mature": {
+            "30": 0,
+            "7": 0
+          }
+        },
+        "older_cal": {
+          "calibration_stop_exclusive": 354324,
+          "evaluation_day_range": [
+            109,
+            120
+          ],
+          "last_calibration_day": 101,
+          "rows": 36429,
+          "rows_before_all_calibration_labels_mature": {
+            "30": 36429,
+            "7": 0
+          }
+        },
+        "older_policy": {
+          "calibration_stop_exclusive": 354324,
+          "evaluation_day_range": [
+            120,
+            141
+          ],
+          "last_calibration_day": 101,
+          "rows": 59054,
+          "rows_before_all_calibration_labels_mature": {
+            "30": 34617,
+            "7": 0
+          }
+        },
+        "refit3": {
+          "calibration_stop_exclusive": 118108,
+          "evaluation_day_range": [
+            44,
+            64
+          ],
+          "last_calibration_day": 26,
+          "rows": 59054,
+          "rows_before_all_calibration_labels_mature": {
+            "30": 35287,
+            "7": 0
+          }
+        },
+        "refit4": {
+          "calibration_stop_exclusive": 177162,
+          "evaluation_day_range": [
+            64,
+            84
+          ],
+          "last_calibration_day": 44,
+          "rows": 59054,
+          "rows_before_all_calibration_labels_mature": {
+            "30": 31636,
+            "7": 0
+          }
+        },
+        "refit5": {
+          "calibration_stop_exclusive": 236216,
+          "evaluation_day_range": [
+            84,
+            101
+          ],
+          "last_calibration_day": 64,
+          "rows": 59054,
+          "rows_before_all_calibration_labels_mature": {
+            "30": 38371,
+            "7": 0
+          }
+        }
+      },
+      "recalibration_loss_differences": [
+        -184.0,
+        -221.0
+      ],
+      "recomputed_original_seven_windows_block3_CI95": {
+        "30": [
+          -0.25602929433311933,
+          0.018256152884288356
+        ],
+        "7": [
+          -1.1249813972890454,
+          0.08143302716369816
+        ]
+      },
+      "relation_quota_tp14_tp15_gained_lost_net": [
+        1770,
+        489,
+        466,
+        63,
+        86,
+        -23
+      ],
+      "same_rows_resampled_with_original_model_strata": {
+        "30": {
+          "fixed_Q_minus_simple": 288,
+          "fixed_block3_CI95_per_1000": [
+            -0.4152277784759209,
+            1.9800651635365418
+          ],
+          "fixed_minus_original_Q_contrast": 318,
+          "paired_change_block3_CI95_per_1000": [
+            -0.330230061113074,
+            2.0406378587327305
+          ]
+        },
+        "7": {
+          "fixed_Q_minus_simple": 145,
+          "fixed_block3_CI95_per_1000": [
+            -0.8364507517786404,
+            1.6562156981985503
+          ],
+          "fixed_minus_original_Q_contrast": 329,
+          "paired_change_block3_CI95_per_1000": [
+            -0.3482070540835181,
+            2.1124035208206133
+          ]
+        }
+      }
+    }
+  },
+  "original_edition": {
+    "manifest_sha256": "d741522cb31340f9301d3f09b8086fffc6735a0e194497911a12f1ffc9582654",
+    "manual_sha256": "d5c279c85ce2a185dcdf1353dd1d64873357b1df2aca37fc21ce389a76e51a71",
+    "original_after_removing_raw_replay_E1_ledger": {
+      "exit": 0,
+      "ledger_present": false,
+      "reported_verified": true
+    },
+    "zip_sha256": "9458de5b9d6c40046bde3cccb14c4389fa855e41c0c64e59ce74c0c87fbc98bd"
+  },
+  "preserved_original_evidence_files": 115,
+  "raw_replay": {
+    "byte_identical": {
+      "E4_CSV": {
+        "calibration.csv": true,
+        "cost_and_labor.csv": true,
+        "daily_results.csv": true,
+        "delayed_adjustment.csv": true,
+        "future_workload.csv": true,
+        "history.csv": true,
+        "paired_intervals.csv": true,
+        "policy_results.csv": true,
+        "routing.csv": true
+      },
+      "E4_JSON": {
+        "calibration_sensitivity.json": true,
+        "diagnostics.json": true,
+        "external.json": true,
+        "native.json": true,
+        "routing.json": true
+      },
+      "E5_CSV": {
+        "calibration_versus_refitting.csv": true,
+        "continuous_frozen_scarcity.csv": true,
+        "history_and_low_score.csv": true,
+        "official_workload.csv": true,
+        "paired_policy_differences.csv": true,
+        "paired_training_effects.csv": true,
+        "policy_outcomes.csv": true,
+        "relational_feature.csv": true,
+        "relational_feature_whole_window.csv": true,
+        "score_and_label_controls.csv": true,
+        "training_size_and_time.csv": true
+      },
+      "E5_JSON": {
+        "boundary_caps.json": true,
+        "followup.json": true,
+        "official.json": true,
+        "policy_daily.json": true,
+        "provenance.json": true,
+        "relations.json": true,
+        "size_time.json": true
+      }
+    },
+    "end_to_end_seconds": 666.64,
+    "ledger_sha256_after_recovery": "70764d87f9dfe092b2660cc57432a38491b218f329afa907fa38ec5b3b776af5",
+    "resume_tests": {
+      "first_edition_run_rebuilt_and_preserved": true,
+      "generated_E3_mirror_matches_tracked_study": true,
+      "intact_complete_run_rechecked_all_five": true,
+      "missing_E1_ledger_rebuilt": true,
+      "modified_E5_aggregate_detected": true
+    },
+    "scientific_execution_files_sha256": "bf0949f3fb87061e7c19cbcc227f4f13326effc609505a9f035c645d01dd5f11",
+    "stage_output_files": {
+      "e1": 20,
+      "e2": 15,
+      "e3": 18,
+      "e4": 12,
+      "e5": 31
+    },
+    "stage_seconds": {
+      "e1": 34.73,
+      "e2": 67.51,
+      "e3": 169.07,
+      "e4": 119.07,
+      "e5": 275.83
+    },
+    "test": "raw rebuild from empty working directory, fresh isolated Python environments, followed by resume regressions"
+  }
+}

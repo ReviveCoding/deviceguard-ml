@@ -1,0 +1,19 @@
+{
+  "protocol": "G6-E7-v1",
+  "history24": true,
+  "catboost": true,
+  "inputs": {
+    "e6_result": {
+      "path": "../results/e6/e6-20261127-172149Z-o8glqz79/artifacts/result.json",
+      "sha256": "c36f3e3850c2e0e591e23c9bb43840c79b27daba04724a342d4bff620c11ec37"
+    },
+    "ieee": {
+      "path": "../data/raw/ieee-fraud-detection.zip",
+      "sha256": "4cc646da09d0a9b265983ffed775b1f9ee15af5266586df610e04d6adae0b829"
+    },
+    "external": {
+      "path": "../data/raw/fraud-ecommerce.zip",
+      "sha256": "eb00e6c41cd830dbeff3acd77056aa1beb0861fc3f47109c49ccc5704ff749e2"
+    }
+  }
+}

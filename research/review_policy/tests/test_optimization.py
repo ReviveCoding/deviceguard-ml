@@ -10,7 +10,8 @@ import unittest
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path[:0] = [str(ROOT / p) for p in ("scripts", "analysis", "experiments")]
+MODULE_DIRS = tuple(str(ROOT / p) for p in ("scripts", "analysis", "experiments"))
+sys.path[:0] = MODULE_DIRS
 
 
 class PreservationTests(unittest.TestCase):
@@ -27,7 +28,7 @@ import control
 '''
         with tempfile.TemporaryDirectory() as temp:
             env = dict(os.environ, HOME=temp, G6_PROJECT_ROOT=temp,
-                       PYTHONPATH=os.pathsep.join(sys.path[:3]))
+                       PYTHONPATH=os.pathsep.join(MODULE_DIRS))
             proc = subprocess.run([sys.executable, "-B", "-c", code], env=env,
                                   capture_output=True, text=True, timeout=20)
             self.assertEqual(proc.returncode, 0, proc.stderr)
@@ -288,7 +289,7 @@ numerical_test()
 '''
         with tempfile.TemporaryDirectory() as temp:
             env = dict(os.environ, HOME=temp, G6_PROJECT_ROOT=temp,
-                       PYTHONPATH=os.pathsep.join(sys.path[:3]))
+                       PYTHONPATH=os.pathsep.join(MODULE_DIRS))
             proc = subprocess.run([sys.executable, '-B', '-c', code], env=env,
                                   capture_output=True, text=True, timeout=20)
             self.assertEqual(proc.returncode, 0, proc.stderr)

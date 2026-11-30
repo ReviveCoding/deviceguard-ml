@@ -35,4 +35,6 @@ python -B -m unittest discover -s tests -v
 
 `scripts/start.sh e7 dry-run --stage parity` describes the baseline check. A real historical run additionally needs the licensed input archives, the hash-verified baseline package and private historical ledgers listed in [the data manifest](DATA_MANIFEST.json). See the [baseline handbook](docs/G6_DeviceGuard_Reproduction_EN.md). This directory includes selected baseline source, reference aggregates and the two model exports already distributed in the parent repository. The full archival checksum list applies to the complete baseline package.
 
+Synthetic runs write to a dedicated temporary directory outside the study tree, including when the source archive itself is extracted in the system temporary directory.
+
 The historical run identifiers and file digests identify results produced by the archived code revision. This release records provenance using versioned research protocols. Earlier receipts remain verifiable against their corresponding archived ledgers.

@@ -2,13 +2,10 @@
 
 [![Ubuntu Core](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/core-ci.yml/badge.svg)](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/core-ci.yml)
 [![Windows Portability](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/ci.yml/badge.svg)](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/ci.yml)
+[![Fraud review policy](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/review-policy.yml/badge.svg)](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/review-policy.yml)
 [![macOS CoreML Runtime](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/coreml-runtime.yml/badge.svg)](https://github.com/ReviveCoding/deviceguard-ml/actions/workflows/coreml-runtime.yml)
 
-DeviceGuard-ML is an independent fraud-model research portfolio for temporal
-shift, delayed labels, privacy-minimized transaction-time features, calibrated
-review policies, and edge-resource constraints. It uses public simulator source
-and controlled synthetic extensions. It contains no Apple proprietary data and
-makes no Apple Pay, Wallet, production-impact, or physical-device claim.
+DeviceGuard-ML studies how to score and prioritize fraud reviews when labels arrive late, review capacity is limited, and edge models have a restricted feature set. The studies use simulated transactions and historical IEEE-CIS data. Core ML runtime checks use synthetic inputs on hosted Apple Silicon.
 
 ## Capacity-constrained transaction review
 
@@ -16,32 +13,22 @@ The latest review-policy study compares real-time decisions on 118,108 historica
 
 [Study methods, software checks and evidence](research/review_policy/README.md)
 
-## Current outcome
+## Results by study
 
-The repository separates canonical scientific evidence, the V7 operational deep-dive,
-repository-contained GitHub hosted CI, a synthetic macOS Core ML runtime smoke check,
-and the private manual self-hosted full-evidence gate. CI changes do not alter scientific
-results or regenerate predictions. See [CI documentation](docs/CI.md).
-
-| Generation | Evidence | Decision |
+| Study | Evidence | Finding |
 |---|---|---|
-| V1 Open-Core | Simulated, locked | `BLOCK_DEPLOYMENT` |
-| V2 advanced Open-Core | Simulated, locked | `RETAIN_XGBOOST` |
-| V2 paired distillation supplement | Simulated, frozen secondary study | Distillation improved student AP |
-| V3 IEEE-CIS | Public external benchmark | `BLOCKED_USER_ACTION` before data access |
-| V3 TabPFN-3 | Licensed foundation-model baseline | `BLOCKED_USER_ACTION` before weight access |
-| Core ML runtime | GitHub-hosted macOS Apple Silicon synthetic parity fixture | CI-gated |
-| Physical iPhone / Neural Engine | Physical-device evidence | `BLOCKED_EXTERNAL` |
+| Open-Core models | Locked simulated transactions | The initial study blocked deployment. The second study retained XGBoost with average precision (AP) 0.1715 and 18.20% fraud capture at its model-specific 1% legitimate-friction target. |
+| External model comparison | IEEE-CIS chronological evaluation, full features | XGBoost led under this protocol with AP 0.5798. [Locked results](artifacts/v4/IEEE_CIS_LOCKED_RESULTS.json) |
+| Controlled edge comparison | IEEE-CIS temporal reanalysis, restricted features | CatBoost ranked first by AP. The paired interval for its difference from TabPFN-3 included zero. [Evidence index](reports/final/REPORT_EVIDENCE_INDEX.json) |
+| Probability calibration | IEEE-CIS temporal reanalysis | The compact model’s expected calibration error fell from 0.142876 to 0.002476. Its AP changed from 0.166082 to 0.152015. [Model results](artifacts/v7/CANONICAL_RESULTS.json) |
+| Review allocation | Historical replay with a daily cap and delayed labels | The studies retained policy C. [Results by policy](research/review_policy/README.md) |
 
-The best current portfolio model is XGBoost under the V2 simulated protocol:
-AP `0.1715` and locked fraud capture `18.20%` at its model-specific 1% policy
-threshold. This is not a deployment approval or external-validation result.
+Feature sets, time windows and policy thresholds differ across studies. The [comparability matrix](reports/final/REPORT_COMPARABILITY_MATRIX.json) identifies which results share an evaluation protocol.
 
-The strongest FULL TabM teacher reached AP `0.2181`, but it was not an EDGE
+In the simulated study, the strongest FULL TabM teacher reached AP `0.2181`, but it was not an EDGE
 candidate. FT-Transformer improved matched-friction capture but failed the
 frozen AP noninferiority gate. DeviceGuard-v2 improved controlled simulated
-novel-fraud capture but lost AP and exceeded the artifact-size gate. Negative
-results are preserved rather than optimized away.
+novel-fraud capture but lost AP and exceeded the artifact-size gate.
 
 ## Architecture and evaluation
 
@@ -92,32 +79,32 @@ thermal/power, Apple Pay production behavior, and device latency remain unmeasur
 - [V2 distillation report](reports/v2/DISTILLATION_REPORT.md)
 - [V3 portfolio decision](reports/v3/FINAL_PORTFOLIO_DECISION.md)
 - [V3 claim ledger](evidence/v3/CLAIM_LEDGER_V3.json)
-- [IEEE-CIS blocker and handoff](reports/v3/IEEE_CIS_EXTERNAL_REPORT.md)
-- [TabPFN-3 blocker and handoff](reports/v3/TABPFN3_REPORT.md)
+- [Initial IEEE-CIS access record](reports/v3/IEEE_CIS_EXTERNAL_REPORT.md)
+- [Initial TabPFN-3 access record](reports/v3/TABPFN3_REPORT.md)
 - [Apple runtime handoff](reports/v3/APPLE_RUNTIME_REPORT.md)
-- [Git/GitHub publication handoff](reports/v3/GIT_PUBLICATION_HANDOFF.md)
+- [Current releases and source downloads](https://github.com/ReviveCoding/deviceguard-ml/releases/latest)
+- [Historical and current CI scope](docs/CI.md)
 
-Compact canonical evidence is stored under `evidence/`. Large raw/curated data,
-model caches, virtual environments, and temporary scientific data remain under
-`/home/bjw-0/.local/share/deviceguard-ml-runtime` and are excluded from Git.
+Compact evidence is stored under `evidence/`, `artifacts/` and `research/review_policy/evidence/`. The source distribution includes aggregates and synthetic fixtures. Historical replays also require the separately held inputs described in the [study data manifest](research/review_policy/DATA_MANIFEST.json).
 
-## Reproduce completed evidence
+## Reproduce the software checks
 
-```bash
-cd /mnt/c/Users/bjw-0/Downloads/deviceguard-ml
-export UV_PROJECT_ENVIRONMENT=/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/deviceguard-ml
+From the root of an extracted source archive or Git checkout, follow the [Linux review-policy setup](research/review_policy/README.md#run-the-software-checks). It uses Python 3.11 and a C compiler. It runs with synthetic transactions and includes an E9 dry-run. [GitHub Actions](docs/CI.md) also tests Ubuntu, Windows and the macOS Core ML runtime.
+
+For the earlier Open-Core studies, start in the repository root with the corresponding scientific runtime and its historical inputs available. Set the runtime location for your machine before using the archived resume commands.
+
+~~~bash
+export DEVICEGUARD_REPO="$PWD"
+export DEVICEGUARD_RUNTIME_ROOT="${DEVICEGUARD_RUNTIME_ROOT:-$HOME/.local/share/deviceguard-ml-runtime}"
+export UV_PROJECT_ENVIRONMENT="$DEVICEGUARD_RUNTIME_ROOT/envs/deviceguard-ml"
 uv sync --extra dev --frozen
-$UV_PROJECT_ENVIRONMENT/bin/deviceguard qualify
-$UV_PROJECT_ENVIRONMENT/bin/deviceguard run --resume
-PYTHONPATH=src $UV_PROJECT_ENVIRONMENT/bin/python -m deviceguard.v2_pipeline --resume
-PYTHONPATH=src $UV_PROJECT_ENVIRONMENT/bin/python -m deviceguard.v3_closure --close-partial
-$UV_PROJECT_ENVIRONMENT/bin/pytest
-```
+"$UV_PROJECT_ENVIRONMENT/bin/deviceguard" qualify
+"$UV_PROJECT_ENVIRONMENT/bin/deviceguard" run --resume
+PYTHONPATH=src "$UV_PROJECT_ENVIRONMENT/bin/python" -m deviceguard.v2_pipeline --resume
+PYTHONPATH=src "$UV_PROJECT_ENVIRONMENT/bin/python" -m deviceguard.v3_closure --close-partial
+~~~
 
-GPU commands require host CUDA access. V1 and V2 resume commands detect closed
-canonical evidence and do not retrain locked experiments. External resumption
-commands are recorded in the corresponding v3 reports and must only be used
-after explicit competition/license authorization.
+The V1 and V2 resume commands recognize closed canonical evidence. GPU runs require host CUDA access. The [data acquisition notes](DATA_ACQUISITION.md) describe access to external inputs.
 
 ## System qualification
 

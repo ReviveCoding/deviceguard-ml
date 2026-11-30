@@ -1,19 +1,16 @@
 # Continuous integration
 
-Hosted CI is explicitly `HOSTED_HERMETIC`; it does not pretend the external WSL
-scientific runtime exists. Test membership and exclusions are frozen in
-`configs/ci/HOSTED_TEST_MANIFEST.json`.
+Four workflows run on pushes and pull requests to `main`. Each can run using only the repository and its declared software dependencies.
 
-- **DeviceGuard / Ubuntu Core** checks formatting, lint, strict typing, deterministic
-  source/contracts, dashboards, packaging, and a fresh wheel import.
-- **DeviceGuard / Windows Portability** checks repository-contained JSON/Parquet and
-  V7 operational contracts on Windows. Scientific manifests bind Git blobs; a CRLF
-  worktree must not be treated as authoritative evidence bytes.
-- **DeviceGuard / macOS CoreML Runtime** executes the tracked V7 model on 32 frozen
-  synthetic rows through `MLModel.predict()` and compares positive-class probabilities.
-- **DeviceGuard / Full Evidence** is private, manual, and uses a one-job ephemeral WSL
-  runner to execute the sealed historical and current evidence gates read-only.
+| Workflow | What it checks |
+|---|---|
+| [Ubuntu Core](../.github/workflows/core-ci.yml) | Formatting, lint, strict typing, data and model contracts, dashboards, packaging and a clean wheel import. |
+| [Windows Portability](../.github/workflows/ci.yml) | Repository-contained JSON and Parquet evidence and operational contracts. Evidence checks use Git blob bytes so Windows line endings do not change the result. |
+| [macOS Core ML Runtime](../.github/workflows/coreml-runtime.yml) | The tracked model predicts positive-class probabilities for 32 frozen synthetic rows on hosted Apple Silicon. Physical iPhone performance and Neural Engine placement remain unmeasured. |
+| [Fraud review policy](../.github/workflows/review-policy.yml) | The regression suite runs from both a Git checkout and a separately extracted source archive. It also checks the E7 parity, E8 and E9 dry-run entry points. |
 
-The macOS check supports only: “Core ML runtime validated on GitHub-hosted macOS Apple
-Silicon.” Physical iPhone runtime, Neural Engine placement/benchmarking, device latency,
-memory, thermal/power, and Apple Pay production claims remain unvalidated.
+The [hosted test manifest](../configs/ci/HOSTED_TEST_MANIFEST.json) lists the Ubuntu Core and Windows test selections and their exclusions. The [review-policy guide](../research/review_policy/README.md#run-the-software-checks) gives the local command for the independent policy suite.
+
+## Replaying the sealed research evidence
+
+[Full Evidence](../.github/workflows/full-evidence.yml) is dispatched manually on the private WSL runner. It requires the sealed historical files, the qualified scientific environment and hardware. Its result is reported separately from the four hosted checks. [Runner setup and prerequisites](SELF_HOSTED_RUNNER.md)

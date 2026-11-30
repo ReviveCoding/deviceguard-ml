@@ -60,7 +60,8 @@ def isolation(output=None):
         if os.environ.get(key):
             protected.append(Path(os.environ[key]))
     sensitive=tuple(path.resolve() for path in protected)
-    if base and any(base.is_relative_to(path) for path in sensitive):
+    if base and any(base.is_relative_to(path) or path.is_relative_to(base)
+                    for path in (ROOT, *sensitive)):
         raise ValueError("Temporary output overlaps a protected source")
     token=_active.set((sensitive,report))
     try:

@@ -4,9 +4,11 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "experiments"))
+from e7.isolation import isolation
 from e7.storage import git_revision, source_manifest
 from e8.runner import sources
 
@@ -40,6 +42,18 @@ class ReleaseEvidence(unittest.TestCase):
         for manifest, expected in ((source_manifest(), "docs/E7_PROTOCOL_EN.md"),
                                    (sources(), "docs/SLOT_VALUE.md")):
             self.assertRegex(manifest[expected], r"^[0-9a-f]{64}$")
+
+    def test_offline_outputs_stay_outside_a_source_checkout_under_temp(self):
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory).resolve()
+            checkout = base / "source" / "review_policy"
+            checkout.mkdir(parents=True)
+            with patch("e7.isolation.ROOT", checkout):
+                for output in (checkout, checkout / "outputs", checkout.parent):
+                    with self.subTest(output=output), self.assertRaises(ValueError), isolation(output):
+                        pass
+                with isolation(base / "synthetic-output"):
+                    pass
 
     def test_nested_and_linked_checkouts_resolve_packed_and_detached_heads(self):
         with tempfile.TemporaryDirectory() as directory:

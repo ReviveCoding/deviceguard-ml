@@ -10,6 +10,12 @@ review policies, and edge-resource constraints. It uses public simulator source
 and controlled synthetic extensions. It contains no Apple proprietary data and
 makes no Apple Pay, Wallet, production-impact, or physical-device claim.
 
+## Capacity-constrained transaction review
+
+The latest review-policy study compares real-time decisions on 118,108 historical IEEE-CIS transactions. The incumbent detected 971 frauds in 3,192 reviews. A slot-value policy detected nine more frauds in 31 additional reviews. Its weighted loss improvement was 0.195 per 1,000 arrivals with a 95% paired 3-day interval of [−0.161, +0.693]. The study retained the incumbent. The E8 and E9 comparisons use the same historical periods.
+
+[Study methods, software checks and evidence](research/review_policy/README.md)
+
 ## Current outcome
 
 The repository separates canonical scientific evidence, the V7 operational deep-dive,

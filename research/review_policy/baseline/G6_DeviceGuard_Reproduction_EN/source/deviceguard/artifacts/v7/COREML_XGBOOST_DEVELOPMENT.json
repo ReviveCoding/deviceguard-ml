@@ -1,0 +1,526 @@
+{
+  "calibration": {
+    "candidates_on_calibration_only": [
+      {
+        "average_precision": 0.22297790126345252,
+        "brier": 0.12490392752556034,
+        "calibration_intercept": -2.726710403234069,
+        "calibration_slope": 0.9212111495329148,
+        "ece": 0.24991277923487865,
+        "fraud_capture": 0.0,
+        "legitimate_friction": 0.0,
+        "method": "identity",
+        "queue_size": 0,
+        "review_precision": null,
+        "roc_auc": 0.8045008890573078
+      },
+      {
+        "average_precision": 0.22297790126345252,
+        "brier": 0.11808702671114645,
+        "calibration_intercept": -2.724427708365471,
+        "calibration_slope": 0.5444624751246766,
+        "ece": 0.18801017613494164,
+        "fraud_capture": 0.0,
+        "legitimate_friction": 0.0,
+        "method": "temperature",
+        "queue_size": 0,
+        "review_precision": null,
+        "roc_auc": 0.8045008890573078
+      },
+      {
+        "average_precision": 0.22297790126345252,
+        "brier": 0.03687350089585491,
+        "calibration_intercept": 0.0028314263731838477,
+        "calibration_slope": 1.00093176935074,
+        "ece": 0.0011815468438323405,
+        "fraud_capture": 0.0,
+        "legitimate_friction": 0.0,
+        "method": "platt",
+        "queue_size": 0,
+        "review_precision": null,
+        "roc_auc": 0.8045008890573078
+      },
+      {
+        "average_precision": 0.21944641472240675,
+        "brier": 0.036680381300448935,
+        "calibration_intercept": 0.000993285412253463,
+        "calibration_slope": 1.0004344414609152,
+        "ece": 1.6148474859841772e-07,
+        "fraud_capture": 0.0,
+        "legitimate_friction": 0.0,
+        "method": "isotonic",
+        "queue_size": 0,
+        "review_precision": null,
+        "roc_auc": 0.8074563765050121
+      }
+    ],
+    "reliability": {
+      "CALIBRATION": [
+        {
+          "bin": 0,
+          "count": 52787,
+          "fraud_rate": 0.023907401443537233,
+          "lower": 0.0,
+          "mean_score": 0.023907571203245482,
+          "upper": 0.1
+        },
+        {
+          "bin": 1,
+          "count": 4077,
+          "fraud_rate": 0.13441255825361786,
+          "lower": 0.1,
+          "mean_score": 0.1344126971703053,
+          "upper": 0.2
+        },
+        {
+          "bin": 2,
+          "count": 682,
+          "fraud_rate": 0.2536656891495601,
+          "lower": 0.2,
+          "mean_score": 0.25366569911279985,
+          "upper": 0.3
+        },
+        {
+          "bin": 3,
+          "count": 1214,
+          "fraud_rate": 0.35914332784184516,
+          "lower": 0.3,
+          "mean_score": 0.3591433284310179,
+          "upper": 0.4
+        },
+        {
+          "bin": 4,
+          "count": 263,
+          "fraud_rate": 0.4372623574144487,
+          "lower": 0.4,
+          "mean_score": 0.4372623622870717,
+          "upper": 0.5
+        },
+        {
+          "bin": 5,
+          "count": 28,
+          "fraud_rate": 0.5,
+          "lower": 0.5,
+          "mean_score": 0.5,
+          "upper": 0.6
+        },
+        {
+          "bin": 6,
+          "count": 3,
+          "fraud_rate": 0.6666666666666666,
+          "lower": 0.6,
+          "mean_score": 0.6666666865348816,
+          "upper": 0.7
+        },
+        {
+          "bin": 7,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.7,
+          "mean_score": null,
+          "upper": 0.8
+        },
+        {
+          "bin": 8,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.8,
+          "mean_score": null,
+          "upper": 0.9
+        },
+        {
+          "bin": 9,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.9,
+          "mean_score": null,
+          "upper": 1.0
+        }
+      ],
+      "CANDIDATE_SELECTION": [
+        {
+          "bin": 0,
+          "count": 54728,
+          "fraud_rate": 0.01960605174682064,
+          "lower": 0.0,
+          "mean_score": 0.023191004423723235,
+          "upper": 0.1
+        },
+        {
+          "bin": 1,
+          "count": 3037,
+          "fraud_rate": 0.13598946328613765,
+          "lower": 0.1,
+          "mean_score": 0.13200473969395632,
+          "upper": 0.2
+        },
+        {
+          "bin": 2,
+          "count": 393,
+          "fraud_rate": 0.20610687022900764,
+          "lower": 0.2,
+          "mean_score": 0.2567282910565384,
+          "upper": 0.3
+        },
+        {
+          "bin": 3,
+          "count": 748,
+          "fraud_rate": 0.2967914438502674,
+          "lower": 0.3,
+          "mean_score": 0.3581193112593921,
+          "upper": 0.4
+        },
+        {
+          "bin": 4,
+          "count": 140,
+          "fraud_rate": 0.42857142857142855,
+          "lower": 0.4,
+          "mean_score": 0.43761174380779266,
+          "upper": 0.5
+        },
+        {
+          "bin": 5,
+          "count": 8,
+          "fraud_rate": 0.25,
+          "lower": 0.5,
+          "mean_score": 0.5123475417494774,
+          "upper": 0.6
+        },
+        {
+          "bin": 6,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.6,
+          "mean_score": null,
+          "upper": 0.7
+        },
+        {
+          "bin": 7,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.7,
+          "mean_score": null,
+          "upper": 0.8
+        },
+        {
+          "bin": 8,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.8,
+          "mean_score": null,
+          "upper": 0.9
+        },
+        {
+          "bin": 9,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.9,
+          "mean_score": null,
+          "upper": 1.0
+        }
+      ],
+      "POLICY": [
+        {
+          "bin": 0,
+          "count": 54368,
+          "fraud_rate": 0.02174072984108299,
+          "lower": 0.0,
+          "mean_score": 0.022990319334657984,
+          "upper": 0.1
+        },
+        {
+          "bin": 1,
+          "count": 3301,
+          "fraud_rate": 0.1338988185398364,
+          "lower": 0.1,
+          "mean_score": 0.1343580229386746,
+          "upper": 0.2
+        },
+        {
+          "bin": 2,
+          "count": 441,
+          "fraud_rate": 0.1836734693877551,
+          "lower": 0.2,
+          "mean_score": 0.25411653454476746,
+          "upper": 0.3
+        },
+        {
+          "bin": 3,
+          "count": 749,
+          "fraud_rate": 0.34579439252336447,
+          "lower": 0.3,
+          "mean_score": 0.35672830950433965,
+          "upper": 0.4
+        },
+        {
+          "bin": 4,
+          "count": 167,
+          "fraud_rate": 0.49101796407185627,
+          "lower": 0.4,
+          "mean_score": 0.4378117770848874,
+          "upper": 0.5
+        },
+        {
+          "bin": 5,
+          "count": 26,
+          "fraud_rate": 0.5,
+          "lower": 0.5,
+          "mean_score": 0.5061712104540604,
+          "upper": 0.6
+        },
+        {
+          "bin": 6,
+          "count": 2,
+          "fraud_rate": 1.0,
+          "lower": 0.6,
+          "mean_score": 0.6248724162578583,
+          "upper": 0.7
+        },
+        {
+          "bin": 7,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.7,
+          "mean_score": null,
+          "upper": 0.8
+        },
+        {
+          "bin": 8,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.8,
+          "mean_score": null,
+          "upper": 0.9
+        },
+        {
+          "bin": 9,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.9,
+          "mean_score": null,
+          "upper": 1.0
+        }
+      ],
+      "VALIDATION": [
+        {
+          "bin": 0,
+          "count": 54679,
+          "fraud_rate": 0.02178167120832495,
+          "lower": 0.0,
+          "mean_score": 0.02352419656237718,
+          "upper": 0.1
+        },
+        {
+          "bin": 1,
+          "count": 2998,
+          "fraud_rate": 0.15577051367578384,
+          "lower": 0.1,
+          "mean_score": 0.1336517966910948,
+          "upper": 0.2
+        },
+        {
+          "bin": 2,
+          "count": 445,
+          "fraud_rate": 0.2808988764044944,
+          "lower": 0.2,
+          "mean_score": 0.25533940952815365,
+          "upper": 0.3
+        },
+        {
+          "bin": 3,
+          "count": 661,
+          "fraud_rate": 0.2950075642965204,
+          "lower": 0.3,
+          "mean_score": 0.3566814841372884,
+          "upper": 0.4
+        },
+        {
+          "bin": 4,
+          "count": 223,
+          "fraud_rate": 0.4260089686098655,
+          "lower": 0.4,
+          "mean_score": 0.43808822046480905,
+          "upper": 0.5
+        },
+        {
+          "bin": 5,
+          "count": 48,
+          "fraud_rate": 0.4375,
+          "lower": 0.5,
+          "mean_score": 0.5152076222002506,
+          "upper": 0.6
+        },
+        {
+          "bin": 6,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.6,
+          "mean_score": null,
+          "upper": 0.7
+        },
+        {
+          "bin": 7,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.7,
+          "mean_score": null,
+          "upper": 0.8
+        },
+        {
+          "bin": 8,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.8,
+          "mean_score": null,
+          "upper": 0.9
+        },
+        {
+          "bin": 9,
+          "count": 0,
+          "fraud_rate": null,
+          "lower": 0.9,
+          "mean_score": null,
+          "upper": 1.0
+        }
+      ]
+    },
+    "role_metrics": {
+      "CALIBRATION": {
+        "average_precision": 0.21944641472240675,
+        "brier": 0.036680381300448935,
+        "calibration_intercept": 0.000993285412253463,
+        "calibration_slope": 1.0004344414609152,
+        "ece": 1.6148474859841772e-07,
+        "fraud_capture": 0.15764705882352942,
+        "legitimate_friction": 0.010866487328330737,
+        "queue_size": 1016,
+        "review_precision": 0.3956692913385827,
+        "roc_auc": 0.8074563765050121
+      },
+      "CANDIDATE_SELECTION": {
+        "average_precision": 0.16129219670652883,
+        "brier": 0.0280633025434598,
+        "calibration_intercept": -0.24320366709952762,
+        "calibration_slope": 0.9635040561941381,
+        "ece": 0.004697916878201504,
+        "fraud_capture": 0.11399243652079957,
+        "legitimate_friction": 0.006625526633218537,
+        "queue_size": 590,
+        "review_precision": 0.3576271186440678,
+        "roc_auc": 0.7749655933105554
+      },
+      "POLICY": {
+        "average_precision": 0.18654775448806202,
+        "brier": 0.030675627322488665,
+        "calibration_intercept": -0.1295950789426315,
+        "calibration_slope": 0.9719228186224755,
+        "ece": 0.002006715052771308,
+        "fraud_capture": 0.12372634643377002,
+        "legitimate_friction": 0.006211289105679645,
+        "queue_size": 609,
+        "review_precision": 0.4187192118226601,
+        "roc_auc": 0.7799837825789838
+      },
+      "VALIDATION": {
+        "average_precision": 0.18223588094003987,
+        "brier": 0.03119314898037759,
+        "calibration_intercept": -0.011871469699438225,
+        "calibration_slope": 1.0087283503514926,
+        "ece": 0.003728037392188562,
+        "fraud_capture": 0.112225405921681,
+        "legitimate_friction": 0.007268258426966292,
+        "queue_size": 649,
+        "review_precision": 0.362095531587057,
+        "roc_auc": 0.7937732699030402
+      }
+    },
+    "selected_method": "isotonic",
+    "selection_role": "CALIBRATION",
+    "threshold": 0.33536586165428167,
+    "threshold_role": "POLICY"
+  },
+  "calibrator": {
+    "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_calibrator.joblib",
+    "sha256": "5eefa6313d3b32d3eea04bd165cf716a8a0b099ba0fe3e3b7dc2804f92dbc2f1"
+  },
+  "candidate_name": "xgboost_coreml_compat_v7",
+  "coreml": {
+    "bytes": 2724806,
+    "inputs": [
+      "TransactionAmt",
+      "ProductCD",
+      "card1",
+      "card2",
+      "card3",
+      "card4",
+      "card5",
+      "card6",
+      "addr1",
+      "addr2",
+      "dist1",
+      "dist2",
+      "P_emaildomain",
+      "R_emaildomain"
+    ],
+    "model_type": "treeEnsembleClassifier",
+    "outputs": [
+      "fraud",
+      "classProbability"
+    ],
+    "path": "/mnt/c/Users/bjw-0/Downloads/deviceguard-ml-v7-wallet/artifacts/v7/coreml/xgboost_coreml_compat_v7.mlmodel",
+    "runtime": "BLOCKED_EXTERNAL_MACOS_REQUIRED",
+    "sha256": "6a6c86a5304b893b7140ab7d73c1b72e59478e046d09ff69f15786cf883e0863",
+    "specification_version": 1
+  },
+  "distinct_from_v6_scientific_xgboost": true,
+  "evidence_class": "PUBLIC_IEEE_CIS_PRESPECIFIED_REANALYSIS_NOT_NEW_HOLDOUT",
+  "locked_role_read": false,
+  "selected_trial": 2,
+  "source_model": {
+    "bytes": 4959876,
+    "path": "/home/bjw-0/.local/share/deviceguard-ml-runtime/models/v7/xgboost_coreml_compat_v7.json",
+    "sha256": "db5b699519b02c8a2cb148a7a1023e333914a89e87d89185703dbb536c875641"
+  },
+  "status": "PASS_DEVELOPMENT_AND_STATIC_CONVERSION",
+  "threshold": 0.33536586165428167,
+  "trial_ceiling": 3,
+  "trials": [
+    {
+      "best_iteration": 91,
+      "device": "CUDA_gpu_hist",
+      "parameters": {
+        "learning_rate": 0.08,
+        "max_depth": 4,
+        "n_estimators": 300
+      },
+      "seconds": 2.6220293519999984,
+      "validation_ap": 0.1831813108645169
+    },
+    {
+      "best_iteration": 96,
+      "device": "CUDA_gpu_hist",
+      "parameters": {
+        "learning_rate": 0.05,
+        "max_depth": 6,
+        "n_estimators": 450
+      },
+      "seconds": 1.819106846000011,
+      "validation_ap": 0.18490340922223025
+    },
+    {
+      "best_iteration": 234,
+      "device": "CUDA_gpu_hist",
+      "parameters": {
+        "learning_rate": 0.03,
+        "max_depth": 8,
+        "n_estimators": 600
+      },
+      "seconds": 5.039775730000002,
+      "validation_ap": 0.19268452307762535
+    }
+  ],
+  "versions": {
+    "coremltools": "8.3.0",
+    "xgboost": "1.7.6"
+  }
+}

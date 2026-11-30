@@ -1,0 +1,20 @@
+{
+  "compared_request_arrays": 73,
+  "primary_fields_equal": [
+    "all_request_policy_results",
+    "conversion",
+    "paired",
+    "risk_quality",
+    "dev",
+    "clock",
+    "host_profile",
+    "inputs"
+  ],
+  "rows": 59054,
+  "common_close_ms_since_first": 5071.486195302248,
+  "latest_terminal_ms_since_first": 5071.43632130225,
+  "example_relative_finishing_margin_ms": 0.049873999998453655,
+  "changed_primary_results": 0,
+  "first_freeze_sha256": "4a93fd79a1e743a771e1726d8254ad87a18101bef70fb0a0d927c255e66383af",
+  "final_freeze_sha256": "9289bc84cfabddc684b1dbd13e20666a2eb7cc796b365a543045099b5e91f74f"
+}

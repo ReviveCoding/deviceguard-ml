@@ -1,0 +1,37 @@
+name: Fraud review policy
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review-policy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    defaults:
+      run:
+        working-directory: research/review_policy
+    env:
+      G6_MAIN_PYTHON: python
+      PYTHONDONTWRITEBYTECODE: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      POLARS_MAX_THREADS: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: research/review_policy/requirements-ci.txt
+      - run: python -m pip install -r requirements-ci.txt
+      - run: python -B -m unittest discover -s tests -v
+      - name: Check the normal launch paths
+        run: |
+          bash scripts/start.sh e7 dry-run --stage parity
+          bash scripts/start.sh e8 dry-run
+          bash scripts/start.sh e9 dry-run

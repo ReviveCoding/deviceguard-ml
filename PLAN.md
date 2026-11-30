@@ -1,7 +1,6 @@
 # DeviceGuard-ML Execution Plan
 
-Status date: 2026-09-07. This plan implements the v2.1 master execution
-specification. Scientific work uses four lifecycle phases: development,
+Status date: 2026-09-07. This plan implements the [v2.1 research protocol](docs/RESEARCH_PROTOCOL.md). Scientific work uses four lifecycle phases: development,
 candidate selection, frozen protocol, and locked evaluation. Locked artifacts
 are immutable; an exposed locked result requires a new protocol identity.
 

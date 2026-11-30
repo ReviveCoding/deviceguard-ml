@@ -1,0 +1,13 @@
+# Slot value and constrained review
+
+In E8, policy A is the incumbent C replay. B adds a rare-category nomination and a reserve. V can accept an additional review only when its expected benefit exceeds the estimated value of the slot. Each arm maintains its own daily balance across the development and final boundary. Policies act in event-time order. Current-day future arrivals and immature outcomes cannot enter a decision.
+
+For a proposed review with fraud probability p, a false negative has weight 5 and a false positive costs 1. Its expected gain is 6p − 1. With b slots left, q estimates the probability that the b-th subsequent incumbent review will occur. The conditional fraud probability of that future review is p_C. The rule accepts when 6p − 1 > q(6p_C − 1). The fitted models use past completed dates, unique target weighting, a 7-day label delay and fixed support and input-domain checks. Unsupported estimates fall back to the incumbent. See the complete [E8 settings](../experiments/e8/config.py).
+
+E9 separates the effect of available history from the effect of this value comparison. H0 and V0 use the original history. H1 and V1 add eligible past out-of-fold predictions. H arms accept supported proposals and V arms also apply the opportunity-cost inequality. The primary contrast is V1 versus C. History-only and inequality-only contrasts share the same arrival stream. Cohort boundaries, costs, target definitions and advancement conditions are in the [E9 protocol](../experiments/e9/config.py).
+
+Effects use all 59,054 development arrivals and 59,054 historical-final arrivals. Utility equals 1,000 times the difference between reference and candidate loss, divided by all arrivals. The paired calendar-day bootstrap uses 4,000 draws, seed 731 and blocks of 1, 3 and 7 days. The 3-day interval is primary. The Korean protocol requires positive utility in both windows and a positive pooled lower limit. The source digests and full comparison tables are in the [aggregate evidence](../evidence/review-policy-results.json).
+
+## Planned follow-up
+
+E10 would compare the incumbent, a less expensive implementation of H0 that reproduces its actions, and one candidate for cases where only the future-review probability p_C lacks support. In the proposed recovery rule, a conservative lower bound p_L and upper bound q_U must satisfy 6p_L − 1 > 5q_U. Evaluation would report the action agreement and compute cost of H0 separately from incremental gains, displaced fraud detections and review costs of the new rule. E10 is a design at this release. Measured results in the evidence tables end with E9.

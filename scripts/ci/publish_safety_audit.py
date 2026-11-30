@@ -44,7 +44,7 @@ REVIEWED_DERIVED_EVIDENCE = {
 SECRET_RULES = {
     "private_key_material": re.compile(rb"-----BEGIN (?:[A-Z0-9 ]+ )?PRIVATE KEY-----"),
     "github_token": re.compile(rb"\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{30,})\b"),
-    "openai_key": re.compile(rb"\bsk-(?:proj-)?[A-Za-z0-9_-]{20,}\b"),
+    "service_api_key": re.compile(rb"\bsk-(?:proj-)?[A-Za-z0-9_-]{20,}\b"),
     "huggingface_token": re.compile(rb"\bhf_[A-Za-z0-9]{20,}\b"),
     "aws_access_key": re.compile(rb"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b"),
     "credential_assignment": re.compile(

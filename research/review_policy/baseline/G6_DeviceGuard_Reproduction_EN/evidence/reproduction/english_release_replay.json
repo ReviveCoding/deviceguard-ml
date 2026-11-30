@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-26",
+  "edition": "English reproduction handbook",
+  "execution_sha256": "bf0949f3fb87061e7c19cbcc227f4f13326effc609505a9f035c645d01dd5f11",
+  "independent_checks": {
+    "canonical_json_sha256": "be4d26a2a7f19ab1d4a2a452736cd23a3e5e89dab5823cb2901a110273f3d888",
+    "equal_to": "evidence/reproduction/verification_audit.json#independent_numeric_checks",
+    "matched_date_contrasts": 4,
+    "stages": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ]
+  },
+  "platform": "Ubuntu WSL2 on x86-64, single-thread CPU",
+  "python": "3.11.16",
+  "raw_archives_sha256": {
+    "ecommerce": "eb00e6c41cd830dbeff3acd77056aa1beb0861fc3f47109c49ccc5704ff749e2",
+    "ieee": "4cc646da09d0a9b265983ffed775b1f9ee15af5266586df610e04d6adae0b829"
+  },
+  "scientific_files_byte_equal_to_published": {
+    "e4_csv": {
+      "calibration.csv": "73e4c2c7cd905ca8bf1ba0425cbe4962f11083d6c080a6a5147cbfae667e6a98",
+      "cost_and_labor.csv": "9b28f192764b59389bbc1106e76fddc2697cf60b1564211f06ba4f23505a60b7",
+      "daily_results.csv": "d9243a0a6403ff81c5440eaf7f22e50b9d058145cdc2a44eb98afa4230f1b81e",
+      "delayed_adjustment.csv": "6153fc2c1e803648026866c3ff861ac68cba74e76f57bd9c265ba2bfcbc5bf7a",
+      "future_workload.csv": "fc72c0d9b85093a4fa6b9ab7fb26aced7bea8ee1cbcad8b12fb42763048287dc",
+      "history.csv": "2d2c061678c9f2cb2f116ee47e9f20b2cbbe97eeed48d88bffbbc3ed800167f2",
+      "paired_intervals.csv": "5730a7812ccfa8ca74bcffcca726a46f2ac1a76ff525ce2c369ed66d0fef8601",
+      "policy_results.csv": "3e7c4dd322e9713044011c12271689b946cf3ea9f3d4e87358c90ab927cf12ba",
+      "routing.csv": "ce1c73b072736d76fa9c234d39822216cd7095bd5332694030d85673720ec163"
+    },
+    "e4_json": {
+      "calibration_sensitivity.json": "6720a797568182d4d50b2383a6c8270f9cacf649c68c9280435080d0cc86c8f8",
+      "diagnostics.json": "c6feed2e932f70339d9eaba8fec7b8693a81a95d2caf273b0b7cb22e84e1f56e",
+      "external.json": "a3dfb0364ac24ad8d68c2473cf882afb14280fea0021586f90388f6f136b52bf",
+      "native.json": "9ac8f79d45693fc39a9d90ff2185ae290aae8d3d6d2a9f3947c62bc8624dccee",
+      "routing.json": "6f125689a0e8804b694a32cb46023188668b93302c342fc7bfc659e29c4d49dc"
+    },
+    "e5_csv": {
+      "calibration_versus_refitting.csv": "d27389e7e865f97b112f317753579f931914b472fb888544821735e30ec56483",
+      "continuous_frozen_scarcity.csv": "a07479fbbdd12e77ed17471112f7087acd6e395a1f71f0b705d0ebcbad4e7ad1",
+      "history_and_low_score.csv": "d163dff66a473e2f39f3313862c295c470ca41ea5e54ceea5b8a40509dc8037c",
+      "official_workload.csv": "0386575f22452a7544fb9b8f3c5064ed49bdac80f445c357635436923c943b01",
+      "paired_policy_differences.csv": "5a6e8158db3feb556f1a5d077f2e949c78144885961b871c09f4a9d00296217e",
+      "paired_training_effects.csv": "c834f4d2867d0fe896a18575d68438688f69ddc0af1ec85317d1b9e972f84e93",
+      "policy_outcomes.csv": "a130187510a180a39a4ec309123b21d7f38d5a38ff02f0aa5a5093a6939adb15",
+      "relational_feature.csv": "80288ee26d50b5413c764eb02f62a77981055a73156369e89bfb708aadb3e0c9",
+      "relational_feature_whole_window.csv": "2cf56b0cbf00b0a73b9a47551ef905479f1e0c38ddbd6ab63c552796f6495d33",
+      "score_and_label_controls.csv": "4b2673bb361b3aa796b98715dc91bc2d0121eccb5b20a4f7af9aea85261d11cc",
+      "training_size_and_time.csv": "9348926429496dca716e81a3140ccc7d09e7f686a04c0801d687363c0863c17d"
+    },
+    "e5_json": {
+      "boundary_caps.json": "10d6b9e9886de202d1ac76aed4ce71c08b99f6d353bdf7aeb112ad8c0f062361",
+      "followup.json": "34bc43639be6e56c045939c96c14f5dd8f704bb44daaff00fc53787ef18a55f4",
+      "official.json": "b048d755bc4661cd90473971f2319ae8610cfe9e108249139664e4c0b3728af0",
+      "policy_daily.json": "5ab3e91814b5c59ceb2922c39660df1d7e1b02dd035d67decb46501348198b1d",
+      "provenance.json": "83635d26ef7936c8e49f7df6f160a0e4f68c423c462edcec171ed2581daa0f27",
+      "relations.json": "e60a679b11bd60defc5499f4dab34ce3a9b3682a0fd242b13663dfb4e24aed39",
+      "size_time.json": "c3e39562dc2c8b0c38203fde3a961fb0b6d30c8b4cc83bcab9d4d0c0204eb499"
+    }
+  },
+  "stages": {
+    "e1": {
+      "elapsed_seconds": 45.87,
+      "final_ledger_sha256": "70764d87f9dfe092b2660cc57432a38491b218f329afa907fa38ec5b3b776af5",
+      "outputs_fingerprinted": 20
+    },
+    "e2": {
+      "compared_ledger_arrays": 83,
+      "elapsed_seconds": 80.25,
+      "historical_v5_sha_matched": false,
+      "outputs_fingerprinted": 15,
+      "rebuilt_matrix_sha256": "111196fe7ec7ce573b85f74e319a5190bb64d7672ad2bbd296130b7c8e3269a4"
+    },
+    "e3": {
+      "elapsed_seconds": 188.22,
+      "history_sha256": "8a9f23b18f6d964365b41dfd44517d07992c322dcdf652604ca238b1e0f785b8",
+      "outputs_fingerprinted": 18,
+      "policy_rows": 48,
+      "scores_sha256": "886d6e9f22018a4107eebda820c4a13026d4521cacceb7eaf1558cdb2e858e39"
+    },
+    "e4": {
+      "elapsed_seconds": 135.17,
+      "outputs_fingerprinted": 12
+    },
+    "e5": {
+      "elapsed_seconds": 282.89,
+      "outputs_fingerprinted": 31
+    }
+  },
+  "starting_condition": "Existing pinned main and legacy Python environments, original model exports, the two checksummed raw data archives, and a new empty output directory"
+}

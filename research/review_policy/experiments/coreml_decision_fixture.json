@@ -1,0 +1,17 @@
+{
+  "scope": "Synthetic encoded inputs selected on the frozen 275-tree Linux export. Flags are export regression expectations.",
+  "encoding": "IEEE_EDGE float32, frozen 14-field order",
+  "seed": 731,
+  "rows": [
+    {
+      "id": "synthetic-boundary-allow",
+      "features": [10, 1, 4500, 300, 185, 2, 166, 4, 300, 87, 1, 32, 0, 25],
+      "flag": false
+    },
+    {
+      "id": "synthetic-boundary-flag",
+      "features": [10, 1, 7500, 300, 185, 2, 166, 0, 300, 87, 1, 32, 0, 25],
+      "flag": true
+    }
+  ]
+}

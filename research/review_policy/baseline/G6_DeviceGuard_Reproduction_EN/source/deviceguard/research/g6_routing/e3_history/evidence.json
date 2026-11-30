@@ -1,0 +1,5642 @@
+{
+  "controls": {
+    "code_sha256": "77d66ef4d1136d72219aa2d31575b45afaef80f225415acc2ec9a483e6bfddd8",
+    "families": {
+      "amount_deviation": {
+        "columns": [
+          3,
+          4,
+          8,
+          9
+        ],
+        "export_parity": 0.0,
+        "roles": {
+          "CANDIDATE_SELECTION": {
+            "TP_at_590": 146,
+            "all_transaction_operating": {
+              "FN": 1388,
+              "FP": 1364,
+              "TP": 463,
+              "flags": 1827,
+              "loss": 8304
+            },
+            "within_prior_common_misses": 133
+          },
+          "FINAL": {
+            "TP_at_590": 158,
+            "all_transaction_operating": {
+              "FN": 1668,
+              "FP": 1421,
+              "TP": 545,
+              "flags": 1966,
+              "loss": 9761
+            },
+            "within_prior_common_misses": 132
+          }
+        }
+      },
+      "counts": {
+        "columns": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "export_parity": 0.0,
+        "roles": {
+          "CANDIDATE_SELECTION": {
+            "TP_at_590": 154,
+            "all_transaction_operating": {
+              "FN": 1359,
+              "FP": 1397,
+              "TP": 492,
+              "flags": 1889,
+              "loss": 8192
+            },
+            "within_prior_common_misses": 141
+          },
+          "FINAL": {
+            "TP_at_590": 169,
+            "all_transaction_operating": {
+              "FN": 1655,
+              "FP": 1405,
+              "TP": 558,
+              "flags": 1963,
+              "loss": 9680
+            },
+            "within_prior_common_misses": 145
+          }
+        }
+      },
+      "gap": {
+        "columns": [
+          2,
+          7
+        ],
+        "export_parity": 0.0,
+        "roles": {
+          "CANDIDATE_SELECTION": {
+            "TP_at_590": 169,
+            "all_transaction_operating": {
+              "FN": 1369,
+              "FP": 1381,
+              "TP": 482,
+              "flags": 1863,
+              "loss": 8226
+            },
+            "within_prior_common_misses": 159
+          },
+          "FINAL": {
+            "TP_at_590": 172,
+            "all_transaction_operating": {
+              "FN": 1638,
+              "FP": 1474,
+              "TP": 575,
+              "flags": 2049,
+              "loss": 9664
+            },
+            "within_prior_common_misses": 148
+          }
+        }
+      }
+    },
+    "local_cpu14": {
+      "native_extra_p50_ms": 0.0290655,
+      "native_extra_p95_ms": 0.06481717499999999,
+      "roles": {
+        "CANDIDATE_SELECTION": {
+          "FN": 1383,
+          "FP": 1226,
+          "TP": 468,
+          "break_even_extra_ms_per_transaction_vs_remote14": 6.784130150790862,
+          "cost": 8145.422642892503,
+          "exact_queue": {
+            "FN": 1335,
+            "FP": 1489,
+            "TP": 516,
+            "flags": 2005,
+            "loss": 8164
+          },
+          "flags": 1694,
+          "loss": 8141,
+          "matched_dev": {
+            "FN": 1335,
+            "FP": 1489,
+            "TP": 516,
+            "flags": 2005,
+            "loss": 8164
+          },
+          "vs_base": {
+            "better_days": 19,
+            "calendar_blocks": 21,
+            "day_cluster_ci95": [
+              -21.30806346528708,
+              -11.160069617510793
+            ],
+            "delta": -963.2719911274996,
+            "delta_per_1000": -16.311714551554505,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -21.35298131691786,
+              -10.324247917890794
+            ]
+          },
+          "vs_remote14": {
+            "better_days": 17,
+            "calendar_blocks": 21,
+            "day_cluster_ci95": [
+              -10.585763446870885,
+              -3.001214071265845
+            ],
+            "delta": -398.9135878878,
+            "delta_per_1000": -6.7550646507908025,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -10.245741821711587,
+              -2.5108920418862724
+            ]
+          }
+        },
+        "FINAL": {
+          "FN": 1667,
+          "FP": 1262,
+          "TP": 546,
+          "break_even_extra_ms_per_transaction_vs_remote14": 4.707652162917516,
+          "cost": 9601.422642892505,
+          "exact_queue": {
+            "FN": 1637,
+            "FP": 1423,
+            "TP": 576,
+            "flags": 1999,
+            "loss": 9608
+          },
+          "flags": 1808,
+          "loss": 9597,
+          "matched_dev": {
+            "FN": 1618,
+            "FP": 1530,
+            "TP": 595,
+            "flags": 2125,
+            "loss": 9620
+          },
+          "vs_base": {
+            "better_days": 18,
+            "calendar_blocks": 22,
+            "day_cluster_ci95": [
+              -19.57290730747081,
+              -2.411502059741372
+            ],
+            "delta": -663.2719911274997,
+            "delta_per_1000": -11.231618368400104,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -18.38192259353592,
+              -4.124285163699959
+            ]
+          },
+          "vs_remote14": {
+            "better_days": 14,
+            "calendar_blocks": 22,
+            "day_cluster_ci95": [
+              -9.167792553536646,
+              -0.14632750193183253
+            ],
+            "delta": -276.28925679192827,
+            "delta_per_1000": -4.67858666291747,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -8.275559137792932,
+              -1.3228888579265752
+            ]
+          }
+        }
+      },
+      "runs": [
+        [
+          0.028366,
+          0.05483869999999996
+        ],
+        [
+          0.028466,
+          0.06628034999999999
+        ],
+        [
+          0.029665,
+          0.06729834999999997
+        ],
+        [
+          0.031062,
+          0.063354
+        ]
+      ],
+      "samples": 3072
+    },
+    "queue_overlap": {
+      "CANDIDATE_SELECTION": {
+        "both": [
+          340,
+          112,
+          101
+        ],
+        "detailed_history_groups": {
+          "one_or_two": {
+            "eligible": [
+              10345,
+              235,
+              228
+            ],
+            "top14": [
+              51,
+              10,
+              4
+            ],
+            "top24": [
+              69,
+              12,
+              6
+            ]
+          },
+          "three_plus": {
+            "eligible": [
+              31370,
+              764,
+              764
+            ],
+            "top14": [
+              106,
+              40,
+              40
+            ],
+            "top24": [
+              188,
+              36,
+              36
+            ]
+          },
+          "unknown": {
+            "eligible": [
+              4867,
+              314,
+              305
+            ],
+            "top14": [
+              375,
+              103,
+              98
+            ],
+            "top24": [
+              226,
+              68,
+              67
+            ]
+          },
+          "zero": {
+            "eligible": [
+              10467,
+              179,
+              175
+            ],
+            "top14": [
+              58,
+              16,
+              12
+            ],
+            "top24": [
+              107,
+              28,
+              24
+            ]
+          }
+        },
+        "only14": [
+          250,
+          57,
+          53
+        ],
+        "only24": [
+          250,
+          32,
+          32
+        ]
+      },
+      "FINAL": {
+        "both": [
+          357,
+          134,
+          112
+        ],
+        "detailed_history_groups": {
+          "one_or_two": {
+            "eligible": [
+              9887,
+              240,
+              238
+            ],
+            "top14": [
+              46,
+              18,
+              16
+            ],
+            "top24": [
+              56,
+              17,
+              15
+            ]
+          },
+          "three_plus": {
+            "eligible": [
+              31359,
+              799,
+              785
+            ],
+            "top14": [
+              147,
+              38,
+              28
+            ],
+            "top24": [
+              220,
+              43,
+              33
+            ]
+          },
+          "unknown": {
+            "eligible": [
+              5214,
+              501,
+              479
+            ],
+            "top14": [
+              329,
+              98,
+              86
+            ],
+            "top24": [
+              214,
+              66,
+              61
+            ]
+          },
+          "zero": {
+            "eligible": [
+              10595,
+              206,
+              200
+            ],
+            "top14": [
+              68,
+              33,
+              27
+            ],
+            "top24": [
+              100,
+              41,
+              35
+            ]
+          }
+        },
+        "only14": [
+          233,
+          53,
+          45
+        ],
+        "only24": [
+          233,
+          33,
+          32
+        ]
+      }
+    },
+    "restricted_history": {
+      "deadline_ledger_seconds": 1285.4736383804664,
+      "history_only_confirmed_calls": true,
+      "roles": {
+        "CANDIDATE_SELECTION": {
+          "FN": 1435,
+          "FP": 1358,
+          "TP": 416,
+          "calls": 3684,
+          "cost": 8573.982945325184,
+          "exact": {
+            "FN": 1420,
+            "FP": 1574,
+            "TP": 431,
+            "flags": 2005,
+            "loss": 8674
+          },
+          "flags": 1774,
+          "loss": 8533,
+          "three_day_vs_dense": {
+            "better_days": 11,
+            "calendar_blocks": 21,
+            "day_cluster_ci95": [
+              -1.3395509541607207,
+              0.7904127968027251
+            ],
+            "delta": -10.157567985728999,
+            "delta_per_1000": -0.1720047411814441,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -1.2325358690605905,
+              0.7219489097675597
+            ]
+          },
+          "timely": 3611
+        },
+        "FINAL": {
+          "FN": 1736,
+          "FP": 1292,
+          "TP": 477,
+          "calls": 3880,
+          "cost": 10014.954089125571,
+          "exact": {
+            "FN": 1692,
+            "FP": 1478,
+            "TP": 521,
+            "flags": 1999,
+            "loss": 9938
+          },
+          "flags": 1769,
+          "loss": 9972,
+          "three_day_vs_dense": {
+            "better_days": 12,
+            "calendar_blocks": 22,
+            "day_cluster_ci95": [
+              -0.8860452555604957,
+              3.7542839325172555
+            ],
+            "delta": 82.84298051671949,
+            "delta_per_1000": 1.4028343637470704,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -0.8798625777251078,
+              3.6559681355443976
+            ]
+          },
+          "timely": 3804
+        }
+      },
+      "settle_seconds": 3600,
+      "warmup_start": "CANDIDATE_SELECTION"
+    }
+  },
+  "equal_calls": {
+    "design": "Every set of five consecutive five-transaction blocks enables calls only in block index 1 and 3. Within each active block use first threshold crossing or its last transaction; other blocks stay idle.",
+    "roles": {
+      "CANDIDATE_SELECTION": {
+        "current14": {
+          "calls_moved": 1606,
+          "gain_minus_old_cost": {
+            "better_days": 15,
+            "calendar_blocks": 21,
+            "day_cluster_ci95": [
+              -1.7380641760476232,
+              0.4293585180445177
+            ],
+            "delta": -37.74136133600002,
+            "delta_per_1000": -0.6390991522335493,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -1.457864956627031,
+              0.16385272716555752
+            ]
+          },
+          "rows": {
+            "gain14": {
+              "FN": 1469,
+              "FP": 1484,
+              "TP": 382,
+              "calls": 4724,
+              "cost": 8880.3683543155,
+              "equal_reviews": {
+                "FN": 1464,
+                "FP": 1618,
+                "TP": 387,
+                "flags": 2005,
+                "loss": 8938
+              },
+              "flags": 1866,
+              "loss": 8829,
+              "timely": 4645
+            },
+            "old": {
+              "FN": 1489,
+              "FP": 1420,
+              "TP": 362,
+              "calls": 4724,
+              "cost": 8918.1097156515,
+              "equal_reviews": {
+                "FN": 1474,
+                "FP": 1628,
+                "TP": 377,
+                "flags": 2005,
+                "loss": 8998
+              },
+              "flags": 1782,
+              "loss": 8865,
+              "timely": 4640
+            }
+          }
+        },
+        "history24": {
+          "calls_moved": 1579,
+          "gain_minus_old_cost": {
+            "better_days": 13,
+            "calendar_blocks": 21,
+            "day_cluster_ci95": [
+              -1.4668027613594166,
+              0.5556377750104755
+            ],
+            "delta": -28.750515249392144,
+            "delta_per_1000": -0.48685127594053146,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -1.3078700884515202,
+              0.34195625748731134
+            ]
+          },
+          "rows": {
+            "gain24": {
+              "FN": 1467,
+              "FP": 1508,
+              "TP": 384,
+              "calls": 4724,
+              "cost": 8894.65285717911,
+              "equal_reviews": {
+                "FN": 1460,
+                "FP": 1614,
+                "TP": 391,
+                "flags": 2005,
+                "loss": 8914
+              },
+              "flags": 1892,
+              "loss": 8843,
+              "timely": 4646
+            },
+            "old": {
+              "FN": 1490,
+              "FP": 1420,
+              "TP": 361,
+              "calls": 4724,
+              "cost": 8923.403372428504,
+              "equal_reviews": {
+                "FN": 1478,
+                "FP": 1632,
+                "TP": 373,
+                "flags": 2005,
+                "loss": 9022
+              },
+              "flags": 1781,
+              "loss": 8870,
+              "timely": 4640
+            }
+          }
+        }
+      },
+      "FINAL": {
+        "current14": {
+          "calls_moved": 1599,
+          "gain_minus_old_cost": {
+            "better_days": 14,
+            "calendar_blocks": 22,
+            "day_cluster_ci95": [
+              -2.162689161472498,
+              0.20007435990089223
+            ],
+            "delta": -57.7243134831172,
+            "delta_per_1000": -0.9774835486693061,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -2.269624864671167,
+              0.14712406366317915
+            ]
+          },
+          "rows": {
+            "gain14": {
+              "FN": 1730,
+              "FP": 1424,
+              "TP": 483,
+              "calls": 4724,
+              "cost": 10125.434758142575,
+              "equal_reviews": {
+                "FN": 1720,
+                "FP": 1506,
+                "TP": 493,
+                "flags": 1999,
+                "loss": 10106
+              },
+              "flags": 1907,
+              "loss": 10074,
+              "timely": 4626
+            },
+            "old": {
+              "FN": 1754,
+              "FP": 1360,
+              "TP": 459,
+              "calls": 4724,
+              "cost": 10183.15907162569,
+              "equal_reviews": {
+                "FN": 1738,
+                "FP": 1524,
+                "TP": 475,
+                "flags": 1999,
+                "loss": 10214
+              },
+              "flags": 1819,
+              "loss": 10130,
+              "timely": 4626
+            }
+          }
+        },
+        "history24": {
+          "calls_moved": 1554,
+          "gain_minus_old_cost": {
+            "better_days": 12,
+            "calendar_blocks": 22,
+            "day_cluster_ci95": [
+              -2.57392450905159,
+              0.3091345845781021
+            ],
+            "delta": -68.740437839032,
+            "delta_per_1000": -1.1640267863147626,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -2.6440416844066523,
+              0.15412255893008212
+            ]
+          },
+          "rows": {
+            "gain24": {
+              "FN": 1726,
+              "FP": 1441,
+              "TP": 487,
+              "calls": 4724,
+              "cost": 10122.712242051597,
+              "equal_reviews": {
+                "FN": 1722,
+                "FP": 1508,
+                "TP": 491,
+                "flags": 1999,
+                "loss": 10118
+              },
+              "flags": 1928,
+              "loss": 10071,
+              "timely": 4629
+            },
+            "old": {
+              "FN": 1755,
+              "FP": 1363,
+              "TP": 458,
+              "calls": 4724,
+              "cost": 10191.45267989063,
+              "equal_reviews": {
+                "FN": 1730,
+                "FP": 1516,
+                "TP": 483,
+                "flags": 1999,
+                "loss": 10166
+              },
+              "flags": 1821,
+              "loss": 10138,
+              "timely": 4626
+            }
+          }
+        }
+      }
+    },
+    "source_sha256": "ce6981f026ee444b38d238f5a12793a77744a43fdadd46d5d9875824368af86c"
+  },
+  "evaluation": {
+    "evaluation_code": {
+      "evaluate.py": "cf31f659eb43d2a192f05f62bbbd4a46d02adf55bcdca90047d521506af5c9fa",
+      "profile_service.py": "f7e09052ed60066b4046b273457a4a151d46674d6dbcc94cbb44eaa9f1f70f25",
+      "routing.py": "8054c0d8a354002cad5291bafaa26c0e7d34f7bcad7c6b50e4f3f8dfce0e1878"
+    },
+    "fit": {
+      "code": {
+        "fit_models.py": "6f092f8e992bfe56b54409e165492ddacad4ba19a435b325e7f5c5bde576dea5",
+        "histogram.c": "6469cbf055f79f6c645a99caba713faf4b33045551273fd41825b79f34e09759",
+        "history_inputs.py": "2e927e9a283f7f3a85dd7bde35e91c601631cff22fc133b87e8595cc768a0222",
+        "specialists.py": "81fdd72f2328608ebc5d6e718aa63ef5171660c9b89843760ee00f4c7b0794c3"
+      },
+      "device_anchor_slope": 0.9558072408761943,
+      "device_raw_cut": 0.8702601358598498,
+      "freeze_sha256": "9289bc84cfabddc684b1dbd13e20666a2eb7cc796b365a543045099b5e91f74f",
+      "history": {
+        "array": "8a9f23b18f6d964365b41dfd44517d07992c322dcdf652604ca238b1e0f785b8",
+        "code": "2e927e9a283f7f3a85dd7bde35e91c601631cff22fc133b87e8595cc768a0222",
+        "csv": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642",
+        "equal_time_neighbors": 17191,
+        "features": [
+          "card_pair_log_count_1d",
+          "card_pair_log_count_7d",
+          "card_pair_log_gap_s",
+          "card_pair_log_amount_diff_7d",
+          "card_pair_amount_z_7d",
+          "card_pair_address_log_count_1d",
+          "card_pair_address_log_count_7d",
+          "card_pair_address_log_gap_s",
+          "card_pair_address_log_amount_diff_7d",
+          "card_pair_address_amount_z_7d"
+        ],
+        "ingest_ms": {
+          "mean": 0.002841981597845601,
+          "n": 2228,
+          "p50": 0.002197,
+          "p95": 0.003595
+        },
+        "lookup_ms": {
+          "mean": 0.011585978007181327,
+          "n": 2228,
+          "p50": 0.010387,
+          "p95": 0.01814235000000001
+        },
+        "missing_key_rows": [
+          8933,
+          74115
+        ],
+        "reference_rows": 78,
+        "source_rows": 590540,
+        "verified_prefix_rows": 12007
+      },
+      "model_settings": {
+        "early_stopping": false,
+        "l2_regularization": 5.0,
+        "learning_rate": 0.08,
+        "max_bins": 128,
+        "max_iter": 110,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "random_state": 307
+      },
+      "models": {
+        "current14": {
+          "export_max_logit_error": 0.0,
+          "export_rows": 590540,
+          "heads": {
+            "0": {
+              "calibrate": 56838,
+              "slope": 0.9710635656556827,
+              "train": 283585,
+              "train_fraud": 7868
+            },
+            "1": {
+              "calibrate": 2216,
+              "slope": 0.546073207318974,
+              "train": 11685,
+              "train_fraud": 2026
+            }
+          },
+          "model_bytes": 432618
+        },
+        "history24": {
+          "export_max_logit_error": 0.0,
+          "export_rows": 590540,
+          "heads": {
+            "0": {
+              "calibrate": 56838,
+              "slope": 1.0137777326706028,
+              "train": 283585,
+              "train_fraud": 7868
+            },
+            "1": {
+              "calibrate": 2216,
+              "slope": 0.5360343639651765,
+              "train": 11685,
+              "train_fraud": 2026
+            }
+          },
+          "model_bytes": 432618
+        }
+      },
+      "score_sha256": "886d6e9f22018a4107eebda820c4a13026d4521cacceb7eaf1558cdb2e858e39",
+      "source_digests": {
+        "edge_matrix": "111196fe7ec7ce573b85f74e319a5190bb64d7672ad2bbd296130b7c8e3269a4",
+        "labels": "a9f60eb78d0ac386e5cb2ac4daaaabfaab40e64dac67aeb4ebaeca1bb11a78b5",
+        "transaction_dt": "618689017f59c72e2464e65b0de68e72bf5678b074a1ea32c8c911a545993aa3",
+        "transaction_id": "49eeb079af6f0448f760efa401c8fd80b97157d53efb2e9c8dce06baedcd944c"
+      },
+      "split_ends": {
+        "CALIBRATION": 413378,
+        "CANDIDATE_SELECTION": 531486,
+        "FINAL": 590540,
+        "FIT": 295270,
+        "POLICY": 472432,
+        "VALIDATION": 354324
+      }
+    },
+    "profile": {
+      "current14": {
+        "history_lookup": null,
+        "input_bytes": 72,
+        "load": {
+          "mean": 2.4496195454545453,
+          "n": 44,
+          "p50": 1.5748355,
+          "p95": 6.2734095
+        },
+        "maintenance": null,
+        "parity_error": 1.1102230246251565e-16,
+        "repetitions": 4,
+        "response_bytes": 8,
+        "roundtrip": {
+          "mean": 0.19938326953125,
+          "n": 3072,
+          "p50": 0.15789225,
+          "p95": 0.34366414999999995
+        },
+        "runs": [
+          {
+            "load": {
+              "mean": 2.7298033636363637,
+              "n": 11,
+              "p50": 1.604252,
+              "p95": 6.771172999999999
+            },
+            "parity_error": 1.1102230246251565e-16,
+            "roundtrip": {
+              "mean": 0.2645858958333333,
+              "n": 768,
+              "p50": 0.22673,
+              "p95": 0.4582530499999999
+            },
+            "service": {
+              "mean": 0.10815122135416666,
+              "n": 768,
+              "p50": 0.0872535,
+              "p95": 0.20241335
+            },
+            "wire": {
+              "mean": 0.15643467447916667,
+              "n": 768,
+              "p50": 0.1313305,
+              "p95": 0.258253
+            }
+          },
+          {
+            "load": {
+              "mean": 2.4336414545454543,
+              "n": 11,
+              "p50": 1.496615,
+              "p95": 6.5409690000000005
+            },
+            "parity_error": 1.1102230246251565e-16,
+            "roundtrip": {
+              "mean": 0.17719584114583334,
+              "n": 768,
+              "p50": 0.1440245,
+              "p95": 0.309967
+            },
+            "service": {
+              "mean": 0.07093322786458334,
+              "n": 768,
+              "p50": 0.059769,
+              "p95": 0.136828
+            },
+            "wire": {
+              "mean": 0.10626261328124999,
+              "n": 768,
+              "p50": 0.082956,
+              "p95": 0.1836937
+            }
+          },
+          {
+            "load": {
+              "mean": 2.4655976363636363,
+              "n": 11,
+              "p50": 1.737189,
+              "p95": 6.00585
+            },
+            "parity_error": 1.1102230246251565e-16,
+            "roundtrip": {
+              "mean": 0.22157069791666664,
+              "n": 768,
+              "p50": 0.17176,
+              "p95": 0.3773612999999999
+            },
+            "service": {
+              "mean": 0.08916525260416668,
+              "n": 768,
+              "p50": 0.0712625,
+              "p95": 0.16415369999999996
+            },
+            "wire": {
+              "mean": 0.1324054453125,
+              "n": 768,
+              "p50": 0.09710650000000001,
+              "p95": 0.21482214999999996
+            }
+          },
+          {
+            "load": {
+              "mean": 2.2997722727272727,
+              "n": 11,
+              "p50": 1.545419,
+              "p95": 5.858049
+            },
+            "parity_error": 1.1102230246251565e-16,
+            "roundtrip": {
+              "mean": 0.16678967578125,
+              "n": 768,
+              "p50": 0.140747,
+              "p95": 0.28094934999999993
+            },
+            "service": {
+              "mean": 0.07222144010416666,
+              "n": 768,
+              "p50": 0.058128,
+              "p95": 0.126048
+            },
+            "wire": {
+              "mean": 0.09456823567708333,
+              "n": 768,
+              "p50": 0.07876999999999999,
+              "p95": 0.16052935
+            }
+          }
+        ],
+        "samples": 3072,
+        "service": {
+          "mean": 0.08069334635416667,
+          "n": 3072,
+          "p50": 0.06551575000000001,
+          "p95": 0.15049084999999998
+        },
+        "timing_aggregation": "median of four per-run summaries with AB/BA order",
+        "wire": {
+          "mean": 0.119334029296875,
+          "n": 3072,
+          "p50": 0.09003125000000001,
+          "p95": 0.19925792499999997
+        }
+      },
+      "history24": {
+        "history_lookup": {
+          "mean": 0.011585978007181327,
+          "n": 2228,
+          "p50": 0.010387,
+          "p95": 0.01814235000000001
+        },
+        "input_bytes": 72,
+        "load": {
+          "mean": 2.388929090909091,
+          "n": 44,
+          "p50": 1.645709,
+          "p95": 5.963405
+        },
+        "maintenance": {
+          "mean": 0.002841981597845601,
+          "n": 2228,
+          "p50": 0.002197,
+          "p95": 0.003595
+        },
+        "parity_error": 1.1102230246251565e-16,
+        "repetitions": 4,
+        "response_bytes": 8,
+        "roundtrip": {
+          "mean": 0.21688548372395833,
+          "n": 3072,
+          "p50": 0.174984,
+          "p95": 0.3575448499999999
+        },
+        "runs": [
+          {
+            "load": {
+              "mean": 2.6683210000000006,
+              "n": 11,
+              "p50": 1.746577,
+              "p95": 7.1061465
+            },
+            "parity_error": 1.1102230246251565e-16,
+            "roundtrip": {
+              "mean": 0.24315670833333333,
+              "n": 768,
+              "p50": 0.199895,
+              "p95": 0.392349
+            },
+            "service": {
+              "mean": 0.10805725520833336,
+              "n": 768,
+              "p50": 0.0866545,
+              "p95": 0.188801
+            },
+            "wire": {
+              "mean": 0.13509945312500002,
+              "n": 768,
+              "p50": 0.11334050000000001,
+              "p95": 0.224612
+            }
+          },
+          {
+            "load": {
+              "mean": 2.391273,
+              "n": 11,
+              "p50": 1.650734,
+              "p95": 5.772571999999999
+            },
+            "parity_error": 1.1102230246251565e-16,
+            "roundtrip": {
+              "mean": 0.19080525390625,
+              "n": 768,
+              "p50": 0.163814,
+              "p95": 0.32612399999999997
+            },
+            "service": {
+              "mean": 0.08741432161458333,
+              "n": 768,
+              "p50": 0.072862,
+              "p95": 0.16287435
+            },
+            "wire": {
+              "mean": 0.10339093229166667,
+              "n": 768,
+              "p50": 0.08715500000000001,
+              "p95": 0.169711
+            }
+          },
+          {
+            "load": {
+              "mean": 2.180855363636364,
+              "n": 11,
+              "p50": 1.464945,
+              "p95": 5.243812999999999
+            },
+            "parity_error": 1.1102230246251565e-16,
+            "roundtrip": {
+              "mean": 0.21014900781249998,
+              "n": 768,
+              "p50": 0.179182,
+              "p95": 0.35533034999999996
+            },
+            "service": {
+              "mean": 0.09690220182291666,
+              "n": 768,
+              "p50": 0.08077,
+              "p95": 0.177398
+            },
+            "wire": {
+              "mean": 0.11324680598958332,
+              "n": 768,
+              "p50": 0.09671300000000001,
+              "p95": 0.18781899999999999
+            }
+          },
+          {
+            "load": {
+              "mean": 2.3865851818181816,
+              "n": 11,
+              "p50": 1.640684,
+              "p95": 6.154237999999999
+            },
+            "parity_error": 1.1102230246251565e-16,
+            "roundtrip": {
+              "mean": 0.22362195963541667,
+              "n": 768,
+              "p50": 0.170786,
+              "p95": 0.3597593499999999
+            },
+            "service": {
+              "mean": 0.09625198307291667,
+              "n": 768,
+              "p50": 0.0758715,
+              "p95": 0.16322399999999998
+            },
+            "wire": {
+              "mean": 0.12736997656250001,
+              "n": 768,
+              "p50": 0.091166,
+              "p95": 0.195851
+            }
+          }
+        ],
+        "samples": 3072,
+        "service": {
+          "mean": 0.09657709244791667,
+          "n": 3072,
+          "p50": 0.07832075,
+          "p95": 0.170311
+        },
+        "timing_aggregation": "median of four per-run summaries with AB/BA order",
+        "wire": {
+          "mean": 0.12030839127604168,
+          "n": 3072,
+          "p50": 0.09393950000000001,
+          "p95": 0.19183499999999998
+        }
+      }
+    },
+    "protocol": {
+      "K_rule": "floor(n/100) on allowed transactions; separate full-system queue at actual base count",
+      "cap": 5,
+      "cost_FN": 5,
+      "data": "IEEE-CIS labeled historical reanalysis",
+      "history_features": [
+        "card_pair_log_count_1d",
+        "card_pair_log_count_7d",
+        "card_pair_log_gap_s",
+        "card_pair_log_amount_diff_7d",
+        "card_pair_amount_z_7d",
+        "card_pair_address_log_count_1d",
+        "card_pair_address_log_count_7d",
+        "card_pair_address_log_gap_s",
+        "card_pair_address_log_amount_diff_7d",
+        "card_pair_address_amount_z_7d"
+      ],
+      "initial_edge_cut": 0.8702601358598498,
+      "matched_route_actual_policy_calls": 5399,
+      "matched_route_target_policy_calls": 5169,
+      "role_ends": {
+        "CALIBRATION": 413378,
+        "CANDIDATE_SELECTION": 531486,
+        "FINAL": 590540,
+        "FIT": 295270,
+        "POLICY": 472432,
+        "VALIDATION": 354324
+      },
+      "stress_clock": "p95 component sensitivity with existing deadline and arrival trace",
+      "threshold_calibration": "learn CALIBRATION, select on POLICY, lock before DEV"
+    },
+    "reference_clock": {
+      "cap_block": 5,
+      "delay_cost_per_ms": 0.001,
+      "device_ms": 0.04563,
+      "load_cost": 0.01,
+      "load_ms": 2.1184,
+      "network_ms": 0.147127,
+      "reply_loss": 0.02,
+      "request_cost": 0.01,
+      "selector_ms": {
+        "confidence": 0.000399,
+        "gain": 0.035096,
+        "gain_raw": 0.011183,
+        "local_error": 0.035096,
+        "ova": 0.035096,
+        "state": 0.035096
+      },
+      "server_action_ms": 0.014778,
+      "service_ms": 0.127158,
+      "timeout_ms": 3.5790430000000004,
+      "timestamp_divisor": 359166.8606329865,
+      "ttl_ms": 32.552448
+    },
+    "roles": {
+      "CANDIDATE_SELECTION": {
+        "E2_reproduced": true,
+        "baseline": {
+          "FN": 1492,
+          "FP": 1646,
+          "TP": 359,
+          "cost": 9108.69463402,
+          "flags": 2005,
+          "loss": 9106
+        },
+        "days": 21,
+        "existing_optional": {
+          "FN": 1666,
+          "FP": 788,
+          "attempts": 5071,
+          "loss": 9118,
+          "scenario_cost": 9175.35283387792,
+          "success": 4957
+        },
+        "fraud": 1851,
+        "information": {
+          "eligible": 57049,
+          "eligible_fraud": 1492,
+          "existing_common_misses": 1472,
+          "history_minus_14": {
+            "extra_TP": -25,
+            "per1000": -0.4233413485962001,
+            "three_day_reranked_ci95": [
+              -0.6372332154633338,
+              0.0678747263775264
+            ]
+          },
+          "scores": {
+            "current14": {
+              "FP": 421,
+              "K": 590,
+              "TP": 169,
+              "ap_allowed": 0.11925916863775181,
+              "auc_allowed": 0.7394707442700323,
+              "brier_allowed": 0.024268238723164703,
+              "common_at_operating": 183,
+              "common_recovered": 154,
+              "old_allow_recovered": 77,
+              "operating": {
+                "FN": 1383,
+                "FP": 1226,
+                "TP": 468,
+                "flags": 1694,
+                "loss": 8141
+              },
+              "recovered": 200
+            },
+            "history24": {
+              "FP": 446,
+              "K": 590,
+              "TP": 144,
+              "ap_allowed": 0.11416265782788299,
+              "auc_allowed": 0.75624961968147,
+              "brier_allowed": 0.02444108950919905,
+              "common_at_operating": 188,
+              "common_recovered": 133,
+              "old_allow_recovered": 78,
+              "operating": {
+                "FN": 1381,
+                "FP": 1427,
+                "TP": 470,
+                "flags": 1897,
+                "loss": 8332
+              },
+              "recovered": 201
+            },
+            "raw": {
+              "FP": 532,
+              "K": 590,
+              "TP": 58,
+              "ap_allowed": 0.055999657904478146,
+              "auc_allowed": 0.6676570390403094,
+              "common_recovered": 53,
+              "old_allow_recovered": 0
+            },
+            "v7raw": {
+              "FP": 548,
+              "K": 590,
+              "TP": 42,
+              "ap_allowed": 0.04687909709337267,
+              "auc_allowed": 0.6429759950906155,
+              "common_recovered": 22,
+              "old_allow_recovered": 28
+            }
+          }
+        },
+        "modes": {
+          "common": {
+            "arms": {
+              "current14_gain14": {
+                "FN": 1437,
+                "FP": 1317,
+                "TP": 414,
+                "attempts": 3829,
+                "cold": 7,
+                "common_recovered": 88,
+                "cost": 8546.509632392826,
+                "cost_delta_base": -562.1850016271762,
+                "cost_sensitivity_delta": {
+                  "3": -452.18500162717714,
+                  "5": -562.1850016271771,
+                  "8": -727.1850016271771
+                },
+                "flags": 1731,
+                "loss": 8502,
+                "lost": 48,
+                "matched_dev": {
+                  "FN": 1414,
+                  "FP": 1568,
+                  "TP": 437,
+                  "cost": 8682.509632392826,
+                  "flags": 2005,
+                  "loss": 8638
+                },
+                "matched_dev_cut": -0.17693690039516924,
+                "matched_exact": {
+                  "FN": 1414,
+                  "FP": 1568,
+                  "TP": 437,
+                  "flags": 2005,
+                  "loss": 8638
+                },
+                "mean_ms": 0.1041357468219419,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 103,
+                "same_cut_local": {
+                  "FN": 1486,
+                  "FP": 1842,
+                  "TP": 365,
+                  "flags": 2207,
+                  "loss": 9272
+                },
+                "timely": 3754
+              },
+              "current14_gain24": {
+                "FN": 1433,
+                "FP": 1328,
+                "TP": 418,
+                "attempts": 3684,
+                "cold": 9,
+                "common_recovered": 90,
+                "cost": 8536.03444400192,
+                "cost_delta_base": -572.6601900180817,
+                "cost_sensitivity_delta": {
+                  "3": -454.6601900180824,
+                  "5": -572.6601900180824,
+                  "8": -749.6601900180824
+                },
+                "flags": 1746,
+                "loss": 8493,
+                "lost": 46,
+                "matched_dev": {
+                  "FN": 1412,
+                  "FP": 1567,
+                  "TP": 439,
+                  "cost": 8670.03444400192,
+                  "flags": 2006,
+                  "loss": 8627
+                },
+                "matched_dev_cut": -0.16955247897941983,
+                "matched_exact": {
+                  "FN": 1412,
+                  "FP": 1566,
+                  "TP": 439,
+                  "flags": 2005,
+                  "loss": 8626
+                },
+                "mean_ms": 0.10337054224807052,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 105,
+                "same_cut_local": {
+                  "FN": 1487,
+                  "FP": 1830,
+                  "TP": 364,
+                  "flags": 2194,
+                  "loss": 9265
+                },
+                "timely": 3611
+              },
+              "current14_old": {
+                "FN": 1496,
+                "FP": 1106,
+                "TP": 355,
+                "attempts": 5071,
+                "cold": 1,
+                "common_recovered": 56,
+                "cost": 8643.35283387792,
+                "cost_delta_base": -465.3418001420798,
+                "cost_sensitivity_delta": {
+                  "3": -473.3418001420805,
+                  "5": -465.3418001420805,
+                  "8": -453.3418001420805
+                },
+                "flags": 1461,
+                "loss": 8586,
+                "lost": 64,
+                "matched_dev": {
+                  "FN": 1415,
+                  "FP": 1569,
+                  "TP": 436,
+                  "cost": 8701.35283387792,
+                  "flags": 2005,
+                  "loss": 8644
+                },
+                "matched_dev_cut": -0.30237907873867986,
+                "matched_exact": {
+                  "FN": 1415,
+                  "FP": 1569,
+                  "TP": 436,
+                  "flags": 2005,
+                  "loss": 8644
+                },
+                "mean_ms": 0.11231811355572195,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 60,
+                "same_cut_local": {
+                  "FN": 1367,
+                  "FP": 2503,
+                  "TP": 484,
+                  "flags": 2987,
+                  "loss": 9338
+                },
+                "timely": 4957
+              },
+              "current14_same_calls24": {
+                "FN": 1437,
+                "FP": 1331,
+                "TP": 414,
+                "attempts": 5450,
+                "cold": 3,
+                "common_recovered": 96,
+                "cost": 8577.28378893381,
+                "cost_delta_base": -531.4108450861921,
+                "cost_sensitivity_delta": {
+                  "3": -421.4108450861929,
+                  "5": -531.4108450861929,
+                  "8": -696.4108450861929
+                },
+                "flags": 1745,
+                "loss": 8516,
+                "lost": 54,
+                "matched_dev": {
+                  "FN": 1413,
+                  "FP": 1567,
+                  "TP": 438,
+                  "cost": 8693.28378893381,
+                  "flags": 2005,
+                  "loss": 8632
+                },
+                "matched_dev_cut": -0.18195134344202482,
+                "matched_exact": {
+                  "FN": 1413,
+                  "FP": 1567,
+                  "TP": 438,
+                  "flags": 2005,
+                  "loss": 8632
+                },
+                "mean_ms": 0.11436632461487993,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 109,
+                "same_cut_local": {
+                  "FN": 1486,
+                  "FP": 1852,
+                  "TP": 365,
+                  "flags": 2217,
+                  "loss": 9282
+                },
+                "timely": 5335
+              },
+              "history24_gain14": {
+                "FN": 1441,
+                "FP": 1347,
+                "TP": 410,
+                "attempts": 3829,
+                "cold": 7,
+                "common_recovered": 87,
+                "cost": 8596.509632392826,
+                "cost_delta_base": -512.1850016271762,
+                "cost_sensitivity_delta": {
+                  "3": -410.18500162717714,
+                  "5": -512.1850016271771,
+                  "8": -665.1850016271771
+                },
+                "flags": 1757,
+                "loss": 8552,
+                "lost": 48,
+                "matched_dev": {
+                  "FN": 1421,
+                  "FP": 1575,
+                  "TP": 430,
+                  "cost": 8724.509632392826,
+                  "flags": 2005,
+                  "loss": 8680
+                },
+                "matched_dev_cut": -0.14003870411836628,
+                "matched_exact": {
+                  "FN": 1421,
+                  "FP": 1575,
+                  "TP": 430,
+                  "flags": 2005,
+                  "loss": 8680
+                },
+                "mean_ms": 0.1041357468219419,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 99,
+                "same_cut_local": {
+                  "FN": 1491,
+                  "FP": 1791,
+                  "TP": 360,
+                  "flags": 2151,
+                  "loss": 9246
+                },
+                "timely": 3754
+              },
+              "history24_gain24": {
+                "FN": 1437,
+                "FP": 1358,
+                "TP": 414,
+                "attempts": 3684,
+                "cold": 9,
+                "common_recovered": 89,
+                "cost": 8586.03444400192,
+                "cost_delta_base": -522.6601900180817,
+                "cost_sensitivity_delta": {
+                  "3": -412.6601900180824,
+                  "5": -522.6601900180824,
+                  "8": -687.6601900180824
+                },
+                "flags": 1772,
+                "loss": 8543,
+                "lost": 46,
+                "matched_dev": {
+                  "FN": 1417,
+                  "FP": 1571,
+                  "TP": 434,
+                  "cost": 8699.03444400192,
+                  "flags": 2005,
+                  "loss": 8656
+                },
+                "matched_dev_cut": -0.1336175388525055,
+                "matched_exact": {
+                  "FN": 1417,
+                  "FP": 1571,
+                  "TP": 434,
+                  "flags": 2005,
+                  "loss": 8656
+                },
+                "mean_ms": 0.10337054224807052,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 101,
+                "same_cut_local": {
+                  "FN": 1491,
+                  "FP": 1781,
+                  "TP": 360,
+                  "flags": 2141,
+                  "loss": 9236
+                },
+                "timely": 3611
+              },
+              "history24_old": {
+                "FN": 1502,
+                "FP": 1080,
+                "TP": 349,
+                "attempts": 5071,
+                "cold": 1,
+                "common_recovered": 51,
+                "cost": 8647.35283387792,
+                "cost_delta_base": -461.3418001420797,
+                "cost_sensitivity_delta": {
+                  "3": -481.3418001420805,
+                  "5": -461.3418001420805,
+                  "8": -431.3418001420805
+                },
+                "flags": 1429,
+                "loss": 8590,
+                "lost": 63,
+                "matched_dev": {
+                  "FN": 1422,
+                  "FP": 1576,
+                  "TP": 429,
+                  "cost": 8743.35283387792,
+                  "flags": 2005,
+                  "loss": 8686
+                },
+                "matched_dev_cut": -0.2988661273961233,
+                "matched_exact": {
+                  "FN": 1422,
+                  "FP": 1576,
+                  "TP": 429,
+                  "flags": 2005,
+                  "loss": 8686
+                },
+                "mean_ms": 0.11231811355572195,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 53,
+                "same_cut_local": {
+                  "FN": 1372,
+                  "FP": 2464,
+                  "TP": 479,
+                  "flags": 2943,
+                  "loss": 9324
+                },
+                "timely": 4957
+              },
+              "history24_same_calls24": {
+                "FN": 1435,
+                "FP": 1370,
+                "TP": 416,
+                "attempts": 5450,
+                "cold": 3,
+                "common_recovered": 97,
+                "cost": 8606.28378893381,
+                "cost_delta_base": -502.41084508619207,
+                "cost_sensitivity_delta": {
+                  "3": -388.4108450861929,
+                  "5": -502.4108450861929,
+                  "8": -673.4108450861929
+                },
+                "flags": 1786,
+                "loss": 8545,
+                "lost": 51,
+                "matched_dev": {
+                  "FN": 1415,
+                  "FP": 1569,
+                  "TP": 436,
+                  "cost": 8705.28378893381,
+                  "flags": 2005,
+                  "loss": 8644
+                },
+                "matched_dev_cut": -0.13528439953971594,
+                "matched_exact": {
+                  "FN": 1415,
+                  "FP": 1569,
+                  "TP": 436,
+                  "flags": 2005,
+                  "loss": 8644
+                },
+                "mean_ms": 0.11436632461487993,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 108,
+                "same_cut_local": {
+                  "FN": 1491,
+                  "FP": 1782,
+                  "TP": 360,
+                  "flags": 2142,
+                  "loss": 9237
+                },
+                "timely": 5335
+              }
+            },
+            "paired": {
+              "current14_gain14__current14_old": {
+                "better_days": 13,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -3.814043372370008,
+                  0.24486460734554072
+                ],
+                "delta": -96.84320148509664,
+                "delta_per_1000": -1.6399092607629737,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -3.1259498933943117,
+                  0.0334129796324604
+                ]
+              },
+              "current14_gain14__device": {
+                "better_days": 20,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -12.700396508815988,
+                  -6.741832733626606
+                ],
+                "delta": -562.1850016271762,
+                "delta_per_1000": -9.51984626997623,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -12.270937368205269,
+                  -6.633212779336487
+                ]
+              },
+              "history24_gain14__current14_gain14": {
+                "better_days": 8,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.6391114954519689,
+                  2.2334516026517783
+                ],
+                "delta": 50.0,
+                "delta_per_1000": 0.8466826971924001,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.5104005905443381,
+                  2.158765388679562
+                ]
+              },
+              "history24_gain24__current14_gain14": {
+                "better_days": 8,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.926257430447457,
+                  2.1134285156559494
+                ],
+                "delta": 39.5248116090946,
+                "delta_per_1000": 0.6692994819841941,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.680503278369377,
+                  1.9558868027071858
+                ]
+              },
+              "history24_gain24__current14_gain24": {
+                "better_days": 8,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.6314096865759186,
+                  2.2185189208934992
+                ],
+                "delta": 50.0,
+                "delta_per_1000": 0.8466826971924001,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.5118481936322877,
+                  2.1613359637654646
+                ]
+              },
+              "history24_gain24__device": {
+                "better_days": 19,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -11.996973560473096,
+                  -5.807191624739803
+                ],
+                "delta": -522.6601900180817,
+                "delta_per_1000": -8.850546787992037,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -11.439312765040063,
+                  -5.923052540873006
+                ]
+              },
+              "history24_gain24__history24_old": {
+                "better_days": 15,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -3.0721764512277576,
+                  1.1066381908659964
+                ],
+                "delta": -61.31838987600205,
+                "delta_per_1000": -1.0383443945541715,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -2.453450606682684,
+                  0.5929037854410698
+                ]
+              },
+              "history24_gain24__original": {
+                "better_days": 19,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -20.166919235817307,
+                  -6.2419081935869745
+                ],
+                "delta": -747.660190018082,
+                "delta_per_1000": -12.660618925357841,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -21.429760471958666,
+                  -5.622324574925874
+                ]
+              },
+              "history24_old__current14_old": {
+                "better_days": 10,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.6545531035562326,
+                  0.801538625626104
+                ],
+                "delta": 4.0,
+                "delta_per_1000": 0.06773461577539203,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.5373601855132523,
+                  0.6402156886808399
+                ]
+              },
+              "history24_old__device": {
+                "better_days": 21,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -10.0377256456512,
+                  -5.630973444943593
+                ],
+                "delta": -461.3418001420797,
+                "delta_per_1000": -7.8122023934378655,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -10.104042644433777,
+                  -5.648769929054506
+                ]
+              },
+              "history24_same_calls24__history24_old": {
+                "better_days": 13,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -2.646064140104073,
+                  1.2924173019228915
+                ],
+                "delta": -41.06904494411249,
+                "delta_per_1000": -0.6954489948879414,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -2.297241303916333,
+                  1.1750005886884936
+                ]
+              }
+            }
+          },
+          "measured50": {
+            "arms": {
+              "current14_gain14": {
+                "FN": 1437,
+                "FP": 1317,
+                "TP": 414,
+                "attempts": 3829,
+                "cold": 8,
+                "common_recovered": 88,
+                "cost": 8544.336230780304,
+                "cost_delta_base": -564.3584032396986,
+                "cost_sensitivity_delta": {
+                  "3": -454.35840323969956,
+                  "5": -564.3584032396996,
+                  "8": -729.3584032396996
+                },
+                "flags": 1731,
+                "loss": 8502,
+                "lost": 48,
+                "matched_dev": {
+                  "FN": 1414,
+                  "FP": 1568,
+                  "TP": 437,
+                  "cost": 8680.336230780304,
+                  "flags": 2005,
+                  "loss": 8638
+                },
+                "matched_dev_cut": -0.17693690039516924,
+                "matched_exact": {
+                  "FN": 1414,
+                  "FP": 1568,
+                  "TP": 437,
+                  "flags": 2005,
+                  "loss": 8638
+                },
+                "mean_ms": 0.06716277949504756,
+                "p95_ms": 0.22185199999984223,
+                "recovered": 103,
+                "same_cut_local": {
+                  "FN": 1486,
+                  "FP": 1842,
+                  "TP": 365,
+                  "flags": 2207,
+                  "loss": 9272
+                },
+                "timely": 3754
+              },
+              "current14_gain24": {
+                "FN": 1433,
+                "FP": 1328,
+                "TP": 418,
+                "attempts": 3684,
+                "cold": 10,
+                "common_recovered": 90,
+                "cost": 8533.871677285988,
+                "cost_delta_base": -574.8229567340114,
+                "cost_sensitivity_delta": {
+                  "3": -456.82295673401177,
+                  "5": -574.8229567340118,
+                  "8": -751.8229567340118
+                },
+                "flags": 1746,
+                "loss": 8493,
+                "lost": 46,
+                "matched_dev": {
+                  "FN": 1412,
+                  "FP": 1567,
+                  "TP": 439,
+                  "cost": 8667.871677285988,
+                  "flags": 2006,
+                  "loss": 8627
+                },
+                "matched_dev_cut": -0.16955247897941983,
+                "matched_exact": {
+                  "FN": 1412,
+                  "FP": 1566,
+                  "TP": 439,
+                  "flags": 2005,
+                  "loss": 8626
+                },
+                "mean_ms": 0.06657766257981379,
+                "p95_ms": 0.2217519999993875,
+                "recovered": 105,
+                "same_cut_local": {
+                  "FN": 1487,
+                  "FP": 1830,
+                  "TP": 364,
+                  "flags": 2194,
+                  "loss": 9265
+                },
+                "timely": 3611
+              },
+              "current14_old": {
+                "FN": 1496,
+                "FP": 1106,
+                "TP": 355,
+                "attempts": 5071,
+                "cold": 1,
+                "common_recovered": 56,
+                "cost": 8642.745707194883,
+                "cost_delta_base": -465.948926825119,
+                "cost_sensitivity_delta": {
+                  "3": -473.94892682511954,
+                  "5": -465.94892682511954,
+                  "8": -453.94892682511954
+                },
+                "flags": 1461,
+                "loss": 8586,
+                "lost": 64,
+                "matched_dev": {
+                  "FN": 1415,
+                  "FP": 1569,
+                  "TP": 436,
+                  "cost": 8700.745707194883,
+                  "flags": 2005,
+                  "loss": 8644
+                },
+                "matched_dev_cut": -0.30237907873867986,
+                "matched_exact": {
+                  "FN": 1415,
+                  "FP": 1569,
+                  "TP": 436,
+                  "flags": 2005,
+                  "loss": 8644
+                },
+                "mean_ms": 0.10203724040506068,
+                "p95_ms": 0.25105099999984226,
+                "recovered": 60,
+                "same_cut_local": {
+                  "FN": 1367,
+                  "FP": 2503,
+                  "TP": 484,
+                  "flags": 2987,
+                  "loss": 9338
+                },
+                "timely": 4957
+              },
+              "current14_same_calls24": {
+                "FN": 1437,
+                "FP": 1331,
+                "TP": 414,
+                "attempts": 5450,
+                "cold": 3,
+                "common_recovered": 96,
+                "cost": 8574.897179246138,
+                "cost_delta_base": -533.7974547738615,
+                "cost_sensitivity_delta": {
+                  "3": -423.7974547738618,
+                  "5": -533.7974547738618,
+                  "8": -698.7974547738618
+                },
+                "flags": 1745,
+                "loss": 8516,
+                "lost": 54,
+                "matched_dev": {
+                  "FN": 1413,
+                  "FP": 1567,
+                  "TP": 438,
+                  "cost": 8690.897179246138,
+                  "flags": 2005,
+                  "loss": 8632
+                },
+                "matched_dev_cut": -0.18195134344202482,
+                "matched_exact": {
+                  "FN": 1413,
+                  "FP": 1567,
+                  "TP": 438,
+                  "flags": 2005,
+                  "loss": 8632
+                },
+                "mean_ms": 0.07395230206485935,
+                "p95_ms": 0.22175199999984224,
+                "recovered": 109,
+                "same_cut_local": {
+                  "FN": 1486,
+                  "FP": 1852,
+                  "TP": 365,
+                  "flags": 2217,
+                  "loss": 9282
+                },
+                "timely": 5335
+              },
+              "history24_gain14": {
+                "FN": 1441,
+                "FP": 1347,
+                "TP": 410,
+                "attempts": 3829,
+                "cold": 8,
+                "common_recovered": 87,
+                "cost": 8594.60895160109,
+                "cost_delta_base": -514.0856824189096,
+                "cost_sensitivity_delta": {
+                  "3": -412.08568241890976,
+                  "5": -514.0856824189098,
+                  "8": -667.0856824189098
+                },
+                "flags": 1757,
+                "loss": 8552,
+                "lost": 48,
+                "matched_dev": {
+                  "FN": 1421,
+                  "FP": 1575,
+                  "TP": 430,
+                  "cost": 8722.60895160109,
+                  "flags": 2005,
+                  "loss": 8680
+                },
+                "matched_dev_cut": -0.14003870411836628,
+                "matched_exact": {
+                  "FN": 1421,
+                  "FP": 1575,
+                  "TP": 430,
+                  "flags": 2005,
+                  "loss": 8680
+                },
+                "mean_ms": 0.06893895789973556,
+                "p95_ms": 0.24895224999971804,
+                "recovered": 99,
+                "same_cut_local": {
+                  "FN": 1491,
+                  "FP": 1791,
+                  "TP": 360,
+                  "flags": 2151,
+                  "loss": 9246
+                },
+                "timely": 3754
+              },
+              "history24_gain24": {
+                "FN": 1437,
+                "FP": 1358,
+                "TP": 414,
+                "attempts": 3684,
+                "cold": 10,
+                "common_recovered": 89,
+                "cost": 8584.14051331091,
+                "cost_delta_base": -524.5541207090874,
+                "cost_sensitivity_delta": {
+                  "3": -414.5541207090871,
+                  "5": -524.5541207090871,
+                  "8": -689.5541207090871
+                },
+                "flags": 1772,
+                "loss": 8543,
+                "lost": 46,
+                "matched_dev": {
+                  "FN": 1417,
+                  "FP": 1571,
+                  "TP": 434,
+                  "cost": 8697.14051331091,
+                  "flags": 2005,
+                  "loss": 8656
+                },
+                "matched_dev_cut": -0.1336175388525055,
+                "matched_exact": {
+                  "FN": 1417,
+                  "FP": 1571,
+                  "TP": 434,
+                  "flags": 2005,
+                  "loss": 8656
+                },
+                "mean_ms": 0.06828805719567987,
+                "p95_ms": 0.24885224999971806,
+                "recovered": 101,
+                "same_cut_local": {
+                  "FN": 1491,
+                  "FP": 1781,
+                  "TP": 360,
+                  "flags": 2141,
+                  "loss": 9236
+                },
+                "timely": 3611
+              },
+              "history24_old": {
+                "FN": 1502,
+                "FP": 1080,
+                "TP": 349,
+                "attempts": 5071,
+                "cold": 1,
+                "common_recovered": 51,
+                "cost": 8647.052669288785,
+                "cost_delta_base": -461.6419647312136,
+                "cost_sensitivity_delta": {
+                  "3": -481.64196473121365,
+                  "5": -461.64196473121365,
+                  "8": -431.64196473121365
+                },
+                "flags": 1429,
+                "loss": 8590,
+                "lost": 63,
+                "matched_dev": {
+                  "FN": 1422,
+                  "FP": 1576,
+                  "TP": 429,
+                  "cost": 8743.052669288785,
+                  "flags": 2005,
+                  "loss": 8686
+                },
+                "matched_dev_cut": -0.2988661273961233,
+                "matched_exact": {
+                  "FN": 1422,
+                  "FP": 1576,
+                  "TP": 429,
+                  "flags": 2005,
+                  "loss": 8686
+                },
+                "mean_ms": 0.10439324867929801,
+                "p95_ms": 0.27815124999994545,
+                "recovered": 53,
+                "same_cut_local": {
+                  "FN": 1372,
+                  "FP": 2464,
+                  "TP": 479,
+                  "flags": 2943,
+                  "loss": 9324
+                },
+                "timely": 4957
+              },
+              "history24_same_calls24": {
+                "FN": 1435,
+                "FP": 1370,
+                "TP": 416,
+                "attempts": 5450,
+                "cold": 3,
+                "common_recovered": 97,
+                "cost": 8604.215056868192,
+                "cost_delta_base": -504.47957715180524,
+                "cost_sensitivity_delta": {
+                  "3": -390.47957715180496,
+                  "5": -504.47957715180496,
+                  "8": -675.479577151805
+                },
+                "flags": 1786,
+                "loss": 8545,
+                "lost": 51,
+                "matched_dev": {
+                  "FN": 1415,
+                  "FP": 1569,
+                  "TP": 436,
+                  "cost": 8703.215056868192,
+                  "flags": 2005,
+                  "loss": 8644
+                },
+                "matched_dev_cut": -0.13528439953971594,
+                "matched_exact": {
+                  "FN": 1415,
+                  "FP": 1569,
+                  "TP": 436,
+                  "flags": 2005,
+                  "loss": 8644
+                },
+                "mean_ms": 0.07649315011541681,
+                "p95_ms": 0.24885224999994543,
+                "recovered": 108,
+                "same_cut_local": {
+                  "FN": 1491,
+                  "FP": 1782,
+                  "TP": 360,
+                  "flags": 2142,
+                  "loss": 9237
+                },
+                "timely": 5335
+              }
+            },
+            "paired": {
+              "current14_gain14__current14_old": {
+                "better_days": 13,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -3.8402489185372235,
+                  0.21827171993271244
+                ],
+                "delta": -98.40947641458001,
+                "delta_per_1000": -1.66643201839977,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -3.1527916069525994,
+                  0.006894263417695838
+                ]
+              },
+              "current14_gain14__device": {
+                "better_days": 20,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -12.737459577371991,
+                  -6.778510730989557
+                ],
+                "delta": -564.3584032396986,
+                "delta_per_1000": -9.556649900763684,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -12.307865530217697,
+                  -6.6701998537493505
+                ]
+              },
+              "history24_gain14__current14_gain14": {
+                "better_days": 8,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.6344922589183887,
+                  2.238016608840436
+                ],
+                "delta": 50.27272082078919,
+                "delta_per_1000": 0.8513008571949265,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.5058772625413583,
+                  2.1633654146665657
+                ]
+              },
+              "history24_gain24__current14_gain14": {
+                "better_days": 8,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.9214854321911744,
+                  2.11805593834181
+                ],
+                "delta": 39.804282530611644,
+                "delta_per_1000": 0.674031945856532,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.6757984596405411,
+                  1.9607333778086988
+                ]
+              },
+              "history24_gain24__current14_gain24": {
+                "better_days": 8,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.6268017399320933,
+                  2.2229572710999417
+                ],
+                "delta": 50.26883602492418,
+                "delta_per_1000": 0.8512350734061058,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.5072653256925894,
+                  2.1658347585483346
+                ]
+              },
+              "history24_gain24__device": {
+                "better_days": 19,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -12.029057592010487,
+                  -5.8392878376353305
+                ],
+                "delta": -524.5541207090874,
+                "delta_per_1000": -8.882617954907161,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -11.471847406474717,
+                  -5.955449702362623
+                ]
+              },
+              "history24_gain24__history24_old": {
+                "better_days": 15,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -3.0993352190896717,
+                  1.079405003342485
+                ],
+                "delta": -62.91215597787408,
+                "delta_per_1000": -1.0653326781907082,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -2.480052143788607,
+                  0.5655817996165697
+                ]
+              },
+              "history24_gain24__original": {
+                "better_days": 19,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -20.198816773430554,
+                  -6.273703331010409
+                ],
+                "delta": -749.5541207090876,
+                "delta_per_1000": -12.692690092272963,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -21.462339101101534,
+                  -5.654176613084509
+                ]
+              },
+              "history24_old__current14_old": {
+                "better_days": 10,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.6493596117770885,
+                  0.8067469087425619
+                ],
+                "delta": 4.306962093905586,
+                "delta_per_1000": 0.07293260564746819,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.5321228672634085,
+                  0.6453604475660042
+                ]
+              },
+              "history24_old__device": {
+                "better_days": 21,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -10.04273895514433,
+                  -5.635981120297459
+                ],
+                "delta": -461.6419647312136,
+                "delta_per_1000": -7.817285276716455,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -10.109297666869518,
+                  -5.653468411161342
+                ]
+              },
+              "history24_same_calls24__history24_old": {
+                "better_days": 13,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -2.676188521190102,
+                  1.2623154354081088
+                ],
+                "delta": -42.83761242059187,
+                "delta_per_1000": -0.7253973045109877,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -2.3269436338102287,
+                  1.1448853809118946
+                ]
+              }
+            }
+          },
+          "stress95": {
+            "arms": {
+              "current14_gain14": {
+                "FN": 1437,
+                "FP": 1317,
+                "TP": 414,
+                "attempts": 3829,
+                "cold": 7,
+                "common_recovered": 88,
+                "cost": 8545.155022060697,
+                "cost_delta_base": -563.5396119593063,
+                "cost_sensitivity_delta": {
+                  "3": -453.53961195930697,
+                  "5": -563.539611959307,
+                  "8": -728.539611959307
+                },
+                "flags": 1731,
+                "loss": 8502,
+                "lost": 48,
+                "matched_dev": {
+                  "FN": 1414,
+                  "FP": 1568,
+                  "TP": 437,
+                  "cost": 8681.155022060697,
+                  "flags": 2005,
+                  "loss": 8638
+                },
+                "matched_dev_cut": -0.17693690039516924,
+                "matched_exact": {
+                  "FN": 1414,
+                  "FP": 1568,
+                  "TP": 437,
+                  "flags": 2005,
+                  "loss": 8638
+                },
+                "mean_ms": 0.08119724422889288,
+                "p95_ms": 0.41711877500008004,
+                "recovered": 103,
+                "same_cut_local": {
+                  "FN": 1486,
+                  "FP": 1842,
+                  "TP": 365,
+                  "flags": 2207,
+                  "loss": 9272
+                },
+                "timely": 3745
+              },
+              "current14_gain24": {
+                "FN": 1433,
+                "FP": 1329,
+                "TP": 418,
+                "attempts": 3684,
+                "cold": 9,
+                "common_recovered": 90,
+                "cost": 8535.643993007088,
+                "cost_delta_base": -573.0506410129108,
+                "cost_sensitivity_delta": {
+                  "3": -455.0506410129112,
+                  "5": -573.0506410129112,
+                  "8": -750.0506410129112
+                },
+                "flags": 1747,
+                "loss": 8494,
+                "lost": 46,
+                "matched_dev": {
+                  "FN": 1412,
+                  "FP": 1565,
+                  "TP": 439,
+                  "cost": 8666.643993007088,
+                  "flags": 2004,
+                  "loss": 8625
+                },
+                "matched_dev_cut": -0.16898835561542377,
+                "matched_exact": {
+                  "FN": 1412,
+                  "FP": 1566,
+                  "TP": 439,
+                  "flags": 2005,
+                  "loss": 8626
+                },
+                "mean_ms": 0.07982512627576231,
+                "p95_ms": 0.41665377500008005,
+                "recovered": 105,
+                "same_cut_local": {
+                  "FN": 1487,
+                  "FP": 1830,
+                  "TP": 364,
+                  "flags": 2194,
+                  "loss": 9265
+                },
+                "timely": 3600
+              },
+              "current14_old": {
+                "FN": 1496,
+                "FP": 1107,
+                "TP": 355,
+                "attempts": 5071,
+                "cold": 1,
+                "common_recovered": 56,
+                "cost": 8644.749187529282,
+                "cost_delta_base": -463.94544649071855,
+                "cost_sensitivity_delta": {
+                  "3": -471.9454464907192,
+                  "5": -463.9454464907192,
+                  "8": -451.9454464907192
+                },
+                "flags": 1462,
+                "loss": 8587,
+                "lost": 64,
+                "matched_dev": {
+                  "FN": 1414,
+                  "FP": 1568,
+                  "TP": 437,
+                  "cost": 8695.749187529282,
+                  "flags": 2005,
+                  "loss": 8638
+                },
+                "matched_dev_cut": -0.3023144452842353,
+                "matched_exact": {
+                  "FN": 1414,
+                  "FP": 1568,
+                  "TP": 437,
+                  "flags": 2005,
+                  "loss": 8638
+                },
+                "mean_ms": 0.11902982912725536,
+                "p95_ms": 0.4452527750000801,
+                "recovered": 60,
+                "same_cut_local": {
+                  "FN": 1368,
+                  "FP": 2502,
+                  "TP": 483,
+                  "flags": 2985,
+                  "loss": 9342
+                },
+                "timely": 4954
+              },
+              "current14_same_calls24": {
+                "FN": 1437,
+                "FP": 1331,
+                "TP": 414,
+                "attempts": 5450,
+                "cold": 3,
+                "common_recovered": 96,
+                "cost": 8576.025850233627,
+                "cost_delta_base": -532.6687837863723,
+                "cost_sensitivity_delta": {
+                  "3": -422.6687837863726,
+                  "5": -532.6687837863726,
+                  "8": -697.6687837863726
+                },
+                "flags": 1745,
+                "loss": 8516,
+                "lost": 54,
+                "matched_dev": {
+                  "FN": 1413,
+                  "FP": 1567,
+                  "TP": 438,
+                  "cost": 8692.025850233627,
+                  "flags": 2005,
+                  "loss": 8632
+                },
+                "matched_dev_cut": -0.18195134344202482,
+                "matched_exact": {
+                  "FN": 1413,
+                  "FP": 1567,
+                  "TP": 438,
+                  "flags": 2005,
+                  "loss": 8632
+                },
+                "mean_ms": 0.09306482598346168,
+                "p95_ms": 0.41665377500008005,
+                "recovered": 109,
+                "same_cut_local": {
+                  "FN": 1486,
+                  "FP": 1852,
+                  "TP": 365,
+                  "flags": 2217,
+                  "loss": 9282
+                },
+                "timely": 5330
+              },
+              "history24_gain14": {
+                "FN": 1441,
+                "FP": 1347,
+                "TP": 410,
+                "attempts": 3829,
+                "cold": 7,
+                "common_recovered": 87,
+                "cost": 8595.457571731118,
+                "cost_delta_base": -513.2370622888814,
+                "cost_sensitivity_delta": {
+                  "3": -411.23706228888227,
+                  "5": -513.2370622888823,
+                  "8": -666.2370622888823
+                },
+                "flags": 1757,
+                "loss": 8552,
+                "lost": 48,
+                "matched_dev": {
+                  "FN": 1421,
+                  "FP": 1575,
+                  "TP": 430,
+                  "cost": 8723.457571731118,
+                  "flags": 2005,
+                  "loss": 8680
+                },
+                "matched_dev_cut": -0.14003870411836628,
+                "matched_exact": {
+                  "FN": 1421,
+                  "FP": 1575,
+                  "TP": 430,
+                  "flags": 2005,
+                  "loss": 8680
+                },
+                "mean_ms": 0.08347853405084563,
+                "p95_ms": 0.44765834999977333,
+                "recovered": 99,
+                "same_cut_local": {
+                  "FN": 1491,
+                  "FP": 1791,
+                  "TP": 360,
+                  "flags": 2151,
+                  "loss": 9246
+                },
+                "timely": 3745
+              },
+              "history24_gain24": {
+                "FN": 1437,
+                "FP": 1359,
+                "TP": 414,
+                "attempts": 3684,
+                "cold": 9,
+                "common_recovered": 89,
+                "cost": 8585.940805374861,
+                "cost_delta_base": -522.7538286451386,
+                "cost_sensitivity_delta": {
+                  "3": -412.7538286451386,
+                  "5": -522.7538286451386,
+                  "8": -687.7538286451386
+                },
+                "flags": 1773,
+                "loss": 8544,
+                "lost": 46,
+                "matched_dev": {
+                  "FN": 1417,
+                  "FP": 1571,
+                  "TP": 434,
+                  "cost": 8697.94080537486,
+                  "flags": 2005,
+                  "loss": 8656
+                },
+                "matched_dev_cut": -0.13339176485675908,
+                "matched_exact": {
+                  "FN": 1417,
+                  "FP": 1571,
+                  "TP": 434,
+                  "flags": 2005,
+                  "loss": 8656
+                },
+                "mean_ms": 0.08200926260003134,
+                "p95_ms": 0.44719334999977334,
+                "recovered": 101,
+                "same_cut_local": {
+                  "FN": 1491,
+                  "FP": 1781,
+                  "TP": 360,
+                  "flags": 2141,
+                  "loss": 9236
+                },
+                "timely": 3600
+              },
+              "history24_old": {
+                "FN": 1502,
+                "FP": 1081,
+                "TP": 349,
+                "attempts": 5071,
+                "cold": 1,
+                "common_recovered": 51,
+                "cost": 8649.100448443698,
+                "cost_delta_base": -459.59418557629994,
+                "cost_sensitivity_delta": {
+                  "3": -479.5941855762999,
+                  "5": -459.5941855762999,
+                  "8": -429.5941855762999
+                },
+                "flags": 1430,
+                "loss": 8591,
+                "lost": 63,
+                "matched_dev": {
+                  "FN": 1421,
+                  "FP": 1575,
+                  "TP": 430,
+                  "cost": 8738.100448443698,
+                  "flags": 2005,
+                  "loss": 8680
+                },
+                "matched_dev_cut": -0.298010652389167,
+                "matched_exact": {
+                  "FN": 1421,
+                  "FP": 1575,
+                  "TP": 430,
+                  "flags": 2005,
+                  "loss": 8680
+                },
+                "mean_ms": 0.12213597829818168,
+                "p95_ms": 0.4757923499997734,
+                "recovered": 53,
+                "same_cut_local": {
+                  "FN": 1373,
+                  "FP": 2457,
+                  "TP": 478,
+                  "flags": 2935,
+                  "loss": 9322
+                },
+                "timely": 4954
+              },
+              "history24_same_calls24": {
+                "FN": 1435,
+                "FP": 1370,
+                "TP": 416,
+                "attempts": 5450,
+                "cold": 3,
+                "common_recovered": 97,
+                "cost": 8605.397997077662,
+                "cost_delta_base": -503.29663694233676,
+                "cost_sensitivity_delta": {
+                  "3": -389.2966369423366,
+                  "5": -503.2966369423366,
+                  "8": -674.2966369423366
+                },
+                "flags": 1786,
+                "loss": 8545,
+                "lost": 51,
+                "matched_dev": {
+                  "FN": 1415,
+                  "FP": 1569,
+                  "TP": 436,
+                  "cost": 8704.397997077662,
+                  "flags": 2005,
+                  "loss": 8644
+                },
+                "matched_dev_cut": -0.13528439953971594,
+                "matched_exact": {
+                  "FN": 1415,
+                  "FP": 1569,
+                  "TP": 436,
+                  "flags": 2005,
+                  "loss": 8644
+                },
+                "mean_ms": 0.09652465025881594,
+                "p95_ms": 0.44719334999977334,
+                "recovered": 108,
+                "same_cut_local": {
+                  "FN": 1491,
+                  "FP": 1782,
+                  "TP": 360,
+                  "flags": 2142,
+                  "loss": 9237
+                },
+                "timely": 5330
+              }
+            },
+            "paired": {
+              "current14_gain14__current14_old": {
+                "better_days": 13,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -3.848576868688877,
+                  0.1927089725664798
+                ],
+                "delta": -99.59416546858753,
+                "delta_per_1000": -1.686493132871398,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -3.1681966455575705,
+                  -0.02507286532041341
+                ]
+              },
+              "current14_gain14__device": {
+                "better_days": 20,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -12.723276904400642,
+                  -6.765040596497143
+                ],
+                "delta": -563.5396119593063,
+                "delta_per_1000": -9.542784772569279,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -12.293612077217182,
+                  -6.656015846652489
+                ]
+              },
+              "history24_gain14__current14_gain14": {
+                "better_days": 8,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.6340365725754142,
+                  2.2384633404640395
+                ],
+                "delta": 50.30254967042434,
+                "delta_per_1000": 0.8518059686121912,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.5054116727010998,
+                  2.1638996031174647
+                ]
+              },
+              "history24_gain24__current14_gain14": {
+                "better_days": 8,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.9146708228705874,
+                  2.141699024451054
+                ],
+                "delta": 40.785783314167745,
+                "delta_per_1000": 0.6906523404708867,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.6686403358665785,
+                  1.9951312204282523
+                ]
+              },
+              "history24_gain24__current14_gain24": {
+                "better_days": 8,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.6262870330499944,
+                  2.223349145150994
+                ],
+                "delta": 50.29681236777227,
+                "delta_per_1000": 0.8517088151145099,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.5068111405607296,
+                  2.1663048062787147
+                ]
+              },
+              "history24_gain24__device": {
+                "better_days": 19,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -12.002652472601532,
+                  -5.810766897181991
+                ],
+                "delta": -522.7538286451386,
+                "delta_per_1000": -8.852132432098394,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -11.457547400932024,
+                  -5.9083575145803655
+                ]
+              },
+              "history24_gain24__history24_old": {
+                "better_days": 15,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -3.112085132178527,
+                  1.0578740345188844
+                ],
+                "delta": -63.1596430688388,
+                "delta_per_1000": -1.0695235389446742,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -2.4888309886164524,
+                  0.5688806247805871
+                ]
+              },
+              "history24_gain24__original": {
+                "better_days": 19,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -20.183150318623024,
+                  -6.236329226807253
+                ],
+                "delta": -747.7538286451387,
+                "delta_per_1000": -12.662204569464198,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -21.444105235175513,
+                  -5.624505897069998
+                ]
+              },
+              "history24_old__current14_old": {
+                "better_days": 10,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.6486478796471311,
+                  0.8075165650673102
+                ],
+                "delta": 4.3512609144187575,
+                "delta_per_1000": 0.07368274654415886,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.5313324444237736,
+                  0.646170319550972
+                ]
+              },
+              "history24_old__device": {
+                "better_days": 21,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -10.005767763273019,
+                  -5.600683306622734
+                ],
+                "delta": -459.59418557629994,
+                "delta_per_1000": -7.782608893153723,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -10.079852648083587,
+                  -5.6248838409622985
+                ]
+              },
+              "history24_same_calls24__history24_old": {
+                "better_days": 13,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -2.673430878448013,
+                  1.2208797222876893
+                ],
+                "delta": -43.70245136603694,
+                "delta_per_1000": -0.7400421879303171,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -2.3303054188828183,
+                  1.115800336276161
+                ]
+              }
+            }
+          }
+        },
+        "n": 59054,
+        "original_device": {
+          "FN": 1357,
+          "FP": 2546,
+          "TP": 494,
+          "cost": 9333.69463402,
+          "flags": 3040,
+          "loss": 9331
+        }
+      },
+      "FINAL": {
+        "E2_reproduced": true,
+        "baseline": {
+          "FN": 1746,
+          "FP": 1532,
+          "TP": 467,
+          "cost": 10264.69463402,
+          "flags": 1999,
+          "loss": 10262
+        },
+        "days": 22,
+        "existing_optional": {
+          "FN": 1993,
+          "FP": 746,
+          "attempts": 4841,
+          "loss": 10711,
+          "scenario_cost": 10765.938246803742,
+          "success": 4750
+        },
+        "fraud": 2213,
+        "information": {
+          "eligible": 57055,
+          "eligible_fraud": 1746,
+          "existing_common_misses": 1702,
+          "history_minus_14": {
+            "extra_TP": -20,
+            "per1000": -0.3386730788769601,
+            "three_day_reranked_ci95": [
+              -0.6617362514530498,
+              -0.06506040000544536
+            ]
+          },
+          "scores": {
+            "current14": {
+              "FP": 403,
+              "K": 590,
+              "TP": 187,
+              "ap_allowed": 0.13556540205871226,
+              "auc_allowed": 0.7378637320262376,
+              "brier_allowed": 0.02811062737654503,
+              "common_at_operating": 209,
+              "common_recovered": 157,
+              "old_allow_recovered": 103,
+              "operating": {
+                "FN": 1667,
+                "FP": 1262,
+                "TP": 546,
+                "flags": 1808,
+                "loss": 9597
+              },
+              "recovered": 241
+            },
+            "history24": {
+              "FP": 423,
+              "K": 590,
+              "TP": 167,
+              "ap_allowed": 0.13828259947279822,
+              "auc_allowed": 0.7660753268365834,
+              "brier_allowed": 0.028137403970233208,
+              "common_at_operating": 228,
+              "common_recovered": 144,
+              "old_allow_recovered": 119,
+              "operating": {
+                "FN": 1652,
+                "FP": 1518,
+                "TP": 561,
+                "flags": 2079,
+                "loss": 9778
+              },
+              "recovered": 258
+            },
+            "raw": {
+              "FP": 547,
+              "K": 590,
+              "TP": 43,
+              "ap_allowed": 0.06980734638684702,
+              "auc_allowed": 0.695974678924034,
+              "common_recovered": 32,
+              "old_allow_recovered": 0
+            },
+            "v7raw": {
+              "FP": 509,
+              "K": 590,
+              "TP": 81,
+              "ap_allowed": 0.0675663858710654,
+              "auc_allowed": 0.6362825228674134,
+              "common_recovered": 37,
+              "old_allow_recovered": 58
+            }
+          }
+        },
+        "modes": {
+          "common": {
+            "arms": {
+              "current14_gain14": {
+                "FN": 1720,
+                "FP": 1233,
+                "TP": 493,
+                "attempts": 4063,
+                "cold": 5,
+                "common_recovered": 105,
+                "cost": 9879.931349261913,
+                "cost_delta_base": -384.7632847580895,
+                "cost_sensitivity_delta": {
+                  "3": -332.76328475809055,
+                  "5": -384.76328475809055,
+                  "8": -462.76328475809055
+                },
+                "flags": 1726,
+                "loss": 9833,
+                "lost": 103,
+                "matched_dev": {
+                  "FN": 1691,
+                  "FP": 1467,
+                  "TP": 522,
+                  "cost": 9968.931349261913,
+                  "flags": 1989,
+                  "loss": 9922
+                },
+                "matched_dev_cut": -0.17693690039516924,
+                "matched_exact": {
+                  "FN": 1691,
+                  "FP": 1477,
+                  "TP": 522,
+                  "flags": 1999,
+                  "loss": 9932
+                },
+                "mean_ms": 0.10585818508330508,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 129,
+                "same_cut_local": {
+                  "FN": 1737,
+                  "FP": 1731,
+                  "TP": 476,
+                  "flags": 2207,
+                  "loss": 10416
+                },
+                "timely": 3981
+              },
+              "current14_gain24": {
+                "FN": 1720,
+                "FP": 1245,
+                "TP": 493,
+                "attempts": 3880,
+                "cold": 6,
+                "common_recovered": 105,
+                "cost": 9890.03889093526,
+                "cost_delta_base": -374.65574308474123,
+                "cost_sensitivity_delta": {
+                  "3": -322.6557430847424,
+                  "5": -374.6557430847424,
+                  "8": -452.6557430847424
+                },
+                "flags": 1738,
+                "loss": 9845,
+                "lost": 103,
+                "matched_dev": {
+                  "FN": 1692,
+                  "FP": 1471,
+                  "TP": 521,
+                  "cost": 9976.03889093526,
+                  "flags": 1992,
+                  "loss": 9931
+                },
+                "matched_dev_cut": -0.16955247897941983,
+                "matched_exact": {
+                  "FN": 1692,
+                  "FP": 1478,
+                  "TP": 521,
+                  "flags": 1999,
+                  "loss": 9938
+                },
+                "mean_ms": 0.10463120085443306,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 129,
+                "same_cut_local": {
+                  "FN": 1737,
+                  "FP": 1713,
+                  "TP": 476,
+                  "flags": 2189,
+                  "loss": 10398
+                },
+                "timely": 3804
+              },
+              "current14_old": {
+                "FN": 1788,
+                "FP": 1013,
+                "TP": 425,
+                "attempts": 4841,
+                "cold": 3,
+                "common_recovered": 61,
+                "cost": 10007.938246803742,
+                "cost_delta_base": -256.7563872162576,
+                "cost_sensitivity_delta": {
+                  "3": -340.75638721625864,
+                  "5": -256.75638721625864,
+                  "8": -130.75638721625864
+                },
+                "flags": 1438,
+                "loss": 9953,
+                "lost": 113,
+                "matched_dev": {
+                  "FN": 1715,
+                  "FP": 1492,
+                  "TP": 498,
+                  "cost": 10121.938246803746,
+                  "flags": 1990,
+                  "loss": 10067
+                },
+                "matched_dev_cut": -0.30237907873867986,
+                "matched_exact": {
+                  "FN": 1711,
+                  "FP": 1497,
+                  "TP": 502,
+                  "flags": 1999,
+                  "loss": 10052
+                },
+                "mean_ms": 0.11003906261627278,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 71,
+                "same_cut_local": {
+                  "FN": 1634,
+                  "FP": 2384,
+                  "TP": 579,
+                  "flags": 2963,
+                  "loss": 10554
+                },
+                "timely": 4750
+              },
+              "current14_same_calls24": {
+                "FN": 1715,
+                "FP": 1213,
+                "TP": 498,
+                "attempts": 5710,
+                "cold": 3,
+                "common_recovered": 118,
+                "cost": 9851.985518184712,
+                "cost_delta_base": -412.70911583528886,
+                "cost_sensitivity_delta": {
+                  "3": -350.7091158352898,
+                  "5": -412.7091158352898,
+                  "8": -505.7091158352898
+                },
+                "flags": 1711,
+                "loss": 9788,
+                "lost": 108,
+                "matched_dev": {
+                  "FN": 1682,
+                  "FP": 1463,
+                  "TP": 531,
+                  "cost": 9936.985518184712,
+                  "flags": 1994,
+                  "loss": 9873
+                },
+                "matched_dev_cut": -0.18195134344202482,
+                "matched_exact": {
+                  "FN": 1682,
+                  "FP": 1468,
+                  "TP": 531,
+                  "flags": 1999,
+                  "loss": 9878
+                },
+                "mean_ms": 0.11608897254563859,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 139,
+                "same_cut_local": {
+                  "FN": 1737,
+                  "FP": 1744,
+                  "TP": 476,
+                  "flags": 2220,
+                  "loss": 10429
+                },
+                "timely": 5591
+              },
+              "history24_gain14": {
+                "FN": 1725,
+                "FP": 1249,
+                "TP": 488,
+                "attempts": 4063,
+                "cold": 5,
+                "common_recovered": 99,
+                "cost": 9920.931349261913,
+                "cost_delta_base": -343.7632847580895,
+                "cost_sensitivity_delta": {
+                  "3": -301.76328475809055,
+                  "5": -343.76328475809055,
+                  "8": -406.76328475809055
+                },
+                "flags": 1737,
+                "loss": 9874,
+                "lost": 101,
+                "matched_dev": {
+                  "FN": 1686,
+                  "FP": 1444,
+                  "TP": 527,
+                  "cost": 9920.931349261913,
+                  "flags": 1971,
+                  "loss": 9874
+                },
+                "matched_dev_cut": -0.14003870411836628,
+                "matched_exact": {
+                  "FN": 1678,
+                  "FP": 1464,
+                  "TP": 535,
+                  "flags": 1999,
+                  "loss": 9854
+                },
+                "mean_ms": 0.10585818508330508,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 122,
+                "same_cut_local": {
+                  "FN": 1740,
+                  "FP": 1649,
+                  "TP": 473,
+                  "flags": 2122,
+                  "loss": 10349
+                },
+                "timely": 3981
+              },
+              "history24_gain24": {
+                "FN": 1725,
+                "FP": 1264,
+                "TP": 488,
+                "attempts": 3880,
+                "cold": 6,
+                "common_recovered": 99,
+                "cost": 9934.03889093526,
+                "cost_delta_base": -330.6557430847413,
+                "cost_sensitivity_delta": {
+                  "3": -288.6557430847424,
+                  "5": -330.6557430847424,
+                  "8": -393.6557430847424
+                },
+                "flags": 1752,
+                "loss": 9889,
+                "lost": 101,
+                "matched_dev": {
+                  "FN": 1688,
+                  "FP": 1458,
+                  "TP": 525,
+                  "cost": 9943.03889093526,
+                  "flags": 1983,
+                  "loss": 9898
+                },
+                "matched_dev_cut": -0.1336175388525055,
+                "matched_exact": {
+                  "FN": 1685,
+                  "FP": 1471,
+                  "TP": 528,
+                  "flags": 1999,
+                  "loss": 9896
+                },
+                "mean_ms": 0.10463120085443306,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 122,
+                "same_cut_local": {
+                  "FN": 1741,
+                  "FP": 1639,
+                  "TP": 472,
+                  "flags": 2111,
+                  "loss": 10344
+                },
+                "timely": 3804
+              },
+              "history24_old": {
+                "FN": 1808,
+                "FP": 992,
+                "TP": 405,
+                "attempts": 4841,
+                "cold": 3,
+                "common_recovered": 44,
+                "cost": 10086.938246803744,
+                "cost_delta_base": -177.75638721625765,
+                "cost_sensitivity_delta": {
+                  "3": -301.75638721625864,
+                  "5": -177.75638721625864,
+                  "8": 8.243612783741355
+                },
+                "flags": 1397,
+                "loss": 10032,
+                "lost": 114,
+                "matched_dev": {
+                  "FN": 1703,
+                  "FP": 1468,
+                  "TP": 510,
+                  "cost": 10037.938246803746,
+                  "flags": 1978,
+                  "loss": 9983
+                },
+                "matched_dev_cut": -0.2988661273961233,
+                "matched_exact": {
+                  "FN": 1697,
+                  "FP": 1483,
+                  "TP": 516,
+                  "flags": 1999,
+                  "loss": 9968
+                },
+                "mean_ms": 0.11003906261627278,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 52,
+                "same_cut_local": {
+                  "FN": 1643,
+                  "FP": 2350,
+                  "TP": 570,
+                  "flags": 2920,
+                  "loss": 10565
+                },
+                "timely": 4750
+              },
+              "history24_same_calls24": {
+                "FN": 1719,
+                "FP": 1262,
+                "TP": 494,
+                "attempts": 5710,
+                "cold": 3,
+                "common_recovered": 118,
+                "cost": 9920.985518184712,
+                "cost_delta_base": -343.70911583528886,
+                "cost_sensitivity_delta": {
+                  "3": -289.7091158352898,
+                  "5": -343.7091158352898,
+                  "8": -424.7091158352898
+                },
+                "flags": 1756,
+                "loss": 9857,
+                "lost": 110,
+                "matched_dev": {
+                  "FN": 1675,
+                  "FP": 1461,
+                  "TP": 538,
+                  "cost": 9899.985518184712,
+                  "flags": 1999,
+                  "loss": 9836
+                },
+                "matched_dev_cut": -0.13528439953971594,
+                "matched_exact": {
+                  "FN": 1675,
+                  "FP": 1461,
+                  "TP": 538,
+                  "flags": 1999,
+                  "loss": 9836
+                },
+                "mean_ms": 0.11608897254563859,
+                "p95_ms": 0.3697889999999635,
+                "recovered": 137,
+                "same_cut_local": {
+                  "FN": 1741,
+                  "FP": 1642,
+                  "TP": 472,
+                  "flags": 2114,
+                  "loss": 10347
+                },
+                "timely": 5591
+              }
+            },
+            "paired": {
+              "current14_gain14__current14_old": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -4.185025355466809,
+                  -0.22585304324795863
+                ],
+                "delta": -128.00689754183188,
+                "delta_per_1000": -2.167624505398989,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -3.6702159678348774,
+                  -0.8337730491620047
+                ]
+              },
+              "current14_gain14__device": {
+                "better_days": 18,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -11.215871725590016,
+                  -1.195569169198956
+                ],
+                "delta": -384.7632847580895,
+                "delta_per_1000": -6.515448314391735,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -10.515907632088476,
+                  -2.03034856768359
+                ]
+              },
+              "history24_gain14__current14_gain14": {
+                "better_days": 10,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -1.0779180990050725,
+                  2.595755005328412
+                ],
+                "delta": 41.0,
+                "delta_per_1000": 0.6942798116977682,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.8622860449376669,
+                  2.314270927983404
+                ]
+              },
+              "history24_gain24__current14_gain14": {
+                "better_days": 11,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -0.7456028713352736,
+                  2.653202576334535
+                ],
+                "delta": 54.10754167334819,
+                "delta_per_1000": 0.9162383864488127,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.6413046672458547,
+                  2.4614422763330457
+                ]
+              },
+              "history24_gain24__current14_gain24": {
+                "better_days": 9,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -1.0205013296366041,
+                  2.5518752412077395
+                ],
+                "delta": 44.0,
+                "delta_per_1000": 0.7450807735293121,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.7408957640759981,
+                  2.2461901927319166
+                ]
+              },
+              "history24_gain24__device": {
+                "better_days": 15,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -10.849131321332981,
+                  0.2029107077402291
+                ],
+                "delta": -330.6557430847413,
+                "delta_per_1000": -5.599209927942921,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -9.707342756351704,
+                  -1.4440900614845693
+                ]
+              },
+              "history24_gain24__history24_old": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -5.128918166665923,
+                  -0.11206516915920806
+                ],
+                "delta": -152.8993558684837,
+                "delta_per_1000": -2.5891447805141685,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -4.499999909156774,
+                  -0.77462795470455
+                ]
+              },
+              "history24_gain24__original": {
+                "better_days": 18,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -15.39276278791501,
+                  -4.0602926431296495
+                ],
+                "delta": -593.6557430847414,
+                "delta_per_1000": -10.052760915174948,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -14.041960696672419,
+                  -5.671155511153046
+                ]
+              },
+              "history24_old__current14_old": {
+                "better_days": 7,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -0.34059977667777364,
+                  3.0480001219400457
+                ],
+                "delta": 79.0,
+                "delta_per_1000": 1.3377586615639923,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.1711023909334589,
+                  2.828367740036547
+                ]
+              },
+              "history24_old__device": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -7.3011395109426305,
+                  1.511843775945282
+                ],
+                "delta": -177.75638721625765,
+                "delta_per_1000": -3.010065147428754,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -6.923495812008853,
+                  1.3753701543957018
+                ]
+              },
+              "history24_same_calls24__history24_old": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -5.318618157924014,
+                  -0.5197216743675174
+                ],
+                "delta": -165.95272861903118,
+                "delta_per_1000": -2.8101860774719944,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -4.820786723513115,
+                  -1.0561551492990933
+                ]
+              }
+            }
+          },
+          "measured50": {
+            "arms": {
+              "current14_gain14": {
+                "FN": 1720,
+                "FP": 1233,
+                "TP": 493,
+                "attempts": 4063,
+                "cold": 5,
+                "common_recovered": 105,
+                "cost": 9877.711899684431,
+                "cost_delta_base": -386.98273433557006,
+                "cost_sensitivity_delta": {
+                  "3": -334.98273433557097,
+                  "5": -386.98273433557097,
+                  "8": -464.98273433557097
+                },
+                "flags": 1726,
+                "loss": 9833,
+                "lost": 103,
+                "matched_dev": {
+                  "FN": 1691,
+                  "FP": 1467,
+                  "TP": 522,
+                  "cost": 9966.711899684431,
+                  "flags": 1989,
+                  "loss": 9922
+                },
+                "matched_dev_cut": -0.17693690039516924,
+                "matched_exact": {
+                  "FN": 1691,
+                  "FP": 1477,
+                  "TP": 522,
+                  "flags": 1999,
+                  "loss": 9932
+                },
+                "mean_ms": 0.06827479399242967,
+                "p95_ms": 0.22185199999984223,
+                "recovered": 129,
+                "same_cut_local": {
+                  "FN": 1737,
+                  "FP": 1731,
+                  "TP": 476,
+                  "flags": 2207,
+                  "loss": 10416
+                },
+                "timely": 3981
+              },
+              "current14_gain24": {
+                "FN": 1720,
+                "FP": 1245,
+                "TP": 493,
+                "attempts": 3880,
+                "cold": 6,
+                "common_recovered": 105,
+                "cost": 9887.83565952353,
+                "cost_delta_base": -376.8589744964698,
+                "cost_sensitivity_delta": {
+                  "3": -324.8589744964702,
+                  "5": -376.8589744964702,
+                  "8": -454.8589744964702
+                },
+                "flags": 1738,
+                "loss": 9845,
+                "lost": 103,
+                "matched_dev": {
+                  "FN": 1692,
+                  "FP": 1471,
+                  "TP": 521,
+                  "cost": 9973.83565952353,
+                  "flags": 1992,
+                  "loss": 9931
+                },
+                "matched_dev_cut": -0.16955247897941983,
+                "matched_exact": {
+                  "FN": 1692,
+                  "FP": 1478,
+                  "TP": 521,
+                  "flags": 1999,
+                  "loss": 9938
+                },
+                "mean_ms": 0.06732244257001897,
+                "p95_ms": 0.22175199999984224,
+                "recovered": 129,
+                "same_cut_local": {
+                  "FN": 1737,
+                  "FP": 1713,
+                  "TP": 476,
+                  "flags": 2189,
+                  "loss": 10398
+                },
+                "timely": 3804
+              },
+              "current14_old": {
+                "FN": 1788,
+                "FP": 1013,
+                "TP": 425,
+                "attempts": 4841,
+                "cold": 3,
+                "common_recovered": 61,
+                "cost": 10007.354218905297,
+                "cost_delta_base": -257.3404151147032,
+                "cost_sensitivity_delta": {
+                  "3": -341.340415114704,
+                  "5": -257.340415114704,
+                  "8": -131.340415114704
+                },
+                "flags": 1438,
+                "loss": 9953,
+                "lost": 113,
+                "matched_dev": {
+                  "FN": 1715,
+                  "FP": 1492,
+                  "TP": 498,
+                  "cost": 10121.354218905297,
+                  "flags": 1990,
+                  "loss": 10067
+                },
+                "matched_dev_cut": -0.30237907873867986,
+                "matched_exact": {
+                  "FN": 1711,
+                  "FP": 1497,
+                  "TP": 502,
+                  "flags": 1999,
+                  "loss": 10052
+                },
+                "mean_ms": 0.1001493362904445,
+                "p95_ms": 0.25105099999984226,
+                "recovered": 71,
+                "same_cut_local": {
+                  "FN": 1634,
+                  "FP": 2384,
+                  "TP": 579,
+                  "flags": 2963,
+                  "loss": 10554
+                },
+                "timely": 4750
+              },
+              "current14_same_calls24": {
+                "FN": 1715,
+                "FP": 1213,
+                "TP": 498,
+                "attempts": 5710,
+                "cold": 3,
+                "common_recovered": 118,
+                "cost": 9849.560332449431,
+                "cost_delta_base": -415.1343015705669,
+                "cost_sensitivity_delta": {
+                  "3": -353.13430157056723,
+                  "5": -415.13430157056723,
+                  "8": -508.13430157056723
+                },
+                "flags": 1711,
+                "loss": 9788,
+                "lost": 108,
+                "matched_dev": {
+                  "FN": 1682,
+                  "FP": 1463,
+                  "TP": 531,
+                  "cost": 9934.560332449431,
+                  "flags": 1994,
+                  "loss": 9873
+                },
+                "matched_dev_cut": -0.18195134344202482,
+                "matched_exact": {
+                  "FN": 1682,
+                  "FP": 1468,
+                  "TP": 531,
+                  "flags": 1999,
+                  "loss": 9878
+                },
+                "mean_ms": 0.07502171655489596,
+                "p95_ms": 0.22175199999984224,
+                "recovered": 139,
+                "same_cut_local": {
+                  "FN": 1737,
+                  "FP": 1744,
+                  "TP": 476,
+                  "flags": 2220,
+                  "loss": 10429
+                },
+                "timely": 5591
+              },
+              "history24_gain14": {
+                "FN": 1725,
+                "FP": 1249,
+                "TP": 488,
+                "attempts": 4063,
+                "cold": 5,
+                "common_recovered": 99,
+                "cost": 9918.992524089816,
+                "cost_delta_base": -345.70210993018395,
+                "cost_sensitivity_delta": {
+                  "3": -303.7021099301842,
+                  "5": -345.7021099301842,
+                  "8": -408.7021099301842
+                },
+                "flags": 1737,
+                "loss": 9874,
+                "lost": 101,
+                "matched_dev": {
+                  "FN": 1686,
+                  "FP": 1444,
+                  "TP": 527,
+                  "cost": 9918.992524089816,
+                  "flags": 1971,
+                  "loss": 9874
+                },
+                "matched_dev_cut": -0.14003870411836628,
+                "matched_exact": {
+                  "FN": 1678,
+                  "FP": 1464,
+                  "TP": 535,
+                  "flags": 1999,
+                  "loss": 9854
+                },
+                "mean_ms": 0.07018480896360302,
+                "p95_ms": 0.24895224999971804,
+                "recovered": 122,
+                "same_cut_local": {
+                  "FN": 1740,
+                  "FP": 1649,
+                  "TP": 473,
+                  "flags": 2122,
+                  "loss": 10349
+                },
+                "timely": 3981
+              },
+              "history24_gain24": {
+                "FN": 1725,
+                "FP": 1264,
+                "TP": 488,
+                "attempts": 3880,
+                "cold": 6,
+                "common_recovered": 99,
+                "cost": 9932.11110860885,
+                "cost_delta_base": -332.583525411147,
+                "cost_sensitivity_delta": {
+                  "3": -290.58352541114664,
+                  "5": -332.58352541114664,
+                  "8": -395.58352541114664
+                },
+                "flags": 1752,
+                "loss": 9889,
+                "lost": 101,
+                "matched_dev": {
+                  "FN": 1688,
+                  "FP": 1458,
+                  "TP": 525,
+                  "cost": 9941.11110860885,
+                  "flags": 1983,
+                  "loss": 9898
+                },
+                "matched_dev_cut": -0.1336175388525055,
+                "matched_exact": {
+                  "FN": 1685,
+                  "FP": 1471,
+                  "TP": 528,
+                  "flags": 1999,
+                  "loss": 9896
+                },
+                "mean_ms": 0.06914482046219084,
+                "p95_ms": 0.24885224999971806,
+                "recovered": 122,
+                "same_cut_local": {
+                  "FN": 1741,
+                  "FP": 1639,
+                  "TP": 472,
+                  "flags": 2111,
+                  "loss": 10344
+                },
+                "timely": 3804
+              },
+              "history24_old": {
+                "FN": 1808,
+                "FP": 992,
+                "TP": 405,
+                "attempts": 4841,
+                "cold": 3,
+                "common_recovered": 44,
+                "cost": 10086.655289018998,
+                "cost_delta_base": -178.03934500099953,
+                "cost_sensitivity_delta": {
+                  "3": -302.0393450009997,
+                  "5": -178.03934500099967,
+                  "8": 7.960654999000326
+                },
+                "flags": 1397,
+                "loss": 10032,
+                "lost": 114,
+                "matched_dev": {
+                  "FN": 1703,
+                  "FP": 1468,
+                  "TP": 510,
+                  "cost": 10037.655289018998,
+                  "flags": 1978,
+                  "loss": 9983
+                },
+                "matched_dev_cut": -0.2988661273961233,
+                "matched_exact": {
+                  "FN": 1697,
+                  "FP": 1483,
+                  "TP": 516,
+                  "flags": 1999,
+                  "loss": 9968
+                },
+                "mean_ms": 0.10240557181090429,
+                "p95_ms": 0.27815124999994545,
+                "recovered": 52,
+                "same_cut_local": {
+                  "FN": 1643,
+                  "FP": 2350,
+                  "TP": 570,
+                  "flags": 2920,
+                  "loss": 10565
+                },
+                "timely": 4750
+              },
+              "history24_same_calls24": {
+                "FN": 1719,
+                "FP": 1262,
+                "TP": 494,
+                "attempts": 5710,
+                "cold": 3,
+                "common_recovered": 118,
+                "cost": 9918.88685561772,
+                "cost_delta_base": -345.80777840227745,
+                "cost_sensitivity_delta": {
+                  "3": -291.8077784022771,
+                  "5": -345.8077784022771,
+                  "8": -426.8077784022771
+                },
+                "flags": 1756,
+                "loss": 9857,
+                "lost": 110,
+                "matched_dev": {
+                  "FN": 1675,
+                  "FP": 1461,
+                  "TP": 538,
+                  "cost": 9897.88685561772,
+                  "flags": 1999,
+                  "loss": 9836
+                },
+                "matched_dev_cut": -0.13528439953971594,
+                "matched_exact": {
+                  "FN": 1675,
+                  "FP": 1461,
+                  "TP": 538,
+                  "flags": 1999,
+                  "loss": 9836
+                },
+                "mean_ms": 0.07770896529352407,
+                "p95_ms": 0.24885224999994543,
+                "recovered": 137,
+                "same_cut_local": {
+                  "FN": 1741,
+                  "FP": 1642,
+                  "TP": 472,
+                  "flags": 2114,
+                  "loss": 10347
+                },
+                "timely": 5591
+              }
+            },
+            "paired": {
+              "current14_gain14__current14_old": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -4.2125596294400145,
+                  -0.2540753527092137
+                ],
+                "delta": -129.64231922086714,
+                "delta_per_1000": -2.1953181701640387,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -3.6976089039986735,
+                  -0.8613590674355057
+                ]
+              },
+              "current14_gain14__device": {
+                "better_days": 18,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -11.253260165440203,
+                  -1.2333594327978283
+                ],
+                "delta": -386.98273433557006,
+                "delta_per_1000": -6.55303170548261,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -10.553684013063652,
+                  -2.0676371833331335
+                ]
+              },
+              "history24_gain14__current14_gain14": {
+                "better_days": 10,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -1.0731825986907386,
+                  2.6005646569800285
+                ],
+                "delta": 41.280624405386305,
+                "delta_per_1000": 0.699031808266778,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.8575450845576797,
+                  2.319009606069217
+                ]
+              },
+              "history24_gain24__current14_gain14": {
+                "better_days": 11,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -0.7406330656937379,
+                  2.658161055339806
+                ],
+                "delta": 54.39920892442382,
+                "delta_per_1000": 0.9211773787452809,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.6364721196199651,
+                  2.46634510065643
+                ]
+              },
+              "history24_gain24__current14_gain24": {
+                "better_days": 9,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -1.0158165330075284,
+                  2.556543388262731
+                ],
+                "delta": 44.275449085323054,
+                "delta_per_1000": 0.7497451330193222,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.736188339714431,
+                  2.25082140294455
+                ]
+              },
+              "history24_gain24__device": {
+                "better_days": 15,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -10.88170034793776,
+                  0.16991254195065483
+                ],
+                "delta": -332.583525411147,
+                "delta_per_1000": -5.631854326737342,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -9.74066798678318,
+                  -1.476317981154901
+                ]
+              },
+              "history24_gain24__history24_old": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -5.156693224835033,
+                  -0.13953479013135792
+                ],
+                "delta": -154.5441804101476,
+                "delta_per_1000": -2.616997670101053,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -4.52740103314976,
+                  -0.8026528204972689
+                ]
+              },
+              "history24_gain24__original": {
+                "better_days": 18,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -15.42529970031801,
+                  -4.092973044884683
+                ],
+                "delta": -595.583525411147,
+                "delta_per_1000": -10.085405313969366,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -14.074803554264042,
+                  -5.703499882146815
+                ]
+              },
+              "history24_old__current14_old": {
+                "better_days": 7,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -0.3355011164560245,
+                  3.053105923371009
+                ],
+                "delta": 79.3010701137039,
+                "delta_per_1000": 1.3428568786822892,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.16602762898358453,
+                  2.833517112150033
+                ]
+              },
+              "history24_old__device": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -7.306040749772986,
+                  1.5073377521150688
+                ],
+                "delta": -178.03934500099953,
+                "delta_per_1000": -3.014856656636291,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -6.928099294271653,
+                  1.37055378992413
+                ]
+              },
+              "history24_same_calls24__history24_old": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -5.349514413028383,
+                  -0.5504435829841177
+                ],
+                "delta": -167.76843340127797,
+                "delta_per_1000": -2.840932593918752,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -4.851519658187257,
+                  -1.0867710965329451
+                ]
+              }
+            }
+          },
+          "stress95": {
+            "arms": {
+              "current14_gain14": {
+                "FN": 1720,
+                "FP": 1234,
+                "TP": 493,
+                "attempts": 4063,
+                "cold": 5,
+                "common_recovered": 105,
+                "cost": 9879.610208053988,
+                "cost_delta_base": -385.0844259660137,
+                "cost_sensitivity_delta": {
+                  "3": -333.0844259660146,
+                  "5": -385.0844259660146,
+                  "8": -463.0844259660146
+                },
+                "flags": 1727,
+                "loss": 9834,
+                "lost": 103,
+                "matched_dev": {
+                  "FN": 1691,
+                  "FP": 1471,
+                  "TP": 522,
+                  "cost": 9971.610208053988,
+                  "flags": 1993,
+                  "loss": 9926
+                },
+                "matched_dev_cut": -0.17693690039516924,
+                "matched_exact": {
+                  "FN": 1691,
+                  "FP": 1477,
+                  "TP": 522,
+                  "flags": 1999,
+                  "loss": 9932
+                },
+                "mean_ms": 0.0834864370573635,
+                "p95_ms": 0.41711877500008004,
+                "recovered": 129,
+                "same_cut_local": {
+                  "FN": 1737,
+                  "FP": 1731,
+                  "TP": 476,
+                  "flags": 2207,
+                  "loss": 10416
+                },
+                "timely": 3969
+              },
+              "current14_gain24": {
+                "FN": 1720,
+                "FP": 1246,
+                "TP": 493,
+                "attempts": 3880,
+                "cold": 6,
+                "common_recovered": 105,
+                "cost": 9889.676875827217,
+                "cost_delta_base": -375.01775819278146,
+                "cost_sensitivity_delta": {
+                  "3": -323.0177581927819,
+                  "5": -375.0177581927819,
+                  "8": -453.0177581927819
+                },
+                "flags": 1739,
+                "loss": 9846,
+                "lost": 103,
+                "matched_dev": {
+                  "FN": 1692,
+                  "FP": 1472,
+                  "TP": 521,
+                  "cost": 9975.676875827217,
+                  "flags": 1993,
+                  "loss": 9932
+                },
+                "matched_dev_cut": -0.16898835561542377,
+                "matched_exact": {
+                  "FN": 1692,
+                  "FP": 1478,
+                  "TP": 521,
+                  "flags": 1999,
+                  "loss": 9938
+                },
+                "mean_ms": 0.08156730834859709,
+                "p95_ms": 0.41665377500008005,
+                "recovered": 129,
+                "same_cut_local": {
+                  "FN": 1737,
+                  "FP": 1712,
+                  "TP": 476,
+                  "flags": 2188,
+                  "loss": 10397
+                },
+                "timely": 3791
+              },
+              "current14_old": {
+                "FN": 1788,
+                "FP": 1014,
+                "TP": 425,
+                "attempts": 4841,
+                "cold": 3,
+                "common_recovered": 61,
+                "cost": 10009.338229728435,
+                "cost_delta_base": -255.3564042915666,
+                "cost_sensitivity_delta": {
+                  "3": -339.3564042915675,
+                  "5": -255.35640429156751,
+                  "8": -129.35640429156751
+                },
+                "flags": 1439,
+                "loss": 9954,
+                "lost": 113,
+                "matched_dev": {
+                  "FN": 1715,
+                  "FP": 1495,
+                  "TP": 498,
+                  "cost": 10125.338229728435,
+                  "flags": 1993,
+                  "loss": 10070
+                },
+                "matched_dev_cut": -0.3023144452842353,
+                "matched_exact": {
+                  "FN": 1712,
+                  "FP": 1498,
+                  "TP": 501,
+                  "flags": 1999,
+                  "loss": 10058
+                },
+                "mean_ms": 0.11681223504644012,
+                "p95_ms": 0.4452527750000801,
+                "recovered": 71,
+                "same_cut_local": {
+                  "FN": 1634,
+                  "FP": 2382,
+                  "TP": 579,
+                  "flags": 2961,
+                  "loss": 10552
+                },
+                "timely": 4739
+              },
+              "current14_same_calls24": {
+                "FN": 1715,
+                "FP": 1214,
+                "TP": 498,
+                "attempts": 5710,
+                "cold": 3,
+                "common_recovered": 118,
+                "cost": 9851.76553093497,
+                "cost_delta_base": -412.92910308502974,
+                "cost_sensitivity_delta": {
+                  "3": -350.9291030850302,
+                  "5": -412.9291030850302,
+                  "8": -505.9291030850302
+                },
+                "flags": 1712,
+                "loss": 9789,
+                "lost": 108,
+                "matched_dev": {
+                  "FN": 1682,
+                  "FP": 1466,
+                  "TP": 531,
+                  "cost": 9938.765530934968,
+                  "flags": 1997,
+                  "loss": 9876
+                },
+                "matched_dev_cut": -0.18195134344202482,
+                "matched_exact": {
+                  "FN": 1682,
+                  "FP": 1468,
+                  "TP": 531,
+                  "flags": 1999,
+                  "loss": 9878
+                },
+                "mean_ms": 0.09543013064263005,
+                "p95_ms": 0.41665377500008005,
+                "recovered": 139,
+                "same_cut_local": {
+                  "FN": 1737,
+                  "FP": 1744,
+                  "TP": 476,
+                  "flags": 2220,
+                  "loss": 10429
+                },
+                "timely": 5582
+              },
+              "history24_gain14": {
+                "FN": 1726,
+                "FP": 1250,
+                "TP": 487,
+                "attempts": 4063,
+                "cold": 5,
+                "common_recovered": 98,
+                "cost": 9925.934601160354,
+                "cost_delta_base": -338.76003285964475,
+                "cost_sensitivity_delta": {
+                  "3": -298.76003285964566,
+                  "5": -338.76003285964566,
+                  "8": -398.76003285964566
+                },
+                "flags": 1737,
+                "loss": 9880,
+                "lost": 101,
+                "matched_dev": {
+                  "FN": 1687,
+                  "FP": 1447,
+                  "TP": 526,
+                  "cost": 9927.934601160356,
+                  "flags": 1973,
+                  "loss": 9882
+                },
+                "matched_dev_cut": -0.14003870411836628,
+                "matched_exact": {
+                  "FN": 1680,
+                  "FP": 1466,
+                  "TP": 533,
+                  "flags": 1999,
+                  "loss": 9866
+                },
+                "mean_ms": 0.08613761606453527,
+                "p95_ms": 0.44765834999977333,
+                "recovered": 121,
+                "same_cut_local": {
+                  "FN": 1740,
+                  "FP": 1649,
+                  "TP": 473,
+                  "flags": 2122,
+                  "loss": 10349
+                },
+                "timely": 3969
+              },
+              "history24_gain24": {
+                "FN": 1726,
+                "FP": 1265,
+                "TP": 487,
+                "attempts": 3880,
+                "cold": 6,
+                "common_recovered": 98,
+                "cost": 9938.992849202297,
+                "cost_delta_base": -325.7017848176989,
+                "cost_sensitivity_delta": {
+                  "3": -285.7017848176988,
+                  "5": -325.7017848176988,
+                  "8": -385.7017848176988
+                },
+                "flags": 1752,
+                "loss": 9895,
+                "lost": 101,
+                "matched_dev": {
+                  "FN": 1689,
+                  "FP": 1459,
+                  "TP": 524,
+                  "cost": 9947.992849202297,
+                  "flags": 1983,
+                  "loss": 9904
+                },
+                "matched_dev_cut": -0.13339176485675908,
+                "matched_exact": {
+                  "FN": 1687,
+                  "FP": 1473,
+                  "TP": 526,
+                  "flags": 1999,
+                  "loss": 9908
+                },
+                "mean_ms": 0.08407591053987816,
+                "p95_ms": 0.44719334999977334,
+                "recovered": 121,
+                "same_cut_local": {
+                  "FN": 1741,
+                  "FP": 1639,
+                  "TP": 472,
+                  "flags": 2111,
+                  "loss": 10344
+                },
+                "timely": 3791
+              },
+              "history24_old": {
+                "FN": 1808,
+                "FP": 993,
+                "TP": 405,
+                "attempts": 4841,
+                "cold": 3,
+                "common_recovered": 44,
+                "cost": 10088.679931805797,
+                "cost_delta_base": -176.01470221420263,
+                "cost_sensitivity_delta": {
+                  "3": -300.01470221420277,
+                  "5": -176.01470221420277,
+                  "8": 9.98529778579723
+                },
+                "flags": 1398,
+                "loss": 10033,
+                "lost": 114,
+                "matched_dev": {
+                  "FN": 1704,
+                  "FP": 1472,
+                  "TP": 509,
+                  "cost": 10047.679931805797,
+                  "flags": 1981,
+                  "loss": 9992
+                },
+                "matched_dev_cut": -0.298010652389167,
+                "matched_exact": {
+                  "FN": 1697,
+                  "FP": 1483,
+                  "TP": 516,
+                  "flags": 1999,
+                  "loss": 9968
+                },
+                "mean_ms": 0.11975651817858257,
+                "p95_ms": 0.4757923499997734,
+                "recovered": 52,
+                "same_cut_local": {
+                  "FN": 1644,
+                  "FP": 2346,
+                  "TP": 569,
+                  "flags": 2915,
+                  "loss": 10566
+                },
+                "timely": 4741
+              },
+              "history24_same_calls24": {
+                "FN": 1719,
+                "FP": 1263,
+                "TP": 494,
+                "attempts": 5710,
+                "cold": 3,
+                "common_recovered": 118,
+                "cost": 9921.164730171047,
+                "cost_delta_base": -343.52990384895224,
+                "cost_sensitivity_delta": {
+                  "3": -289.52990384895224,
+                  "5": -343.52990384895224,
+                  "8": -424.52990384895224
+                },
+                "flags": 1757,
+                "loss": 9858,
+                "lost": 110,
+                "matched_dev": {
+                  "FN": 1675,
+                  "FP": 1462,
+                  "TP": 538,
+                  "cost": 9900.164730171047,
+                  "flags": 2000,
+                  "loss": 9837
+                },
+                "matched_dev_cut": -0.13528439953971594,
+                "matched_exact": {
+                  "FN": 1675,
+                  "FP": 1461,
+                  "TP": 538,
+                  "flags": 1999,
+                  "loss": 9836
+                },
+                "mean_ms": 0.09934805076317578,
+                "p95_ms": 0.44719334999994387,
+                "recovered": 137,
+                "same_cut_local": {
+                  "FN": 1741,
+                  "FP": 1642,
+                  "TP": 472,
+                  "flags": 2114,
+                  "loss": 10347
+                },
+                "timely": 5582
+              }
+            },
+            "paired": {
+              "current14_gain14__current14_old": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -4.2142822778693,
+                  -0.25448192935845143
+                ],
+                "delta": -129.72802167444658,
+                "delta_per_1000": -2.1967694258550914,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -3.6998720543242953,
+                  -0.8626684535624205
+                ]
+              },
+              "current14_gain14__device": {
+                "better_days": 18,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -11.221162683625852,
+                  -1.1765119139442763
+                ],
+                "delta": -385.0844259660137,
+                "delta_per_1000": -6.5208864084738325,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -10.516212955897924,
+                  -2.0273859387010615
+                ]
+              },
+              "history24_gain14__current14_gain14": {
+                "better_days": 10,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -1.0377837850687002,
+                  2.6672494372317823
+                ],
+                "delta": 46.3243931063682,
+                "delta_per_1000": 0.7844412420220171,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.7950383105435423,
+                  2.382696209383125
+                ]
+              },
+              "history24_gain24__current14_gain14": {
+                "better_days": 11,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -0.7274219694928122,
+                  2.747297291235265
+                ],
+                "delta": 59.38264114831495,
+                "delta_per_1000": 1.0055650954772741,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.5556144832990197,
+                  2.534364863257718
+                ]
+              },
+              "history24_gain24__current14_gain24": {
+                "better_days": 9,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -0.9400617065312349,
+                  2.638373478165491
+                ],
+                "delta": 49.31597337508271,
+                "delta_per_1000": 0.8350996270376725,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.6632777743831597,
+                  2.326450010170481
+                ]
+              },
+              "history24_gain24__device": {
+                "better_days": 15,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -10.790230592942313,
+                  0.22352076716167227
+                ],
+                "delta": -325.7017848176989,
+                "delta_per_1000": -5.515321312996561,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -9.593509245527537,
+                  -1.3209825075515857
+                ]
+              },
+              "history24_gain24__history24_old": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -5.087916565985087,
+                  -0.014587387865270486
+                ],
+                "delta": -149.6870826034964,
+                "delta_per_1000": -2.5347492566717986,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -4.51138988719568,
+                  -0.6746258933753844
+                ]
+              },
+              "history24_gain24__original": {
+                "better_days": 18,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -15.410109193219803,
+                  -3.940302734042069
+                ],
+                "delta": -588.701784817699,
+                "delta_per_1000": -9.968872300228588,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -13.87098411063861,
+                  -5.672032553284115
+                ]
+              },
+              "history24_old__current14_old": {
+                "better_days": 7,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -0.3348003396359625,
+                  3.0537029061435184
+                ],
+                "delta": 79.34170207736432,
+                "delta_per_1000": 1.3435449262939736,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.16536151764378001,
+                  2.8342653674126255
+                ]
+              },
+              "history24_old__device": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -7.281053346482794,
+                  1.550193062829455
+                ],
+                "delta": -176.01470221420263,
+                "delta_per_1000": -2.9805720563247644,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -6.894726111538553,
+                  1.4102932101165313
+                ]
+              },
+              "history24_same_calls24__history24_old": {
+                "better_days": 14,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -5.345093949679592,
+                  -0.5464423322812891
+                ],
+                "delta": -167.51520163474981,
+                "delta_per_1000": -2.8366444548167746,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -4.8470075923664595,
+                  -1.0827574622162768
+                ]
+              }
+            }
+          }
+        },
+        "n": 59054,
+        "original_device": {
+          "FN": 1620,
+          "FP": 2425,
+          "TP": 593,
+          "cost": 10527.69463402,
+          "flags": 3018,
+          "loss": 10525
+        }
+      }
+    },
+    "route_choices": {
+      "gain14": [
+        {
+          "calls": 6169,
+          "cost": 9216.691533629344,
+          "cut": 0.0
+        },
+        {
+          "calls": 5848,
+          "cost": 9185.361125542764,
+          "cut": 0.006002058736462083
+        },
+        {
+          "calls": 3851,
+          "cost": 9119.726561771806,
+          "cut": 0.13088157816036372
+        },
+        {
+          "calls": 1938,
+          "cost": 9576.009145631224,
+          "cut": 0.2456697079892898
+        },
+        {
+          "calls": 1919,
+          "cost": 9574.825656729285,
+          "cut": 0.2548479799927694
+        },
+        {
+          "calls": 451,
+          "cost": 9822.839540902794,
+          "cut": 0.5663760718569207
+        },
+        {
+          "calls": 0,
+          "cost": 9895.767193204001,
+          "cut": 1.6267384391187005
+        }
+      ],
+      "gain24": [
+        {
+          "calls": 7450,
+          "cost": 9361.997116984772,
+          "cut": 0.0
+        },
+        {
+          "calls": 6057,
+          "cost": 9275.5700408252,
+          "cut": 0.011122065633325264
+        },
+        {
+          "calls": 3684,
+          "cost": 9193.99069564752,
+          "cut": 0.1426221882167111
+        },
+        {
+          "calls": 1957,
+          "cost": 9567.217771774056,
+          "cut": 0.2221546133631518
+        },
+        {
+          "calls": 1796,
+          "cost": 9647.554114156912,
+          "cut": 0.24188776100337822
+        },
+        {
+          "calls": 362,
+          "cost": 9879.91526656903,
+          "cut": 0.5764726301399481
+        },
+        {
+          "calls": 0,
+          "cost": 9895.767193204001,
+          "cut": 1.6289117128172803
+        }
+      ]
+    },
+    "route_cuts": {
+      "gain14": 0.13088157816036372,
+      "gain24": 0.1426221882167111,
+      "old": 0.006216566836916425,
+      "same_calls24": 0.011827023100723108
+    },
+    "routing_ms": {
+      "gain14": {
+        "p50": 0.005897,
+        "p95": 0.006961999999999998
+      },
+      "gain24": {
+        "p50": 0.005797,
+        "p95": 0.006497
+      },
+      "same_calls24": {
+        "p50": 0.005797,
+        "p95": 0.006497
+      }
+    }
+  },
+  "missing_key_exploratory": {
+    "CANDIDATE_SELECTION": {
+      "FP": 440,
+      "K": 590,
+      "TP": 150,
+      "common_misses_captured": 139,
+      "rule": "Exploratory. On missing card-pair/address key use current14, otherwise history24.",
+      "vs_current14_three_day_CI_per1000": [
+        -0.5139969224839193,
+        0.0705448420595752
+      ]
+    },
+    "FINAL": {
+      "FP": 432,
+      "K": 590,
+      "TP": 158,
+      "common_misses_captured": 133,
+      "rule": "Exploratory. On missing card-pair/address key use current14, otherwise history24.",
+      "vs_current14_three_day_CI_per1000": [
+        -0.8778258273738532,
+        -0.10899958270656832
+      ]
+    }
+  },
+  "operating": {
+    "architecture": {
+      "current14": {
+        "CANDIDATE_SELECTION": {
+          "global": {
+            "FN": 1400,
+            "FP": 1138,
+            "TP": 451,
+            "flags": 1589,
+            "loss": 8138
+          },
+          "global_TP_at_590": 170,
+          "global_common_at_590": 157,
+          "global_exact_matched_queue": {
+            "FN": 1349,
+            "FP": 1503,
+            "TP": 502,
+            "flags": 2005,
+            "loss": 8248
+          },
+          "specialist": {
+            "FN": 1383,
+            "FP": 1226,
+            "TP": 468,
+            "flags": 1694,
+            "loss": 8141
+          },
+          "specialist_TP_at_590": 169,
+          "specialist_minus_global_loss": {
+            "better_days": 9,
+            "calendar_blocks": 21,
+            "day_cluster_ci95": [
+              -2.058704499129377,
+              2.2606728675868095
+            ],
+            "delta": 3.0,
+            "delta_per_1000": 0.05080096183154401,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -1.8428964778049213,
+              2.0133413623989638
+            ]
+          }
+        },
+        "FINAL": {
+          "global": {
+            "FN": 1680,
+            "FP": 1148,
+            "TP": 533,
+            "flags": 1681,
+            "loss": 9548
+          },
+          "global_TP_at_590": 175,
+          "global_common_at_590": 150,
+          "global_exact_matched_queue": {
+            "FN": 1626,
+            "FP": 1412,
+            "TP": 587,
+            "flags": 1999,
+            "loss": 9542
+          },
+          "specialist": {
+            "FN": 1667,
+            "FP": 1262,
+            "TP": 546,
+            "flags": 1808,
+            "loss": 9597
+          },
+          "specialist_TP_at_590": 187,
+          "specialist_minus_global_loss": {
+            "better_days": 9,
+            "calendar_blocks": 22,
+            "day_cluster_ci95": [
+              -3.783967301404368,
+              6.26819896291428
+            ],
+            "delta": 49.0,
+            "delta_per_1000": 0.8297490432485521,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -4.4115973690969605,
+              6.7237893627274365
+            ]
+          }
+        }
+      },
+      "history24": {
+        "CANDIDATE_SELECTION": {
+          "global": {
+            "FN": 1405,
+            "FP": 1312,
+            "TP": 446,
+            "flags": 1758,
+            "loss": 8337
+          },
+          "global_TP_at_590": 146,
+          "global_common_at_590": 136,
+          "global_exact_matched_queue": {
+            "FN": 1357,
+            "FP": 1511,
+            "TP": 494,
+            "flags": 2005,
+            "loss": 8296
+          },
+          "specialist": {
+            "FN": 1381,
+            "FP": 1427,
+            "TP": 470,
+            "flags": 1897,
+            "loss": 8332
+          },
+          "specialist_TP_at_590": 144,
+          "specialist_minus_global_loss": {
+            "better_days": 13,
+            "calendar_blocks": 21,
+            "day_cluster_ci95": [
+              -2.2811146643391154,
+              2.531776090346579
+            ],
+            "delta": -5.0,
+            "delta_per_1000": -0.08466826971924002,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -2.5822157317996504,
+              2.5010736177311044
+            ]
+          }
+        },
+        "FINAL": {
+          "global": {
+            "FN": 1697,
+            "FP": 1277,
+            "TP": 516,
+            "flags": 1793,
+            "loss": 9762
+          },
+          "global_TP_at_590": 159,
+          "global_common_at_590": 138,
+          "global_exact_matched_queue": {
+            "FN": 1659,
+            "FP": 1445,
+            "TP": 554,
+            "flags": 1999,
+            "loss": 9740
+          },
+          "specialist": {
+            "FN": 1652,
+            "FP": 1518,
+            "TP": 561,
+            "flags": 2079,
+            "loss": 9778
+          },
+          "specialist_TP_at_590": 167,
+          "specialist_minus_global_loss": {
+            "better_days": 11,
+            "calendar_blocks": 22,
+            "day_cluster_ci95": [
+              -2.006542956796965,
+              2.6297806343587276
+            ],
+            "delta": 16.0,
+            "delta_per_1000": 0.2709384631015681,
+            "replicates": 2000,
+            "three_day_ci95": [
+              -2.3662870931540665,
+              2.9276069697437417
+            ]
+          }
+        }
+      }
+    },
+    "cuts": {
+      "default": 0.0,
+      "development_base_workload": -0.1493451238036385,
+      "development_original_recall": -0.07212921108637295,
+      "development_original_workload": -0.5286518218735916
+    },
+    "operating_points": {
+      "CANDIDATE_SELECTION": {
+        "exact_original_queue": {
+          "FN": 1201,
+          "FP": 2390,
+          "TP": 650,
+          "flags": 3040,
+          "loss": 8395
+        },
+        "thresholds": {
+          "default": {
+            "FN": 1383,
+            "FP": 1226,
+            "TP": 468,
+            "cost": 8145.422642892503,
+            "flags": 1694,
+            "loss": 8141,
+            "vs_base_cost": {
+              "better_days": 19,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -21.30806346528708,
+                -11.160069617510793
+              ],
+              "delta": -963.2719911274996,
+              "delta_per_1000": -16.311714551554505,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -21.35298131691786,
+                -10.324247917890794
+              ]
+            },
+            "vs_original_capture_per1000": {
+              "better_days": 10,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -1.3154144916862993,
+                0.33648084706993747
+              ],
+              "delta": -26.0,
+              "delta_per_1000": -0.4402750025400481,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -1.1326983438793734,
+                0.2529875387304297
+              ]
+            },
+            "vs_original_cost": {
+              "better_days": 19,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -28.617390876861347,
+                -12.584364732328567
+              ],
+              "delta": -1188.2719911274996,
+              "delta_per_1000": -20.121786688920306,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -30.14299114442665,
+                -12.084963941456348
+              ]
+            }
+          },
+          "development_base_workload": {
+            "FN": 1335,
+            "FP": 1489,
+            "TP": 516,
+            "cost": 8168.422642892503,
+            "flags": 2005,
+            "loss": 8164,
+            "vs_base_cost": {
+              "better_days": 18,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -21.1355516657924,
+                -10.621604592993583
+              ],
+              "delta": -940.2719911274996,
+              "delta_per_1000": -15.922240510845999,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -21.336667632025716,
+                -9.276474248419717
+              ]
+            },
+            "vs_original_capture_per1000": {
+              "better_days": 6,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -0.4832038217131385,
+                1.1285134235736773
+              ],
+              "delta": 22.0,
+              "delta_per_1000": 0.37254038676465606,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -0.37255409743276696,
+                1.1378517270105621
+              ]
+            },
+            "vs_original_cost": {
+              "better_days": 19,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -28.243330092255885,
+                -12.326079523486253
+              ],
+              "delta": -1165.2719911274996,
+              "delta_per_1000": -19.7323126482118,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -29.91985633952831,
+                -11.269304174629637
+              ]
+            }
+          },
+          "development_original_recall": {
+            "FN": 1357,
+            "FP": 1358,
+            "TP": 494,
+            "cost": 8147.422642892503,
+            "flags": 1852,
+            "loss": 8143,
+            "vs_base_cost": {
+              "better_days": 18,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -21.435087360847213,
+                -10.861345360315703
+              ],
+              "delta": -961.2719911274999,
+              "delta_per_1000": -16.27784724366681,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -21.78020381353073,
+                -9.743213988835038
+              ]
+            },
+            "vs_original_capture_per1000": {
+              "better_days": 7,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -0.8588994541388423,
+                0.7330072844559004
+              ],
+              "delta": 0.0,
+              "delta_per_1000": 0.0,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -0.6935249851266153,
+                0.683822588285398
+              ]
+            },
+            "vs_original_cost": {
+              "better_days": 19,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -28.424876181165462,
+                -12.648843841281113
+              ],
+              "delta": -1186.2719911274996,
+              "delta_per_1000": -20.087919381032606,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -30.349264354484244,
+                -11.775344299546138
+              ]
+            }
+          },
+          "development_original_workload": {
+            "FN": 1201,
+            "FP": 2390,
+            "TP": 650,
+            "cost": 8399.422642892503,
+            "flags": 3040,
+            "loss": 8395,
+            "vs_base_cost": {
+              "better_days": 17,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -18.44586441304272,
+                -5.864506522969513
+              ],
+              "delta": -709.2719911275002,
+              "delta_per_1000": -12.01056644981712,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -18.87772651596428,
+                -4.356299692920871
+              ]
+            },
+            "vs_original_capture_per1000": {
+              "better_days": 0,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                1.8751627841318954,
+                3.4904579804401954
+              ],
+              "delta": 156.0,
+              "delta_per_1000": 2.6416500152402884,
+              "replicates": 2000,
+              "three_day_ci95": [
+                1.8719536717667633,
+                3.472451790420329
+              ]
+            },
+            "vs_original_cost": {
+              "better_days": 18,
+              "calendar_blocks": 21,
+              "day_cluster_ci95": [
+                -24.07624941896303,
+                -9.2210453543735
+              ],
+              "delta": -934.2719911275001,
+              "delta_per_1000": -15.820638587182918,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -24.713036847514267,
+                -8.138950048517529
+              ]
+            }
+          }
+        }
+      },
+      "FINAL": {
+        "exact_original_queue": {
+          "FN": 1451,
+          "FP": 2256,
+          "TP": 762,
+          "flags": 3018,
+          "loss": 9511
+        },
+        "thresholds": {
+          "default": {
+            "FN": 1667,
+            "FP": 1262,
+            "TP": 546,
+            "cost": 9601.422642892505,
+            "flags": 1808,
+            "loss": 9597,
+            "vs_base_cost": {
+              "better_days": 18,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -19.57290730747081,
+                -2.411502059741372
+              ],
+              "delta": -663.2719911274997,
+              "delta_per_1000": -11.231618368400104,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -18.38192259353592,
+                -4.124285163699959
+              ]
+            },
+            "vs_original_capture_per1000": {
+              "better_days": 13,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -2.3714036182923266,
+                0.4647175095353641
+              ],
+              "delta": -47.0,
+              "delta_per_1000": -0.7958817353608562,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -1.8874295461071322,
+                0.17411162201294933
+              ]
+            },
+            "vs_original_cost": {
+              "better_days": 19,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -22.883886727228383,
+                -7.102879616086655
+              ],
+              "delta": -926.2719911274995,
+              "delta_per_1000": -15.685169355632127,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -22.096609432418564,
+                -8.661286895854053
+              ]
+            }
+          },
+          "development_base_workload": {
+            "FN": 1618,
+            "FP": 1530,
+            "TP": 595,
+            "cost": 9624.422642892505,
+            "flags": 2125,
+            "loss": 9620,
+            "vs_base_cost": {
+              "better_days": 17,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -19.8405437731535,
+                -1.4348714695132627
+              ],
+              "delta": -640.2719911274999,
+              "delta_per_1000": -10.842144327691603,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -17.436646506039065,
+                -3.732218645497749
+              ]
+            },
+            "vs_original_capture_per1000": {
+              "better_days": 10,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -1.6966571411956208,
+                1.5567419974440182
+              ],
+              "delta": 2.0,
+              "delta_per_1000": 0.03386730788769601,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -1.0955758481114324,
+                1.0306994916887915
+              ]
+            },
+            "vs_original_cost": {
+              "better_days": 19,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -23.404985473900727,
+                -6.306434824263071
+              ],
+              "delta": -903.2719911274996,
+              "delta_per_1000": -15.295695314923623,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -21.22448360691922,
+                -8.70671840760432
+              ]
+            }
+          },
+          "development_original_recall": {
+            "FN": 1650,
+            "FP": 1402,
+            "TP": 563,
+            "cost": 9656.422642892505,
+            "flags": 1965,
+            "loss": 9652,
+            "vs_base_cost": {
+              "better_days": 15,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -18.62498025277973,
+                -1.571514082894227
+              ],
+              "delta": -608.2719911274997,
+              "delta_per_1000": -10.300267401488464,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -17.129213514286825,
+                -3.361414921886119
+              ]
+            },
+            "vs_original_capture_per1000": {
+              "better_days": 13,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -2.0575586841884133,
+                0.7919206670494265
+              ],
+              "delta": -30.0,
+              "delta_per_1000": -0.5080096183154401,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -1.5990051185466667,
+                0.4621259206900799
+              ]
+            },
+            "vs_original_cost": {
+              "better_days": 18,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -22.08395183228178,
+                -6.118175720406054
+              ],
+              "delta": -871.2719911274996,
+              "delta_per_1000": -14.753818388720486,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -20.8138688247021,
+                -7.958624437785853
+              ]
+            }
+          },
+          "development_original_workload": {
+            "FN": 1419,
+            "FP": 2500,
+            "TP": 794,
+            "cost": 9599.422642892503,
+            "flags": 3294,
+            "loss": 9595,
+            "vs_base_cost": {
+              "better_days": 16,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -19.928276767349608,
+                -2.4231551281266657
+              ],
+              "delta": -665.2719911275002,
+              "delta_per_1000": -11.265485676287808,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -17.51807691807165,
+                -4.72208358513372
+              ]
+            },
+            "vs_original_capture_per1000": {
+              "better_days": 1,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                1.7119804805512422,
+                4.8316500225403525
+              ],
+              "delta": 201.0,
+              "delta_per_1000": 3.4036644427134486,
+              "replicates": 2000,
+              "three_day_ci95": [
+                2.2179596860695105,
+                4.468286991392186
+              ]
+            },
+            "vs_original_cost": {
+              "better_days": 18,
+              "calendar_blocks": 22,
+              "day_cluster_ci95": [
+                -23.490104456995866,
+                -7.278108549264811
+              ],
+              "delta": -928.2719911275,
+              "delta_per_1000": -15.719036663519828,
+              "replicates": 2000,
+              "three_day_ci95": [
+                -20.98986918068311,
+                -9.80756183806373
+              ]
+            }
+          }
+        }
+      }
+    },
+    "shared_local14": {
+      "export_max_logit_error": 0.0,
+      "load_p50_ms": 1.210561,
+      "model_bytes": 216320,
+      "native_p50_ms": 0.032536499999999996,
+      "native_p95_ms": 0.07150767499999999,
+      "roles": {
+        "CANDIDATE_SELECTION": {
+          "at_original_queue": {
+            "FN": 1190,
+            "FP": 2379,
+            "TP": 661,
+            "flags": 3040,
+            "loss": 8329
+          },
+          "operating": {
+            "default": {
+              "FN": 1400,
+              "FP": 1138,
+              "TP": 451,
+              "cost": 8142.627255051999,
+              "flags": 1589,
+              "loss": 8138,
+              "vs_base": {
+                "better_days": 20,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -21.01662865865712,
+                  -12.354531474248017
+                ],
+                "delta": -966.0673789680001,
+                "delta_per_1000": -16.35905068188438,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -20.460954463203752,
+                  -11.681266193587252
+                ]
+              },
+              "vs_original_capture_per1000": {
+                "better_days": 13,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -1.3244310307586997,
+                  -0.16732314341425458
+                ],
+                "delta": -43.0,
+                "delta_per_1000": -0.7281471195854642,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -1.2727160127469765,
+                  -0.1557491543866675
+                ]
+              }
+            },
+            "development_base_workload": {
+              "FN": 1349,
+              "FP": 1503,
+              "TP": 502,
+              "cost": 8252.627255051999,
+              "flags": 2005,
+              "loss": 8248,
+              "vs_base": {
+                "better_days": 20,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -18.9041558434989,
+                  -10.316555377352165
+                ],
+                "delta": -856.0673789680001,
+                "delta_per_1000": -14.496348748061099,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -18.655080956308122,
+                  -10.059364700754127
+                ]
+              },
+              "vs_original_capture_per1000": {
+                "better_days": 7,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -0.3965717433127737,
+                  0.6388275971595256
+                ],
+                "delta": 8.0,
+                "delta_per_1000": 0.13546923155078405,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.3263735950197317,
+                  0.5976231632763999
+                ]
+              }
+            },
+            "development_original_workload": {
+              "FN": 1190,
+              "FP": 2379,
+              "TP": 661,
+              "cost": 8333.627255051999,
+              "flags": 3040,
+              "loss": 8329,
+              "vs_base": {
+                "better_days": 17,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  -18.776346487300682,
+                  -7.467816842783148
+                ],
+                "delta": -775.0673789680001,
+                "delta_per_1000": -13.12472277860941,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -18.817081731985198,
+                  -7.250096499330263
+                ]
+              },
+              "vs_original_capture_per1000": {
+                "better_days": 0,
+                "calendar_blocks": 21,
+                "day_cluster_ci95": [
+                  2.032244920594626,
+                  3.7140743088017767
+                ],
+                "delta": 167.0,
+                "delta_per_1000": 2.8279202086226163,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  2.13125533133493,
+                  3.5828892227969917
+                ]
+              }
+            }
+          }
+        },
+        "FINAL": {
+          "at_original_queue": {
+            "FN": 1437,
+            "FP": 2242,
+            "TP": 776,
+            "flags": 3018,
+            "loss": 9427
+          },
+          "operating": {
+            "default": {
+              "FN": 1680,
+              "FP": 1148,
+              "TP": 533,
+              "cost": 9552.627255051997,
+              "flags": 1681,
+              "loss": 9548,
+              "vs_base": {
+                "better_days": 15,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -19.573022346871305,
+                  -4.721307485514874
+                ],
+                "delta": -712.0673789680001,
+                "delta_per_1000": -12.057902580146985,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -18.453383781100353,
+                  -5.166936375516787
+                ]
+              },
+              "vs_original_capture_per1000": {
+                "better_days": 13,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -2.282810889653269,
+                  0.27940937153352596
+                ],
+                "delta": -60.0,
+                "delta_per_1000": -1.0160192366308802,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -2.1354551994496624,
+                  -0.17214781103386517
+                ]
+              }
+            },
+            "development_base_workload": {
+              "FN": 1607,
+              "FP": 1498,
+              "TP": 606,
+              "cost": 9537.627255051999,
+              "flags": 2104,
+              "loss": 9533,
+              "vs_base": {
+                "better_days": 16,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -20.27185917202698,
+                  -4.80908349439459
+                ],
+                "delta": -727.0673789680001,
+                "delta_per_1000": -12.311907389304706,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -19.029832068292233,
+                  -5.407993800906536
+                ]
+              },
+              "vs_original_capture_per1000": {
+                "better_days": 10,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -0.98284488424332,
+                  1.5332686187707447
+                ],
+                "delta": 13.0,
+                "delta_per_1000": 0.22013750127002404,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -0.7619023244049584,
+                  1.0112133807291235
+                ]
+              }
+            },
+            "development_original_workload": {
+              "FN": 1414,
+              "FP": 2456,
+              "TP": 799,
+              "cost": 9530.627255051999,
+              "flags": 3255,
+              "loss": 9526,
+              "vs_base": {
+                "better_days": 17,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  -19.200090389093763,
+                  -6.630130720042026
+                ],
+                "delta": -734.0673789680001,
+                "delta_per_1000": -12.430442966911642,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  -17.447316711319306,
+                  -7.561520032489114
+                ]
+              },
+              "vs_original_capture_per1000": {
+                "better_days": 1,
+                "calendar_blocks": 22,
+                "day_cluster_ci95": [
+                  2.4480589623489406,
+                  4.598346574999305
+                ],
+                "delta": 206.0,
+                "delta_per_1000": 3.4883327124326886,
+                "replicates": 2000,
+                "three_day_ci95": [
+                  2.763999885509247,
+                  4.191946919821428
+                ]
+              }
+            }
+          }
+        }
+      },
+      "timing_trials": [
+        [
+          0.033186,
+          0.07564334999999997
+        ],
+        [
+          0.031887,
+          0.067372
+        ],
+        [
+          0.031686,
+          0.06542734999999998
+        ],
+        [
+          0.039683,
+          0.1357326999999999
+        ]
+      ]
+    },
+    "source_sha256": "d5c9b139cc4370fb9c294d615dc5c5ac7e3c7d23f9d831803cb9d6ef7cc43eb2"
+  },
+  "verification": {
+    "dependencies": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "polars": "1.44.1",
+      "scikit-learn": "1.5.2",
+      "scipy": "1.13.1"
+    },
+    "independent_refit": {
+      "all_bitwise_identical": true,
+      "array_names": [
+        "base",
+        "current14",
+        "edge_margin",
+        "history24",
+        "old",
+        "ova",
+        "raw",
+        "v7",
+        "v7raw"
+      ],
+      "rows_per_array": 590540
+    },
+    "parent_g6_commit": "24cc125d0ba71a6da300611c2a2fa0abf7836036",
+    "policy_rows_verified": 48,
+    "python": "3.11.16",
+    "raw_data_hashes_verified": true,
+    "source_digests": {
+      "controls.py": "77d66ef4d1136d72219aa2d31575b45afaef80f225415acc2ec9a483e6bfddd8",
+      "equal_calls.py": "ce6981f026ee444b38d238f5a12793a77744a43fdadd46d5d9875824368af86c",
+      "evaluate.py": "cf31f659eb43d2a192f05f62bbbd4a46d02adf55bcdca90047d521506af5c9fa",
+      "fit_models.py": "6f092f8e992bfe56b54409e165492ddacad4ba19a435b325e7f5c5bde576dea5",
+      "histogram.c": "6469cbf055f79f6c645a99caba713faf4b33045551273fd41825b79f34e09759",
+      "history_inputs.py": "2e927e9a283f7f3a85dd7bde35e91c601631cff22fc133b87e8595cc768a0222",
+      "operating_points.py": "d5c9b139cc4370fb9c294d615dc5c5ac7e3c7d23f9d831803cb9d6ef7cc43eb2",
+      "profile_service.py": "f7e09052ed60066b4046b273457a4a151d46674d6dbcc94cbb44eaa9f1f70f25",
+      "routing.py": "8054c0d8a354002cad5291bafaa26c0e7d34f7bcad7c6b50e4f3f8dfce0e1878",
+      "specialists.py": "81fdd72f2328608ebc5d6e718aa63ef5171660c9b89843760ee00f4c7b0794c3",
+      "verify_study.py": "68130d554e1759558638edfaf10d7d0eecf84e5df59708b28494c965aa0267d4"
+    }
+  }
+}

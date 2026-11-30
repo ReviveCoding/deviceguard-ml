@@ -1,0 +1,382 @@
+{
+  "older_cal": {
+    "A": {
+      "review": 1070,
+      "tp": 368,
+      "hour": {
+        "tp": 368,
+        "gain": 1,
+        "lost": 1,
+        "swap": 5
+      },
+      "day": {
+        "tp": 386,
+        "gain": 61,
+        "lost": 43,
+        "swap": 158,
+        "ci_per1000": [
+          -0.333,
+          1.547
+        ],
+        "positive_zero_negative": [
+          4,
+          7,
+          1
+        ]
+      },
+      "pooled": {
+        "tp": 388,
+        "gain": 73,
+        "lost": 53,
+        "swap": 219
+      }
+    },
+    "B": {
+      "review": 1064,
+      "tp": 368,
+      "hour": {
+        "tp": 368,
+        "gain": 1,
+        "lost": 1,
+        "swap": 7
+      },
+      "day": {
+        "tp": 386,
+        "gain": 58,
+        "lost": 40,
+        "swap": 149,
+        "ci_per1000": [
+          -0.333,
+          1.547
+        ],
+        "positive_zero_negative": [
+          4,
+          7,
+          1
+        ]
+      },
+      "pooled": {
+        "tp": 386,
+        "gain": 68,
+        "lost": 50,
+        "swap": 205
+      }
+    },
+    "C": {
+      "review": 1133,
+      "tp": 378,
+      "hour": {
+        "tp": 378,
+        "gain": 6,
+        "lost": 6,
+        "swap": 13
+      },
+      "day": {
+        "tp": 392,
+        "gain": 53,
+        "lost": 39,
+        "swap": 150,
+        "ci_per1000": [
+          -0.38,
+          1.265
+        ],
+        "positive_zero_negative": [
+          4,
+          3,
+          5
+        ]
+      },
+      "pooled": {
+        "tp": 410,
+        "gain": 77,
+        "lost": 45,
+        "swap": 214
+      }
+    }
+  },
+  "older_policy": {
+    "A": {
+      "review": 1799,
+      "tp": 526,
+      "hour": {
+        "tp": 527,
+        "gain": 2,
+        "lost": 1,
+        "swap": 9
+      },
+      "day": {
+        "tp": 541,
+        "gain": 34,
+        "lost": 19,
+        "swap": 87,
+        "ci_per1000": [
+          -0.202,
+          0.935
+        ],
+        "positive_zero_negative": [
+          2,
+          16,
+          4
+        ]
+      },
+      "pooled": {
+        "tp": 564,
+        "gain": 66,
+        "lost": 28,
+        "swap": 211
+      }
+    },
+    "B": {
+      "review": 1620,
+      "tp": 517,
+      "hour": {
+        "tp": 518,
+        "gain": 2,
+        "lost": 1,
+        "swap": 5
+      },
+      "day": {
+        "tp": 516,
+        "gain": 4,
+        "lost": 5,
+        "swap": 15,
+        "ci_per1000": [
+          -0.138,
+          0.107
+        ],
+        "positive_zero_negative": [
+          1,
+          20,
+          1
+        ]
+      },
+      "pooled": {
+        "tp": 529,
+        "gain": 24,
+        "lost": 12,
+        "swap": 75
+      }
+    },
+    "C": {
+      "review": 1657,
+      "tp": 532,
+      "hour": {
+        "tp": 533,
+        "gain": 2,
+        "lost": 1,
+        "swap": 4
+      },
+      "day": {
+        "tp": 530,
+        "gain": 10,
+        "lost": 12,
+        "swap": 39,
+        "ci_per1000": [
+          -0.127,
+          0.07
+        ],
+        "positive_zero_negative": [
+          1,
+          18,
+          3
+        ]
+      },
+      "pooled": {
+        "tp": 531,
+        "gain": 12,
+        "lost": 13,
+        "swap": 58
+      }
+    }
+  },
+  "dev": {
+    "A": {
+      "review": 1797,
+      "tp": 475,
+      "hour": {
+        "tp": 473,
+        "gain": 1,
+        "lost": 3,
+        "swap": 19
+      },
+      "day": {
+        "tp": 468,
+        "gain": 42,
+        "lost": 49,
+        "swap": 223,
+        "ci_per1000": [
+          -0.635,
+          0.309
+        ],
+        "positive_zero_negative": [
+          7,
+          10,
+          4
+        ]
+      },
+      "pooled": {
+        "tp": 475,
+        "gain": 45,
+        "lost": 45,
+        "swap": 257
+      }
+    },
+    "B": {
+      "review": 1558,
+      "tp": 445,
+      "hour": {
+        "tp": 445,
+        "gain": 1,
+        "lost": 1,
+        "swap": 4
+      },
+      "day": {
+        "tp": 442,
+        "gain": 6,
+        "lost": 9,
+        "swap": 30,
+        "ci_per1000": [
+          -0.195,
+          0.065
+        ],
+        "positive_zero_negative": [
+          1,
+          18,
+          2
+        ]
+      },
+      "pooled": {
+        "tp": 445,
+        "gain": 6,
+        "lost": 6,
+        "swap": 31
+      }
+    },
+    "C": {
+      "review": 1546,
+      "tp": 446,
+      "hour": {
+        "tp": 446,
+        "gain": 0,
+        "lost": 0,
+        "swap": 0
+      },
+      "day": {
+        "tp": 441,
+        "gain": 5,
+        "lost": 10,
+        "swap": 30,
+        "ci_per1000": [
+          -0.321,
+          0.051
+        ],
+        "positive_zero_negative": [
+          2,
+          17,
+          2
+        ]
+      },
+      "pooled": {
+        "tp": 444,
+        "gain": 5,
+        "lost": 7,
+        "swap": 39
+      }
+    }
+  },
+  "final": {
+    "A": {
+      "review": 1825,
+      "tp": 526,
+      "hour": {
+        "tp": 526,
+        "gain": 2,
+        "lost": 2,
+        "swap": 8
+      },
+      "day": {
+        "tp": 552,
+        "gain": 51,
+        "lost": 25,
+        "swap": 105,
+        "ci_per1000": [
+          0.12,
+          0.807
+        ],
+        "positive_zero_negative": [
+          7,
+          12,
+          3
+        ]
+      },
+      "pooled": {
+        "tp": 559,
+        "gain": 64,
+        "lost": 31,
+        "swap": 160
+      }
+    },
+    "B": {
+      "review": 1650,
+      "tp": 523,
+      "hour": {
+        "tp": 522,
+        "gain": 2,
+        "lost": 3,
+        "swap": 5
+      },
+      "day": {
+        "tp": 523,
+        "gain": 10,
+        "lost": 10,
+        "swap": 28,
+        "ci_per1000": [
+          -0.11,
+          0.125
+        ],
+        "positive_zero_negative": [
+          2,
+          18,
+          2
+        ]
+      },
+      "pooled": {
+        "tp": 525,
+        "gain": 10,
+        "lost": 8,
+        "swap": 28
+      }
+    },
+    "C": {
+      "review": 1646,
+      "tp": 525,
+      "hour": {
+        "tp": 525,
+        "gain": 1,
+        "lost": 1,
+        "swap": 2
+      },
+      "day": {
+        "tp": 521,
+        "gain": 4,
+        "lost": 8,
+        "swap": 22,
+        "ci_per1000": [
+          -0.111,
+          -0.018
+        ],
+        "positive_zero_negative": [
+          0,
+          18,
+          4
+        ]
+      },
+      "pooled": {
+        "tp": 524,
+        "gain": 8,
+        "lost": 9,
+        "swap": 30
+      }
+    }
+  }
+}

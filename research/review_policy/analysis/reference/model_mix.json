@@ -1,0 +1,136 @@
+{
+  "windows": {
+    "older_cal": {
+      "shared": {
+        "r": 1133,
+        "tp": 378,
+        "loss": 7260,
+        "ranktp": 392,
+        "swaps": 0,
+        "added": 0,
+        "displaced": 0
+      },
+      "expert": {
+        "r": 1145,
+        "tp": 371,
+        "loss": 7314,
+        "ranktp": 386,
+        "swaps": 282,
+        "added": 65,
+        "displaced": 71
+      },
+      "blend": {
+        "r": 1146,
+        "tp": 394,
+        "loss": 7177,
+        "ranktp": 394,
+        "swaps": 129,
+        "added": 30,
+        "displaced": 28
+      }
+    },
+    "older_policy": {
+      "shared": {
+        "r": 1657,
+        "tp": 532,
+        "loss": 8770,
+        "ranktp": 530,
+        "swaps": 0,
+        "added": 0,
+        "displaced": 0
+      },
+      "expert": {
+        "r": 1756,
+        "tp": 513,
+        "loss": 8983,
+        "ranktp": 509,
+        "swaps": 311,
+        "added": 51,
+        "displaced": 72
+      },
+      "blend": {
+        "r": 1713,
+        "tp": 528,
+        "loss": 8850,
+        "ranktp": 528,
+        "swaps": 156,
+        "added": 27,
+        "displaced": 29
+      }
+    },
+    "dev": {
+      "shared": {
+        "r": 1546,
+        "tp": 446,
+        "loss": 8125,
+        "ranktp": 441,
+        "swaps": 0,
+        "added": 0,
+        "displaced": 0
+      },
+      "expert": {
+        "r": 1632,
+        "tp": 454,
+        "loss": 8163,
+        "ranktp": 433,
+        "swaps": 283,
+        "added": 45,
+        "displaced": 53
+      },
+      "blend": {
+        "r": 1580,
+        "tp": 441,
+        "loss": 8189,
+        "ranktp": 436,
+        "swaps": 146,
+        "added": 25,
+        "displaced": 30
+      }
+    },
+    "final": {
+      "shared": {
+        "r": 1646,
+        "tp": 525,
+        "loss": 9561,
+        "ranktp": 521,
+        "swaps": 0,
+        "added": 0,
+        "displaced": 0
+      },
+      "expert": {
+        "r": 1735,
+        "tp": 530,
+        "loss": 9620,
+        "ranktp": 513,
+        "swaps": 317,
+        "added": 83,
+        "displaced": 91
+      },
+      "blend": {
+        "r": 1676,
+        "tp": 499,
+        "loss": 9747,
+        "ranktp": 513,
+        "swaps": 163,
+        "added": 47,
+        "displaced": 55
+      }
+    }
+  },
+  "totals": [
+    213591,
+    247,
+    -13
+  ],
+  "ci": [
+    [
+      -0.468,
+      -0.305
+    ],
+    [
+      2.895,
+      0.168
+    ]
+  ],
+  "calendar_days": 74
+}

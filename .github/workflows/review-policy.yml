@@ -30,6 +30,12 @@ jobs:
           cache-dependency-path: research/review_policy/requirements-ci.txt
       - run: python -m pip install -r requirements-ci.txt
       - run: python -B -m unittest discover -s tests -v
+      - name: Validate metadata from the source archive
+        run: |
+          tempdir=$(mktemp -d)
+          git -C ../.. archive HEAD | tar -xf - -C "$tempdir"
+          cd "$tempdir/research/review_policy"
+          PYTHONPATH=tests python -B -m unittest test_optimization.MetadataTests test_release_evidence
       - name: Check the normal launch paths
         run: |
           bash scripts/start.sh e7 dry-run --stage parity

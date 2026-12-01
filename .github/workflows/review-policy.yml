@@ -41,3 +41,4 @@ jobs:
           bash scripts/start.sh e7 dry-run --stage parity
           bash scripts/start.sh e8 dry-run
           bash scripts/start.sh e9 dry-run
+          bash scripts/start.sh e10 dry-run

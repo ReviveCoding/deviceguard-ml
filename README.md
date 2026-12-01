@@ -9,7 +9,7 @@ DeviceGuard-ML studies how to score and prioritize fraud reviews when labels arr
 
 ## Capacity-constrained transaction review
 
-The latest review-policy study compares real-time decisions on 118,108 historical IEEE-CIS transactions. The incumbent detected 971 frauds in 3,192 reviews. A slot-value policy detected nine more frauds in 31 additional reviews. Its weighted loss improvement was 0.195 per 1,000 arrivals with a 95% paired 3-day interval of [−0.161, +0.693]. The study retained the incumbent. The E8 and E9 comparisons use the same historical periods.
+The latest study compared real-time policies on 118,108 historical IEEE-CIS transactions. The incumbent C detected 971 frauds in 3,192 reviews. A lightweight slot-value policy detected 989 in 3,256 reviews. Its utility gain was 0.373 per 1,000 arrivals, with a 95% paired 3-day interval of [−0.078, +0.861]. Development utility was zero, so the study retained C. Across 137,106 arrivals including warm-up, the lightweight implementation reproduced its reference decisions while saving 894 probability evaluations.
 
 [Study methods, software checks and evidence](research/review_policy/README.md)
 

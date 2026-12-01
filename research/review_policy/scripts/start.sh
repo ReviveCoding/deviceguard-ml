@@ -15,11 +15,12 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 POLARS_MAX_THR
 export PYTHONDONTWRITEBYTECODE=1
 unset PYTHONOPTIMIZE
 if [ "$#" -eq 0 ]; then set -- check; fi
-if [ "$1" = e9 ]; then
+if [ "$1" = e9 ] || [ "$1" = e10 ]; then
+    stage="$1"
     shift
     export PYTHONHASHSEED=307
     export PYTHONPATH="$root/experiments${PYTHONPATH:+:$PYTHONPATH}"
-    exec "${G6_MAIN_PYTHON:-$HOME/g6/envs/main/bin/python}" -u -B -m e9.runner "$@"
+    exec "${G6_MAIN_PYTHON:-$HOME/g6/envs/main/bin/python}" -u -B -m "$stage.runner" "$@"
 fi
 if [ "$1" = e7 ] || [ "$1" = e8 ]; then export PYTHONHASHSEED=307; fi
 exec "${G6_MAIN_PYTHON:-$HOME/g6/envs/main/bin/python}" -u -B "$root/scripts/control.py" "$@"

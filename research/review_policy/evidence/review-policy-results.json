@@ -58,6 +58,40 @@
     "E9_receipt": {
       "file": "RECEIPT.json",
       "sha256": "e84680a051b1ec4a2f71602caac30515846ceab4274fde404b9906beb3750d26"
+    },
+    "E10_cost": {
+      "attempt": "cost-20261201T104245Z-xhyz4mzb",
+      "file": "result.json",
+      "sha256": "45d23ea0dcaafb9a0d2af2553ad3426c5a2fa44b3659b00846bc961b57c71856",
+      "terminal_sha256": "8e6a3642f24e776a5b8a00d9892467fe4affb10b7cac0678f22960673cafb91d"
+    },
+    "E10_equivalence": {
+      "attempt": "equivalence-20261201T104226Z-b8mc6rb_",
+      "file": "result.json",
+      "sha256": "4bc975831f88086286a2c85c9769a3761a11a73d1616704b22326314ea283cf0",
+      "terminal_sha256": "832696f6bea21b336a379193a655ae2216e454d459f71195c495108e027b1c8b"
+    },
+    "E10_historical": {
+      "attempt": "historical-20261201T104231Z-efgwzq4h",
+      "file": "result.json",
+      "sha256": "3b735962e8e6505a4a8d69ea2e5b3e91a7fae18b7d265bcee696a408f8e42a0a",
+      "terminal_sha256": "485dce48d3a08312ea542aace2794e5880fbe4d34422dd71c0acfa9c65adc8b2"
+    },
+    "E10_report": {
+      "attempt": "report-20261201T104953Z-4twevgo_",
+      "file": "result.json",
+      "sha256": "c63b4c4945c7f23279225955118222c2550f23c14761287eafb8423181cf0164",
+      "terminal_sha256": "92a47310c68e812a18b245eec985cfff7684b0ff1dd17d206ea52e80d8de77b7"
+    },
+    "E10_verify": {
+      "attempt": "verify-20261201T104241Z-jplx0uwf",
+      "file": "result.json",
+      "sha256": "0d86d2c2490def1661d80596afe5db9faa83a3edc35fec0af1fd8f7ffa1cb093",
+      "terminal_sha256": "ca2865a93e790c66b65c4ae5bd747eb233840d0cec678c5dc059e77ca61a1c56"
+    },
+    "E10_receipt": {
+      "file": "RECEIPT.json",
+      "sha256": "788d9cfef2f72f2c9dc020b8d3a0fa6b948a67362ce3905815931cba562c4241"
     }
   },
   "studies": {
@@ -2774,6 +2808,539 @@
         }
       },
       "decision": "retain_C"
+    },
+    "E10": {
+      "primary": "R-C",
+      "contrasts": {
+        "H-C": {
+          "dev": {
+            "U": 0.0,
+            "reference": {
+              "FN": 1405,
+              "FP": 1100,
+              "FPR_bounds": [
+                0.019229760676887576,
+                0.019229760676887576
+              ],
+              "N": 59054,
+              "P": 1851,
+              "R": 1546,
+              "TP": 446,
+              "completed": 59054,
+              "negative": 57203,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "candidate": {
+              "FN": 1405,
+              "FP": 1100,
+              "FPR_bounds": [
+                0.019229760676887576,
+                0.019229760676887576
+              ],
+              "N": 59054,
+              "P": 1851,
+              "R": 1546,
+              "TP": 446,
+              "completed": 59054,
+              "negative": 57203,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "added_reviews": 0,
+            "displaced_reviews": 0,
+            "added_tp": 0,
+            "displaced_tp": 0,
+            "delta_reviews": 0,
+            "delta_tp": 0,
+            "intervals": {
+              "1": [
+                0.0,
+                0.0
+              ],
+              "3": [
+                0.0,
+                0.0
+              ],
+              "7": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "U": 0.7450807735293121,
+            "reference": {
+              "FN": 1688,
+              "FP": 1121,
+              "FPR_bounds": [
+                0.019721679773403,
+                0.019721679773403
+              ],
+              "N": 59054,
+              "P": 2213,
+              "R": 1646,
+              "TP": 525,
+              "completed": 59054,
+              "negative": 56841,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "candidate": {
+              "FN": 1670,
+              "FP": 1167,
+              "FPR_bounds": [
+                0.020530954768564945,
+                0.020530954768564945
+              ],
+              "N": 59054,
+              "P": 2213,
+              "R": 1710,
+              "TP": 543,
+              "completed": 59054,
+              "negative": 56841,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "added_reviews": 84,
+            "displaced_reviews": 20,
+            "added_tp": 31,
+            "displaced_tp": 13,
+            "delta_reviews": 64,
+            "delta_tp": 18,
+            "intervals": {
+              "1": [
+                -0.44135342941878036,
+                2.072764263490928
+              ],
+              "3": [
+                -0.19596093058842176,
+                1.644507101512388
+              ],
+              "7": [
+                -0.08584690116312732,
+                1.4665946009166362
+              ]
+            }
+          },
+          "pooled": {
+            "U": 0.37254038676465606,
+            "reference": {
+              "FN": 3093,
+              "FP": 2221,
+              "FPR_bounds": [
+                0.019474939497036232,
+                0.019474939497036232
+              ],
+              "N": 118108,
+              "P": 4064,
+              "R": 3192,
+              "TP": 971,
+              "completed": 118108,
+              "negative": 114044,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "candidate": {
+              "FN": 3075,
+              "FP": 2267,
+              "FPR_bounds": [
+                0.019878292588825366,
+                0.019878292588825366
+              ],
+              "N": 118108,
+              "P": 4064,
+              "R": 3256,
+              "TP": 989,
+              "completed": 118108,
+              "negative": 114044,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "added_reviews": 84,
+            "displaced_reviews": 20,
+            "added_tp": 31,
+            "displaced_tp": 13,
+            "delta_reviews": 64,
+            "delta_tp": 18,
+            "intervals": {
+              "1": [
+                -0.24057662386682985,
+                1.0648978012357428
+              ],
+              "3": [
+                -0.07811182709846456,
+                0.8605471675463228
+              ],
+              "7": [
+                -0.061474064275804936,
+                0.903153182315158
+              ]
+            }
+          }
+        },
+        "R-C": {
+          "dev": {
+            "U": 0.0,
+            "reference": {
+              "FN": 1405,
+              "FP": 1100,
+              "FPR_bounds": [
+                0.019229760676887576,
+                0.019229760676887576
+              ],
+              "N": 59054,
+              "P": 1851,
+              "R": 1546,
+              "TP": 446,
+              "completed": 59054,
+              "negative": 57203,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "candidate": {
+              "FN": 1405,
+              "FP": 1100,
+              "FPR_bounds": [
+                0.019229760676887576,
+                0.019229760676887576
+              ],
+              "N": 59054,
+              "P": 1851,
+              "R": 1546,
+              "TP": 446,
+              "completed": 59054,
+              "negative": 57203,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "added_reviews": 0,
+            "displaced_reviews": 0,
+            "added_tp": 0,
+            "displaced_tp": 0,
+            "delta_reviews": 0,
+            "delta_tp": 0,
+            "intervals": {
+              "1": [
+                0.0,
+                0.0
+              ],
+              "3": [
+                0.0,
+                0.0
+              ],
+              "7": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "U": 0.7450807735293121,
+            "reference": {
+              "FN": 1688,
+              "FP": 1121,
+              "FPR_bounds": [
+                0.019721679773403,
+                0.019721679773403
+              ],
+              "N": 59054,
+              "P": 2213,
+              "R": 1646,
+              "TP": 525,
+              "completed": 59054,
+              "negative": 56841,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "candidate": {
+              "FN": 1670,
+              "FP": 1167,
+              "FPR_bounds": [
+                0.020530954768564945,
+                0.020530954768564945
+              ],
+              "N": 59054,
+              "P": 2213,
+              "R": 1710,
+              "TP": 543,
+              "completed": 59054,
+              "negative": 56841,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "added_reviews": 84,
+            "displaced_reviews": 20,
+            "added_tp": 31,
+            "displaced_tp": 13,
+            "delta_reviews": 64,
+            "delta_tp": 18,
+            "intervals": {
+              "1": [
+                -0.44135342941878036,
+                2.072764263490928
+              ],
+              "3": [
+                -0.19596093058842176,
+                1.644507101512388
+              ],
+              "7": [
+                -0.08584690116312732,
+                1.4665946009166362
+              ]
+            }
+          },
+          "pooled": {
+            "U": 0.37254038676465606,
+            "reference": {
+              "FN": 3093,
+              "FP": 2221,
+              "FPR_bounds": [
+                0.019474939497036232,
+                0.019474939497036232
+              ],
+              "N": 118108,
+              "P": 4064,
+              "R": 3192,
+              "TP": 971,
+              "completed": 118108,
+              "negative": 114044,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "candidate": {
+              "FN": 3075,
+              "FP": 2267,
+              "FPR_bounds": [
+                0.019878292588825366,
+                0.019878292588825366
+              ],
+              "N": 118108,
+              "P": 4064,
+              "R": 3256,
+              "TP": 989,
+              "completed": 118108,
+              "negative": 114044,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "added_reviews": 84,
+            "displaced_reviews": 20,
+            "added_tp": 31,
+            "displaced_tp": 13,
+            "delta_reviews": 64,
+            "delta_tp": 18,
+            "intervals": {
+              "1": [
+                -0.24057662386682985,
+                1.0648978012357428
+              ],
+              "3": [
+                -0.07811182709846456,
+                0.8605471675463228
+              ],
+              "7": [
+                -0.061474064275804936,
+                0.903153182315158
+              ]
+            }
+          }
+        },
+        "R-H": {
+          "dev": {
+            "U": 0.0,
+            "reference": {
+              "FN": 1405,
+              "FP": 1100,
+              "FPR_bounds": [
+                0.019229760676887576,
+                0.019229760676887576
+              ],
+              "N": 59054,
+              "P": 1851,
+              "R": 1546,
+              "TP": 446,
+              "completed": 59054,
+              "negative": 57203,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "candidate": {
+              "FN": 1405,
+              "FP": 1100,
+              "FPR_bounds": [
+                0.019229760676887576,
+                0.019229760676887576
+              ],
+              "N": 59054,
+              "P": 1851,
+              "R": 1546,
+              "TP": 446,
+              "completed": 59054,
+              "negative": 57203,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "added_reviews": 0,
+            "displaced_reviews": 0,
+            "added_tp": 0,
+            "displaced_tp": 0,
+            "delta_reviews": 0,
+            "delta_tp": 0,
+            "intervals": {
+              "1": [
+                0.0,
+                0.0
+              ],
+              "3": [
+                0.0,
+                0.0
+              ],
+              "7": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "final": {
+            "U": 0.0,
+            "reference": {
+              "FN": 1670,
+              "FP": 1167,
+              "FPR_bounds": [
+                0.020530954768564945,
+                0.020530954768564945
+              ],
+              "N": 59054,
+              "P": 2213,
+              "R": 1710,
+              "TP": 543,
+              "completed": 59054,
+              "negative": 56841,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "candidate": {
+              "FN": 1670,
+              "FP": 1167,
+              "FPR_bounds": [
+                0.020530954768564945,
+                0.020530954768564945
+              ],
+              "N": 59054,
+              "P": 2213,
+              "R": 1710,
+              "TP": 543,
+              "completed": 59054,
+              "negative": 56841,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "added_reviews": 0,
+            "displaced_reviews": 0,
+            "added_tp": 0,
+            "displaced_tp": 0,
+            "delta_reviews": 0,
+            "delta_tp": 0,
+            "intervals": {
+              "1": [
+                0.0,
+                0.0
+              ],
+              "3": [
+                0.0,
+                0.0
+              ],
+              "7": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "pooled": {
+            "U": 0.0,
+            "reference": {
+              "FN": 3075,
+              "FP": 2267,
+              "FPR_bounds": [
+                0.019878292588825366,
+                0.019878292588825366
+              ],
+              "N": 118108,
+              "P": 4064,
+              "R": 3256,
+              "TP": 989,
+              "completed": 118108,
+              "negative": 114044,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "candidate": {
+              "FN": 3075,
+              "FP": 2267,
+              "FPR_bounds": [
+                0.019878292588825366,
+                0.019878292588825366
+              ],
+              "N": 118108,
+              "P": 4064,
+              "R": 3256,
+              "TP": 989,
+              "completed": 118108,
+              "negative": 114044,
+              "unknown": 0,
+              "unresolved": 0
+            },
+            "added_reviews": 0,
+            "displaced_reviews": 0,
+            "added_tp": 0,
+            "displaced_tp": 0,
+            "delta_reviews": 0,
+            "delta_tp": 0,
+            "intervals": {
+              "1": [
+                0.0,
+                0.0
+              ],
+              "3": [
+                0.0,
+                0.0
+              ],
+              "7": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "decision": "retain_C",
+      "historical_eligible": false,
+      "engineering": {
+        "mismatches": 0,
+        "saved_calls": 894,
+        "total_cpu_seconds_saved": 1.037524822,
+        "rows_with_warmup": 137106,
+        "reference_probability_calls": {
+          "p": 419,
+          "pc": 85,
+          "q": 390
+        },
+        "lightweight_probability_calls": 0,
+        "timing_scope": "single-thread local CPU, paired median across three rotations including shared work"
+      },
+      "recovery": {
+        "additional_calls": 604,
+        "additional_tp": 0,
+        "approved": 0,
+        "candidates": 302,
+        "displaced_tp": 0,
+        "net_tp": 0
+      },
+      "independent_confirmation": "deferred",
+      "independent_rows": 0,
+      "native_observations": 0,
+      "physical_device_observations": 0
     }
   },
   "historical_parity": {

@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+from functools import lru_cache
 from itertools import combinations
 from pathlib import Path
 from typing import Any
@@ -766,13 +767,23 @@ def champion_challenger(data: dict[str, Any], artifact: Path) -> list[dict[str, 
     blocks = np.array_split(np.arange(len(labels)), 24)
     rng = np.random.default_rng(SEED)
     block_draws = [rng.integers(0, len(blocks), len(blocks)) for _ in range(1000)]
+    draws = np.asarray(block_draws)
+    fraud, legitimate = labels == 1, labels == 0
+    label_totals = np.array([labels[block].sum() for block in blocks])
+    denominators = np.maximum(1, label_totals[draws].sum(axis=1))
+    # Cache masks within this call, bounded by 32 MiB even on large cohorts.
+    mask_slots = min(len(MODELS) * len(CAPACITY), (32 << 20) // max(1, len(labels)))
+
+    @lru_cache(maxsize=mask_slots)
+    def selected(model: str, budget: float) -> np.ndarray:
+        return stable_top_mask(data["scores"][model], budget)
+
     rows: list[dict[str, Any]] = []
     for left, right in combinations(MODELS, 2):
         rank_corr = float(spearmanr(data["scores"][left], data["scores"][right]).statistic)
         for budget in CAPACITY:
-            a = stable_top_mask(data["scores"][left], budget)
-            b = stable_top_mask(data["scores"][right], budget)
-            fraud, legitimate = labels == 1, labels == 0
+            a = selected(left, budget)
+            b = selected(right, budget)
             changed = a ^ b
             common_tp = int((a & b & fraud).sum())
             common_fp = int((a & b & legitimate).sum())
@@ -780,26 +791,18 @@ def champion_challenger(data: dict[str, Any], artifact: Path) -> list[dict[str, 
             right_unique_tp = int((b & ~a & fraud).sum())
             left_unique_fp = int((a & ~b & legitimate).sum())
             right_unique_fp = int((b & ~a & legitimate).sum())
-            delta_samples = []
-            changed_samples = []
-            for draw in block_draws:
-                index = np.concatenate([blocks[int(item)] for item in draw])
-                denom = max(1, int(labels[index].sum()))
-                delta_samples.append(
-                    float(
-                        ((b[index] & fraud[index]).sum() - (a[index] & fraud[index]).sum()) / denom
-                    )
-                )
-                changed_count = int(changed[index].sum())
-                changed_samples.append(
-                    float(
-                        1000.0
-                        * ((b[index] & fraud[index]).sum() - (a[index] & fraud[index]).sum())
-                        / changed_count
-                    )
-                    if changed_count
-                    else 0.0
-                )
+            capture_delta = (b & fraud).astype(np.int64) - (a & fraud)
+            delta_by_block = np.array([capture_delta[block].sum() for block in blocks])
+            changes_by_block = np.array([changed[block].sum() for block in blocks])
+            delta = delta_by_block[draws].sum(axis=1)
+            change_counts = changes_by_block[draws].sum(axis=1)
+            delta_samples = delta / denominators
+            changed_samples = np.divide(
+                1000.0 * delta,
+                change_counts,
+                out=np.zeros(len(draws)),
+                where=change_counts != 0,
+            )
             rows.append(
                 {
                     "model_a": left,

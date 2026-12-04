@@ -24,11 +24,7 @@ jobs:
       - run: python scripts/ci/hosted_gate.py --platform ubuntu --output ci-results/ubuntu-core.json
       - name: Verify aggregate V5 posthoc evidence
         env: {MPLCONFIGDIR: "${{ runner.temp }}/mplconfig"}
-        run: |
-          python scripts/v5_posthoc_slicing_audit.py --verify
-          python scripts/v5_posthoc_slicing_reports.py --verify
-          python scripts/v5_posthoc_slicing_figures.py --verify
-          python scripts/v5_posthoc_slicing_finalize.py --verify
+        run: python scripts/verify_v5_posthoc_release.py
       - run: python -m build --no-isolation
       - name: Fresh wheel install and import
         run: |

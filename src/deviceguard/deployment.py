@@ -134,6 +134,7 @@ def _retraining_study(development: pd.DataFrame, locked: pd.DataFrame) -> pd.Dat
         event_start = start + pd.Timedelta(days=int(window) * 7)
         available = locked["t_label_available"] < event_start
         drift = _psi(reference_amount, locked.loc[evaluation, "log_amount"].to_numpy())
+        weekly_model = None
         for policy in policies:
             trigger = (
                 (policy == "scheduled" and window > 0 and window % 2 == 0)
@@ -149,9 +150,11 @@ def _retraining_study(development: pd.DataFrame, locked: pd.DataFrame) -> pd.Dat
                 )
             )
             if trigger and available.any():
-                train_x = np.vstack([x_dev[base_train][-60_000:], locked_x[available]])
-                train_y = np.concatenate([y_dev[base_train][-60_000:], locked_y[available]])
-                models[policy] = fit_logistic(train_x, train_y, weighted=True)
+                if weekly_model is None:
+                    train_x = np.vstack([x_dev[base_train][-60_000:], locked_x[available]])
+                    train_y = np.concatenate([y_dev[base_train][-60_000:], locked_y[available]])
+                    weekly_model = fit_logistic(train_x, train_y, weighted=True)
+                models[policy] = weekly_model
             scores = predict_probability(models[policy], locked_x[evaluation])
             ap = float(average_precision_score(locked_y[evaluation], scores))
             previous_ap[policy] = ap

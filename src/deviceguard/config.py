@@ -22,11 +22,11 @@ class Paths:
     @classmethod
     def from_environment(cls) -> Paths:
         repo = Path(os.environ.get("DEVICEGUARD_REPO", Path.cwd())).resolve()
-        runtime = Path(
-            os.environ.get(
-                "DEVICEGUARD_RUNTIME_ROOT",
-                "/home/bjw-0/.local/share/deviceguard-ml-runtime",
-            )
+        configured_root = os.environ.get("DEVICEGUARD_RUNTIME_ROOT")
+        runtime = (
+            Path(configured_root)
+            if configured_root
+            else Path.home() / ".local/share/deviceguard-ml-runtime"
         ).resolve()
         data = Path(os.environ.get("DEVICEGUARD_DATA_ROOT", runtime / "data")).resolve()
         models = Path(os.environ.get("DEVICEGUARD_MODEL_CACHE", runtime / "models")).resolve()

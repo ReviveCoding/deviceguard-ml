@@ -19,6 +19,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from .config import Paths
 from .governance import sha256_file, utc_now, write_json
 
 PROTOCOL_ID = "deviceguard-v3-external-validation-20260907"
@@ -331,13 +332,8 @@ def main() -> None:
     args = parser.parse_args()
     if not args.close_partial:
         raise RuntimeError("v3 closure mode was not selected")
-    repo = Path(os.environ.get("DEVICEGUARD_REPO", Path.cwd())).resolve()
-    runtime = Path(
-        os.environ.get(
-            "DEVICEGUARD_RUNTIME_ROOT", "/home/bjw-0/.local/share/deviceguard-ml-runtime"
-        )
-    ).resolve()
-    write_closure(repo, runtime)
+    paths = Paths.from_environment()
+    write_closure(paths.repo, paths.runtime)
 
 
 if __name__ == "__main__":

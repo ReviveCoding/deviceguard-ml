@@ -106,6 +106,10 @@ PYTHONPATH=src "$UV_PROJECT_ENVIRONMENT/bin/python" -m deviceguard.v3_closure --
 
 The V1 and V2 resume commands recognize closed canonical evidence. GPU runs require host CUDA access. The [data acquisition notes](DATA_ACQUISITION.md) describe access to external inputs.
 
+### Full evidence on the private runner
+
+The [manual evidence workflow](.github/workflows/full-evidence.yml) runs on the designated Linux runner for `main` and the listed validation tags. It expects `envs/v7_ops_full/bin/python` under `$HOME/.local/share/deviceguard-ml-runtime`. Set `DEVICEGUARD_RUNTIME_ROOT` in the runner environment if the sealed runtime is installed elsewhere. This job produces `ci-results/full-evidence.json` separately from the software checks.
+
 ## System qualification
 
 One NVIDIA GeForce RTX 4090 Laptop GPU was physically qualified with CUDA,

@@ -4,6 +4,7 @@ import numpy as np
 import pytest
 import torch
 
+from deviceguard.config import Paths
 from deviceguard.v2_models import (
     AdvancedAdapter,
     AdvancedConfig,
@@ -41,7 +42,7 @@ def test_ft_transformer_adapter_shape() -> None:
 
 
 def test_optional_official_tabr_adapter_shape() -> None:
-    checkout = Path("/home/bjw-0/.local/share/deviceguard-ml-runtime/downloads/tabular-dl-tabr")
+    checkout = Paths.from_environment().runtime / "downloads/tabular-dl-tabr"
     if not checkout.is_dir():
         pytest.skip("Pinned optional TabR checkout is not installed")
     config = TabRConfig(feature_count=4, checkout=str(checkout), revision="test", d_main=8)

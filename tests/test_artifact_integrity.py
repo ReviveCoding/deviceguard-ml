@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pytest
 
+from deviceguard.config import Paths
 from deviceguard.governance import sha256_file
 
 REPO = Path(__file__).resolve().parents[1]
@@ -59,3 +60,18 @@ def test_backend_parity_evidence() -> None:
     assert all(item["rows_equal"] for item in systems["measurements"])
     assert all(item["ranking_equal"] for item in systems["measurements"])
     assert all(item["decision_equal"] for item in systems["measurements"])
+
+
+def test_runtime_follows_current_home_and_explicit_root(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    home = tmp_path / "local user"
+    monkeypatch.setenv("HOME", str(home))
+    monkeypatch.setenv("USERPROFILE", str(home))
+    monkeypatch.delenv("DEVICEGUARD_RUNTIME_ROOT", raising=False)
+    assert Paths.from_environment().runtime == home / ".local/share/deviceguard-ml-runtime"
+
+    override = tmp_path / "separate runtime"
+    monkeypatch.setenv("DEVICEGUARD_RUNTIME_ROOT", str(override))
+    assert Paths.from_environment().runtime == override
+    assert not override.exists()

@@ -34,7 +34,6 @@ RAW_EXPECTATIONS: dict[str, dict[str, str | int | None]] = {
         "rows": 144_233,
     },
 }
-KAGGLE = Path("/home/bjw-0/.local/share/deviceguard-ml-runtime/envs/kaggle-cli/bin/kaggle")
 ROLE_NAMES = (
     "FIT",
     "VALIDATION",
@@ -105,14 +104,16 @@ def qualify_raw(raw_root: Path) -> dict[str, Any]:
     return records
 
 
-def qualify_kaggle() -> dict[str, Any]:
+def qualify_kaggle(paths: Paths | None = None) -> dict[str, Any]:
     """Verify official CLI access without locating or reading credentials."""
-    if not KAGGLE.is_file():
-        raise RuntimeError(f"authoritative Kaggle CLI absent: {KAGGLE}")
-    version = subprocess.check_output([str(KAGGLE), "--version"], text=True).strip()
+    runtime = (paths if paths is not None else Paths.from_environment()).runtime
+    kaggle = runtime / "envs/kaggle-cli/bin/kaggle"
+    if not kaggle.is_file():
+        raise RuntimeError(f"authoritative Kaggle CLI absent: {kaggle}")
+    version = subprocess.check_output([str(kaggle), "--version"], text=True).strip()
     probe = subprocess.run(
         [
-            str(KAGGLE),
+            str(kaggle),
             "competitions",
             "files",
             "ieee-fraud-detection",
@@ -256,7 +257,7 @@ def build_data_qa_and_freeze_a(paths: Paths) -> dict[str, Any]:
     """Qualify, stage, profile, split, and freeze the outcome-independent protocol."""
     paths.ensure()
     raw_root = paths.data / "raw/ieee-cis"
-    authorization = qualify_kaggle()
+    authorization = qualify_kaggle(paths)
     raw_files = qualify_raw(raw_root)
     staged_root = paths.data / "staged/v4"
     validated_root = paths.data / "validated/v4"

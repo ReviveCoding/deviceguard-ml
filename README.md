@@ -7,6 +7,12 @@
 
 DeviceGuard-ML studies how to score and prioritize fraud reviews when labels arrive late, review capacity is limited, and edge models have a restricted feature set. The studies use simulated transactions and historical IEEE-CIS data. Core ML runtime checks use synthetic inputs on hosted Apple Silicon.
 
+## V2 classifier weights
+
+The V2 study retained XGBoost.
+
+[edge-trees.json.gz](https://github.com/ReviveCoding/deviceguard-ml/releases/download/weights-open-core-v2/edge-trees.json.gz) · [XGBoostV2.mlmodel](https://github.com/ReviveCoding/deviceguard-ml/releases/download/weights-open-core-v2/XGBoostV2.mlmodel) · [Inference and evaluation](WEIGHTS.md) · [Release notes and checksums](https://github.com/ReviveCoding/deviceguard-ml/releases/tag/weights-open-core-v2)
+
 ## Capacity-constrained transaction review
 
 The latest study compared real-time policies on 118,108 historical IEEE-CIS transactions. The incumbent C detected 971 frauds in 3,192 reviews. A lightweight slot-value policy detected 989 in 3,256 reviews. Its utility gain was 0.373 per 1,000 arrivals, with a 95% paired 3-day interval of [−0.078, +0.861]. Development utility was zero, so the study retained C. Across 137,106 arrivals including warm-up, the lightweight implementation reproduced its reference decisions while saving 894 probability evaluations.
